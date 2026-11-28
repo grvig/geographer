@@ -1,4 +1,4 @@
-import { useParams } from "react-router";
+import { Link, useParams } from "react-router";
 import LookalikeComparison from "../components/LookalikeComparison";
 import ReferenceGallery from "../components/ReferenceGallery";
 import { useClueLibrary } from "../data/useClueLibrary";
@@ -25,9 +25,15 @@ export default function CluePage() {
   const clue = library.clues.get(id);
   if (!clue) {
     return (
-      <p role="alert" className="m-auto p-6 text-stone-300">
-        There is no clue called "{id}".
-      </p>
+      <section className="mx-auto flex max-w-3xl flex-col gap-4 px-6 py-16">
+        <h1 className="text-3xl font-bold">Clue not found</h1>
+        <p className="text-stone-400">
+          There is no clue called "{id}". It may have been renamed.
+        </p>
+        <Link to="/" className="text-accent underline">
+          Back to the start
+        </Link>
+      </section>
     );
   }
   const category = library.categories.get(clue.category);
@@ -70,6 +76,25 @@ export default function CluePage() {
         <ReferenceGallery clue={clue} />
       </section>
       <LookalikeComparison clue={clue} library={library} />
+      {clue.sources.length > 0 && (
+        <section className="space-y-2">
+          <h2 className="text-lg font-semibold">Learn more</h2>
+          <ul>
+            {clue.sources.map((source) => (
+              <li key={source.url}>
+                <a
+                  href={source.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-accent underline"
+                >
+                  {source.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </article>
   );
 }

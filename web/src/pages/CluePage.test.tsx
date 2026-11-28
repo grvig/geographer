@@ -80,6 +80,24 @@ describe("CluePage", () => {
     expect(screen.getByText("Typical of India")).toBeInTheDocument();
   });
 
+  it("links to its sources", async () => {
+    const source = { title: "Plonk It: France", url: "https://example.org/fr" };
+    stubClues([testClue("fr-bollard", { sources: [source] })]);
+    renderRoute("/clues/fr-bollard");
+    expect(
+      await screen.findByRole("link", { name: "Plonk It: France" }),
+    ).toHaveAttribute("href", "https://example.org/fr");
+  });
+
+  it("explains an unknown clue id", async () => {
+    stubClues([testClue("fr-bollard")]);
+    renderRoute("/clues/xx-missing");
+    expect(
+      await screen.findByRole("heading", { name: "Clue not found" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/xx-missing/)).toBeInTheDocument();
+  });
+
   it("says so when the library can't be loaded", async () => {
     vi.stubGlobal(
       "fetch",
