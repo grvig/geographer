@@ -1,4 +1,5 @@
 import { useParams } from "react-router";
+import ReferenceGallery from "../components/ReferenceGallery";
 import { useClueLibrary } from "../data/useClueLibrary";
 import { regionText } from "../lib/regions";
 
@@ -62,6 +63,10 @@ export default function CluePage() {
             </li>
           ))}
         </ul>
+      </section>
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Examples</h2>
+        <ReferenceGallery clue={clue} />
       </section>
     </article>
   );
