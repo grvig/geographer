@@ -57,6 +57,29 @@ describe("CluePage", () => {
     ).toHaveLength(2);
   });
 
+  it("compares the clue with its look-alikes", async () => {
+    stubClues([
+      testClue("fr-marker", {
+        title: "French marker",
+        lookalikes: ["in-milestone"],
+        tell_apart: "Read the top.",
+      }),
+      testClue("in-milestone", {
+        title: "Indian milestone",
+        regions: [{ country: "IN", strength: "typical" }],
+      }),
+    ]);
+    renderRoute("/clues/fr-marker");
+    expect(
+      await screen.findByRole("heading", { name: "Easily confused with" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Read the top.")).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Indian milestone" }),
+    ).toHaveAttribute("href", "/clues/in-milestone");
+    expect(screen.getByText("Typical of India")).toBeInTheDocument();
+  });
+
   it("says so when the library can't be loaded", async () => {
     vi.stubGlobal(
       "fetch",

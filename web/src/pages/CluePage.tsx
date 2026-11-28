@@ -1,4 +1,5 @@
 import { useParams } from "react-router";
+import LookalikeComparison from "../components/LookalikeComparison";
 import ReferenceGallery from "../components/ReferenceGallery";
 import { useClueLibrary } from "../data/useClueLibrary";
 import { regionText } from "../lib/regions";
@@ -68,6 +69,7 @@ export default function CluePage() {
         <h2 className="text-lg font-semibold">Examples</h2>
         <ReferenceGallery clue={clue} />
       </section>
+      <LookalikeComparison clue={clue} library={library} />
     </article>
   );
 }
