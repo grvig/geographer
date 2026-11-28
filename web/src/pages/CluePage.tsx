@@ -1,0 +1,68 @@
+import { useParams } from "react-router";
+import { useClueLibrary } from "../data/useClueLibrary";
+import { regionText } from "../lib/regions";
+
+export default function CluePage() {
+  const { id = "" } = useParams();
+  const { library, failed } = useClueLibrary();
+
+  if (failed) {
+    return (
+      <p role="alert" className="m-auto p-6 text-stone-300">
+        The clue library didn't load. Check your connection and reload.
+      </p>
+    );
+  }
+  if (!library) {
+    return (
+      <p role="status" className="m-auto p-6 text-stone-400">
+        Loading the clue…
+      </p>
+    );
+  }
+  const clue = library.clues.get(id);
+  if (!clue) {
+    return (
+      <p role="alert" className="m-auto p-6 text-stone-300">
+        There is no clue called "{id}".
+      </p>
+    );
+  }
+  const category = library.categories.get(clue.category);
+
+  return (
+    <article className="mx-auto w-full max-w-3xl space-y-8 px-6 py-10">
+      <header className="space-y-1">
+        <p className="text-sm text-stone-400">{category?.label}</p>
+        <h1 className="text-3xl font-bold">{clue.title}</h1>
+        {clue.status === "draft" && (
+          <p className="text-sm text-stone-400">
+            Draft: written from a few examples and not yet reviewed.
+          </p>
+        )}
+      </header>
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Where it points</h2>
+        <ul>
+          {clue.regions.map((region) => (
+            <li key={`${region.country}-${region.admin1}-${region.area}`}>
+              {regionText(region)}
+            </li>
+          ))}
+        </ul>
+        <p>{clue.signifies}</p>
+      </section>
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">What to look for</h2>
+        <p>{clue.visual.description}.</p>
+        <ul className="flex flex-wrap gap-2 text-sm">
+          {clue.visual.features.map((feature) => (
+            <li key={feature} className="rounded bg-stone-800 px-2 py-0.5">
+              {feature}
+            </li>
+          ))}
+        </ul>
+      </section>
+    </article>
+  );
+}

@@ -1,5 +1,6 @@
 import type { RouteObject } from "react-router";
 import Layout from "./components/Layout";
+import CluePage from "./pages/CluePage";
 import ExplorePage from "./pages/ExplorePage";
 import HomePage from "./pages/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
@@ -12,6 +13,10 @@ const pages: RouteObject[] = [
   {
     path: "explore/:country",
     element: <ExplorePage />,
+  },
+  {
+    path: "clues/:id",
+    element: <CluePage />,
   },
 ];
 

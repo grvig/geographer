@@ -1,15 +1,10 @@
 import type { ClueLibrary } from "../data/loadClues";
-import type { Clue, Region } from "../data/clueSchema";
+import type { Clue } from "../data/clueSchema";
 import type { Detection } from "../data/shardSchema";
 import type { Photo } from "../lib/sceneCrop";
 import { placeName } from "../lib/places";
+import { regionText } from "../lib/regions";
 import ClueImages from "./ClueImages";
-
-const STRENGTH_WORDS: Record<Region["strength"], string> = {
-  only: "Only in",
-  typical: "Typical of",
-  "also-seen": "Also seen in",
-};
 
 function percent(confidence: number) {
   return `${Math.round(confidence * 100)}%`;
@@ -95,9 +90,7 @@ export default function ClueCard({
       <ul>
         {clue.regions.map((region) => (
           <li key={`${region.country}-${region.admin1}-${region.area}`}>
-            {STRENGTH_WORDS[region.strength]}{" "}
-            {region.area && `${region.area}, `}
-            {placeName(region)}
+            {regionText(region)}
           </li>
         ))}
       </ul>
