@@ -87,10 +87,10 @@ Built in vertical slices so something visible works early. Each milestone lists 
 
 ## M8: Clue library
 
-- [ ] Browse by country, region and category
-- [ ] Clue pages with references, regions, look-alikes and sources
-- [ ] Look-alike side-by-side comparison
-- [ ] Search
+- [x] Browse by country, region and category
+- [x] Clue pages with references, regions, look-alikes and sources
+- [x] Look-alike side-by-side comparison
+- [x] Search
 
 ## M9: Polish and ship
 
