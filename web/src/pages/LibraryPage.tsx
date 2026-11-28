@@ -6,6 +6,7 @@ import { useClueLibrary } from "../data/useClueLibrary";
 import {
   filterClues,
   NO_CLUE_FILTERS,
+  regionsOf,
   type ClueFilters,
 } from "../lib/filterClues";
 import { placeName } from "../lib/places";
@@ -63,6 +64,7 @@ export default function LibraryPage() {
   const countries = [
     ...new Set(all.flatMap((clue) => clue.regions.map((r) => r.country))),
   ].sort();
+  const regions = regionsOf(all, filters.country);
   const clues = filterClues(all, filters);
   const groups = [...library.categories.values()]
     .map((category) => ({
@@ -80,7 +82,11 @@ export default function LibraryPage() {
           <select
             value={filters.country}
             onChange={(event) =>
-              setFilters({ ...filters, country: event.target.value })
+              setFilters({
+                ...filters,
+                country: event.target.value,
+                region: "",
+              })
             }
             className={SELECT}
           >
@@ -92,6 +98,23 @@ export default function LibraryPage() {
             ))}
           </select>
         </label>
+        {regions.length > 0 && (
+          <label>
+            Region{" "}
+            <select
+              value={filters.region}
+              onChange={(event) =>
+                setFilters({ ...filters, region: event.target.value })
+              }
+              className={SELECT}
+            >
+              <option value="">Whole country</option>
+              {regions.map((name) => (
+                <option key={name}>{name}</option>
+              ))}
+            </select>
+          </label>
+        )}
         <label>
           Category{" "}
           <select
