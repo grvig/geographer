@@ -1,4 +1,7 @@
-import { Link, Outlet } from "react-router";
+import { Link, NavLink, Outlet } from "react-router";
+
+const NAV_LINK =
+  "text-sm text-stone-400 hover:text-stone-100 aria-[current=page]:text-stone-100";
 
 export default function Layout() {
   return (
@@ -7,6 +10,14 @@ export default function Layout() {
         <Link to="/" className="text-lg font-semibold tracking-tight">
           Geographer
         </Link>
+        <nav aria-label="Main" className="flex gap-4">
+          <NavLink to="/" end className={NAV_LINK}>
+            Explore
+          </NavLink>
+          <NavLink to="/clues" className={NAV_LINK}>
+            Clues
+          </NavLink>
+        </nav>
       </header>
       <main className="flex min-h-0 flex-1 flex-col">
         <Outlet />
