@@ -1,8 +1,16 @@
+import { useState } from "react";
 import { Link } from "react-router";
 import type { Clue } from "../data/clueSchema";
 import { dataRoot } from "../data/loadIndex";
 import { useClueLibrary } from "../data/useClueLibrary";
+import {
+  filterClues,
+  NO_CLUE_FILTERS,
+  type ClueFilters,
+} from "../lib/filterClues";
 import { placeName } from "../lib/places";
+
+const SELECT = "rounded border border-stone-600 bg-stone-900 px-2 py-1";
 
 function ClueTile({ clue }: { clue: Clue }) {
   const reference = clue.references[0];
@@ -36,6 +44,7 @@ function ClueTile({ clue }: { clue: Clue }) {
 
 export default function LibraryPage() {
   const { library, failed } = useClueLibrary();
+  const [filters, setFilters] = useState<ClueFilters>(NO_CLUE_FILTERS);
   if (failed) {
     return (
       <p role="alert" className="m-auto p-6 text-stone-300">
@@ -50,7 +59,11 @@ export default function LibraryPage() {
       </p>
     );
   }
-  const clues = [...library.clues.values()];
+  const all = [...library.clues.values()];
+  const countries = [
+    ...new Set(all.flatMap((clue) => clue.regions.map((r) => r.country))),
+  ].sort();
+  const clues = filterClues(all, filters);
   const groups = [...library.categories.values()]
     .map((category) => ({
       category,
@@ -61,6 +74,45 @@ export default function LibraryPage() {
   return (
     <div className="mx-auto w-full max-w-4xl space-y-8 px-6 py-10">
       <h1 className="text-3xl font-bold">Clues</h1>
+      <div className="flex flex-wrap gap-4 text-sm">
+        <label>
+          Country{" "}
+          <select
+            value={filters.country}
+            onChange={(event) =>
+              setFilters({ ...filters, country: event.target.value })
+            }
+            className={SELECT}
+          >
+            <option value="">All countries</option>
+            {countries.map((code) => (
+              <option key={code} value={code}>
+                {placeName({ country: code })}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Category{" "}
+          <select
+            value={filters.category}
+            onChange={(event) =>
+              setFilters({ ...filters, category: event.target.value })
+            }
+            className={SELECT}
+          >
+            <option value="">All categories</option>
+            {[...library.categories.values()].map((category) => (
+              <option key={category.id} value={category.id}>
+                {category.label}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+      {groups.length === 0 && (
+        <p className="text-stone-400">No clues match these filters.</p>
+      )}
       {groups.map(({ category, clues: inGroup }) => (
         <section key={category.id} className="space-y-3">
           <h2 className="text-lg font-semibold">{category.label}</h2>

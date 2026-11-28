@@ -1,4 +1,4 @@
-import { screen, within } from "@testing-library/react";
+import { fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { stubClues, testClue } from "../test/clueFixtures";
 import { renderRoute } from "../test/renderRoute";
@@ -7,7 +7,7 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-export const libraryClues = [
+const libraryClues = [
   testClue("fr-bollard", { title: "White bollard" }),
   testClue("fr-marker", {
     title: "Yellow-top marker",
@@ -36,5 +36,19 @@ describe("LibraryPage", () => {
     expect(
       screen.getByRole("link", { name: /Indian milestone/ }),
     ).toHaveTextContent("India");
+  });
+
+  it("narrows the list by country and category", async () => {
+    stubClues(libraryClues);
+    renderRoute("/clues");
+    const country = await screen.findByRole("combobox", { name: "Country" });
+    fireEvent.change(country, { target: { value: "IN" } });
+    expect(screen.queryByText("White bollard")).not.toBeInTheDocument();
+    expect(screen.getByText("Indian milestone")).toBeInTheDocument();
+    const category = screen.getByRole("combobox", { name: "Category" });
+    fireEvent.change(category, { target: { value: "bollard" } });
+    expect(
+      screen.getByText("No clues match these filters."),
+    ).toBeInTheDocument();
   });
 });
