@@ -30,8 +30,8 @@ export default function CluePage() {
         <p className="text-stone-400">
           There is no clue called "{id}". It may have been renamed.
         </p>
-        <Link to="/" className="text-accent underline">
-          Back to the start
+        <Link to="/clues" className="text-accent underline">
+          Browse all clues
         </Link>
       </section>
     );

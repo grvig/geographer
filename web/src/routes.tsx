@@ -3,6 +3,7 @@ import Layout from "./components/Layout";
 import CluePage from "./pages/CluePage";
 import ExplorePage from "./pages/ExplorePage";
 import HomePage from "./pages/HomePage";
+import LibraryPage from "./pages/LibraryPage";
 import NotFoundPage from "./pages/NotFoundPage";
 
 const pages: RouteObject[] = [
@@ -13,6 +14,10 @@ const pages: RouteObject[] = [
   {
     path: "explore/:country",
     element: <ExplorePage />,
+  },
+  {
+    path: "clues",
+    element: <LibraryPage />,
   },
   {
     path: "clues/:id",

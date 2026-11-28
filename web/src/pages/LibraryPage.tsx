@@ -1,0 +1,76 @@
+import { Link } from "react-router";
+import type { Clue } from "../data/clueSchema";
+import { dataRoot } from "../data/loadIndex";
+import { useClueLibrary } from "../data/useClueLibrary";
+import { placeName } from "../lib/places";
+
+function ClueTile({ clue }: { clue: Clue }) {
+  const reference = clue.references[0];
+  const countries = [...new Set(clue.regions.map((region) => region.country))];
+  return (
+    <li>
+      <Link
+        to={`/clues/${clue.id}`}
+        className="flex gap-3 rounded border border-stone-800 p-2 hover:border-accent"
+      >
+        <div className="flex h-20 w-16 shrink-0 items-center justify-center rounded bg-stone-900">
+          {reference && (
+            <img
+              src={`${dataRoot}/refs/${reference.file}`}
+              alt=""
+              loading="lazy"
+              className="max-h-full max-w-full object-contain"
+            />
+          )}
+        </div>
+        <div>
+          <p className="font-semibold">{clue.title}</p>
+          <p className="text-sm text-stone-400">
+            {countries.map((country) => placeName({ country })).join(", ")}
+          </p>
+        </div>
+      </Link>
+    </li>
+  );
+}
+
+export default function LibraryPage() {
+  const { library, failed } = useClueLibrary();
+  if (failed) {
+    return (
+      <p role="alert" className="m-auto p-6 text-stone-300">
+        The clue library didn't load. Check your connection and reload.
+      </p>
+    );
+  }
+  if (!library) {
+    return (
+      <p role="status" className="m-auto p-6 text-stone-400">
+        Loading clues…
+      </p>
+    );
+  }
+  const clues = [...library.clues.values()];
+  const groups = [...library.categories.values()]
+    .map((category) => ({
+      category,
+      clues: clues.filter((clue) => clue.category === category.id),
+    }))
+    .filter((group) => group.clues.length > 0);
+
+  return (
+    <div className="mx-auto w-full max-w-4xl space-y-8 px-6 py-10">
+      <h1 className="text-3xl font-bold">Clues</h1>
+      {groups.map(({ category, clues: inGroup }) => (
+        <section key={category.id} className="space-y-3">
+          <h2 className="text-lg font-semibold">{category.label}</h2>
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {inGroup.map((clue) => (
+              <ClueTile key={clue.id} clue={clue} />
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  );
+}
