@@ -78,6 +78,18 @@ export default function LibraryPage() {
       <h1 className="text-3xl font-bold">Clues</h1>
       <div className="flex flex-wrap gap-4 text-sm">
         <label>
+          Search{" "}
+          <input
+            type="search"
+            value={filters.query}
+            onChange={(event) =>
+              setFilters({ ...filters, query: event.target.value })
+            }
+            placeholder="yellow top, bollard…"
+            className={SELECT}
+          />
+        </label>
+        <label>
           Country{" "}
           <select
             value={filters.country}

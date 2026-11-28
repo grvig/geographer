@@ -3,7 +3,10 @@ import { testClue } from "../test/clueFixtures";
 import { filterClues, NO_CLUE_FILTERS, regionsOf } from "./filterClues";
 
 const clues = [
-  testClue("fr-bollard"),
+  testClue("fr-bollard", {
+    title: "White bollard",
+    visual: { description: "A post with a dark band", features: ["reflector"] },
+  }),
   testClue("fr-marker", { category: "kilometre-marker" }),
   testClue("in-milestone", {
     category: "kilometre-marker",
@@ -45,5 +48,12 @@ describe("filterClues", () => {
   it("lists the regions clues name in a country", () => {
     expect(regionsOf(clues, "IN")).toEqual(["Karnataka"]);
     expect(regionsOf(clues, "FR")).toEqual([]);
+  });
+
+  it("searches titles, descriptions and features for every word", () => {
+    expect(ids({ query: "BOLLARD" })).toEqual(["fr-bollard", "in-bollard-ka"]);
+    expect(ids({ query: "dark reflector" })).toEqual(["fr-bollard"]);
+    expect(ids({ query: "dark nothing" })).toEqual([]);
+    expect(ids({ query: "  " })).toHaveLength(4);
   });
 });

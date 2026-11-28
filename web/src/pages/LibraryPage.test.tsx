@@ -51,4 +51,13 @@ describe("LibraryPage", () => {
       screen.getByText("No clues match these filters."),
     ).toBeInTheDocument();
   });
+
+  it("finds clues by words in them", async () => {
+    stubClues(libraryClues);
+    renderRoute("/clues");
+    const search = await screen.findByRole("searchbox", { name: "Search" });
+    fireEvent.change(search, { target: { value: "yellow" } });
+    expect(screen.getByText("Yellow-top marker")).toBeInTheDocument();
+    expect(screen.queryByText("Indian milestone")).not.toBeInTheDocument();
+  });
 });
