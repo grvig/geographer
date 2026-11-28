@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import type { ClueLibrary } from "../data/loadClues";
 import type { Clue } from "../data/clueSchema";
 import type { Detection } from "../data/shardSchema";
@@ -123,6 +124,9 @@ export default function ClueCard({
           Learn more: {source.title}
         </a>
       ))}
+      <Link to={`/clues/${clue.id}`} className="block text-accent underline">
+        Open the clue page
+      </Link>
     </article>
   );
 }

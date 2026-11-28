@@ -1,4 +1,6 @@
-import { render, screen } from "@testing-library/react";
+import { render as renderPlain, screen } from "@testing-library/react";
+import type { ReactElement } from "react";
+import { MemoryRouter } from "react-router";
 import { describe, expect, it } from "vitest";
 import type { Clue } from "../data/clueSchema";
 import type { ClueLibrary } from "../data/loadClues";
@@ -63,6 +65,11 @@ function detection(extra: Partial<Detection>): Detection {
 
 const inIndia = { country: "IN", admin1: "Karnataka" };
 
+// The card links to clue pages, so it needs a router around it.
+function render(card: ReactElement) {
+  return renderPlain(<MemoryRouter>{card}</MemoryRouter>);
+}
+
 describe("ClueCard", () => {
   it("shows what the clue is, where it points and how sure the match is", () => {
     render(
@@ -91,6 +98,9 @@ describe("ClueCard", () => {
       "https://example.org/in",
     );
     expect(screen.queryByRole("note")).not.toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Open the clue page" }),
+    ).toHaveAttribute("href", "/clues/in-yellow");
   });
 
   it("warns when the clue doesn't fit where the image was taken", () => {
