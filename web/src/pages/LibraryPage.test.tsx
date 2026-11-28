@@ -60,4 +60,15 @@ describe("LibraryPage", () => {
     expect(screen.getByText("Yellow-top marker")).toBeInTheDocument();
     expect(screen.queryByText("Indian milestone")).not.toBeInTheDocument();
   });
+
+  it("reads its filters from the address", async () => {
+    stubClues(libraryClues);
+    renderRoute("/clues?country=IN&query=milestone");
+    expect(await screen.findByText("Indian milestone")).toBeInTheDocument();
+    expect(screen.queryByText("Yellow-top marker")).not.toBeInTheDocument();
+    expect(screen.getByRole("combobox", { name: "Country" })).toHaveValue("IN");
+    expect(screen.getByRole("searchbox", { name: "Search" })).toHaveValue(
+      "milestone",
+    );
+  });
 });

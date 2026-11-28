@@ -1,5 +1,4 @@
-import { useState } from "react";
-import { Link } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import type { Clue } from "../data/clueSchema";
 import { dataRoot } from "../data/loadIndex";
 import { useClueLibrary } from "../data/useClueLibrary";
@@ -9,6 +8,8 @@ import {
   regionsOf,
   type ClueFilters,
 } from "../lib/filterClues";
+
+const FILTER_KEYS = Object.keys(NO_CLUE_FILTERS) as (keyof ClueFilters)[];
 import { placeName } from "../lib/places";
 
 const SELECT = "rounded border border-stone-600 bg-stone-900 px-2 py-1";
@@ -45,7 +46,17 @@ function ClueTile({ clue }: { clue: Clue }) {
 
 export default function LibraryPage() {
   const { library, failed } = useClueLibrary();
-  const [filters, setFilters] = useState<ClueFilters>(NO_CLUE_FILTERS);
+  // Filters live in the address, so a filtered list can be shared or bookmarked.
+  const [params, setParams] = useSearchParams();
+  const filters = { ...NO_CLUE_FILTERS };
+  for (const key of FILTER_KEYS) {
+    filters[key] = params.get(key) ?? "";
+  }
+  function setFilters(next: ClueFilters) {
+    const kept = FILTER_KEYS.filter((key) => next[key]);
+    const pairs = kept.map((key): [string, string] => [key, next[key]]);
+    setParams(pairs, { replace: true });
+  }
   if (failed) {
     return (
       <p role="alert" className="m-auto p-6 text-stone-300">
