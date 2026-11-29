@@ -1,7 +1,20 @@
 @import "tailwindcss";
 
+/* A field guide rather than an app: serif headings, warm dark paper, one green
+   accent kept for links, the current page, focus and the item in hand. */
 @theme {
+  --font-display:
+    "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif;
+  --font-sans:
+    system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --color-accent: #4ade80;
+  --color-accent-strong: #16a34a;
+  --color-paper: #0f0e0d;
+  --color-surface: #1a1816;
+  --color-line: #2c2926;
+  --color-ink: #ece8e1;
+  /* Secondary text; still above 7:1 against the paper. */
+  --color-muted: #a8a29e;
 }
 
 html,
@@ -11,5 +24,24 @@ body,
 }
 
 body {
-  @apply bg-stone-950 text-stone-100 antialiased;
+  @apply bg-paper font-sans text-ink antialiased;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
 }
