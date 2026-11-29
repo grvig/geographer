@@ -1,16 +1,24 @@
 import { Link, NavLink, Outlet } from "react-router";
 
 const NAV_LINK =
-  "text-sm text-stone-400 hover:text-stone-100 aria-[current=page]:text-stone-100";
+  "py-1 text-muted hover:text-ink aria-[current=page]:text-ink aria-[current=page]:underline aria-[current=page]:decoration-accent aria-[current=page]:decoration-2";
 
 export default function Layout() {
   return (
     <div className="flex h-full flex-col">
-      <header className="flex items-center gap-6 border-b border-stone-800 px-6 py-3">
-        <Link to="/" className="text-lg font-semibold tracking-tight">
+      <header className="flex items-center gap-8 border-b border-line px-6 py-2.5">
+        <Link
+          to="/"
+          className="flex items-center gap-2 font-display text-xl font-semibold"
+        >
+          <img
+            src={`${import.meta.env.BASE_URL}favicon.svg`}
+            alt=""
+            className="size-6"
+          />
           Geographer
         </Link>
-        <nav aria-label="Main" className="flex gap-4">
+        <nav aria-label="Main" className="flex gap-5 text-sm">
           <NavLink to="/" end className={NAV_LINK}>
             Explore
           </NavLink>
@@ -25,22 +33,27 @@ export default function Layout() {
       <main className="flex min-h-0 flex-1 flex-col">
         <Outlet />
       </main>
-      <footer className="border-t border-stone-800 px-6 py-3 text-xs text-stone-500">
-        Street-level imagery from{" "}
-        <a
-          className="underline hover:text-stone-300"
-          href="https://www.mapillary.com"
-        >
-          Mapillary
-        </a>{" "}
-        contributors, licensed{" "}
-        <a
-          className="underline hover:text-stone-300"
-          href="https://creativecommons.org/licenses/by-sa/4.0/"
-        >
-          CC-BY-SA 4.0
-        </a>
-        .
+      <footer className="flex flex-wrap gap-x-4 gap-y-1 border-t border-line px-6 py-2 text-xs text-muted">
+        <p>
+          Street-level imagery from{" "}
+          <a
+            className="underline hover:text-ink"
+            href="https://www.mapillary.com"
+          >
+            Mapillary
+          </a>{" "}
+          contributors, licensed{" "}
+          <a
+            className="underline hover:text-ink"
+            href="https://creativecommons.org/licenses/by-sa/4.0/"
+          >
+            CC-BY-SA 4.0
+          </a>
+          .
+        </p>
+        <Link to="/about" className="underline hover:text-ink">
+          Credits
+        </Link>
       </footer>
     </div>
   );
