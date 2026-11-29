@@ -67,17 +67,23 @@ def write_index(country: Country, ids: list[str], out_dir: Path) -> None:
         "analysed": analysed,
     }
     write_json(path, index)
-    # Replace this country's entry in place and keep the others.
+    update_country(
+        out_dir,
+        country.code,
+        name=country.name,
+        image_count=len(ids),
+        analysed_count=len(analysed),
+    )
+
+
+def update_country(out_dir: Path, code: str, **fields) -> None:
+    # Update one country's entry in countries.json and keep the others.
     list_path = out_dir / "countries.json"
     entries = {}
     if list_path.exists():
         for entry in json.loads(list_path.read_text(encoding="utf-8"))["countries"]:
             entries[entry["code"]] = entry
-    entries[country.code] = {
-        "code": country.code,
-        "name": country.name,
-        "image_count": len(ids),
-    }
+    entries[code] = {**entries.get(code, {"code": code}), **fields}
     countries = list(entries.values())
     write_json(list_path, {"schema_version": SCHEMA_VERSION, "countries": countries})
 
@@ -102,4 +108,6 @@ def add_analysed(code: str, ids: list[str], out_dir: Path = INDEX_DIR) -> int:
     analysed = sorted(set(index.get("analysed", [])) | set(ids), key=int)
     index["analysed"] = analysed
     write_json(path, index)
+    # The site only offers countries with analysed images.
+    update_country(out_dir, code, analysed_count=len(analysed))
     return len(analysed)

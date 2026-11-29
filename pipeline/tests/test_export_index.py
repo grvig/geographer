@@ -65,8 +65,8 @@ def test_writes_index_and_updates_country_list_in_place(tmp_path):
     assert index["bbox"] == [-180, -90, 180, 90]
     assert len(index["images"]) == 4
     assert read(tmp_path / "countries.json")["countries"] == [
-        {"code": "IN", "name": "Country IN", "image_count": 4},
-        {"code": "FR", "name": "Country FR", "image_count": 3},
+        {"code": "IN", "name": "Country IN", "image_count": 4, "analysed_count": 0},
+        {"code": "FR", "name": "Country FR", "image_count": 3, "analysed_count": 0},
     ]
 
 
@@ -85,6 +85,10 @@ def test_analysed_images_survive_resampling(tmp_path):
     index = json.loads((tmp_path / "FR.json").read_text(encoding="utf-8"))
     assert index["images"] == ["7"]
     assert index["analysed"] == ["4", "5", "30"]
+    listing = json.loads((tmp_path / "countries.json").read_text(encoding="utf-8"))
+    assert listing["countries"] == [
+        {"code": "FR", "name": "Country FR", "image_count": 1, "analysed_count": 3}
+    ]
 
 
 def test_write_json_waits_out_a_briefly_locked_file(tmp_path, monkeypatch):
