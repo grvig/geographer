@@ -106,6 +106,8 @@ async function openImage() {
   };
   act(() => viewer.props?.onImageChange(image));
   expect(await screen.findByText("2 outlines")).toBeInTheDocument();
+  // The list and filters sit in a panel that starts closed.
+  fireEvent.click(screen.getByRole("button", { name: /In view/ }));
 }
 
 describe("ExplorePage highlights", () => {
@@ -149,5 +151,15 @@ describe("ExplorePage highlights", () => {
     expect(
       screen.getByRole("button", { name: "Close card" }),
     ).toBeInTheDocument();
+  });
+
+  it("folds the list and filters away with I", async () => {
+    await openImage();
+    const toggle = screen.getByRole("button", { name: /In view \(2\)/ });
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
+    expect(screen.getByText("Filters")).toBeInTheDocument();
+    fireEvent.keyDown(window, { key: "i" });
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
+    expect(screen.queryByText("Filters")).not.toBeInTheDocument();
   });
 });

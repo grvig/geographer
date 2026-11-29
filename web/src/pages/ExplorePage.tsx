@@ -55,6 +55,8 @@ export default function ExplorePage() {
   const analysis = useAnalysis(country, image);
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);
   const [highlightsOn, setHighlightsOn] = useState(true);
+  // The street fills the screen; the list and filters wait behind a button.
+  const [panelOpen, setPanelOpen] = useState(false);
   const allDetections = analysis?.image?.detections ?? NO_DETECTIONS;
   const detections = useMemo(
     () => filterDetections(allDetections, filters),
@@ -169,6 +171,9 @@ export default function ExplorePage() {
       if (event.key === "h" && !typing && !modified) {
         setHighlightsOn((on) => !on);
       }
+      if (event.key === "i" && !typing && !modified) {
+        setPanelOpen((open) => !open);
+      }
       if (event.key === "Escape") {
         setCard(null);
       }
@@ -251,40 +256,56 @@ export default function ExplorePage() {
         )}
       </div>
       {image && (
-        <aside className="absolute top-3 right-3 bottom-3 flex w-72 flex-col gap-3 overflow-y-auto rounded-md border border-line bg-paper/95 p-3">
-          <InViewList
-            analysis={analysis}
-            detections={detections}
-            selectedId={card?.detectionId ?? null}
-            onSelect={handleListSelect}
-          />
-          {categoriesHere.length > 0 && (
-            <>
-              <button
-                type="button"
-                aria-pressed={!highlightsOn}
-                onClick={() => setHighlightsOn(!highlightsOn)}
-                className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
-              >
-                Hide highlights <kbd className="text-muted">H</kbd>
-              </button>
-              <FilterPanel
-                categories={categoriesHere}
-                filters={filters}
-                onChange={setFilters}
-              />
-            </>
-          )}
+        <div className="absolute top-3 right-3 z-20 flex max-h-[calc(100%-13rem)] w-72 flex-col items-end gap-2">
           <button
             type="button"
-            onClick={jumpToRandomSpot}
-            className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
+            aria-expanded={panelOpen}
+            aria-controls="explore-panel"
+            onClick={() => setPanelOpen(!panelOpen)}
+            className="rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm hover:border-accent"
           >
-            New random spot <kbd className="text-muted">N</kbd>
+            In view ({detections.length}) <kbd className="text-muted">I</kbd>
           </button>
-          <GoogleMapsLink lat={image.lat} lon={image.lon} />
-          <MapillaryCredit imageId={image.id} creator={image.creator} />
-        </aside>
+          {panelOpen && (
+            <aside
+              id="explore-panel"
+              className="flex w-full min-h-0 flex-col gap-3 overflow-y-auto rounded-md border border-line bg-paper/95 p-3"
+            >
+              <InViewList
+                analysis={analysis}
+                detections={detections}
+                selectedId={card?.detectionId ?? null}
+                onSelect={handleListSelect}
+              />
+              {categoriesHere.length > 0 && (
+                <>
+                  <button
+                    type="button"
+                    aria-pressed={!highlightsOn}
+                    onClick={() => setHighlightsOn(!highlightsOn)}
+                    className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
+                  >
+                    Hide highlights <kbd className="text-muted">H</kbd>
+                  </button>
+                  <FilterPanel
+                    categories={categoriesHere}
+                    filters={filters}
+                    onChange={setFilters}
+                  />
+                </>
+              )}
+              <button
+                type="button"
+                onClick={jumpToRandomSpot}
+                className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
+              >
+                New random spot <kbd className="text-muted">N</kbd>
+              </button>
+              <GoogleMapsLink lat={image.lat} lon={image.lon} />
+              <MapillaryCredit imageId={image.id} creator={image.creator} />
+            </aside>
+          )}
+        </div>
       )}
     </div>
   );
