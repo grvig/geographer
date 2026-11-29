@@ -11,6 +11,7 @@ const fake = vi.hoisted(() => ({
 
 vi.mock("mapillary-js", () => ({
   CancelMapillaryError: class extends Error {},
+  TransitionMode: { Default: 0, Instantaneous: 1 },
   RectGeometry: class {},
   PolygonGeometry: class {},
   OutlineTag: class {

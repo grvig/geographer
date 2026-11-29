@@ -21,4 +21,13 @@ describe("Layout", () => {
       "aria-current",
     );
   });
+
+  it("lets keyboard users skip straight to the page", async () => {
+    stubClues([]);
+    await renderRoute("/clues");
+    expect(
+      screen.getByRole("link", { name: "Skip to content" }),
+    ).toHaveAttribute("href", "#main");
+    expect(screen.getByRole("main")).toHaveAttribute("id", "main");
+  });
 });

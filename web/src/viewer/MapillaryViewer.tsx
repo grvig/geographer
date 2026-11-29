@@ -1,6 +1,7 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
   CancelMapillaryError,
+  TransitionMode,
   Viewer,
   type Image as MapillaryImage,
   type TagComponent,
@@ -35,6 +36,16 @@ type Props = {
 };
 
 export type Hover = { detectionId: string; x: number; y: number };
+
+// People who ask their system for less motion get instant jumps between images
+// instead of the animated walk.
+function transitionMode() {
+  const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+  if (reduce?.matches) {
+    return TransitionMode.Instantaneous;
+  }
+  return TransitionMode.Default;
+}
 
 const NO_DETECTIONS: Detection[] = [];
 const NO_COLOURS = new Map<string, string>();
@@ -101,6 +112,7 @@ export default function MapillaryViewer(props: Props) {
       accessToken,
       container,
       component: { tag: true },
+      transitionMode: transitionMode(),
     });
     viewer.on("image", (event) => handleImage(event.image));
     viewer.on("pov", async () => {

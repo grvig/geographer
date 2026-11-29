@@ -6,6 +6,12 @@ const NAV_LINK =
 export default function Layout() {
   return (
     <div className="flex h-full flex-col">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-paper focus:px-3 focus:py-2"
+      >
+        Skip to content
+      </a>
       <header className="flex items-center gap-8 border-b border-line px-6 py-2.5">
         <Link
           to="/"
@@ -30,7 +36,7 @@ export default function Layout() {
           </NavLink>
         </nav>
       </header>
-      <main className="flex min-h-0 flex-1 flex-col">
+      <main id="main" tabIndex={-1} className="flex min-h-0 flex-1 flex-col">
         <Outlet />
       </main>
       <footer className="flex flex-wrap gap-x-4 gap-y-1 border-t border-line px-6 py-2 text-xs text-muted">
