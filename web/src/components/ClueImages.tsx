@@ -11,7 +11,8 @@ type Props = {
   photo: Photo | null;
 };
 
-const FRAME = "flex h-32 items-center justify-center rounded bg-stone-950";
+const FRAME =
+  "flex h-32 items-center justify-center rounded-sm border border-line bg-paper";
 
 // The object in view next to the clue's reference photo, for comparing them.
 export default function ClueImages({ clue, shape, photo }: Props) {
@@ -28,7 +29,7 @@ export default function ClueImages({ clue, shape, photo }: Props) {
               style={cropStyle(photo, shape)}
             />
           </div>
-          <figcaption className="text-xs text-stone-400">Here</figcaption>
+          <figcaption className="text-xs text-muted">Here</figcaption>
         </figure>
       )}
       {reference && (
@@ -49,7 +50,7 @@ export default function ClueImages({ clue, shape, photo }: Props) {
         </figure>
       )}
       {!reference && (
-        <p className="self-center text-stone-500">No reference photo yet.</p>
+        <p className="self-center text-muted">No reference photo yet.</p>
       )}
     </div>
   );

@@ -40,14 +40,14 @@ export default function FloatingCard({
   return (
     <div
       style={card.style}
-      className={`absolute z-10 max-h-[70%] w-80 overflow-y-auto rounded border border-stone-700 bg-stone-900/95 p-3 shadow-lg ${pointer}`}
+      className={`absolute z-10 max-h-[70%] w-80 overflow-y-auto rounded-md border border-line bg-surface/95 p-3 shadow-xl shadow-black/40 ${pointer}`}
     >
       {card.pinned && (
         <button
           type="button"
           onClick={onClose}
           aria-label="Close card"
-          className="float-right px-1 text-stone-400 hover:text-stone-100"
+          className="float-right px-1 text-muted hover:text-ink"
         >
           ✕
         </button>

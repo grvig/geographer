@@ -52,15 +52,15 @@ export default function ClueCard({
   if (!clue) {
     return (
       <article className="space-y-1">
-        <h2 className="font-semibold">Unknown {categoryLabel.toLowerCase()}</h2>
-        <p className="text-sm text-stone-400">
+        <h2 className="text-lg font-semibold">
+          Unknown {categoryLabel.toLowerCase()}
+        </h2>
+        <p className="text-sm text-muted">
           It doesn't match any clue in the library closely enough to say where
           it points.
         </p>
         {alternatives.length > 0 && (
-          <p className="text-sm text-stone-300">
-            Closest: {describe(alternatives)}
-          </p>
+          <p className="text-sm text-ink">Closest: {describe(alternatives)}</p>
         )}
       </article>
     );
@@ -73,16 +73,21 @@ export default function ClueCard({
   return (
     <article className="space-y-2 text-sm">
       <header>
-        <p className="text-xs text-stone-400">{categoryLabel}</p>
-        <h2 className="text-base font-semibold">{clue.title}</h2>
-        <p className="text-stone-300">
+        <p className="text-xs tracking-wider text-muted uppercase">
+          {categoryLabel}
+        </p>
+        <h2 className="text-lg leading-snug font-semibold">{clue.title}</h2>
+        <p className="text-ink">
           {percent(detection.confidence)} match
           {detection.verified && " · checked by hand"}
           {clue.status === "draft" && " · draft clue"}
         </p>
       </header>
       {detection.consistent === false && (
-        <p role="note" className="rounded bg-amber-900/60 p-2">
+        <p
+          role="note"
+          className="border-l-2 border-amber-400 bg-amber-950/60 px-2 py-1.5"
+        >
           Looks like {clue.title.toLowerCase()} (from{" "}
           {placeName(clue.regions[0]!)}), but you're in {placeName(imagePlace)}:
           a look-alike!
@@ -96,21 +101,17 @@ export default function ClueCard({
         ))}
       </ul>
       <p>{clue.signifies}</p>
-      <p className="text-stone-400">{clue.visual.features.join(" · ")}</p>
+      <p className="text-muted">{clue.visual.features.join(" · ")}</p>
       <ClueImages clue={clue} shape={detection.shape} photo={photo} />
       {alternatives.length > 0 && (
-        <p className="text-stone-300">
-          Could also be: {describe(alternatives)}
-        </p>
+        <p className="text-ink">Could also be: {describe(alternatives)}</p>
       )}
       {lookalikes.length > 0 && (
         <div>
-          <p className="text-stone-300">
+          <p className="text-ink">
             Look-alikes: {lookalikes.map((other) => other.title).join(", ")}
           </p>
-          {clue.tell_apart && (
-            <p className="text-stone-400">{clue.tell_apart}</p>
-          )}
+          {clue.tell_apart && <p className="text-muted">{clue.tell_apart}</p>}
         </div>
       )}
       {clue.sources.map((source) => (
