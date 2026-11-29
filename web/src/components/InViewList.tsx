@@ -10,7 +10,7 @@ type Props = {
 };
 
 function Message({ children }: { children: string }) {
-  return <p className="text-sm text-stone-400">{children}</p>;
+  return <p className="text-sm text-muted">{children}</p>;
 }
 
 function Body({ analysis, detections, selectedId, onSelect }: Props) {
@@ -46,7 +46,7 @@ function Body({ analysis, detections, selectedId, onSelect }: Props) {
               type="button"
               aria-pressed={detection.id === selectedId}
               onClick={() => onSelect(detection.id)}
-              className="flex w-full items-center gap-2 rounded px-2 py-1 text-left text-sm hover:bg-stone-800 aria-pressed:bg-stone-800"
+              className="flex w-full items-center gap-2 rounded-sm px-2 py-1 text-left text-sm hover:bg-surface aria-pressed:bg-surface aria-pressed:shadow-[inset_2px_0_0_var(--color-accent)]"
             >
               <span
                 aria-hidden="true"
@@ -56,7 +56,7 @@ function Body({ analysis, detections, selectedId, onSelect }: Props) {
               <span className="flex-1">{name}</span>
               {/* Only a clue match has a confidence worth showing. */}
               {clue && (
-                <span className="text-stone-400">
+                <span className="text-muted">
                   {Math.round(detection.confidence * 100)}%
                 </span>
               )}
@@ -71,7 +71,10 @@ function Body({ analysis, detections, selectedId, onSelect }: Props) {
 export default function InViewList(props: Props) {
   return (
     <section aria-labelledby="in-view-heading" className="space-y-2">
-      <h2 id="in-view-heading" className="text-sm font-semibold">
+      <h2
+        id="in-view-heading"
+        className="font-sans text-xs font-semibold tracking-wider text-muted uppercase"
+      >
         In view
       </h2>
       <Body {...props} />

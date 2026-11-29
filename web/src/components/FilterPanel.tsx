@@ -22,7 +22,9 @@ export default function FilterPanel({ categories, filters, onChange }: Props) {
   const percent = Math.round(filters.minConfidence * 100);
   return (
     <fieldset className="space-y-2 text-sm">
-      <legend className="mb-1 font-semibold">Filters</legend>
+      <legend className="mb-1 font-sans text-xs font-semibold tracking-wider text-muted uppercase">
+        Filters
+      </legend>
       {categories.map((category) => (
         <label key={category.id} className="flex items-center gap-2">
           <input

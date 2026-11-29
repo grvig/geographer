@@ -11,7 +11,7 @@ export default function GoogleMapsLink({ lat, lon }: Props) {
       href={googleMapsUrl(lat, lon)}
       target="_blank"
       rel="noopener noreferrer"
-      className="text-sm underline hover:text-stone-300"
+      className="text-sm underline hover:text-ink"
     >
       Open in Google Maps
     </a>

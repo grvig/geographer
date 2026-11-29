@@ -185,7 +185,7 @@ export default function ExplorePage() {
 
   if (failure === "missing") {
     return (
-      <div role="alert" className="m-auto p-6 text-stone-300">
+      <div role="alert" className="m-auto p-6 text-ink">
         <p>There is no imagery to explore for "{country}" yet.</p>
         <Link to="/" className="text-accent underline">
           Choose another country
@@ -195,12 +195,12 @@ export default function ExplorePage() {
   }
   if (failure === "offline") {
     return (
-      <div role="alert" className="m-auto p-6 text-stone-300">
+      <div role="alert" className="m-auto p-6 text-ink">
         <p>The starting points didn't load. Check your connection.</p>
         <button
           type="button"
           onClick={retry}
-          className="mt-2 rounded border border-stone-600 px-3 py-1 hover:border-accent"
+          className="mt-2 rounded border border-line px-3 py-1 hover:border-accent"
         >
           Try again
         </button>
@@ -209,7 +209,7 @@ export default function ExplorePage() {
   }
   if (!imageId) {
     return (
-      <p role="status" className="m-auto p-6 text-stone-400">
+      <p role="status" className="m-auto p-6 text-muted">
         Picking a starting point…
       </p>
     );
@@ -237,9 +237,9 @@ export default function ExplorePage() {
         )}
       </div>
       {image && (
-        <aside className="flex w-72 flex-col gap-3 overflow-y-auto border-l border-stone-800 p-3">
+        <aside className="flex w-72 flex-col gap-3 overflow-y-auto border-l border-line p-3">
           <div className="h-56 overflow-hidden rounded">
-            <Suspense fallback={<div className="h-full bg-stone-900" />}>
+            <Suspense fallback={<div className="h-full bg-surface" />}>
               <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
             </Suspense>
           </div>
@@ -255,9 +255,9 @@ export default function ExplorePage() {
                 type="button"
                 aria-pressed={!highlightsOn}
                 onClick={() => setHighlightsOn(!highlightsOn)}
-                className="rounded border border-stone-600 px-3 py-1.5 text-left hover:border-accent"
+                className="rounded border border-line px-3 py-1.5 text-left hover:border-accent"
               >
-                Hide highlights <kbd className="text-stone-400">H</kbd>
+                Hide highlights <kbd className="text-muted">H</kbd>
               </button>
               <FilterPanel
                 categories={categoriesHere}
@@ -269,9 +269,9 @@ export default function ExplorePage() {
           <button
             type="button"
             onClick={jumpToRandomSpot}
-            className="rounded border border-stone-600 px-3 py-1.5 text-left hover:border-accent"
+            className="rounded border border-line px-3 py-1.5 text-left hover:border-accent"
           >
-            New random spot <kbd className="text-stone-400">N</kbd>
+            New random spot <kbd className="text-muted">N</kbd>
           </button>
           <GoogleMapsLink lat={image.lat} lon={image.lon} />
           <MapillaryCredit imageId={image.id} creator={image.creator} />

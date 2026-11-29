@@ -12,10 +12,10 @@ export default function MapillaryCredit({ imageId, creator }: Props) {
     author = creator;
   }
   return (
-    <p className="text-xs text-stone-400">
+    <p className="text-xs text-muted">
       © {author},{" "}
       <a
-        className="underline hover:text-stone-200"
+        className="underline hover:text-ink"
         href="https://creativecommons.org/licenses/by-sa/4.0/"
         target="_blank"
         rel="noopener noreferrer"
@@ -24,7 +24,7 @@ export default function MapillaryCredit({ imageId, creator }: Props) {
       </a>
       {" · "}
       <a
-        className="underline hover:text-stone-200"
+        className="underline hover:text-ink"
         href={mapillaryImageUrl(imageId)}
         target="_blank"
         rel="noopener noreferrer"
