@@ -14,7 +14,7 @@ export default function AboutPage() {
   useTitle("About");
   return (
     <article className="mx-auto w-full max-w-3xl space-y-8 px-6 py-10">
-      <h1 className="text-3xl font-bold">About Geographer</h1>
+      <h1 className="text-3xl font-semibold">About Geographer</h1>
       <section className="space-y-2">
         <p>
           Geographer is a free, open-source way to learn the small things that

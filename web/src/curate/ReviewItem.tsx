@@ -14,12 +14,12 @@ type Props = {
 };
 
 const BUTTON =
-  "rounded border border-stone-600 px-2 py-0.5 hover:border-accent disabled:opacity-40";
+  "rounded border border-line px-2 py-0.5 hover:border-accent disabled:opacity-40";
 
 export default function ReviewItem(props: Props) {
   const { item, options, title, current, onAct, onReference } = props;
   const [choice, setChoice] = useState(item.clue ?? options[0]?.id ?? "");
-  let frame = "border-stone-800";
+  let frame = "border-line";
   if (current) {
     frame = "border-accent";
   }
@@ -28,11 +28,11 @@ export default function ReviewItem(props: Props) {
       <img
         src={item.crop}
         alt={`${item.category} ${item.detection_id} in image ${item.image_id}`}
-        className="h-28 w-20 shrink-0 rounded bg-stone-950 object-contain"
+        className="h-28 w-20 shrink-0 rounded bg-paper object-contain"
       />
       <div className="space-y-2 text-sm">
         <p className="font-semibold">{title}</p>
-        <p className="text-stone-400">
+        <p className="text-muted">
           {Math.round(item.confidence * 100)}% · {item.source} · image{" "}
           {item.image_id}
         </p>
@@ -66,7 +66,7 @@ export default function ReviewItem(props: Props) {
               aria-label="Clue"
               value={choice}
               onChange={(event) => setChoice(event.target.value)}
-              className="rounded border border-stone-600 bg-stone-900 px-2 py-0.5"
+              className="rounded border border-line bg-surface px-2 py-0.5"
             >
               {options.map((option) => (
                 <option key={option.id} value={option.id}>

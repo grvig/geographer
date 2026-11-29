@@ -16,7 +16,7 @@ function Side({ clue, linked }: { clue: Clue; linked: boolean }) {
   }
   return (
     <div className="space-y-2">
-      <div className="flex h-36 items-center justify-center rounded bg-stone-900">
+      <div className="flex h-36 items-center justify-center rounded-sm bg-surface">
         {reference && (
           <img
             src={`${dataRoot}/refs/${reference.file}`}
@@ -25,14 +25,10 @@ function Side({ clue, linked }: { clue: Clue; linked: boolean }) {
             className="max-h-full max-w-full object-contain"
           />
         )}
-        {!reference && (
-          <span className="text-sm text-stone-500">No photo yet</span>
-        )}
+        {!reference && <span className="text-sm text-muted">No photo yet</span>}
       </div>
       <p className="font-semibold">{title}</p>
-      <p className="text-sm text-stone-400">
-        {clue.visual.features.join(" · ")}
-      </p>
+      <p className="text-sm text-muted">{clue.visual.features.join(" · ")}</p>
       <p className="text-sm">{clue.regions.map(regionText).join("; ")}</p>
     </div>
   );
@@ -55,7 +51,7 @@ export default function LookalikeComparison(props: {
       {others.map((other) => (
         <div
           key={other.id}
-          className="grid grid-cols-2 gap-4 rounded border border-stone-800 p-3"
+          className="grid grid-cols-2 gap-4 rounded-sm border border-line p-3"
         >
           <Side clue={clue} linked={false} />
           <Side clue={other} linked={true} />

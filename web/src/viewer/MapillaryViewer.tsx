@@ -159,10 +159,7 @@ export default function MapillaryViewer(props: Props) {
 
   if (!accessToken) {
     return (
-      <p
-        role="alert"
-        className="m-auto max-w-md p-6 text-center text-stone-300"
-      >
+      <p role="alert" className="m-auto max-w-md p-6 text-center text-ink">
         The street-level viewer needs a Mapillary access token. Set
         VITE_MAPILLARY_TOKEN in web/.env.local and restart the dev server.
       </p>

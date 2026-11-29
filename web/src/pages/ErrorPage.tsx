@@ -10,8 +10,8 @@ export default function ErrorPage() {
       role="alert"
       className="mx-auto flex max-w-3xl flex-col gap-4 px-6 py-16"
     >
-      <h1 className="text-3xl font-bold">This page didn't load</h1>
-      <p className="text-stone-400">
+      <h1 className="text-3xl font-semibold">This page didn't load</h1>
+      <p className="text-muted">
         Reloading usually fixes it. If it keeps happening, the problem is on our
         side.
       </p>
@@ -19,7 +19,7 @@ export default function ErrorPage() {
         <button
           type="button"
           onClick={() => window.location.reload()}
-          className="rounded border border-stone-600 px-3 py-1 hover:border-accent"
+          className="rounded-sm border border-line px-3 py-1 hover:border-accent"
         >
           Reload
         </button>

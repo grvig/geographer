@@ -200,7 +200,7 @@ export default function ExplorePage() {
         <button
           type="button"
           onClick={retry}
-          className="mt-2 rounded border border-line px-3 py-1 hover:border-accent"
+          className="mt-2 rounded-sm border border-line px-3 py-1 hover:border-accent"
         >
           Try again
         </button>
@@ -238,7 +238,7 @@ export default function ExplorePage() {
       </div>
       {image && (
         <aside className="flex w-72 flex-col gap-3 overflow-y-auto border-l border-line p-3">
-          <div className="h-56 overflow-hidden rounded">
+          <div className="h-56 overflow-hidden rounded-sm">
             <Suspense fallback={<div className="h-full bg-surface" />}>
               <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
             </Suspense>
@@ -255,7 +255,7 @@ export default function ExplorePage() {
                 type="button"
                 aria-pressed={!highlightsOn}
                 onClick={() => setHighlightsOn(!highlightsOn)}
-                className="rounded border border-line px-3 py-1.5 text-left hover:border-accent"
+                className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
               >
                 Hide highlights <kbd className="text-muted">H</kbd>
               </button>
@@ -269,7 +269,7 @@ export default function ExplorePage() {
           <button
             type="button"
             onClick={jumpToRandomSpot}
-            className="rounded border border-line px-3 py-1.5 text-left hover:border-accent"
+            className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
           >
             New random spot <kbd className="text-muted">N</kbd>
           </button>

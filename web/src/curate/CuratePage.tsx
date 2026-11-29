@@ -110,7 +110,7 @@ export default function CuratePage() {
           <select
             value={area}
             onChange={(event) => setArea(event.target.value)}
-            className="rounded border border-stone-600 bg-stone-900 px-2 py-1"
+            className="rounded border border-line bg-surface px-2 py-1"
           >
             {areas.map((name) => (
               <option key={name}>{name}</option>
@@ -118,9 +118,7 @@ export default function CuratePage() {
           </select>
         </label>
       )}
-      {items && (
-        <p className="text-sm text-stone-400">{total} left to review</p>
-      )}
+      {items && <p className="text-sm text-muted">{total} left to review</p>}
       <ul className="space-y-2">
         {items?.map((item, index) => (
           <ReviewItem

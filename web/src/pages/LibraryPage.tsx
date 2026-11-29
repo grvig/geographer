@@ -13,7 +13,7 @@ const FILTER_KEYS = Object.keys(NO_CLUE_FILTERS) as (keyof ClueFilters)[];
 import { placeName } from "../lib/places";
 import { useTitle } from "../lib/useTitle";
 
-const SELECT = "rounded border border-stone-600 bg-stone-900 px-2 py-1";
+const SELECT = "rounded-sm border border-line bg-surface px-2 py-1";
 
 function ClueTile({ clue }: { clue: Clue }) {
   const reference = clue.references[0];
@@ -22,9 +22,9 @@ function ClueTile({ clue }: { clue: Clue }) {
     <li>
       <Link
         to={`/clues/${clue.id}`}
-        className="flex gap-3 rounded border border-stone-800 p-2 hover:border-accent"
+        className="flex gap-3 rounded-sm border border-line p-2 hover:border-accent"
       >
-        <div className="flex h-20 w-16 shrink-0 items-center justify-center rounded bg-stone-900">
+        <div className="flex h-20 w-16 shrink-0 items-center justify-center rounded-sm bg-surface">
           {reference && (
             <img
               src={`${dataRoot}/refs/${reference.file}`}
@@ -36,7 +36,7 @@ function ClueTile({ clue }: { clue: Clue }) {
         </div>
         <div>
           <p className="font-semibold">{clue.title}</p>
-          <p className="text-sm text-stone-400">
+          <p className="text-sm text-muted">
             {countries.map((country) => placeName({ country })).join(", ")}
           </p>
         </div>
@@ -61,14 +61,14 @@ export default function LibraryPage() {
   }
   if (failed) {
     return (
-      <p role="alert" className="m-auto p-6 text-stone-300">
+      <p role="alert" className="m-auto p-6 text-ink">
         The clue library didn't load. Check your connection and reload.
       </p>
     );
   }
   if (!library) {
     return (
-      <p role="status" className="m-auto p-6 text-stone-400">
+      <p role="status" className="m-auto p-6 text-muted">
         Loading clues…
       </p>
     );
@@ -88,7 +88,7 @@ export default function LibraryPage() {
 
   return (
     <div className="mx-auto w-full max-w-4xl space-y-8 px-6 py-10">
-      <h1 className="text-3xl font-bold">Clues</h1>
+      <h1 className="text-3xl font-semibold">Clues</h1>
       <div className="flex flex-wrap gap-4 text-sm">
         <label>
           Search{" "}
@@ -159,7 +159,7 @@ export default function LibraryPage() {
         </label>
       </div>
       {groups.length === 0 && (
-        <p className="text-stone-400">No clues match these filters.</p>
+        <p className="text-muted">No clues match these filters.</p>
       )}
       {groups.map(({ category, clues: inGroup }) => (
         <section key={category.id} className="space-y-3">

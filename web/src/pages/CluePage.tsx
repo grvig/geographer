@@ -12,14 +12,14 @@ export default function CluePage() {
 
   if (failed) {
     return (
-      <p role="alert" className="m-auto p-6 text-stone-300">
+      <p role="alert" className="m-auto p-6 text-ink">
         The clue library didn't load. Check your connection and reload.
       </p>
     );
   }
   if (!library) {
     return (
-      <p role="status" className="m-auto p-6 text-stone-400">
+      <p role="status" className="m-auto p-6 text-muted">
         Loading the clue…
       </p>
     );
@@ -28,8 +28,8 @@ export default function CluePage() {
   if (!clue) {
     return (
       <section className="mx-auto flex max-w-3xl flex-col gap-4 px-6 py-16">
-        <h1 className="text-3xl font-bold">Clue not found</h1>
-        <p className="text-stone-400">
+        <h1 className="text-3xl font-semibold">Clue not found</h1>
+        <p className="text-muted">
           There is no clue called "{id}". It may have been renamed.
         </p>
         <Link to="/clues" className="text-accent underline">
@@ -43,10 +43,10 @@ export default function CluePage() {
   return (
     <article className="mx-auto w-full max-w-3xl space-y-8 px-6 py-10">
       <header className="space-y-1">
-        <p className="text-sm text-stone-400">{category?.label}</p>
-        <h1 className="text-3xl font-bold">{clue.title}</h1>
+        <p className="text-sm text-muted">{category?.label}</p>
+        <h1 className="text-3xl font-semibold">{clue.title}</h1>
         {clue.status === "draft" && (
-          <p className="text-sm text-stone-400">
+          <p className="text-sm text-muted">
             Draft: written from a few examples and not yet reviewed.
           </p>
         )}
@@ -67,7 +67,7 @@ export default function CluePage() {
         <p>{clue.visual.description}.</p>
         <ul className="flex flex-wrap gap-2 text-sm">
           {clue.visual.features.map((feature) => (
-            <li key={feature} className="rounded bg-stone-800 px-2 py-0.5">
+            <li key={feature} className="rounded-sm bg-surface px-2 py-0.5">
               {feature}
             </li>
           ))}
