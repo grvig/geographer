@@ -12,12 +12,13 @@ afterEach(() => {
 });
 
 describe("HomePage", () => {
-  it("lists the processed countries as links to explore", async () => {
+  it("lists the analysed countries as links to explore", async () => {
     stubFetch(200, {
       schema_version: 1,
       countries: [
-        { code: "IN", name: "India", image_count: 500 },
-        { code: "FR", name: "France", image_count: 500 },
+        { code: "IN", name: "India", image_count: 500, analysed_count: 40 },
+        { code: "FR", name: "France", image_count: 500, analysed_count: 81 },
+        { code: "BR", name: "Brazil", image_count: 500, analysed_count: 0 },
       ],
     });
     renderRoute("/");
@@ -28,6 +29,20 @@ describe("HomePage", () => {
     const india = await screen.findByRole("link", { name: "India" });
     expect(india).toHaveAttribute("href", "/explore/in");
     expect(screen.getByRole("link", { name: "France" })).toBeInTheDocument();
+    expect(
+      screen.queryByRole("link", { name: "Brazil" }),
+    ).not.toBeInTheDocument();
+  });
+
+  it("explains when no country has been analysed yet", async () => {
+    stubFetch(200, {
+      schema_version: 1,
+      countries: [{ code: "US", name: "United States", image_count: 500 }],
+    });
+    renderRoute("/");
+    expect(
+      await screen.findByText("No country has been analysed yet."),
+    ).toBeInTheDocument();
   });
 
   it("says so when the country list fails to load", async () => {

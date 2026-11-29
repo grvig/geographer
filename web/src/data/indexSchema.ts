@@ -13,6 +13,8 @@ export const countryListSchema = z.object({
       code: countryCode,
       name: z.string().min(1),
       image_count: z.number().int().nonnegative(),
+      // Images with analysis; only countries with some are offered.
+      analysed_count: z.number().int().nonnegative().default(0),
     }),
   ),
 });

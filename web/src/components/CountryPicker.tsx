@@ -16,7 +16,11 @@ export default function CountryPicker() {
     loadCountryList()
       .then((list) => {
         if (!cancelled) {
-          setState({ status: "ready", countries: list.countries });
+          // A country without analysed images would only show empty imagery.
+          const ready = list.countries.filter(
+            (country) => country.analysed_count > 0,
+          );
+          setState({ status: "ready", countries: ready });
         }
       })
       .catch(() => {
@@ -38,6 +42,9 @@ export default function CountryPicker() {
         The country list didn't load. Check your connection and reload.
       </p>
     );
+  }
+  if (state.countries.length === 0) {
+    return <p>No country has been analysed yet.</p>;
   }
   return (
     <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3">
