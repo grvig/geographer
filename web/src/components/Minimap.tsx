@@ -12,7 +12,7 @@ const STYLE_URL = "https://tiles.openfreemap.org/styles/liberty";
 
 const HEADING_ICON = `
 <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
-  <path d="M14 2 L22 22 L14 17 L6 22 Z" fill="#f59e0b" stroke="#1c1917" stroke-width="1.5"/>
+  <path d="M14 2 L22 22 L14 17 L6 22 Z" fill="#4ade80" stroke="#1c1917" stroke-width="1.5"/>
 </svg>`;
 
 type Props = {
