@@ -1,0 +1,67 @@
+import { act, screen } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { renderRoute } from "../test/renderRoute";
+import type { ViewerImage } from "../viewer/MapillaryViewer";
+
+// The test only needs to know which photo the viewer shows and to report
+// positions, so the real viewer stays out of it.
+const viewer: { imageId?: string; report?: (image: ViewerImage) => void } = {};
+vi.mock("../viewer/MapillaryViewer", () => ({
+  default: (props: {
+    imageId: string;
+    onImageChange: (image: ViewerImage) => void;
+  }) => {
+    viewer.imageId = props.imageId;
+    viewer.report = props.onImageChange;
+    return <div>photo {props.imageId}</div>;
+  },
+}));
+
+const countries = {
+  schema_version: 1,
+  countries: [{ code: "FR", name: "France", image_count: 6 }],
+};
+const france = {
+  schema_version: 1,
+  country: "FR",
+  name: "France",
+  bbox: [-5, 41, 10, 51],
+  images: ["11", "12", "13", "14", "15", "16"],
+};
+
+beforeEach(() => {
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async (url: string) => {
+      if (url.endsWith("countries.json")) {
+        return Response.json(countries);
+      }
+      return Response.json(france);
+    }),
+  );
+});
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+});
+
+function photo(id: string, lat: number, lon: number): ViewerImage {
+  return { id, sequenceId: "s", lat, lon, creator: "walker", photo: null };
+}
+
+describe("TestPage", () => {
+  it("starts round one on a photo without highlights or links to it", async () => {
+    await renderRoute("/test");
+    expect(await screen.findByText("Round 1 of 5")).toBeInTheDocument();
+    expect(france.images).toContain(viewer.imageId);
+    act(() => viewer.report?.(photo(viewer.imageId!, 47, 4)));
+    expect(screen.getByText(/walker/)).toBeInTheDocument();
+    expect(
+      screen.queryByRole("link", { name: "View on Mapillary" }),
+    ).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Quit" })).toHaveAttribute(
+      "href",
+      "/",
+    );
+  });
+});

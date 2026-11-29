@@ -1,0 +1,87 @@
+import { useCallback, useEffect, useState } from "react";
+import { Link } from "react-router";
+import MapillaryCredit from "../components/MapillaryCredit";
+import { loadAllIndexes } from "../data/loadIndex";
+import type { Point } from "../lib/scoring";
+import { pickRounds, type Round } from "../lib/testRounds";
+import { useTitle } from "../lib/useTitle";
+import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
+
+const PANEL = "rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm";
+
+function ignoreBearing() {}
+
+// Five rounds: you're dropped somewhere with no outlines and no map of where
+// you are, and guess on a world map. Exploring stays the place to learn.
+export default function TestPage() {
+  useTitle("Test");
+  const [rounds, setRounds] = useState<Round[] | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [round] = useState(0);
+  // Where this round's photo was taken: the first position the viewer reports,
+  // so walking away from it doesn't move the answer.
+  const [, setAnswer] = useState<Point | null>(null);
+  const [current, setCurrent] = useState<ViewerImage | null>(null);
+
+  useEffect(() => {
+    loadAllIndexes()
+      .then((indexes) => setRounds(pickRounds(indexes)))
+      .catch(() => setFailed(true));
+  }, []);
+
+  const handleImageChange = useCallback((image: ViewerImage) => {
+    setCurrent(image);
+    setAnswer((answer) => answer ?? { lat: image.lat, lon: image.lon });
+  }, []);
+
+  if (failed) {
+    return (
+      <p role="alert" className="m-auto p-6">
+        The test didn't load. Check your connection and reload.
+      </p>
+    );
+  }
+  if (!rounds) {
+    return (
+      <p role="status" className="m-auto p-6 text-muted">
+        Picking five places…
+      </p>
+    );
+  }
+  const playing = rounds[round];
+  if (!playing) {
+    return (
+      <p role="alert" className="m-auto p-6">
+        There are no places to test on yet.
+      </p>
+    );
+  }
+  return (
+    <div className="relative h-full w-full overflow-hidden bg-black">
+      <div className="absolute inset-0">
+        <MapillaryViewer
+          imageId={playing.imageId}
+          onImageChange={handleImageChange}
+          onBearingChange={ignoreBearing}
+        />
+      </div>
+      <div className="absolute top-3 left-3 z-20 flex items-center gap-2">
+        <Link to="/" className={`${PANEL} hover:border-accent`}>
+          Quit
+        </Link>
+        <p className={PANEL}>
+          Round {round + 1} of {rounds.length}
+        </p>
+      </div>
+      {current && (
+        <div className="absolute bottom-2 left-3 z-10 rounded-sm bg-paper/85 px-2 py-1">
+          <MapillaryCredit
+            imageId={current.id}
+            creator={current.creator}
+            linked={false}
+          />
+        </div>
+      )}
+    </div>
+  );
+}
