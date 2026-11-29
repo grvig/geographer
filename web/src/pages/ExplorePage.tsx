@@ -14,6 +14,7 @@ import FilterPanel from "../components/FilterPanel";
 import FloatingCard, { type CardState } from "../components/FloatingCard";
 import GoogleMapsLink from "../components/GoogleMapsLink";
 import InViewList from "../components/InViewList";
+import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
 import {
   DataError,
@@ -242,6 +243,7 @@ export default function ExplorePage() {
         {image && (
           <div className="absolute bottom-2 left-3 z-10 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
             <MapillaryCredit imageId={image.id} creator={image.creator} />
+            <MapCredit />
             <GoogleMapsLink lat={image.lat} lon={image.lon} />
           </div>
         )}

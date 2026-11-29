@@ -32,7 +32,14 @@ export default function Minimap({ lat, lon, bearing }: Props) {
     if (!container) {
       return;
     }
-    const map = new MapLibreMap({ container, style: STYLE_URL, zoom: 15 });
+    // MapLibre's own credit box would cover most of a small corner map, so the
+    // explorer's credit bar shows the map credit instead (MapCredit).
+    const map = new MapLibreMap({
+      container,
+      style: STYLE_URL,
+      zoom: 15,
+      attributionControl: false,
+    });
     const element = document.createElement("div");
     element.innerHTML = HEADING_ICON;
     const marker = new Marker({ element, rotationAlignment: "map" });
