@@ -28,6 +28,7 @@ describe("LibraryPage", () => {
     const markers = await screen.findByRole("heading", {
       name: "Kilometre marker",
     });
+    expect(document.title).toBe("Clues · Geographer");
     const section = within(markers.closest("section")!);
     expect(section.getAllByRole("link")).toHaveLength(2);
     expect(

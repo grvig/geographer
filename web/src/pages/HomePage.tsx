@@ -1,6 +1,8 @@
 import CountryPicker from "../components/CountryPicker";
+import { useTitle } from "../lib/useTitle";
 
 export default function HomePage() {
+  useTitle();
   return (
     <section className="mx-auto flex max-w-3xl flex-col gap-6 px-6 py-16">
       <h1 className="text-4xl font-bold tracking-tight">Geographer</h1>

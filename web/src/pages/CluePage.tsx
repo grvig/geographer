@@ -3,10 +3,12 @@ import LookalikeComparison from "../components/LookalikeComparison";
 import ReferenceGallery from "../components/ReferenceGallery";
 import { useClueLibrary } from "../data/useClueLibrary";
 import { regionText } from "../lib/regions";
+import { useTitle } from "../lib/useTitle";
 
 export default function CluePage() {
   const { id = "" } = useParams();
   const { library, failed } = useClueLibrary();
+  useTitle(library?.clues.get(id)?.title ?? "Clue");
 
   if (failed) {
     return (

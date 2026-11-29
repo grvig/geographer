@@ -11,6 +11,7 @@ import {
 
 const FILTER_KEYS = Object.keys(NO_CLUE_FILTERS) as (keyof ClueFilters)[];
 import { placeName } from "../lib/places";
+import { useTitle } from "../lib/useTitle";
 
 const SELECT = "rounded border border-stone-600 bg-stone-900 px-2 py-1";
 
@@ -46,6 +47,7 @@ function ClueTile({ clue }: { clue: Clue }) {
 
 export default function LibraryPage() {
   const { library, failed } = useClueLibrary();
+  useTitle("Clues");
   // Filters live in the address, so a filtered list can be shared or bookmarked.
   const [params, setParams] = useSearchParams();
   const filters = { ...NO_CLUE_FILTERS };

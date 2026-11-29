@@ -30,6 +30,8 @@ import MapillaryViewer, {
   type ViewerImage,
 } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
+import { placeName } from "../lib/places";
+import { useTitle } from "../lib/useTitle";
 
 const NO_DETECTIONS: Detection[] = [];
 // MapLibre is large and the map is secondary, so it loads after the viewer.
@@ -37,6 +39,7 @@ const Minimap = lazy(() => import("../components/Minimap"));
 
 export default function ExplorePage() {
   const country = (useParams().country ?? "").toUpperCase();
+  useTitle(placeName({ country }));
   const [searchParams, setSearchParams] = useSearchParams();
   const imageId = searchParams.get("image");
   const [failure, setFailure] = useState<"missing" | "offline" | null>(null);

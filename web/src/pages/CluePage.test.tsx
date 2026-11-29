@@ -22,6 +22,7 @@ describe("CluePage", () => {
       await screen.findByRole("heading", { name: "White bollard" }),
     ).toBeInTheDocument();
     expect(screen.getByText("Bollard")).toBeInTheDocument();
+    expect(document.title).toBe("White bollard · Geographer");
     expect(
       screen.getByText("Typical of Bourgogne, France"),
     ).toBeInTheDocument();
