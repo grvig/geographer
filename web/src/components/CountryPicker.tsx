@@ -34,28 +34,38 @@ export default function CountryPicker() {
   }, []);
 
   if (state.status === "loading") {
-    return <p role="status">Loading countries…</p>;
+    return (
+      <p role="status" className="py-3 text-muted">
+        Loading countries…
+      </p>
+    );
   }
   if (state.status === "failed") {
     return (
-      <p role="alert">
+      <p role="alert" className="py-3">
         The country list didn't load. Check your connection and reload.
       </p>
     );
   }
   if (state.countries.length === 0) {
-    return <p>No country has been analysed yet.</p>;
+    return <p className="py-3 text-muted">No country has been analysed yet.</p>;
   }
   return (
-    <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+    <ul className="divide-y divide-line">
       {state.countries.map((country) => (
-        <li key={country.code}>
+        <li
+          key={country.code}
+          className="flex items-baseline justify-between gap-4 py-3"
+        >
           <Link
             to={`/explore/${country.code.toLowerCase()}`}
-            className="block rounded border border-stone-700 px-4 py-3 font-medium hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-accent"
+            className="text-lg font-medium hover:text-accent hover:underline"
           >
             {country.name}
           </Link>
+          <span className="text-sm text-muted">
+            {country.analysed_count} places analysed
+          </span>
         </li>
       ))}
     </ul>

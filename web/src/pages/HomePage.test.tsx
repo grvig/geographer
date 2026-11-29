@@ -28,6 +28,7 @@ describe("HomePage", () => {
     const india = await screen.findByRole("link", { name: "India" });
     expect(india).toHaveAttribute("href", "/explore/in");
     expect(screen.getByRole("link", { name: "France" })).toBeInTheDocument();
+    expect(screen.getByText("81 places analysed")).toBeInTheDocument();
     expect(
       screen.queryByRole("link", { name: "Brazil" }),
     ).not.toBeInTheDocument();
