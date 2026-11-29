@@ -1,11 +1,18 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  lazy,
+  Suspense,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { Link, useParams, useSearchParams } from "react-router";
 import FilterPanel from "../components/FilterPanel";
 import FloatingCard, { type CardState } from "../components/FloatingCard";
 import GoogleMapsLink from "../components/GoogleMapsLink";
 import InViewList from "../components/InViewList";
 import MapillaryCredit from "../components/MapillaryCredit";
-import Minimap from "../components/Minimap";
 import {
   DataError,
   loadCountryIndex,
@@ -25,6 +32,8 @@ import MapillaryViewer, {
 import { useAnalysis } from "../viewer/useAnalysis";
 
 const NO_DETECTIONS: Detection[] = [];
+// MapLibre is large and the map is secondary, so it loads after the viewer.
+const Minimap = lazy(() => import("../components/Minimap"));
 
 export default function ExplorePage() {
   const country = (useParams().country ?? "").toUpperCase();
@@ -227,7 +236,9 @@ export default function ExplorePage() {
       {image && (
         <aside className="flex w-72 flex-col gap-3 overflow-y-auto border-l border-stone-800 p-3">
           <div className="h-56 overflow-hidden rounded">
-            <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
+            <Suspense fallback={<div className="h-full bg-stone-900" />}>
+              <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
+            </Suspense>
           </div>
           <InViewList
             analysis={analysis}
