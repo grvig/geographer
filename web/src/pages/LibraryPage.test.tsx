@@ -1,4 +1,4 @@
-import { fireEvent, screen, within } from "@testing-library/react";
+import { fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { stubClues, testClue } from "../test/clueFixtures";
 import { renderRoute } from "../test/renderRoute";
@@ -28,7 +28,7 @@ describe("LibraryPage", () => {
     const markers = await screen.findByRole("heading", {
       name: "Kilometre marker",
     });
-    expect(document.title).toBe("Clues · Geographer");
+    await waitFor(() => expect(document.title).toBe("Clues · Geographer"));
     const section = within(markers.closest("section")!);
     expect(section.getAllByRole("link")).toHaveLength(2);
     expect(

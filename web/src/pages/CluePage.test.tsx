@@ -1,4 +1,4 @@
-import { screen } from "@testing-library/react";
+import { screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { clearClueCache } from "../data/loadClues";
 import { stubClues, testClue } from "../test/clueFixtures";
@@ -22,7 +22,9 @@ describe("CluePage", () => {
       await screen.findByRole("heading", { name: "White bollard" }),
     ).toBeInTheDocument();
     expect(screen.getByText("Bollard")).toBeInTheDocument();
-    expect(document.title).toBe("White bollard · Geographer");
+    await waitFor(() =>
+      expect(document.title).toBe("White bollard · Geographer"),
+    );
     expect(
       screen.getByText("Typical of Bourgogne, France"),
     ).toBeInTheDocument();

@@ -14,14 +14,12 @@ function page(load: () => Promise<{ default: ComponentType }>) {
   };
 }
 
-const pages: RouteObject[] = [
+// Pages inside the site frame (header, footer). Exploring fills the whole window
+// instead, like being dropped into the street.
+const framed: RouteObject[] = [
   {
     index: true,
     element: <HomePage />,
-  },
-  {
-    path: "explore/:country",
-    lazy: page(() => import("./pages/ExplorePage")),
   },
   {
     path: "clues",
@@ -40,21 +38,26 @@ const pages: RouteObject[] = [
 // The review page needs the local curation server, so it only exists in
 // development; the production build drops this branch and the page with it.
 if (import.meta.env.DEV) {
-  pages.push({
+  framed.push({
     path: "curate",
     lazy: page(() => import("./curate/CuratePage")),
   });
 }
 
-pages.push({
+framed.push({
   path: "*",
   element: <NotFoundPage />,
 });
 
 export const routes: RouteObject[] = [
   {
-    element: <Layout />,
-    // Errors show inside the layout, so the header and footer stay.
-    children: [{ errorElement: <ErrorPage />, children: pages }],
+    errorElement: <ErrorPage />,
+    children: [
+      {
+        path: "explore/:country",
+        lazy: page(() => import("./pages/ExplorePage")),
+      },
+      { element: <Layout />, children: framed },
+    ],
   },
 ];

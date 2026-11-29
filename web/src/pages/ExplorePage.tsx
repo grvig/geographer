@@ -1,4 +1,5 @@
 import {
+  type ReactNode,
   lazy,
   Suspense,
   useCallback,
@@ -36,6 +37,11 @@ import { useTitle } from "../lib/useTitle";
 const NO_DETECTIONS: Detection[] = [];
 // MapLibre is large and the map is secondary, so it loads after the viewer.
 const Minimap = lazy(() => import("../components/Minimap"));
+
+// Messages shown instead of the viewer, centred in the empty window.
+function wrap(message: ReactNode) {
+  return <div className="flex h-full bg-paper">{message}</div>;
+}
 
 export default function ExplorePage() {
   const country = (useParams().country ?? "").toUpperCase();
@@ -184,18 +190,18 @@ export default function ExplorePage() {
   );
 
   if (failure === "missing") {
-    return (
-      <div role="alert" className="m-auto p-6 text-ink">
+    return wrap(
+      <div role="alert" className="mx-auto my-auto p-6 text-ink">
         <p>There is no imagery to explore for "{country}" yet.</p>
         <Link to="/" className="text-accent underline">
           Choose another country
         </Link>
-      </div>
+      </div>,
     );
   }
   if (failure === "offline") {
-    return (
-      <div role="alert" className="m-auto p-6 text-ink">
+    return wrap(
+      <div role="alert" className="mx-auto my-auto p-6 text-ink">
         <p>The starting points didn't load. Check your connection.</p>
         <button
           type="button"
@@ -204,19 +210,19 @@ export default function ExplorePage() {
         >
           Try again
         </button>
-      </div>
+      </div>,
     );
   }
   if (!imageId) {
-    return (
+    return wrap(
       <p role="status" className="m-auto p-6 text-muted">
         Picking a starting point…
-      </p>
+      </p>,
     );
   }
   return (
-    <div className="flex min-h-0 flex-1">
-      <div ref={viewerBoxRef} className="relative min-w-0 flex-1">
+    <div className="relative h-full w-full overflow-hidden bg-black">
+      <div ref={viewerBoxRef} className="absolute inset-0">
         <MapillaryViewer
           imageId={imageId}
           detections={outlined}
@@ -237,7 +243,7 @@ export default function ExplorePage() {
         )}
       </div>
       {image && (
-        <aside className="flex w-72 flex-col gap-3 overflow-y-auto border-l border-line p-3">
+        <aside className="absolute top-3 right-3 bottom-3 flex w-72 flex-col gap-3 overflow-y-auto rounded-md border border-line bg-paper/95 p-3">
           <div className="h-56 overflow-hidden rounded-sm">
             <Suspense fallback={<div className="h-full bg-surface" />}>
               <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
