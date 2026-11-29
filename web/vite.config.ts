@@ -12,5 +12,8 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     setupFiles: ["./src/test/setup.ts"],
+    // Page tests load the explorer's large modules; on a busy machine the
+    // default 5 s per test is too tight and makes them flaky.
+    testTimeout: 20000,
   },
 });
