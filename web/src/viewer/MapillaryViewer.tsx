@@ -111,7 +111,9 @@ export default function MapillaryViewer(props: Props) {
     const viewer = new Viewer({
       accessToken,
       container,
-      component: { tag: true },
+      // The minimap shows the heading, and zoom stays on the scroll wheel, so
+      // the compass and zoom buttons would only cover the corner the map uses.
+      component: { tag: true, bearing: false, zoom: false },
       transitionMode: transitionMode(),
     });
     viewer.on("image", (event) => handleImage(event.image));

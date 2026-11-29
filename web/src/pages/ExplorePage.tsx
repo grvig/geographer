@@ -232,6 +232,14 @@ export default function ExplorePage() {
           onHover={handleHover}
           onSelect={handleSelect}
         />
+        {image && (
+          // Small in the corner; grows while the pointer or focus is on it.
+          <div className="absolute right-3 bottom-8 z-10 h-36 w-52 overflow-hidden rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 focus-within:h-80 focus-within:w-[28rem] hover:h-80 hover:w-[28rem]">
+            <Suspense fallback={<div className="h-full bg-surface" />}>
+              <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
+            </Suspense>
+          </div>
+        )}
         {card && analysis?.image && analysis.library && (
           <FloatingCard
             card={card}
@@ -244,11 +252,6 @@ export default function ExplorePage() {
       </div>
       {image && (
         <aside className="absolute top-3 right-3 bottom-3 flex w-72 flex-col gap-3 overflow-y-auto rounded-md border border-line bg-paper/95 p-3">
-          <div className="h-56 overflow-hidden rounded-sm">
-            <Suspense fallback={<div className="h-full bg-surface" />}>
-              <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
-            </Suspense>
-          </div>
           <InViewList
             analysis={analysis}
             detections={detections}

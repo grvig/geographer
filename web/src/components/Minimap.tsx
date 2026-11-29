@@ -40,7 +40,14 @@ export default function Minimap({ lat, lon, bearing }: Props) {
     marker.addTo(map);
     mapRef.current = map;
     markerRef.current = marker;
+    // The map grows on hover, and MapLibre only redraws for a new size when told.
+    let observer: ResizeObserver | null = null;
+    if (typeof ResizeObserver !== "undefined") {
+      observer = new ResizeObserver(() => map.resize());
+      observer.observe(container);
+    }
     return () => {
+      observer?.disconnect();
       map.remove();
       mapRef.current = null;
       markerRef.current = null;
