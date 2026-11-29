@@ -2,8 +2,8 @@ import type { ComponentType } from "react";
 import type { RouteObject } from "react-router";
 import Layout from "./components/Layout";
 import ErrorPage from "./pages/ErrorPage";
-import HomePage from "./pages/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
+import StartPage from "./pages/StartPage";
 
 // Pages other than the start page load their code when first opened, so the
 // home page doesn't wait for the street-level viewer.
@@ -17,10 +17,6 @@ function page(load: () => Promise<{ default: ComponentType }>) {
 // Pages inside the site frame (header, footer). Exploring fills the whole window
 // instead, like being dropped into the street.
 const framed: RouteObject[] = [
-  {
-    index: true,
-    element: <HomePage />,
-  },
   {
     path: "clues",
     lazy: page(() => import("./pages/LibraryPage")),
@@ -53,6 +49,7 @@ export const routes: RouteObject[] = [
   {
     errorElement: <ErrorPage />,
     children: [
+      { index: true, element: <StartPage /> },
       {
         path: "explore/:country",
         lazy: page(() => import("./pages/ExplorePage")),
