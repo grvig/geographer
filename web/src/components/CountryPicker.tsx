@@ -8,7 +8,18 @@ type State =
   | { status: "failed" }
   | { status: "ready"; countries: CountryList["countries"] };
 
-export default function CountryPicker() {
+// compact: the small list inside the explorer's menu.
+export default function CountryPicker({
+  compact = false,
+}: {
+  compact?: boolean;
+}) {
+  let row = "flex items-baseline justify-between gap-4 py-3";
+  let name = "text-lg font-medium hover:text-accent hover:underline";
+  if (compact) {
+    row = "flex items-baseline justify-between gap-4 py-1";
+    name = "hover:text-accent hover:underline";
+  }
   const [state, setState] = useState<State>({ status: "loading" });
 
   useEffect(() => {
@@ -53,14 +64,8 @@ export default function CountryPicker() {
   return (
     <ul className="divide-y divide-line">
       {state.countries.map((country) => (
-        <li
-          key={country.code}
-          className="flex items-baseline justify-between gap-4 py-3"
-        >
-          <Link
-            to={`/explore/${country.code.toLowerCase()}`}
-            className="text-lg font-medium hover:text-accent hover:underline"
-          >
+        <li key={country.code} className={row}>
+          <Link to={`/explore/${country.code.toLowerCase()}`} className={name}>
             {country.name}
           </Link>
           <span className="text-sm text-muted">

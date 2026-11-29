@@ -9,6 +9,7 @@ import {
   useState,
 } from "react";
 import { Link, useParams, useSearchParams } from "react-router";
+import ExploreMenu from "../components/ExploreMenu";
 import FilterPanel from "../components/FilterPanel";
 import FloatingCard, { type CardState } from "../components/FloatingCard";
 import GoogleMapsLink from "../components/GoogleMapsLink";
@@ -237,6 +238,13 @@ export default function ExplorePage() {
           onHover={handleHover}
           onSelect={handleSelect}
         />
+        <ExploreMenu />
+        {image && (
+          <div className="absolute bottom-2 left-3 z-10 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
+            <MapillaryCredit imageId={image.id} creator={image.creator} />
+            <GoogleMapsLink lat={image.lat} lon={image.lon} />
+          </div>
+        )}
         {image && (
           // Small in the corner; grows while the pointer or focus is on it.
           <div className="absolute right-3 bottom-8 z-10 h-36 w-52 overflow-hidden rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 focus-within:h-80 focus-within:w-[28rem] hover:h-80 hover:w-[28rem]">
@@ -301,8 +309,6 @@ export default function ExplorePage() {
               >
                 New random spot <kbd className="text-muted">N</kbd>
               </button>
-              <GoogleMapsLink lat={image.lat} lon={image.lon} />
-              <MapillaryCredit imageId={image.id} creator={image.creator} />
             </aside>
           )}
         </div>
