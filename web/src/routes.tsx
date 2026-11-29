@@ -31,6 +31,10 @@ const pages: RouteObject[] = [
     path: "clues/:id",
     lazy: page(() => import("./pages/CluePage")),
   },
+  {
+    path: "about",
+    lazy: page(() => import("./pages/AboutPage")),
+  },
 ];
 
 // The review page needs the local curation server, so it only exists in

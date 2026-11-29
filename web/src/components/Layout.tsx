@@ -17,6 +17,9 @@ export default function Layout() {
           <NavLink to="/clues" className={NAV_LINK}>
             Clues
           </NavLink>
+          <NavLink to="/about" className={NAV_LINK}>
+            About
+          </NavLink>
         </nav>
       </header>
       <main className="flex min-h-0 flex-1 flex-col">
