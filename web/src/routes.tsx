@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import type { RouteObject } from "react-router";
 import Layout from "./components/Layout";
+import ErrorPage from "./pages/ErrorPage";
 import HomePage from "./pages/HomePage";
 import NotFoundPage from "./pages/NotFoundPage";
 
@@ -49,6 +50,7 @@ pages.push({
 export const routes: RouteObject[] = [
   {
     element: <Layout />,
-    children: pages,
+    // Errors show inside the layout, so the header and footer stay.
+    children: [{ errorElement: <ErrorPage />, children: pages }],
   },
 ];
