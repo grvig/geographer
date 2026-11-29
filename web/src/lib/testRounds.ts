@@ -1,0 +1,35 @@
+import type { CountryIndex } from "../data/indexSchema";
+
+export type Round = { country: string; imageId: string };
+
+export const ROUNDS = 5;
+
+// Each round picks a country first, so every country is as likely as any other
+// however many photos it has, then a photo in it. No photo comes up twice.
+export function pickRounds(
+  indexes: CountryIndex[],
+  random = Math.random,
+  count = ROUNDS,
+): Round[] {
+  const pools = indexes
+    .map((index) => ({
+      country: index.country,
+      ids: [...new Set([...index.images, ...index.analysed])],
+    }))
+    .filter((pool) => pool.ids.length > 0);
+  const rounds: Round[] = [];
+  const used = new Set<string>();
+  // A bounded number of draws, so a tiny pool can't loop forever.
+  for (let draw = 0; draw < count * 20 && rounds.length < count; draw++) {
+    const pool = pools[Math.floor(random() * pools.length)];
+    if (!pool) {
+      break;
+    }
+    const imageId = pool.ids[Math.floor(random() * pool.ids.length)]!;
+    if (!used.has(imageId)) {
+      used.add(imageId);
+      rounds.push({ country: pool.country, imageId });
+    }
+  }
+  return rounds;
+}

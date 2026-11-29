@@ -1,5 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { DataError, loadCountryIndex, pickRandomImage } from "./loadIndex";
+import {
+  DataError,
+  loadAllIndexes,
+  loadCountryIndex,
+  pickRandomImage,
+} from "./loadIndex";
 import type { CountryIndex } from "./indexSchema";
 
 const india: CountryIndex = {
@@ -48,5 +53,31 @@ describe("pickRandomImage", () => {
     const analysed = { ...india, analysed: ["404", "505"] };
     expect(pickRandomImage(analysed, () => 0)).toBe("404");
     expect(pickRandomImage(analysed, () => 0.99)).toBe("505");
+  });
+});
+
+describe("loadAllIndexes", () => {
+  it("loads every country and leaves out one that fails", async () => {
+    const list = {
+      schema_version: 1,
+      countries: [
+        { code: "IN", name: "India", image_count: 3 },
+        { code: "FR", name: "France", image_count: 0 },
+      ],
+    };
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string) => {
+        if (url.endsWith("countries.json")) {
+          return Response.json(list);
+        }
+        if (url.endsWith("IN.json")) {
+          return Response.json(india);
+        }
+        return new Response("", { status: 404 });
+      }),
+    );
+    const indexes = await loadAllIndexes();
+    expect(indexes.map((index) => index.country)).toEqual(["IN"]);
   });
 });

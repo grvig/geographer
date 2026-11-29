@@ -60,3 +60,18 @@ export function pickRandomImage(index: CountryIndex, random = Math.random) {
   const position = Math.floor(random() * pool.length);
   return pool[position] ?? pool[0]!;
 }
+
+// Every country's start points, for the test. A country whose file fails to
+// load is left out rather than failing the whole test.
+export async function loadAllIndexes(): Promise<CountryIndex[]> {
+  const list = await loadCountryList();
+  const results = await Promise.allSettled(
+    list.countries.map((country) => loadCountryIndex(country.code)),
+  );
+  return results.flatMap((result) => {
+    if (result.status === "fulfilled") {
+      return [result.value];
+    }
+    return [];
+  });
+}
