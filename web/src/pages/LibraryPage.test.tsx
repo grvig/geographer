@@ -24,7 +24,7 @@ const libraryClues = [
 describe("LibraryPage", () => {
   it("lists every clue under its category, linking to its page", async () => {
     stubClues(libraryClues);
-    renderRoute("/clues");
+    await renderRoute("/clues");
     const markers = await screen.findByRole("heading", {
       name: "Kilometre marker",
     });
@@ -40,7 +40,7 @@ describe("LibraryPage", () => {
 
   it("narrows the list by country and category", async () => {
     stubClues(libraryClues);
-    renderRoute("/clues");
+    await renderRoute("/clues");
     const country = await screen.findByRole("combobox", { name: "Country" });
     fireEvent.change(country, { target: { value: "IN" } });
     expect(screen.queryByText("White bollard")).not.toBeInTheDocument();
@@ -54,7 +54,7 @@ describe("LibraryPage", () => {
 
   it("finds clues by words in them", async () => {
     stubClues(libraryClues);
-    renderRoute("/clues");
+    await renderRoute("/clues");
     const search = await screen.findByRole("searchbox", { name: "Search" });
     fireEvent.change(search, { target: { value: "yellow" } });
     expect(screen.getByText("Yellow-top marker")).toBeInTheDocument();
@@ -63,7 +63,7 @@ describe("LibraryPage", () => {
 
   it("reads its filters from the address", async () => {
     stubClues(libraryClues);
-    renderRoute("/clues?country=IN&query=milestone");
+    await renderRoute("/clues?country=IN&query=milestone");
     expect(await screen.findByText("Indian milestone")).toBeInTheDocument();
     expect(screen.queryByText("Yellow-top marker")).not.toBeInTheDocument();
     expect(screen.getByRole("combobox", { name: "Country" })).toHaveValue("IN");

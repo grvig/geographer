@@ -3,8 +3,8 @@ import { describe, expect, it } from "vitest";
 import { renderRoute } from "../test/renderRoute";
 
 describe("NotFoundPage", () => {
-  it("renders for unknown addresses inside the layout", () => {
-    renderRoute("/no/such/page");
+  it("renders for unknown addresses inside the layout", async () => {
+    await renderRoute("/no/such/page");
     expect(
       screen.getByRole("heading", { name: "Page not found" }),
     ).toBeInTheDocument();

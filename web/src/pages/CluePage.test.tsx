@@ -17,7 +17,7 @@ describe("CluePage", () => {
         regions: [{ country: "FR", admin1: "Bourgogne", strength: "typical" }],
       }),
     ]);
-    renderRoute("/clues/fr-bollard");
+    await renderRoute("/clues/fr-bollard");
     expect(
       await screen.findByRole("heading", { name: "White bollard" }),
     ).toBeInTheDocument();
@@ -46,7 +46,7 @@ describe("CluePage", () => {
         references: [reference(1), reference(2)],
       }),
     ]);
-    renderRoute("/clues/fr-bollard");
+    await renderRoute("/clues/fr-bollard");
     const second = await screen.findByRole("img", {
       name: "White bollard, example 2",
     });
@@ -69,7 +69,7 @@ describe("CluePage", () => {
         regions: [{ country: "IN", strength: "typical" }],
       }),
     ]);
-    renderRoute("/clues/fr-marker");
+    await renderRoute("/clues/fr-marker");
     expect(
       await screen.findByRole("heading", { name: "Easily confused with" }),
     ).toBeInTheDocument();
@@ -83,7 +83,7 @@ describe("CluePage", () => {
   it("links to its sources", async () => {
     const source = { title: "Plonk It: France", url: "https://example.org/fr" };
     stubClues([testClue("fr-bollard", { sources: [source] })]);
-    renderRoute("/clues/fr-bollard");
+    await renderRoute("/clues/fr-bollard");
     expect(
       await screen.findByRole("link", { name: "Plonk It: France" }),
     ).toHaveAttribute("href", "https://example.org/fr");
@@ -91,7 +91,7 @@ describe("CluePage", () => {
 
   it("explains an unknown clue id", async () => {
     stubClues([testClue("fr-bollard")]);
-    renderRoute("/clues/xx-missing");
+    await renderRoute("/clues/xx-missing");
     expect(
       await screen.findByRole("heading", { name: "Clue not found" }),
     ).toBeInTheDocument();
@@ -106,7 +106,7 @@ describe("CluePage", () => {
       }),
     );
     clearClueCache();
-    renderRoute("/clues/fr-bollard");
+    await renderRoute("/clues/fr-bollard");
     expect(await screen.findByRole("alert")).toHaveTextContent("didn't load");
   });
 });

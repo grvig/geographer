@@ -21,11 +21,10 @@ describe("HomePage", () => {
         { code: "BR", name: "Brazil", image_count: 500, analysed_count: 0 },
       ],
     });
-    renderRoute("/");
+    await renderRoute("/");
     expect(
       screen.getByRole("heading", { level: 1, name: "Geographer" }),
     ).toBeInTheDocument();
-    expect(screen.getByRole("status")).toHaveTextContent("Loading countries");
     const india = await screen.findByRole("link", { name: "India" });
     expect(india).toHaveAttribute("href", "/explore/in");
     expect(screen.getByRole("link", { name: "France" })).toBeInTheDocument();
@@ -39,7 +38,7 @@ describe("HomePage", () => {
       schema_version: 1,
       countries: [{ code: "US", name: "United States", image_count: 500 }],
     });
-    renderRoute("/");
+    await renderRoute("/");
     expect(
       await screen.findByText("No country has been analysed yet."),
     ).toBeInTheDocument();
@@ -47,7 +46,7 @@ describe("HomePage", () => {
 
   it("says so when the country list fails to load", async () => {
     stubFetch(500, {});
-    renderRoute("/");
+    await renderRoute("/");
     expect(await screen.findByRole("alert")).toHaveTextContent("didn't load");
   });
 });

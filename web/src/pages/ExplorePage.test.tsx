@@ -24,14 +24,14 @@ describe("ExplorePage", () => {
       bbox: [68, 6, 97, 35],
       images: ["777"],
     });
-    renderRoute("/explore/in");
+    await renderRoute("/explore/in");
     expect(await screen.findByText("viewer at 777")).toBeInTheDocument();
     expect(fetch).toHaveBeenCalledWith("/data/index/IN.json");
   });
 
-  it("opens the image named in the URL without loading the index", () => {
+  it("opens the image named in the URL without loading the index", async () => {
     stubFetch(500, {});
-    renderRoute("/explore/in?image=555");
+    await renderRoute("/explore/in?image=555");
     expect(screen.getByText("viewer at 555")).toBeInTheDocument();
     expect(fetch).not.toHaveBeenCalled();
   });
@@ -44,7 +44,7 @@ describe("ExplorePage", () => {
       bbox: [68, 6, 97, 35],
       images: ["777"],
     });
-    renderRoute("/explore/in?image=555");
+    await renderRoute("/explore/in?image=555");
     fireEvent.keyDown(window, { key: "n", ctrlKey: true });
     expect(screen.getByText("viewer at 555")).toBeInTheDocument();
     fireEvent.keyDown(window, { key: "n" });
@@ -53,7 +53,7 @@ describe("ExplorePage", () => {
 
   it("explains when a country has no data", async () => {
     stubFetch(404, {});
-    renderRoute("/explore/zz");
+    await renderRoute("/explore/zz");
     expect(await screen.findByRole("alert")).toHaveTextContent("ZZ");
     expect(
       screen.getByRole("link", { name: "Choose another country" }),
@@ -68,7 +68,7 @@ describe("ExplorePage", () => {
       .mockRejectedValueOnce(new TypeError("Failed to fetch"))
       .mockResolvedValue(new Response(JSON.stringify(body)));
     vi.stubGlobal("fetch", fetchMock);
-    renderRoute("/explore/in");
+    await renderRoute("/explore/in");
     fireEvent.click(await screen.findByRole("button", { name: "Try again" }));
     expect(await screen.findByText("viewer at 321")).toBeInTheDocument();
   });

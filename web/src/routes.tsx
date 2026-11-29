@@ -1,10 +1,17 @@
+import type { ComponentType } from "react";
 import type { RouteObject } from "react-router";
 import Layout from "./components/Layout";
-import CluePage from "./pages/CluePage";
-import ExplorePage from "./pages/ExplorePage";
 import HomePage from "./pages/HomePage";
-import LibraryPage from "./pages/LibraryPage";
 import NotFoundPage from "./pages/NotFoundPage";
+
+// Pages other than the start page load their code when first opened, so the
+// home page doesn't wait for the street-level viewer.
+function page(load: () => Promise<{ default: ComponentType }>) {
+  return async () => {
+    const module = await load();
+    return { Component: module.default };
+  };
+}
 
 const pages: RouteObject[] = [
   {
@@ -13,15 +20,15 @@ const pages: RouteObject[] = [
   },
   {
     path: "explore/:country",
-    element: <ExplorePage />,
+    lazy: page(() => import("./pages/ExplorePage")),
   },
   {
     path: "clues",
-    element: <LibraryPage />,
+    lazy: page(() => import("./pages/LibraryPage")),
   },
   {
     path: "clues/:id",
-    element: <CluePage />,
+    lazy: page(() => import("./pages/CluePage")),
   },
 ];
 
@@ -30,10 +37,7 @@ const pages: RouteObject[] = [
 if (import.meta.env.DEV) {
   pages.push({
     path: "curate",
-    lazy: async () => {
-      const page = await import("./curate/CuratePage");
-      return { Component: page.default };
-    },
+    lazy: page(() => import("./curate/CuratePage")),
   });
 }
 

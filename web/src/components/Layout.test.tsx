@@ -8,9 +8,9 @@ afterEach(() => {
 });
 
 describe("Layout", () => {
-  it("links to both sections and marks the current one", () => {
+  it("links to both sections and marks the current one", async () => {
     stubClues([]);
-    renderRoute("/clues");
+    await renderRoute("/clues");
     const nav = screen.getByRole("navigation", { name: "Main" });
     expect(nav).toContainElement(screen.getByRole("link", { name: "Explore" }));
     expect(screen.getByRole("link", { name: "Clues" })).toHaveAttribute(

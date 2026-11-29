@@ -95,7 +95,7 @@ afterEach(() => {
 });
 
 async function openImage() {
-  renderRoute("/explore/fr?image=500");
+  await renderRoute("/explore/fr?image=500");
   const image = {
     id: "500",
     sequenceId: "seq",
