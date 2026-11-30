@@ -59,6 +59,14 @@ export default function ExplorePage() {
   const [highlightsOn, setHighlightsOn] = useState(true);
   // The street fills the screen; the list and filters wait behind a button.
   const [panelOpen, setPanelOpen] = useState(false);
+  const [minimapOpen, setMinimapOpen] = useState(false);
+  let minimapSize =
+    "h-36 w-52 focus-within:h-80 focus-within:w-[28rem] hover:h-80 hover:w-[28rem]";
+  let minimapLabel = "Bigger";
+  if (minimapOpen) {
+    minimapSize = "h-80 w-[28rem] max-w-[calc(100%-1.5rem)]";
+    minimapLabel = "Smaller";
+  }
   const allDetections = analysis?.image?.detections ?? NO_DETECTIONS;
   const detections = useMemo(
     () => filterDetections(allDetections, filters),
@@ -248,11 +256,22 @@ export default function ExplorePage() {
           </div>
         )}
         {image && (
-          // Small in the corner; grows while the pointer or focus is on it.
-          <div className="absolute right-3 bottom-8 z-10 h-36 w-52 overflow-hidden rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 focus-within:h-80 focus-within:w-[28rem] hover:h-80 hover:w-[28rem]">
+          // Small in the corner; grows while the pointer or focus is on it, or
+          // with the button on touch screens, which have no hover.
+          <div
+            className={`absolute right-3 bottom-8 z-10 overflow-hidden rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 ${minimapSize}`}
+          >
             <Suspense fallback={<div className="h-full bg-surface" />}>
               <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
             </Suspense>
+            <button
+              type="button"
+              aria-pressed={minimapOpen}
+              onClick={() => setMinimapOpen(!minimapOpen)}
+              className="absolute top-1 left-1 hidden rounded-sm bg-paper/90 px-2 py-0.5 text-xs pointer-coarse:block"
+            >
+              {minimapLabel}
+            </button>
           </div>
         )}
         {card && analysis?.image && analysis.library && (

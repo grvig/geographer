@@ -293,6 +293,16 @@ export default function TestPage() {
                 Smaller
               </button>
             )}
+            {/* Touch screens have no hover to enlarge the map. */}
+            {!mapOpen && (
+              <button
+                type="button"
+                onClick={() => setMapOpen(true)}
+                className="hidden border-l border-line px-3 text-sm text-muted pointer-coarse:block"
+              >
+                Bigger
+              </button>
+            )}
           </div>
         )}
         {guessed && (
