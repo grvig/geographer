@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "sequence": "HsARRvqjjCZ7T2SzBK_hyQ",
+  "images": [
+    {
+      "id": "195272408944543",
+      "lat": 47.172929,
+      "lon": 4.464128,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "131132559032319",
+      "lat": 47.172836,
+      "lon": 4.464073,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4956,
+              0.2877,
+              0.5503,
+              1.0
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3015229218801814",
+      "lat": 47.172896,
+      "lon": 4.463828,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "836943866897642",
+      "lat": 47.172896,
+      "lon": 4.463911,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "136351531750938",
+      "lat": 47.172914,
+      "lon": 4.463961,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "kilometre-marker",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8369,
+              0.5142,
+              0.8781,
+              0.5892
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "in-milestone-green-top",
+              "confidence": 0.36
+            },
+            {
+              "clue": "in-milestone-yellow-top",
+              "confidence": 0.31
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "kilometre-marker",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8525,
+              0.5571,
+              0.9075,
+              0.6692
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "in-milestone-green-top",
+              "confidence": 0.37
+            },
+            {
+              "clue": "in-milestone-yellow-top",
+              "confidence": 0.34
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "321529895987091",
+      "lat": 47.173018,
+      "lon": 4.463979,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "938523003590401",
+      "lat": 47.173007,
+      "lon": 4.463981,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4678,
+              0.4079,
+              0.4928,
+              0.5396
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "940846436697510",
+      "lat": 47.173057,
+      "lon": 4.464136,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

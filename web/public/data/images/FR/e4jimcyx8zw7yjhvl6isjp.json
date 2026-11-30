@@ -386,9 +386,13 @@
               0.5993
             ]
           },
-          "clue": "fr-kilometre-marker-yellow-top",
+          "clue": null,
           "confidence": 0.6,
           "alternatives": [
+            {
+              "clue": "fr-kilometre-marker-yellow-top",
+              "confidence": 0.6
+            },
             {
               "clue": "in-milestone-yellow-top",
               "confidence": 0.11
@@ -398,7 +402,7 @@
               "confidence": 0.1
             }
           ],
-          "consistent": true,
+          "consistent": null,
           "verified": false
         }
       ],
