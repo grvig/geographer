@@ -221,7 +221,7 @@ describe("TestPage", () => {
     ).not.toBeInTheDocument();
     act(() => map.pin?.({ lat: 47, lon: 4 }));
     // The corner box, not the full-size map drawn inside it.
-    const region = screen.getByText("guess map").closest(".bottom-8");
+    const region = screen.getByText("guess map").closest(".bottom-3");
     expect(region).toHaveClass("h-[28rem]");
     fireEvent.click(screen.getByRole("button", { name: "Smaller" }));
     expect(region).toHaveClass("h-52");
@@ -230,7 +230,7 @@ describe("TestPage", () => {
   it("offers a button to enlarge the map where there is no hover", async () => {
     await renderRoute("/test");
     await screen.findByRole("button", { name: "Click the map to guess" });
-    const region = screen.getByText("guess map").closest(".bottom-8");
+    const region = screen.getByText("guess map").closest(".bottom-3");
     fireEvent.click(screen.getByRole("button", { name: "Bigger" }));
     expect(region).toHaveClass("h-[28rem]");
     expect(screen.getByRole("button", { name: "Smaller" })).toBeInTheDocument();

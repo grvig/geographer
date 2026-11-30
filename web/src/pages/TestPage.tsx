@@ -28,7 +28,8 @@ import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
 
 const PANEL = "rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm";
-const MAP_OPEN = "h-[28rem] w-[40rem] max-w-[calc(100%-1.5rem)]";
+// Phones: the map spans the bottom edge. From sm up: a box in the corner.
+const MAP_OPEN = "h-[28rem] sm:w-[40rem] sm:max-w-[calc(100%-1.5rem)]";
 
 export type RoundResult = {
   answer: Point;
@@ -90,7 +91,7 @@ export default function TestPage() {
   let pinHandler: ((point: Point) => void) | undefined = placePin;
   let shownAnswer: Point | null = null;
   let mapSize =
-    "h-52 w-72 focus-within:h-[28rem] focus-within:w-[40rem] hover:h-[28rem] hover:w-[40rem]";
+    "h-52 sm:w-72 sm:focus-within:h-[28rem] sm:focus-within:w-[40rem] sm:hover:h-[28rem] sm:hover:w-[40rem]";
   if (mapOpen) {
     mapSize = MAP_OPEN;
   }
@@ -237,7 +238,7 @@ export default function TestPage() {
         </p>
       </div>
       {current && (
-        <div className="absolute bottom-2 left-3 z-10 flex flex-wrap gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
+        <div className="absolute top-14 right-3 left-3 z-10 sm:top-auto sm:right-auto sm:bottom-2 flex flex-wrap gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
           <MapillaryCredit
             imageId={current.id}
             creator={current.creator}
@@ -247,7 +248,7 @@ export default function TestPage() {
         </div>
       )}
       {guessed && current && (
-        <div className="absolute top-3 right-3 z-20 w-72">
+        <div className="absolute top-24 right-3 left-3 z-20 sm:top-3 sm:left-auto sm:w-72">
           <RoundReveal
             analysis={analysis}
             country={playing.country}
@@ -260,7 +261,7 @@ export default function TestPage() {
           if the canvas resized as the box grew, a click made just then would
           straddle two sizes, MapLibre would read it as a drag, and drop it. */}
       <div
-        className={`absolute right-3 bottom-8 z-10 flex flex-col overflow-hidden rounded-md border border-line bg-paper shadow-lg shadow-black/40 ${mapSize}`}
+        className={`absolute right-3 bottom-3 left-3 z-10 flex flex-col sm:bottom-8 sm:left-auto overflow-hidden rounded-md border border-line bg-paper shadow-lg shadow-black/40 ${mapSize}`}
       >
         <div className="relative min-h-0 flex-1 overflow-hidden">
           <div className="absolute top-1/2 left-1/2 h-[28rem] w-[40rem] -translate-x-1/2 -translate-y-1/2">

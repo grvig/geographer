@@ -249,7 +249,7 @@ export default function ExplorePage() {
         />
         <ExploreMenu />
         {image && (
-          <div className="absolute bottom-2 left-3 z-10 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
+          <div className="absolute top-14 right-3 left-3 z-10 sm:top-auto sm:right-auto sm:bottom-2 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
             <MapillaryCredit imageId={image.id} creator={image.creator} />
             <MapCredit />
             <GoogleMapsLink lat={image.lat} lon={image.lon} />
@@ -259,7 +259,7 @@ export default function ExplorePage() {
           // Small in the corner; grows while the pointer or focus is on it, or
           // with the button on touch screens, which have no hover.
           <div
-            className={`absolute right-3 bottom-8 z-10 overflow-hidden rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 ${minimapSize}`}
+            className={`absolute right-3 bottom-3 z-10 overflow-hidden sm:bottom-8 rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 ${minimapSize}`}
           >
             <Suspense fallback={<div className="h-full bg-surface" />}>
               <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
