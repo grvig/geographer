@@ -33,3 +33,10 @@ export function pickRounds(
   }
   return rounds;
 }
+
+// Only photos that have been analysed, so every round has clues to reveal.
+export function analysedOnly(indexes: CountryIndex[]): CountryIndex[] {
+  return indexes
+    .filter((index) => index.analysed.length > 0)
+    .map((index) => ({ ...index, images: [] }));
+}

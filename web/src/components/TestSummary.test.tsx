@@ -25,6 +25,7 @@ describe("TestSummary", () => {
           rounds={rounds}
           results={results}
           history={history}
+          onlyAnalysed={false}
           onPlayAgain={onPlayAgain}
         />
       </MemoryRouter>,
@@ -36,6 +37,9 @@ describe("TestSummary", () => {
     expect(rows[2]).toHaveTextContent("India2,000 km1,839");
     fireEvent.click(screen.getByRole("button", { name: "Play again" }));
     expect(onPlayAgain).toHaveBeenCalled();
+    expect(
+      screen.getByRole("link", { name: "Play only analysed places" }),
+    ).toHaveAttribute("href", "/test?places=analysed");
     expect(screen.getByText("Best so far: 7,200")).toBeInTheDocument();
     expect(screen.getByText("Before this: 7,200 · 4,100")).toBeInTheDocument();
   });

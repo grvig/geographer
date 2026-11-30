@@ -7,7 +7,7 @@ import {
   useMemo,
   useState,
 } from "react";
-import { Link } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
 import RoundReveal from "../components/RoundReveal";
@@ -22,7 +22,7 @@ import {
   type Point,
 } from "../lib/scoring";
 import { saveTest, type PastTest } from "../lib/testHistory";
-import { pickRounds, type Round } from "../lib/testRounds";
+import { analysedOnly, pickRounds, type Round } from "../lib/testRounds";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
@@ -144,14 +144,30 @@ export default function TestPage() {
     ]);
   }
 
+  // ?places=analysed keeps to analysed photos, so every round shows clues.
+  const [params] = useSearchParams();
+  const onlyAnalysed = params.get("places") === "analysed";
+
+  const start = useEffectEvent((loaded: CountryIndex[]) => {
+    let pool = loaded;
+    if (onlyAnalysed) {
+      pool = analysedOnly(loaded);
+    }
+    setIndexes(pool);
+    setRounds(pickRounds(pool));
+    setResults([]);
+    setRound(0);
+    setAnswer(null);
+    setCurrent(null);
+    setPin(null);
+    setMapOpen(false);
+  });
+
   useEffect(() => {
     loadAllIndexes()
-      .then((loaded) => {
-        setIndexes(loaded);
-        setRounds(pickRounds(loaded));
-      })
+      .then(start)
       .catch(() => setFailed(true));
-  }, []);
+  }, [onlyAnalysed]);
 
   // Space guesses and Enter moves on. A focused button or link already acts on
   // those keys itself, so they're left alone there.
@@ -205,6 +221,7 @@ export default function TestPage() {
           rounds={rounds}
           results={results}
           history={history}
+          onlyAnalysed={onlyAnalysed}
           onPlayAgain={playAgain}
         />
       </div>

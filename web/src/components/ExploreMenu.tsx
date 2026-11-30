@@ -47,6 +47,9 @@ export default function ExploreMenu() {
             <Link to="/test" className={ITEM}>
               Test yourself: 5 rounds
             </Link>
+            <Link to="/test?places=analysed" className={ITEM}>
+              Test on analysed places only
+            </Link>
             <Link to="/clues" className={ITEM}>
               Clue library
             </Link>

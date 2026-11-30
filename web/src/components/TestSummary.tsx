@@ -9,6 +9,8 @@ type Props = {
   results: { km: number; points: number }[];
   // Past tests in this browser, this one last.
   history: PastTest[];
+  // Whether this test kept to analysed photos (?places=analysed).
+  onlyAnalysed: boolean;
   onPlayAgain: () => void;
 };
 
@@ -34,8 +36,21 @@ export default function TestSummary({
   rounds,
   results,
   history,
+  onlyAnalysed,
   onPlayAgain,
 }: Props) {
+  let otherMode = (
+    <Link to="/test?places=analysed" className="text-accent underline">
+      Play only analysed places
+    </Link>
+  );
+  if (onlyAnalysed) {
+    otherMode = (
+      <Link to="/test" className="text-accent underline">
+        Play on all places
+      </Link>
+    );
+  }
   const total = results.reduce((sum, result) => sum + result.points, 0);
   const best = rounds.length * MAX_POINTS;
   return (
@@ -79,6 +94,7 @@ export default function TestSummary({
         >
           Play again
         </button>
+        {otherMode}
         <Link to="/" className="text-accent underline">
           Back to exploring
         </Link>
