@@ -32,6 +32,10 @@ describe("ExploreMenu", () => {
       "href",
       "/explore/fr",
     );
+    expect(screen.getByRole("link", { name: /Test yourself/ })).toHaveAttribute(
+      "href",
+      "/test",
+    );
     expect(screen.getByRole("link", { name: "Clue library" })).toHaveAttribute(
       "href",
       "/clues",

@@ -28,6 +28,9 @@ export default function Layout() {
           <NavLink to="/" end className={NAV_LINK}>
             Explore
           </NavLink>
+          <NavLink to="/test" className={NAV_LINK}>
+            Test
+          </NavLink>
           <NavLink to="/clues" className={NAV_LINK}>
             Clues
           </NavLink>

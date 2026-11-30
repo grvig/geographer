@@ -13,6 +13,10 @@ describe("Layout", () => {
     await renderRoute("/clues");
     const nav = screen.getByRole("navigation", { name: "Main" });
     expect(nav).toContainElement(screen.getByRole("link", { name: "Explore" }));
+    expect(screen.getByRole("link", { name: "Test" })).toHaveAttribute(
+      "href",
+      "/test",
+    );
     expect(screen.getByRole("link", { name: "Clues" })).toHaveAttribute(
       "aria-current",
       "page",

@@ -44,6 +44,9 @@ export default function ExploreMenu() {
             <CountryPicker compact />
           </div>
           <div className="border-t border-line pt-2">
+            <Link to="/test" className={ITEM}>
+              Test yourself: 5 rounds
+            </Link>
             <Link to="/clues" className={ITEM}>
               Clue library
             </Link>
