@@ -162,4 +162,9 @@ describe("ExplorePage highlights", () => {
     expect(toggle).toHaveAttribute("aria-expanded", "false");
     expect(screen.queryByText("Filters")).not.toBeInTheDocument();
   });
+
+  it("remembers whether the panel was left open", async () => {
+    await openImage();
+    expect(localStorage.getItem("geographer.in-view-open")).toBe("true");
+  });
 });

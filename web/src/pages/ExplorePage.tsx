@@ -30,9 +30,11 @@ import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
 import { useClueCard } from "../viewer/useClueCard";
 import { placeName } from "../lib/places";
+import { readFlag, writeFlag } from "../lib/remember";
 import { useTitle } from "../lib/useTitle";
 
 const NO_DETECTIONS: Detection[] = [];
+const PANEL_KEY = "geographer.in-view-open";
 // MapLibre is large and the map is secondary, so it loads after the viewer.
 const Minimap = lazy(() => import("../components/Minimap"));
 
@@ -54,7 +56,11 @@ export default function ExplorePage() {
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);
   const [highlightsOn, setHighlightsOn] = useState(true);
   // The street fills the screen; the list and filters wait behind a button.
-  const [panelOpen, setPanelOpen] = useState(false);
+  // Remembered between visits, in this browser only.
+  const [panelOpen, setPanelOpen] = useState(() => readFlag(PANEL_KEY, false));
+  useEffect(() => {
+    writeFlag(PANEL_KEY, panelOpen);
+  }, [panelOpen]);
   const [minimapOpen, setMinimapOpen] = useState(false);
   let minimapSize =
     "h-36 w-52 focus-within:h-80 focus-within:w-[28rem] hover:h-80 hover:w-[28rem]";
