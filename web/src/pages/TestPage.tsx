@@ -28,6 +28,7 @@ import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
 
 const PANEL = "rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm";
+const MAP_OPEN = "h-[28rem] w-[40rem] max-w-[calc(100%-1.5rem)]";
 
 export type RoundResult = {
   answer: Point;
@@ -56,6 +57,9 @@ export default function TestPage() {
   const [answer, setAnswer] = useState<Point | null>(null);
   const [current, setCurrent] = useState<ViewerImage | null>(null);
   const [pin, setPin] = useState<Point | null>(null);
+  // Once a pin is down the map stays big, so it doesn't shrink away while you
+  // adjust it; hovering still enlarges it before that.
+  const [mapOpen, setMapOpen] = useState(false);
   const [results, setResults] = useState<RoundResult[]>([]);
   const [history, setHistory] = useState<PastTest[]>([]);
   const guessed = results.length > round;
@@ -77,15 +81,23 @@ export default function TestPage() {
     return colours;
   }, [analysis]);
 
+  function placePin(point: Point) {
+    setPin(point);
+    setMapOpen(true);
+  }
+
   // Once guessed, the pin stays put and the real spot appears beside it.
-  let pinHandler: ((point: Point) => void) | undefined = setPin;
+  let pinHandler: ((point: Point) => void) | undefined = placePin;
   let shownAnswer: Point | null = null;
   let mapSize =
     "h-52 w-72 focus-within:h-[28rem] focus-within:w-[40rem] hover:h-[28rem] hover:w-[40rem]";
+  if (mapOpen) {
+    mapSize = MAP_OPEN;
+  }
   if (guessed) {
     pinHandler = undefined;
     shownAnswer = results[round]!.answer;
-    mapSize = "h-[28rem] w-[40rem] max-w-[calc(100%-1.5rem)]";
+    mapSize = MAP_OPEN;
   }
 
   let guessLabel = "Click the map to guess";
@@ -100,6 +112,7 @@ export default function TestPage() {
     setAnswer(null);
     setCurrent(null);
     setPin(null);
+    setMapOpen(false);
   }
 
   function nextRound() {
@@ -111,6 +124,7 @@ export default function TestPage() {
     setAnswer(null);
     setCurrent(null);
     setPin(null);
+    setMapOpen(false);
   }
 
   let nextLabel = "Next round";
@@ -241,29 +255,45 @@ export default function TestPage() {
           />
         </div>
       )}
-      {/* Small in the corner; grows while the pointer or focus is on it. */}
+      {/* Small in the corner; grows while the pointer or focus is on it. The map
+          itself is always drawn at full size and the corner shows its middle:
+          if the canvas resized as the box grew, a click made just then would
+          straddle two sizes, MapLibre would read it as a drag, and drop it. */}
       <div
-        className={`absolute right-3 bottom-8 z-10 flex flex-col overflow-hidden rounded-md border border-line bg-paper shadow-lg shadow-black/40 transition-[width,height] duration-200 ${mapSize}`}
+        className={`absolute right-3 bottom-8 z-10 flex flex-col overflow-hidden rounded-md border border-line bg-paper shadow-lg shadow-black/40 ${mapSize}`}
       >
-        <div className="min-h-0 flex-1">
-          <Suspense fallback={<div className="h-full bg-surface" />}>
-            <TestMap pin={pin} onPin={pinHandler} answer={shownAnswer} />
-          </Suspense>
+        <div className="relative min-h-0 flex-1 overflow-hidden">
+          <div className="absolute top-1/2 left-1/2 h-[28rem] w-[40rem] -translate-x-1/2 -translate-y-1/2">
+            <Suspense fallback={<div className="h-full bg-surface" />}>
+              <TestMap pin={pin} onPin={pinHandler} answer={shownAnswer} />
+            </Suspense>
+          </div>
         </div>
         {!guessed && (
-          <button
-            type="button"
-            disabled={!pin || !answer}
-            onClick={guess}
-            className="bg-accent py-2 font-semibold text-paper disabled:bg-surface disabled:text-muted"
-          >
-            {guessLabel}
-            {pin && (
-              <kbd aria-hidden="true" className="ml-2 font-normal opacity-70">
-                Space
-              </kbd>
+          <div className="flex">
+            <button
+              type="button"
+              disabled={!pin || !answer}
+              onClick={guess}
+              className="flex-1 bg-accent py-2 font-semibold text-paper disabled:bg-surface disabled:text-muted"
+            >
+              {guessLabel}
+              {pin && (
+                <kbd aria-hidden="true" className="ml-2 font-normal opacity-70">
+                  Space
+                </kbd>
+              )}
+            </button>
+            {mapOpen && (
+              <button
+                type="button"
+                onClick={() => setMapOpen(false)}
+                className="border-l border-line px-3 text-sm text-muted hover:text-ink"
+              >
+                Smaller
+              </button>
             )}
-          </button>
+          </div>
         )}
         {guessed && (
           <div role="status" className="px-3 py-2 text-center">

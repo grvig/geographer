@@ -212,4 +212,18 @@ describe("TestPage", () => {
     fireEvent.click(screen.getByRole("button", { name: "Play again" }));
     expect(screen.getByText(/Round 1 of 5 · 0 points/)).toBeInTheDocument();
   });
+
+  it("keeps the map open once a pin is down, until asked to shrink", async () => {
+    await renderRoute("/test");
+    await screen.findByRole("button", { name: "Click the map to guess" });
+    expect(
+      screen.queryByRole("button", { name: "Smaller" }),
+    ).not.toBeInTheDocument();
+    act(() => map.pin?.({ lat: 47, lon: 4 }));
+    // The corner box, not the full-size map drawn inside it.
+    const region = screen.getByText("guess map").closest(".bottom-8");
+    expect(region).toHaveClass("h-[28rem]");
+    fireEvent.click(screen.getByRole("button", { name: "Smaller" }));
+    expect(region).toHaveClass("h-52");
+  });
 });

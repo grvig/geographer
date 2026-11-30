@@ -54,9 +54,10 @@ function showLine(map: MapLibreMap, pin: Point, answer: Point) {
       [west, south],
       [east, north],
     ],
-    // Markers stand up from their point, so more room above than below.
+    // Markers stand up from their point, so more room above than below; the
+    // box also hides about 3rem of the full-size map at the top and bottom.
     {
-      padding: { top: 90, bottom: 50, left: 70, right: 70 },
+      padding: { top: 140, bottom: 100, left: 70, right: 70 },
       maxZoom: 13,
       duration: 0,
     },
@@ -96,15 +97,8 @@ export default function TestMap({ pin, onPin, answer = null }: Props) {
     map.on("click", (event) => {
       handleClick({ lat: event.lngLat.lat, lon: event.lngLat.lng });
     });
-    // The map grows on hover, and MapLibre only redraws for a new size when told.
-    let observer: ResizeObserver | null = null;
-    if (typeof ResizeObserver !== "undefined") {
-      observer = new ResizeObserver(() => map.resize());
-      observer.observe(container);
-    }
     mapRef.current = map;
     return () => {
-      observer?.disconnect();
       map.remove();
       mapRef.current = null;
       pinRef.current = null;
