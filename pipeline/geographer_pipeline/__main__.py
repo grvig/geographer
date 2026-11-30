@@ -33,6 +33,11 @@ def build_parser() -> argparse.ArgumentParser:
         "eval", help="test the matcher on the clues' own reference photos"
     )
     evaluate.add_argument("--device", default="cuda", help="cuda or cpu")
+    run = commands.add_parser(
+        "run", help="detect, match and export an analysis area in one go"
+    )
+    run.add_argument("area", help="an analysis area name from areas.yaml")
+    run.add_argument("--device", default="cuda", help="cuda or cpu")
     export = commands.add_parser("export", help="write shards for an analysis area")
     export.add_argument("area", help="an analysis area name from areas.yaml")
     reference = commands.add_parser(
@@ -149,6 +154,16 @@ def run_eval(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_all(args: argparse.Namespace) -> int:
+    # The three stages in order; each skips work the cache already has.
+    args.redo = False
+    for stage in (run_detect, run_match, run_export):
+        code = stage(args)
+        if code != 0:
+            return code
+    return 0
+
+
 def run_export(args: argparse.Namespace) -> int:
     from geographer_pipeline.cache import connect, images_with_detections
     from geographer_pipeline.content.validate import load_clues
@@ -244,6 +259,8 @@ def main(argv: list[str] | None = None) -> int:
         return run_eval(args)
     if args.command == "export":
         return run_export(args)
+    if args.command == "run":
+        return run_all(args)
     if args.command == "reference":
         return run_reference(args)
     if args.command == "curate":
