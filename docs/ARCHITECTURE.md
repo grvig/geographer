@@ -32,6 +32,14 @@ and an interrupted run resumes where it stopped.
 
 ## Key decisions
 
+**Two ways to use it.** Exploring is the learning tool: full screen, outlines on, no score. The
+test is the check on what you've learnt: five rounds drawn from every country's start points
+(country first, so each country is equally likely), outlines hidden, a guess on a world map
+scored as `5000 × e^(−km / 2000)`. The answer is where the round's first photo was taken, so
+walking away doesn't move it. After each guess the photo's analysis, if it has one, shows what
+could have given the place away. Past totals stay in the browser's local storage; there are no
+accounts.
+
 **Matching is visual.** A detected object is compared with every clue in its category, from every
 country. Location is never used to pick or filter candidates. Afterwards, the image's reverse-geocoded
 country and region are compared with the winning clue's regions, which sets `consistent` and drives

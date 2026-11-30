@@ -92,14 +92,23 @@ Built in vertical slices so something visible works early. Each milestone lists 
 - [x] Look-alike side-by-side comparison
 - [x] Search
 
+## Full-screen explorer and test mode
+
+- [x] Explore fills the window: corner menu, folding In view panel, corner minimap, credit bar
+- [x] Opening the site drops you into a random analysed spot
+- [x] Only countries with analysed imagery are offered
+- [x] Test: five rounds, guess on a world map, up to 5,000 points a round
+- [x] Test: each round's result, then the clues in that photo
+- [x] Test: final summary, play again, past totals kept in the browser
+
 ## M9: Polish and ship
 
-- [ ] Lazy shard loading and code splitting
-- [ ] Empty and error states everywhere
-- [ ] Accessibility audit and fixes
+- [x] Lazy shard loading and code splitting
+- [x] Empty and error states everywhere
+- [ ] Accessibility audit and fixes (first pass done: skip link, focus styles, reduced motion)
 - [ ] Performance budget and Lighthouse pass
 - [ ] Browser end-to-end smoke tests
-- [ ] About and credits page
+- [x] About and credits page
 - [ ] README with GIFs and setup instructions
 - [ ] Live on Vercel
 
