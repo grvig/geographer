@@ -10,12 +10,13 @@ import { Link } from "react-router";
 import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
 import RoundReveal from "../components/RoundReveal";
+import TestSummary from "../components/TestSummary";
+import type { CountryIndex } from "../data/indexSchema";
 import type { Detection } from "../data/shardSchema";
 import { loadAllIndexes } from "../data/loadIndex";
 import {
   distanceKm,
   formatDistance,
-  MAX_POINTS,
   roundPoints,
   type Point,
 } from "../lib/scoring";
@@ -44,6 +45,7 @@ const TestMap = lazy(() => import("../components/TestMap"));
 // you are, and guess on a world map. Exploring stays the place to learn.
 export default function TestPage() {
   useTitle("Test");
+  const [indexes, setIndexes] = useState<CountryIndex[]>([]);
   const [rounds, setRounds] = useState<Round[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [round, setRound] = useState(0);
@@ -88,6 +90,15 @@ export default function TestPage() {
     guessLabel = "Guess";
   }
 
+  function playAgain() {
+    setRounds(pickRounds(indexes));
+    setResults([]);
+    setRound(0);
+    setAnswer(null);
+    setCurrent(null);
+    setPin(null);
+  }
+
   function nextRound() {
     setRound(round + 1);
     setAnswer(null);
@@ -113,7 +124,10 @@ export default function TestPage() {
 
   useEffect(() => {
     loadAllIndexes()
-      .then((indexes) => setRounds(pickRounds(indexes)))
+      .then((loaded) => {
+        setIndexes(loaded);
+        setRounds(pickRounds(loaded));
+      })
       .catch(() => setFailed(true));
   }, []);
 
@@ -138,13 +152,13 @@ export default function TestPage() {
   }
   if (rounds.length > 0 && round >= rounds.length) {
     return (
-      <section className="m-auto space-y-2 p-6 text-center">
-        <h1 className="text-3xl font-semibold">Test complete</h1>
-        <p className="text-lg">
-          {total.toLocaleString("en")} of{" "}
-          {(rounds.length * MAX_POINTS).toLocaleString("en")} points
-        </p>
-      </section>
+      <div className="h-full overflow-y-auto bg-paper">
+        <TestSummary
+          rounds={rounds}
+          results={results}
+          onPlayAgain={playAgain}
+        />
+      </div>
     );
   }
   if (!playing) {
