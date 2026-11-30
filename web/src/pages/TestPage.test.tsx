@@ -154,4 +154,19 @@ describe("TestPage", () => {
       screen.getByRole("link", { name: "View on Mapillary" }),
     ).toBeInTheDocument();
   });
+
+  it("moves on to the next round with a fresh map", async () => {
+    await renderRoute("/test");
+    await screen.findByRole("button", { name: "Click the map to guess" });
+    const first = viewer.imageId;
+    act(() => viewer.report?.(photo(first!, 47, 4)));
+    act(() => map.pin?.({ lat: 47, lon: 4 }));
+    fireEvent.click(screen.getByRole("button", { name: "Guess" }));
+    fireEvent.click(screen.getByRole("button", { name: "Next round" }));
+    expect(screen.getByText(/Round 2 of 5 · 5,000 points/)).toBeInTheDocument();
+    expect(viewer.imageId).not.toBe(first);
+    expect(
+      screen.getByRole("button", { name: "Click the map to guess" }),
+    ).toBeDisabled();
+  });
 });

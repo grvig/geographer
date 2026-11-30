@@ -15,6 +15,7 @@ import { loadAllIndexes } from "../data/loadIndex";
 import {
   distanceKm,
   formatDistance,
+  MAX_POINTS,
   roundPoints,
   type Point,
 } from "../lib/scoring";
@@ -45,7 +46,7 @@ export default function TestPage() {
   useTitle("Test");
   const [rounds, setRounds] = useState<Round[] | null>(null);
   const [failed, setFailed] = useState(false);
-  const [round] = useState(0);
+  const [round, setRound] = useState(0);
   // Where this round's photo was taken: the first position the viewer reports,
   // so walking away from it doesn't move the answer.
   const [answer, setAnswer] = useState<Point | null>(null);
@@ -87,6 +88,18 @@ export default function TestPage() {
     guessLabel = "Guess";
   }
 
+  function nextRound() {
+    setRound(round + 1);
+    setAnswer(null);
+    setCurrent(null);
+    setPin(null);
+  }
+
+  let nextLabel = "Next round";
+  if (rounds && round === rounds.length - 1) {
+    nextLabel = "See your score";
+  }
+
   function guess() {
     if (!pin || !answer || guessed) {
       return;
@@ -121,6 +134,17 @@ export default function TestPage() {
       <p role="status" className="m-auto p-6 text-muted">
         Picking five places…
       </p>
+    );
+  }
+  if (rounds.length > 0 && round >= rounds.length) {
+    return (
+      <section className="m-auto space-y-2 p-6 text-center">
+        <h1 className="text-3xl font-semibold">Test complete</h1>
+        <p className="text-lg">
+          {total.toLocaleString("en")} of{" "}
+          {(rounds.length * MAX_POINTS).toLocaleString("en")} points
+        </p>
+      </section>
     );
   }
   if (!playing) {
@@ -197,6 +221,13 @@ export default function TestPage() {
               Your guess (green) was {formatDistance(results[round]!.km)} from
               the spot (white).
             </p>
+            <button
+              type="button"
+              onClick={nextRound}
+              className="mt-2 w-full rounded-sm bg-accent py-2 font-semibold text-paper"
+            >
+              {nextLabel}
+            </button>
           </div>
         )}
       </div>
