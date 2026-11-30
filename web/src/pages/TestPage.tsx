@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import { Link } from "react-router";
+import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
 import { loadAllIndexes } from "../data/loadIndex";
 import type { Point } from "../lib/scoring";
@@ -10,6 +11,9 @@ import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 const PANEL = "rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm";
 
 function ignoreBearing() {}
+
+// MapLibre is large, so the map loads after the street view.
+const TestMap = lazy(() => import("../components/TestMap"));
 
 // Five rounds: you're dropped somewhere with no outlines and no map of where
 // you are, and guess on a world map. Exploring stays the place to learn.
@@ -22,6 +26,7 @@ export default function TestPage() {
   // so walking away from it doesn't move the answer.
   const [, setAnswer] = useState<Point | null>(null);
   const [current, setCurrent] = useState<ViewerImage | null>(null);
+  const [pin, setPin] = useState<Point | null>(null);
 
   useEffect(() => {
     loadAllIndexes()
@@ -74,14 +79,21 @@ export default function TestPage() {
         </p>
       </div>
       {current && (
-        <div className="absolute bottom-2 left-3 z-10 rounded-sm bg-paper/85 px-2 py-1">
+        <div className="absolute bottom-2 left-3 z-10 flex flex-wrap gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
           <MapillaryCredit
             imageId={current.id}
             creator={current.creator}
             linked={false}
           />
+          <MapCredit />
         </div>
       )}
+      {/* Small in the corner; grows while the pointer or focus is on it. */}
+      <div className="absolute right-3 bottom-8 z-10 h-44 w-72 overflow-hidden rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 focus-within:h-[26rem] focus-within:w-[40rem] hover:h-[26rem] hover:w-[40rem]">
+        <Suspense fallback={<div className="h-full bg-surface" />}>
+          <TestMap pin={pin} onPin={setPin} />
+        </Suspense>
+      </div>
     </div>
   );
 }

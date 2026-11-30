@@ -17,6 +17,17 @@ vi.mock("../viewer/MapillaryViewer", () => ({
   },
 }));
 
+// The map is MapLibre in the browser; here a button stands in for a click on it.
+const map: { pin?: (point: { lat: number; lon: number }) => void } = {};
+vi.mock("../components/TestMap", () => ({
+  default: (props: {
+    onPin?: (point: { lat: number; lon: number }) => void;
+  }) => {
+    map.pin = props.onPin;
+    return <div>guess map</div>;
+  },
+}));
+
 const countries = {
   schema_version: 1,
   countries: [{ code: "FR", name: "France", image_count: 6 }],
@@ -63,5 +74,11 @@ describe("TestPage", () => {
       "href",
       "/",
     );
+  });
+
+  it("puts the guess map in the corner", async () => {
+    await renderRoute("/test");
+    expect(await screen.findByText("guess map")).toBeInTheDocument();
+    expect(map.pin).toBeDefined();
   });
 });
