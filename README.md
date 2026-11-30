@@ -2,12 +2,16 @@
 
 Learn GeoGuessr-style geography by exploring real street-level imagery.
 
-Drop into a location, look around freely, and see the geography clues in the scene highlighted:
-bollards, utility poles, road markings, sign backs, street lights, soil, vegetation and more.
-Hover a highlight to learn what it is, where it points to, how confident the match is, and which
+Opening the site drops you into a real street, full screen. Look around and walk freely: objects
+that are known geography clues (bollards, kilometre markers, utility poles, sign backs and more)
+are outlined. Hover one to learn what it is, where it points, how sure the match is, and which
 look-alikes to watch out for.
 
-This is a learning tool, not a game: no scores, no rounds, no timers.
+- **Explore** has no scores or timers. The menu switches country and opens the clue library, where
+  every clue has its own page with reference photos and look-alikes side by side.
+- **Test yourself** is five rounds without outlines: guess each place on a world map for up to
+  5,000 points, then see which clues in the photo could have told you. Your past totals are kept
+  in your browser.
 
 ## How it works
 
