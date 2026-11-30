@@ -14,21 +14,29 @@ describe("TestSummary", () => {
       { km: 2000, points: 1839 },
     ];
     const onPlayAgain = vi.fn();
+    const history = [
+      { at: "2026-11-28T10:00:00Z", total: 7200 },
+      { at: "2026-11-29T10:00:00Z", total: 4100 },
+      { at: "2026-11-30T10:00:00Z", total: 6839 },
+    ];
     render(
       <MemoryRouter>
         <TestSummary
           rounds={rounds}
           results={results}
+          history={history}
           onPlayAgain={onPlayAgain}
         />
       </MemoryRouter>,
     );
-    expect(screen.getByRole("heading")).toHaveTextContent(
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "6,839 of 10,000 points",
     );
     const rows = screen.getAllByRole("row");
     expect(rows[2]).toHaveTextContent("India2,000 km1,839");
     fireEvent.click(screen.getByRole("button", { name: "Play again" }));
     expect(onPlayAgain).toHaveBeenCalled();
+    expect(screen.getByText("Best so far: 7,200")).toBeInTheDocument();
+    expect(screen.getByText("Before this: 7,200 · 4,100")).toBeInTheDocument();
   });
 });

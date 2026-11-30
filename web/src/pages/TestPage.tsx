@@ -20,6 +20,7 @@ import {
   roundPoints,
   type Point,
 } from "../lib/scoring";
+import { saveTest, type PastTest } from "../lib/testHistory";
 import { pickRounds, type Round } from "../lib/testRounds";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
@@ -55,6 +56,7 @@ export default function TestPage() {
   const [current, setCurrent] = useState<ViewerImage | null>(null);
   const [pin, setPin] = useState<Point | null>(null);
   const [results, setResults] = useState<RoundResult[]>([]);
+  const [history, setHistory] = useState<PastTest[]>([]);
   const guessed = results.length > round;
   const total = results.reduce((sum, result) => sum + result.points, 0);
   const playing = rounds?.[round];
@@ -100,6 +102,10 @@ export default function TestPage() {
   }
 
   function nextRound() {
+    // The last round's "See your score" ends the test, which goes in the history.
+    if (rounds && round === rounds.length - 1) {
+      setHistory(saveTest(total));
+    }
     setRound(round + 1);
     setAnswer(null);
     setCurrent(null);
@@ -156,6 +162,7 @@ export default function TestPage() {
         <TestSummary
           rounds={rounds}
           results={results}
+          history={history}
           onPlayAgain={playAgain}
         />
       </div>

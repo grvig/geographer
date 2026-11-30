@@ -1,15 +1,41 @@
 import { Link } from "react-router";
 import { placeName } from "../lib/places";
 import { formatDistance, MAX_POINTS } from "../lib/scoring";
+import type { PastTest } from "../lib/testHistory";
 import type { Round } from "../lib/testRounds";
 
 type Props = {
   rounds: Round[];
   results: { km: number; points: number }[];
+  // Past tests in this browser, this one last.
+  history: PastTest[];
   onPlayAgain: () => void;
 };
 
-export default function TestSummary({ rounds, results, onPlayAgain }: Props) {
+function Progress({ history }: { history: PastTest[] }) {
+  const earlier = history.slice(0, -1);
+  if (earlier.length === 0) {
+    return null;
+  }
+  const best = Math.max(...history.map((test) => test.total));
+  const recent = earlier
+    .slice(-5)
+    .map((test) => test.total.toLocaleString("en"));
+  return (
+    <section className="space-y-1 text-sm">
+      <h2 className="text-lg font-semibold">Your progress</h2>
+      <p>Best so far: {best.toLocaleString("en")}</p>
+      <p className="text-muted">Before this: {recent.join(" · ")}</p>
+    </section>
+  );
+}
+
+export default function TestSummary({
+  rounds,
+  results,
+  history,
+  onPlayAgain,
+}: Props) {
   const total = results.reduce((sum, result) => sum + result.points, 0);
   const best = rounds.length * MAX_POINTS;
   return (
@@ -44,6 +70,7 @@ export default function TestSummary({ rounds, results, onPlayAgain }: Props) {
           ))}
         </tbody>
       </table>
+      <Progress history={history} />
       <div className="flex items-center gap-4">
         <button
           type="button"
