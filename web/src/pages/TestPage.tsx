@@ -43,6 +43,17 @@ export default function TestPage() {
   const guessed = results.length > round;
   const total = results.reduce((sum, result) => sum + result.points, 0);
 
+  // Once guessed, the pin stays put and the real spot appears beside it.
+  let pinHandler: ((point: Point) => void) | undefined = setPin;
+  let shownAnswer: Point | null = null;
+  let mapSize =
+    "h-52 w-72 focus-within:h-[28rem] focus-within:w-[40rem] hover:h-[28rem] hover:w-[40rem]";
+  if (guessed) {
+    pinHandler = undefined;
+    shownAnswer = results[round]!.answer;
+    mapSize = "h-[28rem] w-[40rem] max-w-[calc(100%-1.5rem)]";
+  }
+
   let guessLabel = "Click the map to guess";
   if (pin) {
     guessLabel = "Guess";
@@ -121,10 +132,12 @@ export default function TestPage() {
         </div>
       )}
       {/* Small in the corner; grows while the pointer or focus is on it. */}
-      <div className="absolute right-3 bottom-8 z-10 flex h-52 w-72 flex-col overflow-hidden rounded-md border border-line bg-paper shadow-lg shadow-black/40 transition-[width,height] duration-200 focus-within:h-[28rem] focus-within:w-[40rem] hover:h-[28rem] hover:w-[40rem]">
+      <div
+        className={`absolute right-3 bottom-8 z-10 flex flex-col overflow-hidden rounded-md border border-line bg-paper shadow-lg shadow-black/40 transition-[width,height] duration-200 ${mapSize}`}
+      >
         <div className="min-h-0 flex-1">
           <Suspense fallback={<div className="h-full bg-surface" />}>
-            <TestMap pin={pin} onPin={setPin} />
+            <TestMap pin={pin} onPin={pinHandler} answer={shownAnswer} />
           </Suspense>
         </div>
         {!guessed && (
@@ -138,10 +151,15 @@ export default function TestPage() {
           </button>
         )}
         {guessed && (
-          <p role="status" className="py-2 text-center">
-            {formatDistance(results[round]!.km)} away ·{" "}
-            {results[round]!.points.toLocaleString("en")} points
-          </p>
+          <div role="status" className="px-3 py-2 text-center">
+            <p className="font-display text-xl">
+              {results[round]!.points.toLocaleString("en")} points
+            </p>
+            <p className="text-sm text-muted">
+              Your guess (green) was {formatDistance(results[round]!.km)} from
+              the spot (white).
+            </p>
+          </div>
         )}
       </div>
     </div>

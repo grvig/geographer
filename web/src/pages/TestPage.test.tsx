@@ -91,9 +91,8 @@ describe("TestPage", () => {
     act(() => viewer.report?.(photo(viewer.imageId!, 47.3, 4.2)));
     act(() => map.pin?.({ lat: 47.3, lon: 4.2 }));
     fireEvent.click(screen.getByRole("button", { name: "Guess" }));
-    expect(screen.getByRole("status")).toHaveTextContent(
-      "0 m away · 5,000 points",
-    );
+    expect(screen.getByRole("status")).toHaveTextContent("5,000 points");
+    expect(screen.getByRole("status")).toHaveTextContent("was 0 m from");
     expect(screen.getByText(/Round 1 of 5 · 5,000 points/)).toBeInTheDocument();
   });
 });
