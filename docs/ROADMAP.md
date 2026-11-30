@@ -100,6 +100,8 @@ Built in vertical slices so something visible works early. Each milestone lists 
 - [x] Test: five rounds, guess on a world map, up to 5,000 points a round
 - [x] Test: each round's result, then the clues in that photo
 - [x] Test: final summary, play again, past totals kept in the browser
+- [x] Test on analysed places only, with clue cards on the revealed outlines
+- [x] Phone layouts and tap-to-enlarge maps for touch screens
 
 ## M9: Polish and ship
 

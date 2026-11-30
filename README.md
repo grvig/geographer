@@ -11,7 +11,9 @@ look-alikes to watch out for.
   every clue has its own page with reference photos and look-alikes side by side.
 - **Test yourself** is five rounds without outlines: guess each place on a world map for up to
   5,000 points, then see which clues in the photo could have told you. Your past totals are kept
-  in your browser.
+  in your browser. "Test on analysed places only" keeps to photos that have clues to reveal.
+
+Both work on phones: tap "Bigger" to enlarge a map where there is no hover.
 
 ## How it works
 
@@ -73,6 +75,7 @@ python -m geographer_pipeline index IN FR   # or just some of them
 python -m geographer_pipeline detect saulieu   # find objects in an analysis area
 python -m geographer_pipeline match saulieu    # match its objects to clues
 python -m geographer_pipeline export saulieu   # write its shards for the site
+python -m geographer_pipeline run saulieu      # detect, match and export in one go
 python -m geographer_pipeline debug 123 456    # draw detections into data/debug/
 python -m geographer_pipeline reference fr-bollard-white-black-band 123 d1   # crop -> reference photo
 python -m geographer_pipeline eval             # test matching on the reference photos
