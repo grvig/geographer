@@ -1,5 +1,8 @@
 import { act, fireEvent, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { clearClueCache } from "../data/loadClues";
+import { clearShardCache } from "../data/loadShard";
+import { categories, testClue } from "../test/clueFixtures";
 import { renderRoute } from "../test/renderRoute";
 import type { ViewerImage } from "../viewer/MapillaryViewer";
 
@@ -40,12 +43,51 @@ const france = {
   images: ["11", "12", "13", "14", "15", "16"],
 };
 
+// Every photo in the test country sits in one analysed sequence with a
+// matched bollard in it.
+const shard = {
+  schema_version: 1,
+  sequence: "s",
+  images: france.images.map((id) => ({
+    id,
+    lat: 47,
+    lon: 4,
+    country: "FR",
+    admin1: null,
+    is_pano: false,
+    detections: [
+      {
+        id: "d1",
+        category: "bollard",
+        source: "owl",
+        shape: { type: "rect", coords: [0.1, 0.1, 0.2, 0.3] },
+        clue: "fr-bollard",
+        confidence: 0.9,
+        consistent: true,
+        verified: false,
+      },
+    ],
+  })),
+};
+
 beforeEach(() => {
+  clearClueCache();
+  clearShardCache();
   vi.stubGlobal(
     "fetch",
     vi.fn(async (url: string) => {
       if (url.endsWith("countries.json")) {
         return Response.json(countries);
+      }
+      if (url.includes("/images/")) {
+        return Response.json(shard);
+      }
+      if (url.endsWith("clues.json")) {
+        return Response.json({
+          schema_version: 1,
+          categories,
+          clues: [testClue("fr-bollard", { title: "White bollard" })],
+        });
       }
       return Response.json(france);
     }),
@@ -94,5 +136,22 @@ describe("TestPage", () => {
     expect(screen.getByRole("status")).toHaveTextContent("5,000 points");
     expect(screen.getByRole("status")).toHaveTextContent("was 0 m from");
     expect(screen.getByText(/Round 1 of 5 · 5,000 points/)).toBeInTheDocument();
+  });
+
+  it("reveals the clues in the photo once guessed", async () => {
+    await renderRoute("/test");
+    await screen.findByRole("button", { name: "Click the map to guess" });
+    act(() => viewer.report?.(photo(viewer.imageId!, 47, 4)));
+    expect(
+      screen.queryByRole("heading", { name: "Clues in this photo" }),
+    ).not.toBeInTheDocument();
+    act(() => map.pin?.({ lat: 40, lon: 0 }));
+    fireEvent.click(screen.getByRole("button", { name: "Guess" }));
+    expect(
+      await screen.findByRole("link", { name: "White bollard" }),
+    ).toHaveAttribute("href", "/clues/fr-bollard");
+    expect(
+      screen.getByRole("link", { name: "View on Mapillary" }),
+    ).toBeInTheDocument();
   });
 });

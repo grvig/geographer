@@ -1,7 +1,16 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from "react";
+import {
+  lazy,
+  Suspense,
+  useCallback,
+  useEffect,
+  useMemo,
+  useState,
+} from "react";
 import { Link } from "react-router";
 import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
+import RoundReveal from "../components/RoundReveal";
+import type { Detection } from "../data/shardSchema";
 import { loadAllIndexes } from "../data/loadIndex";
 import {
   distanceKm,
@@ -12,6 +21,7 @@ import {
 import { pickRounds, type Round } from "../lib/testRounds";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
+import { useAnalysis } from "../viewer/useAnalysis";
 
 const PANEL = "rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm";
 
@@ -23,6 +33,8 @@ export type RoundResult = {
 };
 
 function ignoreBearing() {}
+
+const NO_DETECTIONS: Detection[] = [];
 
 // MapLibre is large, so the map loads after the street view.
 const TestMap = lazy(() => import("../components/TestMap"));
@@ -42,6 +54,22 @@ export default function TestPage() {
   const [results, setResults] = useState<RoundResult[]>([]);
   const guessed = results.length > round;
   const total = results.reduce((sum, result) => sum + result.points, 0);
+  const playing = rounds?.[round];
+
+  // Outlines stay hidden until the guess, then show what the photo gave away.
+  let revealed: ViewerImage | null = null;
+  if (guessed) {
+    revealed = current;
+  }
+  const analysis = useAnalysis(playing?.country ?? "", revealed);
+  const detections = analysis?.image?.detections ?? NO_DETECTIONS;
+  const categoryColours = useMemo(() => {
+    const colours = new Map<string, string>();
+    for (const category of analysis?.library?.categories.values() ?? []) {
+      colours.set(category.id, category.overlay_colour);
+    }
+    return colours;
+  }, [analysis]);
 
   // Once guessed, the pin stays put and the real spot appears beside it.
   let pinHandler: ((point: Point) => void) | undefined = setPin;
@@ -95,7 +123,6 @@ export default function TestPage() {
       </p>
     );
   }
-  const playing = rounds[round];
   if (!playing) {
     return (
       <p role="alert" className="m-auto p-6">
@@ -108,6 +135,8 @@ export default function TestPage() {
       <div className="absolute inset-0">
         <MapillaryViewer
           imageId={playing.imageId}
+          detections={detections}
+          categoryColours={categoryColours}
           onImageChange={handleImageChange}
           onBearingChange={ignoreBearing}
         />
@@ -126,9 +155,18 @@ export default function TestPage() {
           <MapillaryCredit
             imageId={current.id}
             creator={current.creator}
-            linked={false}
+            linked={guessed}
           />
           <MapCredit />
+        </div>
+      )}
+      {guessed && current && (
+        <div className="absolute top-3 right-3 z-20 w-72">
+          <RoundReveal
+            analysis={analysis}
+            country={playing.country}
+            imageId={current.id}
+          />
         </div>
       )}
       {/* Small in the corner; grows while the pointer or focus is on it. */}
