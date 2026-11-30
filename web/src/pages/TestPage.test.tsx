@@ -180,4 +180,36 @@ describe("TestPage", () => {
     fireEvent.keyDown(window, { key: "Enter" });
     expect(screen.getByText(/Round 2 of 5/)).toBeInTheDocument();
   });
+
+  it("plays all five rounds through to the score and back again", async () => {
+    localStorage.clear();
+    await renderRoute("/test");
+    await screen.findByRole("button", { name: "Click the map to guess" });
+    // Spot on in round one, then as far off as possible after.
+    for (let round = 1; round <= 5; round++) {
+      act(() => viewer.report?.(photo(viewer.imageId!, 47, 4)));
+      let guess = { lat: 47, lon: 4 };
+      if (round > 1) {
+        // The far side of the earth: no points at all.
+        guess = { lat: -47, lon: -176 };
+      }
+      act(() => map.pin?.(guess));
+      fireEvent.click(screen.getByRole("button", { name: "Guess" }));
+      let next = "Next round";
+      if (round === 5) {
+        next = "See your score";
+      }
+      fireEvent.click(screen.getByRole("button", { name: next }));
+    }
+    expect(
+      screen.getByRole("heading", { level: 1, name: /5,000 of 25,000 points/ }),
+    ).toBeInTheDocument();
+    expect(screen.getAllByRole("row")).toHaveLength(6);
+    const saved = JSON.parse(
+      localStorage.getItem("geographer.test-history.v1") ?? "[]",
+    );
+    expect(saved.at(-1).total).toBe(5000);
+    fireEvent.click(screen.getByRole("button", { name: "Play again" }));
+    expect(screen.getByText(/Round 1 of 5 · 0 points/)).toBeInTheDocument();
+  });
 });
