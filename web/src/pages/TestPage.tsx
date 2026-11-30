@@ -3,6 +3,7 @@ import {
   Suspense,
   useCallback,
   useEffect,
+  useEffectEvent,
   useMemo,
   useState,
 } from "react";
@@ -137,6 +138,32 @@ export default function TestPage() {
       .catch(() => setFailed(true));
   }, []);
 
+  // Space guesses and Enter moves on. A focused button or link already acts on
+  // those keys itself, so they're left alone there.
+  const handleKey = useEffectEvent((event: KeyboardEvent) => {
+    const target = event.target;
+    if (
+      target instanceof HTMLButtonElement ||
+      target instanceof HTMLAnchorElement
+    ) {
+      return;
+    }
+    if (event.key === " " && !guessed) {
+      event.preventDefault();
+      guess();
+    }
+    if (event.key === "Enter" && guessed) {
+      nextRound();
+    }
+  });
+
+  useEffect(() => {
+    window.addEventListener("keydown", handleKey);
+    return () => {
+      window.removeEventListener("keydown", handleKey);
+    };
+  }, []);
+
   const handleImageChange = useCallback((image: ViewerImage) => {
     setCurrent(image);
     setAnswer((answer) => answer ?? { lat: image.lat, lon: image.lon });
@@ -231,6 +258,11 @@ export default function TestPage() {
             className="bg-accent py-2 font-semibold text-paper disabled:bg-surface disabled:text-muted"
           >
             {guessLabel}
+            {pin && (
+              <kbd aria-hidden="true" className="ml-2 font-normal opacity-70">
+                Space
+              </kbd>
+            )}
           </button>
         )}
         {guessed && (
@@ -248,6 +280,9 @@ export default function TestPage() {
               className="mt-2 w-full rounded-sm bg-accent py-2 font-semibold text-paper"
             >
               {nextLabel}
+              <kbd aria-hidden="true" className="ml-2 font-normal opacity-70">
+                Enter
+              </kbd>
             </button>
           </div>
         )}

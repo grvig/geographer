@@ -169,4 +169,15 @@ describe("TestPage", () => {
       screen.getByRole("button", { name: "Click the map to guess" }),
     ).toBeDisabled();
   });
+
+  it("guesses with Space and moves on with Enter", async () => {
+    await renderRoute("/test");
+    await screen.findByRole("button", { name: "Click the map to guess" });
+    act(() => viewer.report?.(photo(viewer.imageId!, 47, 4)));
+    act(() => map.pin?.({ lat: 47, lon: 4 }));
+    fireEvent.keyDown(window, { key: " " });
+    expect(screen.getByRole("status")).toHaveTextContent("5,000 points");
+    fireEvent.keyDown(window, { key: "Enter" });
+    expect(screen.getByText(/Round 2 of 5/)).toBeInTheDocument();
+  });
 });
