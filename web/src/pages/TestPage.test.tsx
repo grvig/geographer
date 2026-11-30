@@ -1,4 +1,4 @@
-import { act, screen } from "@testing-library/react";
+import { act, fireEvent, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { renderRoute } from "../test/renderRoute";
 import type { ViewerImage } from "../viewer/MapillaryViewer";
@@ -63,7 +63,7 @@ function photo(id: string, lat: number, lon: number): ViewerImage {
 describe("TestPage", () => {
   it("starts round one on a photo without highlights or links to it", async () => {
     await renderRoute("/test");
-    expect(await screen.findByText("Round 1 of 5")).toBeInTheDocument();
+    expect(await screen.findByText(/Round 1 of 5/)).toBeInTheDocument();
     expect(france.images).toContain(viewer.imageId);
     act(() => viewer.report?.(photo(viewer.imageId!, 47, 4)));
     expect(screen.getByText(/walker/)).toBeInTheDocument();
@@ -80,5 +80,20 @@ describe("TestPage", () => {
     await renderRoute("/test");
     expect(await screen.findByText("guess map")).toBeInTheDocument();
     expect(map.pin).toBeDefined();
+  });
+
+  it("scores a pin against where the photo was taken", async () => {
+    await renderRoute("/test");
+    const button = await screen.findByRole("button", {
+      name: "Click the map to guess",
+    });
+    expect(button).toBeDisabled();
+    act(() => viewer.report?.(photo(viewer.imageId!, 47.3, 4.2)));
+    act(() => map.pin?.({ lat: 47.3, lon: 4.2 }));
+    fireEvent.click(screen.getByRole("button", { name: "Guess" }));
+    expect(screen.getByRole("status")).toHaveTextContent(
+      "0 m away · 5,000 points",
+    );
+    expect(screen.getByText(/Round 1 of 5 · 5,000 points/)).toBeInTheDocument();
   });
 });

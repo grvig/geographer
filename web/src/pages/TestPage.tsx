@@ -3,12 +3,24 @@ import { Link } from "react-router";
 import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
 import { loadAllIndexes } from "../data/loadIndex";
-import type { Point } from "../lib/scoring";
+import {
+  distanceKm,
+  formatDistance,
+  roundPoints,
+  type Point,
+} from "../lib/scoring";
 import { pickRounds, type Round } from "../lib/testRounds";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 
 const PANEL = "rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm";
+
+export type RoundResult = {
+  answer: Point;
+  guess: Point;
+  km: number;
+  points: number;
+};
 
 function ignoreBearing() {}
 
@@ -24,9 +36,28 @@ export default function TestPage() {
   const [round] = useState(0);
   // Where this round's photo was taken: the first position the viewer reports,
   // so walking away from it doesn't move the answer.
-  const [, setAnswer] = useState<Point | null>(null);
+  const [answer, setAnswer] = useState<Point | null>(null);
   const [current, setCurrent] = useState<ViewerImage | null>(null);
   const [pin, setPin] = useState<Point | null>(null);
+  const [results, setResults] = useState<RoundResult[]>([]);
+  const guessed = results.length > round;
+  const total = results.reduce((sum, result) => sum + result.points, 0);
+
+  let guessLabel = "Click the map to guess";
+  if (pin) {
+    guessLabel = "Guess";
+  }
+
+  function guess() {
+    if (!pin || !answer || guessed) {
+      return;
+    }
+    const km = distanceKm(answer, pin);
+    setResults([
+      ...results,
+      { answer, guess: pin, km, points: roundPoints(km) },
+    ]);
+  }
 
   useEffect(() => {
     loadAllIndexes()
@@ -75,7 +106,8 @@ export default function TestPage() {
           Quit
         </Link>
         <p className={PANEL}>
-          Round {round + 1} of {rounds.length}
+          Round {round + 1} of {rounds.length} · {total.toLocaleString("en")}{" "}
+          points
         </p>
       </div>
       {current && (
@@ -89,10 +121,28 @@ export default function TestPage() {
         </div>
       )}
       {/* Small in the corner; grows while the pointer or focus is on it. */}
-      <div className="absolute right-3 bottom-8 z-10 h-44 w-72 overflow-hidden rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 focus-within:h-[26rem] focus-within:w-[40rem] hover:h-[26rem] hover:w-[40rem]">
-        <Suspense fallback={<div className="h-full bg-surface" />}>
-          <TestMap pin={pin} onPin={setPin} />
-        </Suspense>
+      <div className="absolute right-3 bottom-8 z-10 flex h-52 w-72 flex-col overflow-hidden rounded-md border border-line bg-paper shadow-lg shadow-black/40 transition-[width,height] duration-200 focus-within:h-[28rem] focus-within:w-[40rem] hover:h-[28rem] hover:w-[40rem]">
+        <div className="min-h-0 flex-1">
+          <Suspense fallback={<div className="h-full bg-surface" />}>
+            <TestMap pin={pin} onPin={setPin} />
+          </Suspense>
+        </div>
+        {!guessed && (
+          <button
+            type="button"
+            disabled={!pin || !answer}
+            onClick={guess}
+            className="bg-accent py-2 font-semibold text-paper disabled:bg-surface disabled:text-muted"
+          >
+            {guessLabel}
+          </button>
+        )}
+        {guessed && (
+          <p role="status" className="py-2 text-center">
+            {formatDistance(results[round]!.km)} away ·{" "}
+            {results[round]!.points.toLocaleString("en")} points
+          </p>
+        )}
       </div>
     </div>
   );
