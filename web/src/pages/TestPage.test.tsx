@@ -8,14 +8,22 @@ import type { ViewerImage } from "../viewer/MapillaryViewer";
 
 // The test only needs to know which photo the viewer shows and to report
 // positions, so the real viewer stays out of it.
-const viewer: { imageId?: string; report?: (image: ViewerImage) => void } = {};
+const viewer: {
+  imageId?: string;
+  report?: (image: ViewerImage) => void;
+  hover?: (hit: { detectionId: string; x: number; y: number } | null) => void;
+} = {};
 vi.mock("../viewer/MapillaryViewer", () => ({
   default: (props: {
     imageId: string;
     onImageChange: (image: ViewerImage) => void;
+    onHover?: (
+      hit: { detectionId: string; x: number; y: number } | null,
+    ) => void;
   }) => {
     viewer.imageId = props.imageId;
     viewer.report = props.onImageChange;
+    viewer.hover = props.onHover;
     return <div>photo {props.imageId}</div>;
   },
 }));
@@ -243,5 +251,16 @@ describe("TestPage", () => {
     expect(viewer.imageId).toBe("14");
     // Only one analysed photo exists here, so the test has a single round.
     expect(screen.getByText(/Round 1 of 1/)).toBeInTheDocument();
+  });
+
+  it("shows the clue card over a revealed outline", async () => {
+    await renderRoute("/test");
+    await screen.findByRole("button", { name: "Click the map to guess" });
+    act(() => viewer.report?.(photo(viewer.imageId!, 47, 4)));
+    act(() => map.pin?.({ lat: 47, lon: 4 }));
+    fireEvent.click(screen.getByRole("button", { name: "Guess" }));
+    await screen.findByRole("link", { name: "White bollard" });
+    act(() => viewer.hover?.({ detectionId: "d1", x: 20, y: 20 }));
+    expect(screen.getByRole("article")).toHaveTextContent("White bollard");
   });
 });

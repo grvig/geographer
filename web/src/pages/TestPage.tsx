@@ -9,6 +9,7 @@ import {
 } from "react";
 import { Link, useSearchParams } from "react-router";
 import MapCredit from "../components/MapCredit";
+import FloatingCard from "../components/FloatingCard";
 import MapillaryCredit from "../components/MapillaryCredit";
 import RoundReveal from "../components/RoundReveal";
 import TestSummary from "../components/TestSummary";
@@ -26,6 +27,7 @@ import { analysedOnly, pickRounds, type Round } from "../lib/testRounds";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
+import { useClueCard } from "../viewer/useClueCard";
 
 const PANEL = "rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm";
 // Phones: the map spans the bottom edge. From sm up: a box in the corner.
@@ -61,6 +63,9 @@ export default function TestPage() {
   // Once a pin is down the map stays big, so it doesn't shrink away while you
   // adjust it; hovering still enlarges it before that.
   const [mapOpen, setMapOpen] = useState(false);
+  // After a guess, revealed outlines get the same cards as when exploring.
+  const { card, setCard, viewerBoxRef, handleHover, handleSelect } =
+    useClueCard();
   const [results, setResults] = useState<RoundResult[]>([]);
   const [history, setHistory] = useState<PastTest[]>([]);
   const guessed = results.length > round;
@@ -122,6 +127,7 @@ export default function TestPage() {
       setHistory(saveTest(total));
     }
     setRound(round + 1);
+    setCard(null);
     setAnswer(null);
     setCurrent(null);
     setPin(null);
@@ -157,6 +163,7 @@ export default function TestPage() {
     setRounds(pickRounds(pool));
     setResults([]);
     setRound(0);
+    setCard(null);
     setAnswer(null);
     setCurrent(null);
     setPin(null);
@@ -236,14 +243,25 @@ export default function TestPage() {
   }
   return (
     <div className="relative h-full w-full overflow-hidden bg-black">
-      <div className="absolute inset-0">
+      <div ref={viewerBoxRef} className="absolute inset-0">
         <MapillaryViewer
           imageId={playing.imageId}
           detections={detections}
           categoryColours={categoryColours}
           onImageChange={handleImageChange}
           onBearingChange={ignoreBearing}
+          onHover={handleHover}
+          onSelect={handleSelect}
         />
+        {card && analysis?.image && analysis.library && (
+          <FloatingCard
+            card={card}
+            image={analysis.image}
+            photo={current?.photo ?? null}
+            library={analysis.library}
+            onClose={() => setCard(null)}
+          />
+        )}
       </div>
       <div className="absolute top-3 left-3 z-20 flex items-center gap-2">
         <Link to="/" className={`${PANEL} hover:border-accent`}>

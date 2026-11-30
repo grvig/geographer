@@ -5,13 +5,12 @@ import {
   useCallback,
   useEffect,
   useMemo,
-  useRef,
   useState,
 } from "react";
 import { Link, useParams, useSearchParams } from "react-router";
 import ExploreMenu from "../components/ExploreMenu";
 import FilterPanel from "../components/FilterPanel";
-import FloatingCard, { type CardState } from "../components/FloatingCard";
+import FloatingCard from "../components/FloatingCard";
 import GoogleMapsLink from "../components/GoogleMapsLink";
 import InViewList from "../components/InViewList";
 import MapCredit from "../components/MapCredit";
@@ -22,17 +21,14 @@ import {
   pickRandomImage,
 } from "../data/loadIndex";
 import type { Detection } from "../data/shardSchema";
-import { placeCard } from "../lib/cardPlacement";
 import {
   DEFAULT_FILTERS,
   filterDetections,
   type Filters,
 } from "../lib/filterDetections";
-import MapillaryViewer, {
-  type Hover,
-  type ViewerImage,
-} from "../viewer/MapillaryViewer";
+import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
+import { useClueCard } from "../viewer/useClueCard";
 import { placeName } from "../lib/places";
 import { useTitle } from "../lib/useTitle";
 
@@ -89,48 +85,16 @@ export default function ExplorePage() {
     }
     return colours;
   }, [analysis]);
-  const [card, setCard] = useState<CardState | null>(null);
-  const viewerBoxRef = useRef<HTMLDivElement>(null);
-
-  const cardAt = useCallback((hit: Hover, pinned: boolean): CardState => {
-    const box = viewerBoxRef.current;
-    const width = box?.clientWidth ?? 0;
-    const height = box?.clientHeight ?? 0;
-    const style = placeCard(hit.x, hit.y, width, height);
-    return { detectionId: hit.detectionId, style, pinned };
-  }, []);
-
-  const handleHover = useCallback(
-    (hit: Hover | null) => {
-      setCard((current) => {
-        if (current?.pinned) {
-          return current;
-        }
-        if (!hit) {
-          return null;
-        }
-        return cardAt(hit, false);
-      });
-    },
-    [cardAt],
-  );
-
-  // Clicking an outline pins its card; clicking anywhere else lets it go.
-  const handleSelect = useCallback(
-    (hit: Hover | null) => {
-      if (!hit) {
-        setCard(null);
-        return;
-      }
-      setCard(cardAt(hit, true));
-    },
-    [cardAt],
-  );
+  const { card, setCard, viewerBoxRef, handleHover, handleSelect } =
+    useClueCard();
 
   // Picking from the list has no pointer position, so the card opens in a corner.
-  const handleListSelect = useCallback((detectionId: string) => {
-    setCard({ detectionId, style: { left: 16, top: 16 }, pinned: true });
-  }, []);
+  const handleListSelect = useCallback(
+    (detectionId: string) => {
+      setCard({ detectionId, style: { left: 16, top: 16 }, pinned: true });
+    },
+    [setCard],
+  );
 
   // Without an image in the URL, start at a random processed image of the country.
   useEffect(() => {
@@ -192,7 +156,7 @@ export default function ExplorePage() {
     return () => {
       window.removeEventListener("keydown", handleKey);
     };
-  }, [jumpToRandomSpot]);
+  }, [jumpToRandomSpot, setCard]);
 
   // Keep the URL on the current image so the view can be shared or reloaded.
   const handleImageChange = useCallback(
@@ -201,7 +165,7 @@ export default function ExplorePage() {
       setCard(null);
       setSearchParams({ image: next.id }, { replace: true });
     },
-    [setSearchParams],
+    [setSearchParams, setCard],
   );
 
   if (failure === "missing") {
