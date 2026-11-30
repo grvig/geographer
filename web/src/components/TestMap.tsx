@@ -54,7 +54,12 @@ function showLine(map: MapLibreMap, pin: Point, answer: Point) {
       [west, south],
       [east, north],
     ],
-    { padding: 60, maxZoom: 13, duration: 0 },
+    // Markers stand up from their point, so more room above than below.
+    {
+      padding: { top: 90, bottom: 50, left: 70, right: 70 },
+      maxZoom: 13,
+      duration: 0,
+    },
   );
 }
 
