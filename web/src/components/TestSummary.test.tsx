@@ -35,6 +35,10 @@ describe("TestSummary", () => {
     );
     const rows = screen.getAllByRole("row");
     expect(rows[2]).toHaveTextContent("India2,000 km1,839");
+    expect(screen.getByRole("link", { name: "India" })).toHaveAttribute(
+      "href",
+      "/explore/in?image=2",
+    );
     fireEvent.click(screen.getByRole("button", { name: "Play again" }));
     expect(onPlayAgain).toHaveBeenCalled();
     expect(

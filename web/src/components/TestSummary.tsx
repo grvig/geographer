@@ -75,7 +75,14 @@ export default function TestSummary({
             <tr key={rounds[index]!.imageId}>
               <td className="py-2">{index + 1}</td>
               <td className="py-2">
-                {placeName({ country: rounds[index]!.country })}
+                {/* A new tab, so the summary stays where it is. */}
+                <Link
+                  to={`/explore/${rounds[index]!.country.toLowerCase()}?image=${rounds[index]!.imageId}`}
+                  target="_blank"
+                  className="text-accent underline"
+                >
+                  {placeName({ country: rounds[index]!.country })}
+                </Link>
               </td>
               <td className="py-2">{formatDistance(result.km)}</td>
               <td className="py-2 text-right">
