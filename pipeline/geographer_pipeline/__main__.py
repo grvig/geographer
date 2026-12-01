@@ -50,6 +50,7 @@ def build_parser() -> argparse.ArgumentParser:
         "curate", help="start the local server behind the site's /curate page"
     )
     curate.add_argument("--port", type=int, default=8765)
+    commands.add_parser("status", help="list each area's photos, objects and matches")
     debug = commands.add_parser("debug", help="draw cached detections on images")
     debug.add_argument("images", nargs="+", help="Mapillary image ids")
     return parser
@@ -218,6 +219,26 @@ def run_curate(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_status(args: argparse.Namespace) -> int:
+    from geographer_pipeline.areas import load_analysis_areas
+    from geographer_pipeline.cache import area_counts, connect
+
+    configured = load_analysis_areas()
+    with connect() as db:
+        counts = area_counts(db)
+    print(f"{'area':<18} {'photos':>7} {'detected':>9} {'objects':>8} {'matched':>8}")
+    for name in sorted(set(configured) | set(counts)):
+        row = counts.get(name, {"photos": 0, "detected": 0, "objects": 0, "matched": 0})
+        note = ""
+        if name not in configured:
+            note = "  (not in areas.yaml)"
+        print(
+            f"{name:<18} {row['photos']:>7} {row['detected']:>9}"
+            f" {row['objects']:>8} {row['matched']:>8}{note}"
+        )
+    return 0
+
+
 def run_debug(args: argparse.Namespace) -> int:
     from PIL import Image
 
@@ -268,6 +289,8 @@ def main(argv: list[str] | None = None) -> int:
         return run_reference(args)
     if args.command == "curate":
         return run_curate(args)
+    if args.command == "status":
+        return run_status(args)
     if args.command == "debug":
         return run_debug(args)
     return 0

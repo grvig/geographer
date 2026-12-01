@@ -40,3 +40,22 @@ def test_rejects_a_cache_from_a_newer_schema_version(tmp_path):
     old.close()
     with pytest.raises(CacheError, match="newer"):
         connect(path)
+
+
+def test_counts_photos_objects_and_matches_per_area(tmp_path):
+    from test_mapillary_images import FakeClient
+
+    from geographer_pipeline.cache import area_counts, save_detections, save_matches
+    from geographer_pipeline.detect.geometry import Detection
+    from geographer_pipeline.mapillary.images import cache_images
+
+    db = connect(tmp_path / "cache.sqlite")
+    cache_images(FakeClient(), db, ["1", "2"], "a")
+    bollard = Detection("bollard", "owl", (0.1, 0.1, 0.2, 0.2), 0.5)
+    save_detections(db, "1", [("d1", bollard), ("d2", bollard)])
+    save_matches(
+        db, "a", [("1", "d1", "fr-x", 0.9, "[]", 1), ("1", "d2", None, 0.2, "[]", None)]
+    )
+    assert area_counts(db) == {
+        "a": {"photos": 2, "detected": 1, "objects": 2, "matched": 1}
+    }

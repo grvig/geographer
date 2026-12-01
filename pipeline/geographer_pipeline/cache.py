@@ -206,3 +206,28 @@ def save_matches(db: sqlite3.Connection, area: str, rows: list) -> None:
 def image_matches(db: sqlite3.Connection, image_id: str) -> dict[str, sqlite3.Row]:
     rows = db.execute("SELECT * FROM matches WHERE image_id = ?", (image_id,))
     return {row["detection_id"]: row for row in rows}
+
+
+def area_counts(db: sqlite3.Connection) -> dict[str, dict[str, int]]:
+    # Per area: photos cached, photos detected, objects found, objects matched.
+    counts: dict[str, dict[str, int]] = {}
+    for row in db.execute(
+        "SELECT area, count(*), sum(detected) FROM images GROUP BY area"
+    ):
+        counts[row[0]] = {
+            "photos": row[1],
+            "detected": row[2],
+            "objects": 0,
+            "matched": 0,
+        }
+    for row in db.execute(
+        "SELECT i.area, count(*) FROM detections d"
+        " JOIN images i ON i.id = d.image_id GROUP BY i.area"
+    ):
+        counts[row[0]]["objects"] = row[1]
+    for row in db.execute(
+        "SELECT i.area, count(*) FROM matches m"
+        " JOIN images i ON i.id = m.image_id WHERE m.clue IS NOT NULL GROUP BY i.area"
+    ):
+        counts[row[0]]["matched"] = row[1]
+    return counts
