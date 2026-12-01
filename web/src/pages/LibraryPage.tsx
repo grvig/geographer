@@ -1,6 +1,8 @@
+import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import type { Clue } from "../data/clueSchema";
 import { dataRoot } from "../data/loadIndex";
+import { loadSightings, type Sightings } from "../data/loadSightings";
 import { useClueLibrary } from "../data/useClueLibrary";
 import {
   filterClues,
@@ -15,7 +17,8 @@ import { useTitle } from "../lib/useTitle";
 
 const SELECT = "rounded-sm border border-line bg-surface px-2 py-1";
 
-function ClueTile({ clue }: { clue: Clue }) {
+// seen: how many analysed photos the clue was found in.
+function ClueTile({ clue, seen }: { clue: Clue; seen: number }) {
   const reference = clue.references[0];
   const countries = [...new Set(clue.regions.map((region) => region.country))];
   return (
@@ -39,6 +42,9 @@ function ClueTile({ clue }: { clue: Clue }) {
           <p className="text-sm text-muted">
             {countries.map((country) => placeName({ country })).join(", ")}
           </p>
+          {seen > 0 && (
+            <p className="text-xs text-muted">Seen in {seen} analysed photos</p>
+          )}
         </div>
       </Link>
     </li>
@@ -48,6 +54,10 @@ function ClueTile({ clue }: { clue: Clue }) {
 export default function LibraryPage() {
   const { library, failed } = useClueLibrary();
   useTitle("Clues");
+  const [sightings, setSightings] = useState<Sightings>({});
+  useEffect(() => {
+    loadSightings().then(setSightings);
+  }, []);
   // Filters live in the address, so a filtered list can be shared or bookmarked.
   const [params, setParams] = useSearchParams();
   const filters = { ...NO_CLUE_FILTERS };
@@ -166,7 +176,11 @@ export default function LibraryPage() {
           <h2 className="text-lg font-semibold">{category.label}</h2>
           <ul className="grid gap-2 sm:grid-cols-2">
             {inGroup.map((clue) => (
-              <ClueTile key={clue.id} clue={clue} />
+              <ClueTile
+                key={clue.id}
+                clue={clue}
+                seen={sightings[clue.id]?.count ?? 0}
+              />
             ))}
           </ul>
         </section>

@@ -72,4 +72,14 @@ describe("LibraryPage", () => {
       "milestone",
     );
   });
+
+  it("shows how often each clue was found", async () => {
+    stubClues(libraryClues, {
+      "fr-bollard": { count: 16, examples: [] },
+    });
+    await renderRoute("/clues");
+    expect(
+      await screen.findByText("Seen in 16 analysed photos"),
+    ).toBeInTheDocument();
+  });
 });
