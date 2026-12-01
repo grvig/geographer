@@ -12,6 +12,7 @@ import MapCredit from "../components/MapCredit";
 import FloatingCard from "../components/FloatingCard";
 import MapillaryCredit from "../components/MapillaryCredit";
 import RoundReveal from "../components/RoundReveal";
+import ShortcutHelp from "../components/ShortcutHelp";
 import TestSummary from "../components/TestSummary";
 import type { CountryIndex } from "../data/indexSchema";
 import type { Detection } from "../data/shardSchema";
@@ -39,6 +40,12 @@ export type RoundResult = {
   km: number;
   points: number;
 };
+
+const TEST_KEYS: [string, string][] = [
+  ["Space", "Guess, once a pin is down"],
+  ["Enter", "Next round"],
+  ["?", "Show or hide this list"],
+];
 
 function ignoreBearing() {}
 
@@ -271,6 +278,7 @@ export default function TestPage() {
           Round {round + 1} of {rounds.length} · {total.toLocaleString("en")}{" "}
           points
         </p>
+        <ShortcutHelp shortcuts={TEST_KEYS} />
       </div>
       {current && (
         <div className="absolute top-14 right-3 left-3 z-10 sm:top-auto sm:right-auto sm:bottom-2 flex flex-wrap gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">

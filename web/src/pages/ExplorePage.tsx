@@ -15,6 +15,7 @@ import GoogleMapsLink from "../components/GoogleMapsLink";
 import InViewList from "../components/InViewList";
 import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
+import ShortcutHelp from "../components/ShortcutHelp";
 import {
   DataError,
   loadCountryIndex,
@@ -35,6 +36,13 @@ import { useTitle } from "../lib/useTitle";
 
 const NO_DETECTIONS: Detection[] = [];
 const PANEL_KEY = "geographer.in-view-open";
+const EXPLORE_KEYS: [string, string][] = [
+  ["N", "Jump to a new spot"],
+  ["H", "Hide or show the outlines"],
+  ["I", "Open or close the In view list"],
+  ["Esc", "Close a pinned card"],
+  ["?", "Show or hide this list"],
+];
 // MapLibre is large and the map is secondary, so it loads after the viewer.
 const Minimap = lazy(() => import("../components/Minimap"));
 
@@ -225,6 +233,7 @@ export default function ExplorePage() {
           >
             New spot <kbd className="text-muted">N</kbd>
           </button>
+          <ShortcutHelp shortcuts={EXPLORE_KEYS} />
         </ExploreMenu>
         {image && (
           <div className="absolute top-14 right-3 left-3 z-10 sm:top-auto sm:right-auto sm:bottom-2 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
