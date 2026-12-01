@@ -170,6 +170,7 @@ def run_export(args: argparse.Namespace) -> int:
     from geographer_pipeline.curate.labels import load_labels
     from geographer_pipeline.export.index import add_analysed
     from geographer_pipeline.export.shards import export_area
+    from geographer_pipeline.export.sightings import write_sightings
 
     area = find_area(args.area)
     if area is None:
@@ -184,6 +185,8 @@ def run_export(args: argparse.Namespace) -> int:
         found = images_with_detections(db, area.name)
     # Images with something found in them become start points on the site.
     total = add_analysed(area.country, found)
+    # Rebuilt from every shard, so clue pages can point to real places.
+    write_sightings()
     print(f"{area.name}: {len(paths)} shards, {total} analysed start points")
     return 0
 
