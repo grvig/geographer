@@ -144,6 +144,7 @@ describe("TestPage", () => {
     fireEvent.click(screen.getByRole("button", { name: "Guess" }));
     expect(screen.getByRole("status")).toHaveTextContent("5,000 points");
     expect(screen.getByRole("status")).toHaveTextContent("was 0 m from");
+    expect(screen.getByRole("status")).toHaveTextContent("This was France.");
     expect(screen.getByText(/Round 1 of 5 · 5,000 points/)).toBeInTheDocument();
   });
 

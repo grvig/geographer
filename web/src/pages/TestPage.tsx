@@ -25,6 +25,7 @@ import {
 } from "../lib/scoring";
 import { saveTest, type PastTest } from "../lib/testHistory";
 import { analysedOnly, pickRounds, type Round } from "../lib/testRounds";
+import { placeName } from "../lib/places";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
@@ -351,6 +352,9 @@ export default function TestPage() {
         )}
         {guessed && (
           <div role="status" className="px-3 py-2 text-center">
+            <p className="text-sm">
+              This was {placeName({ country: playing.country })}.
+            </p>
             <p className="font-display text-xl">
               {results[round]!.points.toLocaleString("en")} points
             </p>
