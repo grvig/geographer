@@ -167,4 +167,11 @@ describe("ExplorePage highlights", () => {
     await openImage();
     expect(localStorage.getItem("geographer.in-view-open")).toBe("true");
   });
+
+  it("offers a new spot from the top bar", async () => {
+    await openImage();
+    expect(
+      screen.getByRole("button", { name: /New spot/ }),
+    ).toBeInTheDocument();
+  });
 });

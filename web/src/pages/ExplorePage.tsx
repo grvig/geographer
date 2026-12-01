@@ -217,7 +217,15 @@ export default function ExplorePage() {
           onHover={handleHover}
           onSelect={handleSelect}
         />
-        <ExploreMenu />
+        <ExploreMenu>
+          <button
+            type="button"
+            onClick={jumpToRandomSpot}
+            className="rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm hover:border-accent"
+          >
+            New spot <kbd className="text-muted">N</kbd>
+          </button>
+        </ExploreMenu>
         {image && (
           <div className="absolute top-14 right-3 left-3 z-10 sm:top-auto sm:right-auto sm:bottom-2 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
             <MapillaryCredit imageId={image.id} creator={image.creator} />
@@ -293,13 +301,6 @@ export default function ExplorePage() {
                   />
                 </>
               )}
-              <button
-                type="button"
-                onClick={jumpToRandomSpot}
-                className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
-              >
-                New random spot <kbd className="text-muted">N</kbd>
-              </button>
             </aside>
           )}
         </div>

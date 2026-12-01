@@ -1,14 +1,15 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { Link } from "react-router";
 import CountryPicker from "./CountryPicker";
 
 const ITEM = "block py-1 hover:text-accent";
 
 // The way out of the full-screen explorer: other countries and the other pages.
-export default function ExploreMenu() {
+// children: buttons the page adds to the same row.
+export default function ExploreMenu({ children }: { children?: ReactNode }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="absolute top-3 left-3 z-20 w-64">
+    <div className="absolute top-3 left-3 z-20 w-72">
       <div className="flex items-center gap-2">
         <Link
           to="/clues"
@@ -30,6 +31,7 @@ export default function ExploreMenu() {
         >
           Menu
         </button>
+        {children}
       </div>
       {open && (
         <nav
