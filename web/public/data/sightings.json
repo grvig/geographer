@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "clues": {
+    "fr-bollard-white-black-band": {
+      "count": 15,
+      "examples": [
+        {
+          "country": "FR",
+          "image": "307508814418051"
+        },
+        {
+          "country": "FR",
+          "image": "1442968556481339"
+        },
+        {
+          "country": "FR",
+          "image": "280196651311371"
+        },
+        {
+          "country": "FR",
+          "image": "601558265522825"
+        },
+        {
+          "country": "FR",
+          "image": "332178059142949"
+        },
+        {
+          "country": "FR",
+          "image": "318842150789216"
+        },
+        {
+          "country": "FR",
+          "image": "1304484260154533"
+        },
+        {
+          "country": "FR",
+          "image": "1579871612539213"
+        },
+        {
+          "country": "FR",
+          "image": "1179044179233282"
+        },
+        {
+          "country": "FR",
+          "image": "498538928160841"
+        },
+        {
+          "country": "FR",
+          "image": "342949020514335"
+        },
+        {
+          "country": "FR",
+          "image": "913794442738590"
+        }
+      ]
+    },
+    "fr-kilometre-marker-yellow-top": {
+      "count": 3,
+      "examples": [
+        {
+          "country": "FR",
+          "image": "179953317363997"
+        },
+        {
+          "country": "FR",
+          "image": "281605680324591"
+        },
+        {
+          "country": "FR",
+          "image": "317463726614089"
+        }
+      ]
+    }
+  }
+}
