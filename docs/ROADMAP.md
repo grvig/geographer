@@ -102,6 +102,7 @@ Built in vertical slices so something visible works early. Each milestone lists 
 - [x] Test: final summary, play again, past totals kept in the browser
 - [x] Test on analysed places only, with clue cards on the revealed outlines
 - [x] Phone layouts and tap-to-enlarge maps for touch screens
+- [x] Clue pages link to real places where the clue was found; library tiles show how often
 
 ## M9: Polish and ship
 
