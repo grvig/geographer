@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router";
 import LookalikeComparison from "../components/LookalikeComparison";
 import ReferenceGallery from "../components/ReferenceGallery";
+import StreetSightings from "../components/StreetSightings";
 import { useClueLibrary } from "../data/useClueLibrary";
 import { regionText } from "../lib/regions";
 import { useTitle } from "../lib/useTitle";
@@ -77,6 +78,7 @@ export default function CluePage() {
         <h2 className="text-lg font-semibold">Examples</h2>
         <ReferenceGallery clue={clue} />
       </section>
+      <StreetSightings clueId={clue.id} />
       <LookalikeComparison clue={clue} library={library} />
       {clue.sources.length > 0 && (
         <section className="space-y-2">

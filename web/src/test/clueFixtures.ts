@@ -1,6 +1,7 @@
 import { vi } from "vitest";
 import type { Clue, CluesFile } from "../data/clueSchema";
 import { clearClueCache } from "../data/loadClues";
+import { clearSightingsCache, type Sightings } from "../data/loadSightings";
 
 export function testClue(id: string, extra: Partial<Clue> = {}): Clue {
   return {
@@ -28,12 +29,21 @@ export const categories: CluesFile["categories"] = [
   },
 ];
 
-// Serves the given clues as clues.json to every fetch.
-export function stubClues(clues: Clue[]) {
+// Serves the given clues as clues.json, and sightings if given (else a 404).
+export function stubClues(clues: Clue[], sightings?: Sightings) {
   clearClueCache();
+  clearSightingsCache();
   const file: CluesFile = { schema_version: 1, categories, clues };
   vi.stubGlobal(
     "fetch",
-    vi.fn(async () => Response.json(file)),
+    vi.fn(async (url: string) => {
+      if (url.endsWith("sightings.json")) {
+        if (!sightings) {
+          return new Response("", { status: 404 });
+        }
+        return Response.json({ schema_version: 1, clues: sightings });
+      }
+      return Response.json(file);
+    }),
   );
 }

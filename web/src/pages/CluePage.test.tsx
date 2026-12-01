@@ -92,6 +92,30 @@ describe("CluePage", () => {
     ).toHaveAttribute("href", "https://example.org/fr");
   });
 
+  it("links to real places where the clue was found", async () => {
+    stubClues([testClue("fr-bollard")], {
+      "fr-bollard": {
+        count: 9,
+        examples: [{ country: "FR", image: "214469236905788" }],
+      },
+    });
+    await renderRoute("/clues/fr-bollard");
+    expect(
+      await screen.findByText(/Found in 9 analysed photos/),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Spot 1, France" }),
+    ).toHaveAttribute("href", "/explore/fr?image=214469236905788");
+  });
+
+  it("says when a clue hasn't been found yet", async () => {
+    stubClues([testClue("fr-bollard")]);
+    await renderRoute("/clues/fr-bollard");
+    expect(
+      await screen.findByText("Not found in the analysed photos yet."),
+    ).toBeInTheDocument();
+  });
+
   it("explains an unknown clue id", async () => {
     stubClues([testClue("fr-bollard")]);
     await renderRoute("/clues/xx-missing");
