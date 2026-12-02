@@ -1,7 +1,9 @@
-import { act, fireEvent, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { clearClueCache } from "../data/loadClues";
 import { clearShardCache } from "../data/loadShard";
+import { clearSightingsCache } from "../data/loadSightings";
+import { todayUtc } from "../lib/seededRandom";
 import { categories, testClue } from "../test/clueFixtures";
 import { renderRoute } from "../test/renderRoute";
 import type { ViewerImage } from "../viewer/MapillaryViewer";
@@ -82,6 +84,7 @@ const shard = {
 beforeEach(() => {
   clearClueCache();
   clearShardCache();
+  clearSightingsCache();
   vi.stubGlobal(
     "fetch",
     vi.fn(async (url: string) => {
@@ -90,6 +93,16 @@ beforeEach(() => {
       }
       if (url.includes("/images/")) {
         return Response.json(shard);
+      }
+      if (url.endsWith("sightings.json")) {
+        const examples = [
+          { country: "FR", image: "13" },
+          { country: "FR", image: "15" },
+        ];
+        return Response.json({
+          schema_version: 1,
+          clues: { "fr-bollard": { count: 2, examples } },
+        });
       }
       if (url.endsWith("clues.json")) {
         return Response.json({
@@ -263,5 +276,37 @@ describe("TestPage", () => {
     await screen.findByRole("link", { name: "White bollard" });
     act(() => viewer.hover?.({ detectionId: "d1", x: 20, y: 20 }));
     expect(screen.getByRole("article")).toHaveTextContent("White bollard");
+  });
+
+  it("gives the same daily places on every load", async () => {
+    await renderRoute("/test?daily");
+    expect(
+      await screen.findByText(/Daily test · Round 1 of 5/),
+    ).toBeInTheDocument();
+    const first = viewer.imageId;
+    cleanup();
+    await renderRoute("/test?daily");
+    await screen.findByText(/Daily test · Round 1 of 5/);
+    expect(viewer.imageId).toBe(first);
+  });
+
+  it("shows today's score instead of replaying the daily test", async () => {
+    const played = [{ at: "x", total: 12000, rounds: [], daily: todayUtc() }];
+    localStorage.setItem("geographer.test-history.v1", JSON.stringify(played));
+    await renderRoute("/test?daily");
+    expect(
+      await screen.findByRole("heading", {
+        name: "You've played today's test",
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/12,000 points/)).toBeInTheDocument();
+  });
+
+  it("practises a clue on the places where it was found", async () => {
+    await renderRoute("/test?clue=fr-bollard");
+    expect(
+      await screen.findByText(/Clue practice · Round 1 of 2/),
+    ).toBeInTheDocument();
+    expect(["13", "15"]).toContain(viewer.imageId);
   });
 });
