@@ -70,3 +70,155 @@ Today the library has four clues: the French J6 post, the French D-road marker a
 5. Run `eval` after each country. Raise the threshold or add negatives when a look-alike pair gets confused.
 6. Add `guardrail`, `chevron` and `road-line` once the object clues for two countries are in.
 7. Keep this file current: tick clues off as they ship, and move dropped ones to "Not doing".
+
+## Backlog by country
+
+Confidence: **H** means an official standard or several guides agree, **M** means one good guide, and **L** means
+one weak source. Ids follow `<cc>-<category>-<looks>`. Strength is given as only, typical or also-seen.
+
+### France
+
+| Id | Category | Looks | Regions · strength | Conf. | Source |
+|---|---|---|---|---|---|
+| fr-bollard-red-band | bollard | Round white post with a low pointed head and a wide red reflective band just below it | FR · typical | H | Legifrance art. 6-1, Signlore |
+| fr-bollard-grey-collar | bollard | White cylinder with a silver-grey reflective collar near the top, sometimes bracketed to a guardrail | FR · typical | M | Legifrance, Geometas |
+| fr-bollard-red-head | bollard | White cylinder with a red top section | FR, snowy mountain roads · typical | H | Legifrance |
+| fr-bollard-red-slanted-bands | bollard | White post with one to three slanted red bands | FR · typical | H | Legifrance |
+| fr-kilometre-marker-red-top | kilometre-marker | White marker block with a rounded red top showing a white road number | FR · typical | H | ornikar, fr.wikipedia |
+| fr-utility-pole-blue-label | utility-pole | Wooden pole with a bevelled top and a small blue numbered label | FR · typical | H | Orange engineering rules |
+| fr-utility-pole-concrete-ladder | utility-pole | Concrete pole with recessed rungs on its faces, no see-through holes | FR · also-seen | M | Geometas, GeoCoach |
+| fr-sign-back-dark-green | sign-back | Dark green sign back on a dark green post | Brittany, Ile-de-France · typical | M | Plonk It |
+| fr-sign-back-grey-green | sign-back | Greyish-green sign back on a darker green post | Brittany, Aquitaine · typical | M | Plonk It |
+| fr-sign-back-pale-green | sign-back | Pale, almost turquoise sign back on a dark green post | Nord-Pas-de-Calais · typical | M | Plonk It |
+| fr-sign-back-brown | sign-back | Brown sign back on a square brown post | Ile-de-France (Seine-et-Marne) · typical | M | Plonk It |
+| fr-chevron-white-on-blue | chevron | White chevrons on a blue panel, usually three | FR · typical | H | Legifrance, driving code |
+
+Look-alikes to put in `tell_apart`:
+- **Posts:** Switzerland has a horizontal band, Spain a wedge with a yellow-orange reflector, Italy a black head with
+  a red reflector, Luxembourg a wedge with a grey reflector, and Senegal's red-band post adds a thin grey stripe.
+- **Chevrons:** Spain uses white on blue with two or four chevrons.
+- **Poles:** red-roofed RTE posts and yellow-roofed gas posts are not snow posts.
+
+Areas to add, each a box about 0.12° wide on the country roads outside the town (check coverage with `index` first):
+- Lamballe (Brittany, around -2.52, 48.47): sign backs.
+- Saint-Omer (Nord-Pas-de-Calais, around 2.25, 50.75): pale-green backs.
+- Provins (Ile-de-France, around 3.30, 48.56): brown posts.
+- Briançon (Provence-Alpes-Cote d'Azur, around 6.64, 44.90): red-head posts and chevrons.
+- The existing saulieu and arnay areas: J3 posts and red-topped markers. Re-run `match` there once the clues exist.
+
+### India
+
+| Id | Category | Looks | Regions · strength | Conf. | Source |
+|---|---|---|---|---|---|
+| in-milestone-white-top | kilometre-marker | Short white roadside stone with a white rounded top | IN · also-seen | M | IRC:8 (reproduced) |
+| in-milestone-orange-top | kilometre-marker | Short white roadside stone with an orange rounded top | IN · typical | M | IRC SP:20 |
+| in-bollard-black-white-bands | bollard | Short round post with alternating black and white bands | IN · typical | H | IRC:79-2019 |
+| in-bollard-yellow-median | bollard | Black U-shaped flexible post with yellow reflective panels on a median | IN · typical | H | IRC:79-2019 |
+| in-utility-pole-black-white-base | utility-pole | Pole with black and white bands around its lower part | IN · typical | H | IRC:35-2015 |
+| in-utility-pole-thin-yellow-stripes | utility-pole | Pole with five or more thin black and yellow stripes at the base | NCT · typical | M | Plonk It |
+| in-utility-pole-thick-yellow-stripes | utility-pole | Pole with four thick black and yellow stripes at the base | Bihar · typical | M | Plonk It, LearnableMeta |
+| in-utility-pole-concrete-trident | utility-pole | Concrete pole whose top splits into three prongs, an insulator on the middle tip | Karnataka · typical | M | Plonk It, LearnableMeta |
+| in-utility-pole-metal-holes | utility-pole | Metal pole with a row of holes along it | Kerala · typical | M | Plonk It |
+| in-utility-pole-concrete-holes | utility-pole | Concrete pole with holes along its length | Gujarat · typical | M | Plonk It, geopinning |
+| in-utility-pole-two-sections | utility-pole | Pole made of two stacked sections of different width | Andhra Pradesh, Telangana · typical | M | LearnableMeta, geopinning |
+| in-utility-pole-inverted-triangle | utility-pole | Pole with a closed inverted triangle fitting just below the top | Maharashtra, Chhattisgarh · typical | M | Plonk It |
+| in-utility-pole-short-over-long-bar | utility-pole | Pole with a short crossbar above a longer one | Goa · typical | M | Plonk It |
+| in-utility-pole-twin-bars-braced | utility-pole | Two crossbars joined by thin verticals, the lower one braced | West Bengal · typical | M | Plonk It |
+| in-sign-back-striped-post | sign-back | Grey sign back on a post with black and white bands, black at the bottom | IN · also-seen | H | IRC:67-2012 |
+
+Look-alikes:
+- **Posts:** Nepal's striped concrete bollards with a red top, Bangladesh's red and white bollards, and Sri Lanka's
+  short stones with a black base and white top.
+- **Poles:** Sri Lanka's holes are only in the lower half of the pole.
+- **Sign posts:** striped posts are also used in Bangladesh, Nepal, Sri Lanka and Malaysia.
+
+Areas:
+- Mysuru road out of Bengaluru (Karnataka, around 76.75, 12.45): tridents and milestones.
+- Thrissur (Kerala, around 76.21, 10.52): metal holed poles.
+- Anand (Gujarat, around 72.95, 22.56): concrete holed poles.
+- Patna outskirts (Bihar, around 85.10, 25.58): thick stripes.
+- The Delhi area already listed (NCT).
+
+### United States
+
+| Id | Category | Looks | Regions · strength | Conf. | Source |
+|---|---|---|---|---|---|
+| us-kilometre-marker-green-mile | kilometre-marker | Tall narrow green plate with a white border, "MILE" over stacked digits | US · typical | H | MUTCD 2H |
+| us-kilometre-marker-postmile | kilometre-marker | Small white paddle with black text: route, county letters and a number | California · typical | M | Wikipedia (Caltrans postmiles) |
+| us-utility-pole-yellow-stripes | utility-pole | Wooden pole with three thin yellow stripes near the base | California · typical | H | Plonk It, Notable Poles doc |
+| us-utility-pole-yellow-plates | utility-pole | Wooden pole with thick yellow lettered metal plates | Oregon, Idaho, Utah, Wyoming · typical | M | Plonk It |
+| us-utility-pole-orange-diamond | utility-pole | Small white plate with an orange rectangle and diamond on a pole | Wisconsin, Michigan (Upper Peninsula) · typical | M | Plonk It |
+| us-bollard-square-over-black | bollard | Post with a white square reflector above a black rectangle | Utah · typical | M | Plonk It |
+| us-bollard-three-circles | bollard | Post with three round reflectors | New Mexico · typical | M | Plonk It |
+| us-bollard-long-rectangle | bollard | Post with a very tall narrow rectangular reflector | Oregon · typical | M | Plonk It |
+| us-bollard-washington | bollard | White or brown post, a white rectangle in front and two small squares on the back | Washington · typical | H | Plonk It, dingyiyi |
+| us-sign-back-reference-plate | sign-back | Green plate with three rows of numbers on a stop-sign back | Oklahoma · typical | H | Plonk It |
+| us-sign-back-post-bands | sign-back | Reflective yellow or red band wrapped round a sign post | Texas · typical | H | Plonk It |
+| us-guardrail-box-beam | guardrail | Square-section steel rail on square posts | New York, Wyoming · typical | H | Plonk It |
+| us-chevron-black-on-yellow | chevron | Black chevron on a yellow vertical rectangle, no border | US · typical | H | MUTCD 2C |
+
+Card text, not clues:
+- **Delineator bolt counts:** diamonds have one bolt in Montana and two in South Dakota; squares one in Arizona and
+  one or two in Idaho.
+- **Reference plates:** in Vermont the second row starts with 0, and in New York with the DOT region number.
+
+Areas (near the edge of town, where poles and delineators show):
+- Redding (California, around -122.39, 40.59).
+- Bend (Oregon, around -121.31, 44.06).
+- Provo (Utah, around -111.66, 40.23).
+- Santa Fe (New Mexico, around -105.94, 35.69).
+- Stillwater (Oklahoma, around -97.06, 36.12).
+- Albany (New York, around -73.75, 42.65).
+
+### Brazil
+
+| Id | Category | Looks | Regions · strength | Conf. | Source |
+|---|---|---|---|---|---|
+| br-utility-pole-concrete-ladder | utility-pole | Flat concrete pole with long vertical slots and rungs in its lower part | BR · typical | H | Geometas, MetaSpotter, GeoTips |
+| br-sign-back-black | sign-back | Matte black sign back | BR · typical | H | CONTRAN vol. I |
+| br-kilometre-marker-blue-plate | kilometre-marker | Blue rectangular plate with a white inner border, "km" and a number in white | BR · typical | H | CONTRAN vol. III, DNIT |
+| br-utility-pole-round-concrete | utility-pole | Smooth round concrete pole | Sao Paulo · typical | M | Plonk It, geo-guide |
+| br-utility-pole-yellow-band-letter | utility-pole | Long yellow painted band with a black code starting with a letter | Bahia, Pernambuco · typical | M | Plonk It |
+| br-utility-pole-black-paint | utility-pole | Pole with a black painted patch carrying yellow or white text | Parana · typical | M | Plonk It |
+
+Look-alikes:
+- **Poles:** Chile's poles have one or two large openings at the base; Argentina's are A-shaped.
+- **Sign backs:** Colombia's carry a grey cross pattern.
+- **Blue plates:** Russia's plate has numbers only, with no "km" and no white inner border.
+
+Areas:
+- Feira de Santana (Bahia, around -38.97, -12.27).
+- Recife outskirts (Pernambuco, around -35.00, -8.05).
+- The existing Curitiba (Parana) and Sao Paulo entries, analysed on their edges.
+
+### Russia
+
+| Id | Category | Looks | Regions · strength | Conf. | Source |
+|---|---|---|---|---|---|
+| ru-bollard-black-cap-red-strip | bollard | White post with a flat black top band and a narrow red reflector just below | RU · also-seen | H | GOST R 50970-2011, Signlore, GeoCoach |
+| ru-bollard-slanted-band | bollard | White post with a bevelled top and a black band slanted parallel to it | RU · also-seen | M | GOST R 50970-96, Signlore |
+| ru-bollard-flag | bollard | Thin flat white plate fixed to the side of an upright stick | Omsk eastward (Omsk, Novosibirsk, Kemerovo, Irkutsk, Primorskiy and others) · only | M | Plonk It, GeoCoach |
+| ru-kilometre-marker-blue-plate | kilometre-marker | Small blue rectangular plate with white numerals only | RU · typical | H | GOST R 52290-2004 |
+| ru-sign-back-black-post-base | sign-back | Sign on a white post whose lower part is painted black | Stavropol'skiy, Chechnya, Dagestan · typical | M | Plonk It |
+| ru-chevron-white-on-red | chevron | White arrows on a red sign | RU · also-seen | M | Plonk It (Ukraine, Kazakhstan) |
+
+Look-alikes:
+- **Posts:** Ukraine's post has a slanted band with a wide red rectangle. The Baltic states' slanted posts have white,
+  orange or yellow reflectors.
+- **Poles:** Kazakhstan paints colour bands on its poles.
+- **Chevrons:** Kazakhstan uses yellow and black.
+
+Areas:
+- Novosibirsk outskirts (around 82.80, 54.95): flag posts.
+- Omsk outskirts (around 73.30, 54.95): flag posts.
+- Stavropol (around 41.97, 45.04): black-based posts.
+- The existing Kazan entry, on its edges, for the standard post.
+
+## Not doing yet
+
+- **Russian pole clues** (Tatarstan yellow plates, extended insulator bars) and the "German-style" bollard: Plonk It's
+  current page dropped them, and nothing else describes them.
+- **Brazilian insulators and lamp arms:** single source, and too small for crops.
+- **Street lights** in all five countries: no usable source. Revisit when a guide covers them.
+- **Indian chevrons:** sources disagree on the colours (black on yellow, or yellow on black).
+- **US Florida concrete poles and Southwest metal poles:** utility press only.

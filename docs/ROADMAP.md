@@ -1,6 +1,7 @@
 # Roadmap
 
 Built in vertical slices so something visible works early. Each milestone lists what "done" means.
+The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN.md).
 
 ## M0: Scaffold
 
