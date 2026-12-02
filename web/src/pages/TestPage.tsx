@@ -32,6 +32,7 @@ import {
   type Round,
 } from "../lib/testRounds";
 import { placeName } from "../lib/places";
+import { seededRandom, todayUtc } from "../lib/seededRandom";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
 import { useAnalysis } from "../viewer/useAnalysis";
@@ -65,6 +66,15 @@ const TestMap = lazy(() => import("../components/TestMap"));
 // you are, and guess on a world map. Exploring stays the place to learn.
 export default function TestPage() {
   useTitle("Test");
+  // ?places=analysed keeps to analysed photos, so every round shows clues.
+  const [params] = useSearchParams();
+  const onlyAnalysed = params.get("places") === "analysed";
+  // ?clue=<id> practises one clue on the photos it was found in.
+  const practiseClue = params.get("clue");
+  const [sightings, setSightings] = useState<Sightings>({});
+  // ?daily: today's five places, the same for everyone.
+  const daily = params.has("daily");
+  const today = todayUtc();
   const [indexes, setIndexes] = useState<CountryIndex[]>([]);
   const [rounds, setRounds] = useState<Round[] | null>(null);
   const [failed, setFailed] = useState(false);
@@ -120,6 +130,14 @@ export default function TestPage() {
     mapSize = MAP_OPEN;
   }
 
+  let modeLabel = "";
+  if (daily) {
+    modeLabel = "Daily test · ";
+  }
+  if (practiseClue) {
+    modeLabel = "Clue practice · ";
+  }
+
   let guessLabel = "Click the map to guess";
   if (pin) {
     guessLabel = "Guess";
@@ -168,16 +186,12 @@ export default function TestPage() {
     ]);
   }
 
-  // ?places=analysed keeps to analysed photos, so every round shows clues.
-  const [params] = useSearchParams();
-  const onlyAnalysed = params.get("places") === "analysed";
-  // ?clue=<id> practises one clue on the photos it was found in.
-  const practiseClue = params.get("clue");
-  const [sightings, setSightings] = useState<Sightings>({});
-
   function chooseRounds(pool: CountryIndex[], seen: Sightings) {
     if (practiseClue) {
       return clueRounds(seen, practiseClue);
+    }
+    if (daily) {
+      return pickRounds(pool, seededRandom(`geographer-daily-${today}`));
     }
     return pickRounds(pool);
   }
@@ -203,7 +217,7 @@ export default function TestPage() {
     Promise.all([loadAllIndexes(), loadSightings()])
       .then(([loaded, seen]) => start(loaded, seen))
       .catch(() => setFailed(true));
-  }, [onlyAnalysed, practiseClue]);
+  }, [onlyAnalysed, practiseClue, daily]);
 
   // Space guesses and Enter moves on. A focused button or link already acts on
   // those keys itself, so they're left alone there.
@@ -297,8 +311,8 @@ export default function TestPage() {
           Quit
         </Link>
         <p className={PANEL}>
-          Round {round + 1} of {rounds.length} · {total.toLocaleString("en")}{" "}
-          points
+          {modeLabel}Round {round + 1} of {rounds.length} ·{" "}
+          {total.toLocaleString("en")} points
         </p>
         <ShortcutHelp shortcuts={TEST_KEYS} />
       </div>
