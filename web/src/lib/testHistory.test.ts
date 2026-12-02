@@ -1,5 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { countryAverages, loadHistory, saveTest } from "./testHistory";
+import {
+  countryAverages,
+  loadHistory,
+  playedDaily,
+  saveTest,
+} from "./testHistory";
 
 afterEach(() => {
   localStorage.clear();
@@ -54,5 +59,12 @@ describe("test history", () => {
       { country: "BR", rounds: 1, average: 1000 },
       { country: "FR", rounds: 2, average: 4000 },
     ]);
+  });
+
+  it("knows whether a day's daily test was played", () => {
+    saveTest({ total: 12000, rounds: [], daily: "2026-12-02" });
+    saveTest({ total: 9000, rounds: [] });
+    expect(playedDaily("2026-12-02")?.total).toBe(12000);
+    expect(playedDaily("2026-12-03")).toBeUndefined();
   });
 });

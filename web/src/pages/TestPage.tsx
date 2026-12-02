@@ -24,7 +24,12 @@ import {
   roundPoints,
   type Point,
 } from "../lib/scoring";
-import { saveTest, type PastTest } from "../lib/testHistory";
+import {
+  playedDaily,
+  saveTest,
+  type FinishedTest,
+  type PastTest,
+} from "../lib/testHistory";
 import {
   analysedOnly,
   clueRounds,
@@ -92,6 +97,8 @@ export default function TestPage() {
     useClueCard();
   const [results, setResults] = useState<RoundResult[]>([]);
   const [history, setHistory] = useState<PastTest[]>([]);
+  // Set when today's daily test was already played in this browser.
+  const [dailyDone, setDailyDone] = useState<PastTest | null>(null);
   const guessed = results.length > round;
   const total = results.reduce((sum, result) => sum + result.points, 0);
   const playing = rounds?.[round];
@@ -160,7 +167,11 @@ export default function TestPage() {
         country: rounds[index]!.country,
         points: result.points,
       }));
-      setHistory(saveTest({ total, rounds: scored }));
+      const finished: FinishedTest = { total, rounds: scored };
+      if (daily) {
+        finished.daily = today;
+      }
+      setHistory(saveTest(finished));
     }
     setRound(round + 1);
     setCard(null);
@@ -203,6 +214,10 @@ export default function TestPage() {
     }
     setIndexes(pool);
     setSightings(seen);
+    setDailyDone(null);
+    if (daily) {
+      setDailyDone(playedDaily(today) ?? null);
+    }
     setRounds(chooseRounds(pool, seen));
     setResults([]);
     setRound(0);
@@ -262,6 +277,25 @@ export default function TestPage() {
       <p role="status" className="m-auto p-6 text-muted">
         Picking five places…
       </p>
+    );
+  }
+  if (dailyDone) {
+    return (
+      <section className="m-auto max-w-md space-y-3 p-6 text-center">
+        <h1 className="text-2xl font-semibold">You've played today's test</h1>
+        <p>
+          {dailyDone.total.toLocaleString("en")} points. A new one starts at
+          midnight UTC.
+        </p>
+        <p className="space-x-4">
+          <Link to="/test" className="text-accent underline">
+            Play a free test
+          </Link>
+          <Link to="/" className="text-accent underline">
+            Back to exploring
+          </Link>
+        </p>
+      </section>
     );
   }
   if (rounds.length > 0 && round >= rounds.length) {

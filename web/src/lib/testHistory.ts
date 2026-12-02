@@ -12,6 +12,8 @@ const history = z.array(
     rounds: z
       .array(z.object({ country: z.string(), points: z.number() }))
       .default([]),
+    // The day (UTC) of a daily test, so it is played once a day.
+    daily: z.string().optional(),
   }),
 );
 
@@ -68,4 +70,9 @@ export function countryAverages(tests: PastTest[]): CountryAverage[] {
       average: Math.round(sum.points / sum.rounds),
     }))
     .sort((a, b) => a.average - b.average);
+}
+
+// Today's daily test, if this browser has played it already.
+export function playedDaily(day: string): PastTest | undefined {
+  return loadHistory().find((test) => test.daily === day);
 }
