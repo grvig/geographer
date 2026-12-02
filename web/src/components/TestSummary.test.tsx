@@ -15,9 +15,9 @@ describe("TestSummary", () => {
     ];
     const onPlayAgain = vi.fn();
     const history = [
-      { at: "2026-11-28T10:00:00Z", total: 7200 },
-      { at: "2026-11-29T10:00:00Z", total: 4100 },
-      { at: "2026-11-30T10:00:00Z", total: 6839 },
+      { at: "2026-11-28T10:00:00Z", total: 7200, rounds: [] },
+      { at: "2026-11-29T10:00:00Z", total: 4100, rounds: [] },
+      { at: "2026-11-30T10:00:00Z", total: 6839, rounds: [] },
     ];
     render(
       <MemoryRouter>

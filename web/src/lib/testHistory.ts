@@ -4,9 +4,19 @@ import { z } from "zod";
 const KEY = "geographer.test-history.v1";
 const KEEP = 20;
 
-const history = z.array(z.object({ at: z.string(), total: z.number() }));
+// Entries saved before rounds were recorded have only a total; they still load.
+const history = z.array(
+  z.object({
+    at: z.string(),
+    total: z.number(),
+    rounds: z
+      .array(z.object({ country: z.string(), points: z.number() }))
+      .default([]),
+  }),
+);
 
 export type PastTest = z.infer<typeof history>[number];
+export type FinishedTest = Omit<PastTest, "at">;
 
 export function loadHistory(): PastTest[] {
   try {
@@ -23,10 +33,9 @@ export function loadHistory(): PastTest[] {
 }
 
 // Adds a finished test and returns the history including it.
-export function saveTest(total: number, now = new Date()): PastTest[] {
-  const updated = [...loadHistory(), { at: now.toISOString(), total }].slice(
-    -KEEP,
-  );
+export function saveTest(test: FinishedTest, now = new Date()): PastTest[] {
+  const entry = { ...test, at: now.toISOString() };
+  const updated = [...loadHistory(), entry].slice(-KEEP);
   try {
     localStorage.setItem(KEY, JSON.stringify(updated));
   } catch {

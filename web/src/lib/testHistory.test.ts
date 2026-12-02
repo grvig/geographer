@@ -9,7 +9,7 @@ afterEach(() => {
 describe("test history", () => {
   it("keeps the last twenty totals in order", () => {
     for (let total = 1; total <= 22; total++) {
-      saveTest(total, new Date(2026, 10, total));
+      saveTest({ total, rounds: [] }, new Date(2026, 10, total));
     }
     const kept = loadHistory();
     expect(kept).toHaveLength(20);
@@ -23,6 +23,17 @@ describe("test history", () => {
     vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
       throw new Error("quota");
     });
-    expect(saveTest(100)).toHaveLength(1);
+    expect(saveTest({ total: 100, rounds: [] })).toHaveLength(1);
+  });
+
+  it("keeps each round's country and points, and reads older entries", () => {
+    localStorage.setItem(
+      "geographer.test-history.v1",
+      JSON.stringify([{ at: "2026-11-01T00:00:00Z", total: 9000 }]),
+    );
+    const rounds = [{ country: "FR", points: 5000 }];
+    const saved = saveTest({ total: 5000, rounds });
+    expect(saved[0]!.rounds).toEqual([]);
+    expect(loadHistory()[1]!.rounds).toEqual(rounds);
   });
 });

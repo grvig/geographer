@@ -132,7 +132,11 @@ export default function TestPage() {
   function nextRound() {
     // The last round's "See your score" ends the test, which goes in the history.
     if (rounds && round === rounds.length - 1) {
-      setHistory(saveTest(total));
+      const scored = results.map((result, index) => ({
+        country: rounds[index]!.country,
+        points: result.points,
+      }));
+      setHistory(saveTest({ total, rounds: scored }));
     }
     setRound(round + 1);
     setCard(null);
