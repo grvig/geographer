@@ -1,7 +1,7 @@
 import { Link } from "react-router";
 import { placeName } from "../lib/places";
 import { formatDistance, MAX_POINTS } from "../lib/scoring";
-import type { PastTest } from "../lib/testHistory";
+import { countryAverages, type PastTest } from "../lib/testHistory";
 import type { Round } from "../lib/testRounds";
 
 type Props = {
@@ -16,7 +16,8 @@ type Props = {
 
 function Progress({ history }: { history: PastTest[] }) {
   const earlier = history.slice(0, -1);
-  if (earlier.length === 0) {
+  const countries = countryAverages(history);
+  if (earlier.length === 0 && countries.length < 2) {
     return null;
   }
   const best = Math.max(...history.map((test) => test.total));
@@ -24,10 +25,34 @@ function Progress({ history }: { history: PastTest[] }) {
     .slice(-5)
     .map((test) => test.total.toLocaleString("en"));
   return (
-    <section className="space-y-1 text-sm">
+    <section className="space-y-2 text-sm">
       <h2 className="text-lg font-semibold">Your progress</h2>
-      <p>Best so far: {best.toLocaleString("en")}</p>
-      <p className="text-muted">Before this: {recent.join(" · ")}</p>
+      {earlier.length > 0 && (
+        <>
+          <p>Best so far: {best.toLocaleString("en")}</p>
+          <p className="text-muted">Before this: {recent.join(" · ")}</p>
+        </>
+      )}
+      {countries.length > 1 && (
+        <div>
+          <p>By country, weakest first:</p>
+          <ul className="text-muted">
+            {countries.map((entry) => {
+              let unit = "rounds";
+              if (entry.rounds === 1) {
+                unit = "round";
+              }
+              return (
+                <li key={entry.country}>
+                  {placeName({ country: entry.country })}:{" "}
+                  {entry.average.toLocaleString("en")} on average over{" "}
+                  {entry.rounds} {unit}
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }

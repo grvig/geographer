@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { loadHistory, saveTest } from "./testHistory";
+import { countryAverages, loadHistory, saveTest } from "./testHistory";
 
 afterEach(() => {
   localStorage.clear();
@@ -35,5 +35,24 @@ describe("test history", () => {
     const saved = saveTest({ total: 5000, rounds });
     expect(saved[0]!.rounds).toEqual([]);
     expect(loadHistory()[1]!.rounds).toEqual(rounds);
+  });
+
+  it("averages points per country, weakest first", () => {
+    const tests = [
+      {
+        at: "a",
+        total: 0,
+        rounds: [
+          { country: "FR", points: 5000 },
+          { country: "BR", points: 1000 },
+        ],
+      },
+      { at: "b", total: 0, rounds: [{ country: "FR", points: 3000 }] },
+      { at: "c", total: 7000, rounds: [] },
+    ];
+    expect(countryAverages(tests)).toEqual([
+      { country: "BR", rounds: 1, average: 1000 },
+      { country: "FR", rounds: 2, average: 4000 },
+    ]);
   });
 });

@@ -17,7 +17,14 @@ describe("TestSummary", () => {
     const history = [
       { at: "2026-11-28T10:00:00Z", total: 7200, rounds: [] },
       { at: "2026-11-29T10:00:00Z", total: 4100, rounds: [] },
-      { at: "2026-11-30T10:00:00Z", total: 6839, rounds: [] },
+      {
+        at: "2026-11-30T10:00:00Z",
+        total: 6839,
+        rounds: [
+          { country: "FR", points: 5000 },
+          { country: "IN", points: 1839 },
+        ],
+      },
     ];
     render(
       <MemoryRouter>
@@ -46,5 +53,9 @@ describe("TestSummary", () => {
     ).toHaveAttribute("href", "/test?places=analysed");
     expect(screen.getByText("Best so far: 7,200")).toBeInTheDocument();
     expect(screen.getByText("Before this: 7,200 · 4,100")).toBeInTheDocument();
+    const byCountry = screen.getByText("By country, weakest first:");
+    expect(byCountry.nextElementSibling).toHaveTextContent(
+      "India: 1,839 on average over 1 round",
+    );
   });
 });

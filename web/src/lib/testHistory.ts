@@ -43,3 +43,29 @@ export function saveTest(test: FinishedTest, now = new Date()): PastTest[] {
   }
   return updated;
 }
+
+export type CountryAverage = {
+  country: string;
+  rounds: number;
+  average: number;
+};
+
+// Average points per country over every recorded round, weakest first: where
+// practice would help most.
+export function countryAverages(tests: PastTest[]): CountryAverage[] {
+  const totals = new Map<string, { rounds: number; points: number }>();
+  for (const round of tests.flatMap((test) => test.rounds)) {
+    const sum = totals.get(round.country) ?? { rounds: 0, points: 0 };
+    totals.set(round.country, {
+      rounds: sum.rounds + 1,
+      points: sum.points + round.points,
+    });
+  }
+  return [...totals.entries()]
+    .map(([country, sum]) => ({
+      country,
+      rounds: sum.rounds,
+      average: Math.round(sum.points / sum.rounds),
+    }))
+    .sort((a, b) => a.average - b.average);
+}
