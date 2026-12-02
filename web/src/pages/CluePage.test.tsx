@@ -106,6 +106,9 @@ describe("CluePage", () => {
     expect(
       screen.getByRole("link", { name: "Spot 1, France" }),
     ).toHaveAttribute("href", "/explore/fr?image=214469236905788");
+    expect(
+      screen.getByRole("link", { name: /Practise spotting it/ }),
+    ).toHaveAttribute("href", "/test?clue=fr-bollard");
   });
 
   it("says when a clue hasn't been found yet", async () => {

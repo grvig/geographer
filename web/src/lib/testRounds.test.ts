@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { CountryIndex } from "../data/indexSchema";
-import { analysedOnly, pickRounds } from "./testRounds";
+import { analysedOnly, clueRounds, pickRounds } from "./testRounds";
 
 function index(country: string, images: string[], analysed: string[] = []) {
   const value: CountryIndex = {
@@ -49,5 +49,22 @@ describe("pickRounds", () => {
       .map((round) => round.imageId)
       .sort();
     expect(ids).toEqual(["3", "4"]);
+  });
+
+  it("practises a clue on the places it was found", () => {
+    const sightings = {
+      "fr-a": {
+        count: 7,
+        examples: ["1", "2", "3", "4", "5", "6", "7"].map((image) => ({
+          country: "FR",
+          image,
+        })),
+      },
+    };
+    const rounds = clueRounds(sightings, "fr-a");
+    expect(rounds).toHaveLength(5);
+    expect(new Set(rounds.map((round) => round.imageId)).size).toBe(5);
+    expect(rounds.every((round) => round.country === "FR")).toBe(true);
+    expect(clueRounds(sightings, "xx-none")).toEqual([]);
   });
 });

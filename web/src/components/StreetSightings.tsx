@@ -47,6 +47,12 @@ export default function StreetSightings({ clueId }: { clueId: string }) {
               </li>
             ))}
           </ul>
+          <Link
+            to={`/test?clue=${clueId}`}
+            className="inline-block text-accent underline"
+          >
+            Practise spotting it: a test on these places
+          </Link>
         </>
       )}
     </section>

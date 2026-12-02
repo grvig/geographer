@@ -1,4 +1,5 @@
 import type { CountryIndex } from "../data/indexSchema";
+import type { Sightings } from "../data/loadSightings";
 
 export type Round = { country: string; imageId: string };
 
@@ -39,4 +40,22 @@ export function analysedOnly(indexes: CountryIndex[]): CountryIndex[] {
   return indexes
     .filter((index) => index.analysed.length > 0)
     .map((index) => ({ ...index, images: [] }));
+}
+
+// Practising one clue: rounds drawn from the photos where it was found.
+export function clueRounds(
+  sightings: Sightings,
+  clueId: string,
+  random = Math.random,
+  count = ROUNDS,
+): Round[] {
+  const spots = [...(sightings[clueId]?.examples ?? [])];
+  // Fisher-Yates shuffle, so each practice run visits the spots in a new order.
+  for (let i = spots.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [spots[i], spots[j]] = [spots[j]!, spots[i]!];
+  }
+  return spots
+    .slice(0, count)
+    .map((spot) => ({ country: spot.country, imageId: spot.image }));
 }

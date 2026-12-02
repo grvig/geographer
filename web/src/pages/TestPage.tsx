@@ -17,6 +17,7 @@ import TestSummary from "../components/TestSummary";
 import type { CountryIndex } from "../data/indexSchema";
 import type { Detection } from "../data/shardSchema";
 import { loadAllIndexes } from "../data/loadIndex";
+import { loadSightings, type Sightings } from "../data/loadSightings";
 import {
   distanceKm,
   formatDistance,
@@ -24,7 +25,12 @@ import {
   type Point,
 } from "../lib/scoring";
 import { saveTest, type PastTest } from "../lib/testHistory";
-import { analysedOnly, pickRounds, type Round } from "../lib/testRounds";
+import {
+  analysedOnly,
+  clueRounds,
+  pickRounds,
+  type Round,
+} from "../lib/testRounds";
 import { placeName } from "../lib/places";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
@@ -120,7 +126,7 @@ export default function TestPage() {
   }
 
   function playAgain() {
-    setRounds(pickRounds(indexes));
+    setRounds(chooseRounds(indexes, sightings));
     setResults([]);
     setRound(0);
     setAnswer(null);
@@ -165,14 +171,25 @@ export default function TestPage() {
   // ?places=analysed keeps to analysed photos, so every round shows clues.
   const [params] = useSearchParams();
   const onlyAnalysed = params.get("places") === "analysed";
+  // ?clue=<id> practises one clue on the photos it was found in.
+  const practiseClue = params.get("clue");
+  const [sightings, setSightings] = useState<Sightings>({});
 
-  const start = useEffectEvent((loaded: CountryIndex[]) => {
+  function chooseRounds(pool: CountryIndex[], seen: Sightings) {
+    if (practiseClue) {
+      return clueRounds(seen, practiseClue);
+    }
+    return pickRounds(pool);
+  }
+
+  const start = useEffectEvent((loaded: CountryIndex[], seen: Sightings) => {
     let pool = loaded;
     if (onlyAnalysed) {
       pool = analysedOnly(loaded);
     }
     setIndexes(pool);
-    setRounds(pickRounds(pool));
+    setSightings(seen);
+    setRounds(chooseRounds(pool, seen));
     setResults([]);
     setRound(0);
     setCard(null);
@@ -183,10 +200,10 @@ export default function TestPage() {
   });
 
   useEffect(() => {
-    loadAllIndexes()
-      .then(start)
+    Promise.all([loadAllIndexes(), loadSightings()])
+      .then(([loaded, seen]) => start(loaded, seen))
       .catch(() => setFailed(true));
-  }, [onlyAnalysed]);
+  }, [onlyAnalysed, practiseClue]);
 
   // Space guesses and Enter moves on. A focused button or link already acts on
   // those keys itself, so they're left alone there.
