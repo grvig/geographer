@@ -12,7 +12,9 @@ look-alikes to watch out for.
   places where it was found. Press **?** for the keyboard shortcuts.
 - **Test yourself** is five rounds without outlines: guess each place on a world map for up to
   5,000 points, then see which clues in the photo could have told you. Your past totals are kept
-  in your browser. "Test on analysed places only" keeps to photos that have clues to reveal.
+  in your browser. "Test on analysed places only" keeps to photos that have clues to reveal, the
+  **daily test** is the same five places for everyone each day, and a clue's page can start a test
+  on the places where that clue was found. The summary shows your average by country, weakest first.
 
 Both work on phones: tap "Bigger" to enlarge a map where there is no hover.
 
