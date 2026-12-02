@@ -33,6 +33,7 @@ describe("TestSummary", () => {
           results={results}
           history={history}
           onlyAnalysed={false}
+          daily={false}
           onPlayAgain={onPlayAgain}
         />
       </MemoryRouter>,
@@ -51,6 +52,9 @@ describe("TestSummary", () => {
     expect(
       screen.getByRole("link", { name: "Play only analysed places" }),
     ).toHaveAttribute("href", "/test?places=analysed");
+    expect(
+      screen.getByRole("link", { name: "Today's daily test" }),
+    ).toHaveAttribute("href", "/test?daily");
     expect(screen.getByText("Best so far: 7,200")).toBeInTheDocument();
     expect(screen.getByText("Before this: 7,200 · 4,100")).toBeInTheDocument();
     const byCountry = screen.getByText("By country, weakest first:");

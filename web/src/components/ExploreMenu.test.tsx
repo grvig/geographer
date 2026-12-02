@@ -36,6 +36,9 @@ describe("ExploreMenu", () => {
       "href",
       "/test",
     );
+    expect(
+      screen.getByRole("link", { name: "Today's daily test" }),
+    ).toHaveAttribute("href", "/test?daily");
     expect(screen.getByRole("link", { name: "Clue library" })).toHaveAttribute(
       "href",
       "/clues",

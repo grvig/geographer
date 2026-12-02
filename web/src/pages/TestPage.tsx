@@ -306,6 +306,7 @@ export default function TestPage() {
           results={results}
           history={history}
           onlyAnalysed={onlyAnalysed}
+          daily={daily}
           onPlayAgain={playAgain}
         />
       </div>

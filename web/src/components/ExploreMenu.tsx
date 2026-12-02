@@ -49,6 +49,9 @@ export default function ExploreMenu({ children }: { children?: ReactNode }) {
             <Link to="/test" className={ITEM}>
               Test yourself: 5 rounds
             </Link>
+            <Link to="/test?daily" className={ITEM}>
+              Today's daily test
+            </Link>
             <Link to="/test?places=analysed" className={ITEM}>
               Test on analysed places only
             </Link>

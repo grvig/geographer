@@ -11,6 +11,8 @@ type Props = {
   history: PastTest[];
   // Whether this test kept to analysed photos (?places=analysed).
   onlyAnalysed: boolean;
+  // A daily test is played once, so it offers a free test instead of a replay.
+  daily: boolean;
   onPlayAgain: () => void;
 };
 
@@ -62,6 +64,7 @@ export default function TestSummary({
   results,
   history,
   onlyAnalysed,
+  daily,
   onPlayAgain,
 }: Props) {
   let otherMode = (
@@ -118,14 +121,29 @@ export default function TestSummary({
         </tbody>
       </table>
       <Progress history={history} />
-      <div className="flex items-center gap-4">
-        <button
-          type="button"
-          onClick={onPlayAgain}
-          className="rounded-sm bg-accent px-4 py-2 font-semibold text-paper"
-        >
-          Play again
-        </button>
+      <div className="flex flex-wrap items-center gap-4">
+        {!daily && (
+          <button
+            type="button"
+            onClick={onPlayAgain}
+            className="rounded-sm bg-accent px-4 py-2 font-semibold text-paper"
+          >
+            Play again
+          </button>
+        )}
+        {daily && (
+          <Link
+            to="/test"
+            className="rounded-sm bg-accent px-4 py-2 font-semibold text-paper"
+          >
+            Play a free test
+          </Link>
+        )}
+        {!daily && (
+          <Link to="/test?daily" className="text-accent underline">
+            Today's daily test
+          </Link>
+        )}
         {otherMode}
         <Link to="/" className="text-accent underline">
           Back to exploring
