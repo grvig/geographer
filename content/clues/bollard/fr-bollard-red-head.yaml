@@ -1,0 +1,16 @@
+id: fr-bollard-red-head
+category: bollard
+title: White post with a red head
+visual:
+  description: "A white cylindrical roadside post whose top section is painted red"
+  features: [white cylinder, red top section]
+signifies: "The J1 bis curve post for roads that often get snow: the red top stays visible above the snow. Expect it in the mountains."
+regions:
+  - country: FR
+    strength: typical
+lookalikes: [fr-bollard-red-band]
+tell_apart: "The whole top is red, with no white head above it. Metal posts with a red roof and a plate mark buried power lines, not bends."
+sources:
+  - title: "Legifrance: road sign instruction, roadside posts"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
+status: draft

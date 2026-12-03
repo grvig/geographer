@@ -1,0 +1,18 @@
+id: fr-bollard-red-band
+category: bollard
+title: White post with a red band
+visual:
+  description: "A round white roadside post with a low pointed white head and a wide red reflective band just below it"
+  features: [round white post, pointed head, wide red band]
+signifies: "The J3 post, which marks where a side road joins. One stands on each side of the junction, so they come in pairs along French roads."
+regions:
+  - country: FR
+    strength: typical
+lookalikes: [fr-bollard-white-black-band, fr-bollard-red-slanted-bands]
+tell_apart: "The red band runs level all the way round the post. The level-crossing post has slanted red stripes, and the J6 has a black band."
+sources:
+  - title: "Legifrance: road sign instruction, roadside posts"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
+  - title: "Signlore: bollards"
+    url: https://signlore.org/en/bollards/
+status: draft

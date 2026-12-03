@@ -1,0 +1,18 @@
+id: fr-bollard-grey-collar
+category: bollard
+title: White post with a grey collar
+visual:
+  description: "A white cylindrical roadside post with a silver-grey reflective collar near the top"
+  features: [white cylinder, silver-grey collar]
+signifies: "The J1 post, placed on the outside of a bend. It can also sit on a short bracket fixed to a guardrail."
+regions:
+  - country: FR
+    strength: typical
+lookalikes: [fr-bollard-red-band]
+tell_apart: "The collar looks grey or silver in daylight, not red. Luxembourg's grey-reflector post is wedge-shaped rather than round."
+sources:
+  - title: "Legifrance: road sign instruction, roadside posts"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
+  - title: "Geometas: France"
+    url: https://www.geometas.com/metas/countries/france
+status: draft

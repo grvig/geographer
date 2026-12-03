@@ -8,6 +8,7 @@ signifies: "France's classic edge post, the J6. Each road authority is slowly re
 regions:
   - country: FR
     strength: typical
+lookalikes: [fr-bollard-red-band, fr-bollard-grey-collar]
 tell_apart: "Look at the band. Here it is black and slanted. Swiss posts have a level band, Belgian posts have no band, and Spanish posts are wedges with a yellow-orange reflector."
 references:
   - file: fr-bollard-white-black-band/01.jpg

@@ -1,0 +1,16 @@
+id: fr-bollard-red-slanted-bands
+category: bollard
+title: White post with slanted red stripes
+visual:
+  description: "A white roadside post with one to three slanted red stripes"
+  features: [white post, slanted red stripes]
+signifies: "The J10 post, which warns of a level crossing ahead."
+regions:
+  - country: FR
+    strength: typical
+lookalikes: [fr-bollard-red-band]
+tell_apart: "The stripes are slanted. The junction post has a single level band."
+sources:
+  - title: "Legifrance: road sign instruction, roadside posts"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
+status: draft
