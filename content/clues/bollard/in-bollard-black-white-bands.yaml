@@ -1,0 +1,15 @@
+id: in-bollard-black-white-bands
+category: bollard
+title: Black and white banded post
+visual:
+  description: "A short round roadside post painted in alternating black and white bands"
+  features: [short round post, alternating black and white bands]
+signifies: "India's standard guide post, set 30 to 70 metres apart on the bends of main roads outside towns. Neighbouring countries use similar posts, so it narrows things to South Asia."
+regions:
+  - country: IN
+    strength: typical
+tell_apart: "Nepal's striped concrete posts often have a red top. Bangladesh's are red and white. Sri Lanka's are short wide stones with a black base and white top."
+sources:
+  - title: "IRC:79-2019, road delineators"
+    url: https://law.resource.org/pub/in/bis/irc/irc.gov.in.079.2019.pdf
+status: draft

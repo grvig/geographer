@@ -1,0 +1,14 @@
+id: in-bollard-yellow-median
+category: bollard
+title: Black median marker with yellow panels
+visual:
+  description: "A short black U-shaped flexible post with bright yellow reflective panels, standing in a row on a concrete median"
+  features: [black U-shaped body, yellow reflective panels, on a median]
+signifies: "A modern divided highway in India. They stand 2 metres apart in towns and 5 metres apart between them."
+regions:
+  - country: IN
+    strength: typical
+sources:
+  - title: "IRC:79-2019, road delineators"
+    url: https://law.resource.org/pub/in/bis/irc/irc.gov.in.079.2019.pdf
+status: draft

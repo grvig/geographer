@@ -1,0 +1,18 @@
+id: in-milestone-orange-top
+category: kilometre-marker
+title: Milestone with an orange top
+visual:
+  description: "A short white roadside stone with a rounded top section painted orange"
+  features: [white stone body, orange rounded top]
+signifies: "Marks distance along a rural or village road, many of them built under the national rural roads scheme."
+regions:
+  - country: IN
+    strength: typical
+lookalikes: [in-milestone-yellow-top, in-milestone-green-top]
+tell_apart: "Orange is deeper and redder than the yellow of National Highway stones."
+sources:
+  - title: "IRC SP:20, rural roads manual"
+    url: https://pdfcoffee.com/irc-sp-020-rural-roads-manual-pdf-free.html
+  - title: "Udayavani: why milestones have different colours"
+    url: https://english.udayavani.com/article/why-milestones-on-indian-roads-have-different-colours/812878
+status: draft

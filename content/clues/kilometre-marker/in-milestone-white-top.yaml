@@ -1,0 +1,16 @@
+id: in-milestone-white-top
+category: kilometre-marker
+title: Milestone with a white top
+visual:
+  description: "A short white roadside stone with a plain white rounded top and black lettering"
+  features: [white stone body, white rounded top, black lettering]
+signifies: "Marks distance along a district road. A weaker hint than the coloured tops, since plain white markers exist in many countries."
+regions:
+  - country: IN
+    strength: also-seen
+lookalikes: [in-milestone-yellow-top]
+tell_apart: "Look for a place name in Hindi or the local script above a distance in Western digits."
+sources:
+  - title: "Road furniture, after the IRC:8 code"
+    url: https://www.yogipwd.com/2025/06/road-furniture.html
+status: draft
