@@ -1,0 +1,18 @@
+id: fr-kilometre-marker-red-top
+category: kilometre-marker
+title: Kilometre marker with a red top
+visual:
+  description: "A white roadside marker block with a rounded red top showing a road number in white"
+  features: [white block, rounded red top, white road number such as N7]
+signifies: "Counts the kilometres along a national road, an 'N' road run by the state. A red top on a D road usually means an old national road that was handed to the département and never repainted."
+regions:
+  - country: FR
+    strength: typical
+lookalikes: [fr-kilometre-marker-yellow-top]
+tell_apart: "Red top with a road number starting with N, against yellow with D for departmental roads."
+sources:
+  - title: "Ornikar: road markers"
+    url: https://ornikar.com/code/cours/signalisation/verticale/bornes
+  - title: "Wikipedia (French): road markers"
+    url: https://fr.wikipedia.org/wiki/Borne_routi%C3%A8re
+status: draft

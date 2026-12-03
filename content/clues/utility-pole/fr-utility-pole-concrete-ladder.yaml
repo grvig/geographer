@@ -1,0 +1,17 @@
+id: fr-utility-pole-concrete-ladder
+category: utility-pole
+title: Concrete pole with recessed rungs
+visual:
+  description: "A grey reinforced concrete utility pole whose faces have recessed rungs or indents, with no holes through it"
+  features: [grey concrete, recessed rungs, no see-through holes]
+signifies: "A power distribution pole, usually of Enedis. It often stands near a wooden telephone pole."
+regions:
+  - country: FR
+    strength: also-seen
+tell_apart: "The rungs are indents, not slots or holes. Spain and Senegal use the same design. Poles you can see through point to Hungary, Romania or Poland."
+sources:
+  - title: "Geometas: poles"
+    url: https://geometas.com/metas/categories/poles
+  - title: "GeoCoach: poles"
+    url: https://www.geocoach.me/theory/meta/poles
+status: draft

@@ -1,0 +1,17 @@
+id: fr-utility-pole-blue-label
+category: utility-pole
+title: Wooden pole with a blue label
+visual:
+  description: "A thin wooden utility pole with a bevelled top and a small blue numbered label partway up"
+  features: [wooden pole, bevelled top, small blue label]
+signifies: "A telephone pole of Orange, the French phone operator, whose rules put a numbered blue label on every one. Other small tags may sit near it: a yellow triangle, orange, black or green labels."
+regions:
+  - country: FR
+    strength: typical
+tell_apart: "Neighbouring countries label their poles in white or other colours. The only other place known for blue pole labels is Queensland, Australia."
+sources:
+  - title: "Orange engineering rules for overhead supports"
+    url: https://www.vendeenumerique.fr/media/annexe_2b__regles_dingenierie_appuis_aeriens__087575900_1528_06092018.pdf
+  - title: "GeoCoach: poles"
+    url: https://www.geocoach.me/theory/meta/poles
+status: draft
