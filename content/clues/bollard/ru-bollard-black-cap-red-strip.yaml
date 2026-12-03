@@ -1,0 +1,18 @@
+id: ru-bollard-black-cap-red-strip
+category: bollard
+title: White post with a black cap and red strip
+visual:
+  description: "A white roadside post with a flat black band at the top and a narrow vertical red reflector just below it"
+  features: [white post, flat black top band, narrow red reflector]
+signifies: "Russia's standard signal post. On the right-hand side of the road the red reflector faces the driver. The same post is used in Kazakhstan and Georgia, so it points to the former Soviet countries rather than Russia alone."
+regions:
+  - country: RU
+    strength: also-seen
+lookalikes: [ru-bollard-slanted-band, fr-bollard-white-black-band]
+tell_apart: "The black band is level and the reflector is a thin red strip. Ukraine's post has a slanted band with a wide red rectangle. The French J6 has a slanted band with a white reflector."
+sources:
+  - title: "GOST R 50970-2011, signal posts"
+    url: https://meganorm.ru/Data2/1/4293806/4293806271.htm
+  - title: "Signlore: bollards"
+    url: https://signlore.org/en/bollards/
+status: draft

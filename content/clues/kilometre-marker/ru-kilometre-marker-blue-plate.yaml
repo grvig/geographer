@@ -1,0 +1,18 @@
+id: ru-kilometre-marker-blue-plate
+category: kilometre-marker
+title: Small blue plate with numbers
+visual:
+  description: "A small blue rectangular roadside plate with white numerals and no letters"
+  features: [small blue plate, white numerals only]
+signifies: "Russia's kilometre sign, which gives the distance from the start of the road. Motorways use a green one."
+regions:
+  - country: RU
+    strength: typical
+lookalikes: [br-kilometre-marker-blue-plate]
+tell_apart: "Numbers only. Brazil's blue plate is larger and says 'km', inside a white border."
+sources:
+  - title: "GOST R 52290-2004, road signs"
+    url: https://legalacts.ru/doc/gost-r-52290-2004-natsionalnyi-standart-rossiiskoi-federatsii/
+  - title: "Geometas: Russia"
+    url: https://www.geometas.com/metas/countries/russia
+status: draft

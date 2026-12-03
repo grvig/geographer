@@ -8,6 +8,8 @@ signifies: "A Brazilian road kilometre sign. On federal roads the count restarts
 regions:
   - country: BR
     strength: typical
+lookalikes: [ru-kilometre-marker-blue-plate]
+tell_apart: "Look for 'km' and the white border. Russia's plate is smaller and shows numbers only."
 sources:
   - title: "CONTRAN sign manual, volume III"
     url: https://www.mobilize.org.br/midias/pesquisas/manual-brasileiro-de-sinalizacao-vol-iii-projeto.pdf

@@ -1,0 +1,29 @@
+id: ru-bollard-flag
+category: bollard
+title: Flag-shaped white post
+visual:
+  description: "A thin flat white plate fixed to the side of an upright stick, like a small flag"
+  features: [thin white plate, fixed to one side of a stick]
+signifies: "Only found in Russia, from about Omsk eastwards through Siberia and the Far East. Ordinary posts are still common there too."
+regions:
+  - country: RU
+    admin1: Omsk
+    strength: only
+  - country: RU
+    admin1: Novosibirsk
+    strength: only
+  - country: RU
+    admin1: Kemerovo
+    strength: only
+  - country: RU
+    admin1: Irkutsk
+    strength: only
+  - country: RU
+    admin1: Primorskiy
+    strength: only
+sources:
+  - title: "Plonk It: Russia"
+    url: https://www.plonkit.net/russia
+  - title: "GeoCoach: world bollards"
+    url: https://www.geocoach.me/maps/027b9391-6ab0-406a-9271-ecf49022e0ae/geocoach-world-bollards-0c9b8d10
+status: draft
