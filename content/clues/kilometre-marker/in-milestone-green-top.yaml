@@ -11,6 +11,8 @@ regions:
 lookalikes: [in-milestone-yellow-top]
 tell_apart: "Check the colour of the top: green for State Highways, yellow for National Highways."
 sources:
+  - title: "Road furniture, after the IRC:8 code"
+    url: https://www.yogipwd.com/2025/06/road-furniture.html
   - title: "Plonk It: India"
     url: https://www.plonkit.net/india
 status: draft

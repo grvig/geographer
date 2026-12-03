@@ -1,13 +1,14 @@
 id: fr-bollard-white-black-band
 category: bollard
-title: White bollard with a dark band
+title: White post with a slanted black band
 visual:
-  description: "A white roadside post with a sloped top and a dark band near the top that holds a reflector"
-  features: [white post, sloped top, dark band near the top]
-signifies: "The usual roadside bollard on French country roads. Spotting one is a strong hint that you are in France."
+  description: "A white roadside post with a triangular section and a sloped top, crossed near the top by a black band slanted toward the road that holds one white rectangular reflector"
+  features: [white post, sloped top, black band slanted toward the road, white reflector]
+signifies: "France's classic edge post, the J6. Each road authority is slowly removing them, so some roads have long rows of them and others none at all."
 regions:
   - country: FR
     strength: typical
+tell_apart: "Look at the band. Here it is black and slanted. Swiss posts have a level band, Belgian posts have no band, and Spanish posts are wedges with a yellow-orange reflector."
 references:
   - file: fr-bollard-white-black-band/01.jpg
     mapillary_image_id: "1179044179233282"
@@ -26,6 +27,8 @@ references:
     creator: "Pierre_mlt"
     captured_at: "2020-10-23"
 sources:
+  - title: "Legifrance: road sign instruction, roadside posts"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
   - title: "Plonk It: France"
     url: https://www.plonkit.net/france
 status: draft

@@ -82,7 +82,7 @@ def test_clues_for_the_relabel_picker(world):
     assert {
         "id": BOLLARD,
         "category": "bollard",
-        "title": "White bollard with a dark band",
+        "title": "White post with a slanted black band",
     } in clues
 
 

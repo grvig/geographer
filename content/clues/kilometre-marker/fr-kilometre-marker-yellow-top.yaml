@@ -20,6 +20,8 @@ references:
     creator: "mprins"
     captured_at: "2019-09-20"
 sources:
+  - title: "Ornikar: road markers"
+    url: https://ornikar.com/code/cours/signalisation/verticale/bornes
   - title: "Plonk It: France"
     url: https://www.plonkit.net/france
 status: draft
