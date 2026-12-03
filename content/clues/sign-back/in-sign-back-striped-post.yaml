@@ -1,0 +1,16 @@
+id: in-sign-back-striped-post
+category: sign-back
+title: Grey sign back on a striped post
+visual:
+  description: "The grey back of a road sign on a post painted in black and white bands, with black at the bottom"
+  features: [grey back, black and white banded post, black bottom band]
+signifies: "Indian road signs stand on posts banded black and white, and the backs are grey. Bangladesh, Nepal, Sri Lanka and Malaysia stripe their posts too, so it points to South Asia rather than India alone."
+regions:
+  - country: IN
+    strength: also-seen
+sources:
+  - title: "IRC:67-2012, road signs"
+    url: https://law.resource.org/pub/in/bis/irc/irc.gov.in.067.2012.pdf
+  - title: "NHAI technical specification, volume II"
+    url: https://nhai.gov.in/nhai/Doc/27feb12/vol-II.pdf
+status: draft

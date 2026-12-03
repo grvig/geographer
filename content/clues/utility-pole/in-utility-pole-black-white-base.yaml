@@ -1,0 +1,15 @@
+id: in-utility-pole-black-white-base
+category: utility-pole
+title: Pole with a black and white banded base
+visual:
+  description: "A utility pole beside the road with black and white horizontal bands painted around its lower part"
+  features: [black and white bands, lower part of the pole]
+signifies: "India's road code asks for these bands on poles close to the road, up to about 1.25 metres high."
+regions:
+  - country: IN
+    strength: typical
+tell_apart: "Delhi and Bihar paint their poles black and yellow instead."
+sources:
+  - title: "IRC:35-2015, road markings"
+    url: https://law.resource.org/pub/in/bis/irc/irc.gov.in.035.2015.pdf
+status: draft
