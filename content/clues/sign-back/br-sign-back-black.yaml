@@ -1,0 +1,17 @@
+id: br-sign-back-black
+category: sign-back
+title: Matte black sign back
+visual:
+  description: "The back of a road sign painted matte black"
+  features: [matte black back]
+signifies: "Brazil's sign manual has the back of every official sign painted matte black. Together with yellow centre lines, it is very nearly certain to be Brazil."
+regions:
+  - country: BR
+    strength: typical
+tell_apart: "Colombia's sign backs have a grey cross pattern."
+sources:
+  - title: "CONTRAN sign manual, volume I"
+    url: https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/microsoft-word-01-mbst-vol-i-sin-vert-regulamenta_347_343o.pdf
+  - title: "GeoTips: South America"
+    url: https://geotips.net/south-america
+status: draft

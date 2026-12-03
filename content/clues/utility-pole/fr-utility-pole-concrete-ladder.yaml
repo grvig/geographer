@@ -8,6 +8,7 @@ signifies: "A power distribution pole, usually of Enedis. It often stands near a
 regions:
   - country: FR
     strength: also-seen
+lookalikes: [br-utility-pole-concrete-ladder]
 tell_apart: "The rungs are indents, not slots or holes. Spain and Senegal use the same design. Poles you can see through point to Hungary, Romania or Poland."
 sources:
   - title: "Geometas: poles"

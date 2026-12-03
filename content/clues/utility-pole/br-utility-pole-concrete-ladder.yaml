@@ -1,0 +1,18 @@
+id: br-utility-pole-concrete-ladder
+category: utility-pole
+title: Concrete ladder pole
+visual:
+  description: "A flat rectangular concrete utility pole whose lower part has long vertical slots separated by rungs, like a ladder, with small round holes near the top"
+  features: [flat concrete pole, long slots with rungs, small holes near the top]
+signifies: "The classic Brazilian power pole, found all over the country. The base is the easiest part to recognise."
+regions:
+  - country: BR
+    strength: typical
+lookalikes: [fr-utility-pole-concrete-ladder]
+tell_apart: "The slots go right through the pole. Chile's similar poles have only one or two large openings at the base, Argentina's are A-shaped, and French ones have shallow indents."
+sources:
+  - title: "Geometas: poles"
+    url: https://geometas.com/metas/categories/poles
+  - title: "GeoTips: South America"
+    url: https://geotips.net/south-america
+status: draft

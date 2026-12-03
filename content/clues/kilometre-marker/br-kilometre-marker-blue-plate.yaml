@@ -1,0 +1,16 @@
+id: br-kilometre-marker-blue-plate
+category: kilometre-marker
+title: Blue kilometre plate
+visual:
+  description: "A blue rectangular roadside plate with a white inner border, showing 'km' and a number in white"
+  features: [blue plate, white inner border, km and a number]
+signifies: "A Brazilian road kilometre sign. On federal roads the count restarts at each state border, and a panel below can name the state."
+regions:
+  - country: BR
+    strength: typical
+sources:
+  - title: "CONTRAN sign manual, volume III"
+    url: https://www.mobilize.org.br/midias/pesquisas/manual-brasileiro-de-sinalizacao-vol-iii-projeto.pdf
+  - title: "Plonk It: Brazil"
+    url: https://www.plonkit.net/brazil
+status: draft
