@@ -34,24 +34,260 @@
   ],
   "clues": [
     {
-      "id": "fr-bollard-white-black-band",
-      "category": "bollard",
-      "title": "White bollard with a dark band",
+      "id": "br-kilometre-marker-blue-plate",
+      "category": "kilometre-marker",
+      "title": "Blue kilometre plate",
       "visual": {
-        "description": "A white roadside post with a sloped top and a dark band near the top that holds a reflector",
+        "description": "A blue rectangular roadside plate with a white inner border, showing 'km' and a number in white",
         "features": [
-          "white post",
-          "sloped top",
-          "dark band near the top"
+          "blue plate",
+          "white inner border",
+          "km and a number"
         ]
       },
-      "signifies": "The usual roadside bollard on French country roads. Spotting one is a strong hint that you are in France.",
+      "signifies": "A Brazilian road kilometre sign. On federal roads the count restarts at each state border, and a panel below can name the state.",
+      "regions": [
+        {
+          "country": "BR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "ru-kilometre-marker-blue-plate"
+      ],
+      "tell_apart": "Look for 'km' and the white border. Russia's plate is smaller and shows numbers only.",
+      "sources": [
+        {
+          "title": "CONTRAN sign manual, volume III",
+          "url": "https://www.mobilize.org.br/midias/pesquisas/manual-brasileiro-de-sinalizacao-vol-iii-projeto.pdf"
+        },
+        {
+          "title": "Plonk It: Brazil",
+          "url": "https://www.plonkit.net/brazil"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "br-sign-back-black",
+      "category": "sign-back",
+      "title": "Matte black sign back",
+      "visual": {
+        "description": "The back of a road sign painted matte black",
+        "features": [
+          "matte black back"
+        ]
+      },
+      "signifies": "Brazil's sign manual has the back of every official sign painted matte black. Together with yellow centre lines, it is very nearly certain to be Brazil.",
+      "regions": [
+        {
+          "country": "BR",
+          "strength": "typical"
+        }
+      ],
+      "tell_apart": "Colombia's sign backs have a grey cross pattern.",
+      "sources": [
+        {
+          "title": "CONTRAN sign manual, volume I",
+          "url": "https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/microsoft-word-01-mbst-vol-i-sin-vert-regulamenta_347_343o.pdf"
+        },
+        {
+          "title": "GeoTips: South America",
+          "url": "https://geotips.net/south-america"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "br-utility-pole-concrete-ladder",
+      "category": "utility-pole",
+      "title": "Concrete ladder pole",
+      "visual": {
+        "description": "A flat rectangular concrete utility pole whose lower part has long vertical slots separated by rungs, like a ladder, with small round holes near the top",
+        "features": [
+          "flat concrete pole",
+          "long slots with rungs",
+          "small holes near the top"
+        ]
+      },
+      "signifies": "The classic Brazilian power pole, found all over the country. The base is the easiest part to recognise.",
+      "regions": [
+        {
+          "country": "BR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-utility-pole-concrete-ladder"
+      ],
+      "tell_apart": "The slots go right through the pole. Chile's similar poles have only one or two large openings at the base, Argentina's are A-shaped, and French ones have shallow indents.",
+      "sources": [
+        {
+          "title": "Geometas: poles",
+          "url": "https://geometas.com/metas/categories/poles"
+        },
+        {
+          "title": "GeoTips: South America",
+          "url": "https://geotips.net/south-america"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-bollard-grey-collar",
+      "category": "bollard",
+      "title": "White post with a grey collar",
+      "visual": {
+        "description": "A white cylindrical roadside post with a silver-grey reflective collar near the top",
+        "features": [
+          "white cylinder",
+          "silver-grey collar"
+        ]
+      },
+      "signifies": "The J1 post, placed on the outside of a bend. It can also sit on a short bracket fixed to a guardrail.",
       "regions": [
         {
           "country": "FR",
           "strength": "typical"
         }
       ],
+      "lookalikes": [
+        "fr-bollard-red-band"
+      ],
+      "tell_apart": "The collar looks grey or silver in daylight, not red. Luxembourg's grey-reflector post is wedge-shaped rather than round.",
+      "sources": [
+        {
+          "title": "Legifrance: road sign instruction, roadside posts",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/"
+        },
+        {
+          "title": "Geometas: France",
+          "url": "https://www.geometas.com/metas/countries/france"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-bollard-red-band",
+      "category": "bollard",
+      "title": "White post with a red band",
+      "visual": {
+        "description": "A round white roadside post with a low pointed white head and a wide red reflective band just below it",
+        "features": [
+          "round white post",
+          "pointed head",
+          "wide red band"
+        ]
+      },
+      "signifies": "The J3 post, which marks where a side road joins. One stands on each side of the junction, so they come in pairs along French roads.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-bollard-white-black-band",
+        "fr-bollard-red-slanted-bands"
+      ],
+      "tell_apart": "The red band runs level all the way round the post. The level-crossing post has slanted red stripes, and the J6 has a black band.",
+      "sources": [
+        {
+          "title": "Legifrance: road sign instruction, roadside posts",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/"
+        },
+        {
+          "title": "Signlore: bollards",
+          "url": "https://signlore.org/en/bollards/"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-bollard-red-head",
+      "category": "bollard",
+      "title": "White post with a red head",
+      "visual": {
+        "description": "A white cylindrical roadside post whose top section is painted red",
+        "features": [
+          "white cylinder",
+          "red top section"
+        ]
+      },
+      "signifies": "The J1 bis curve post for roads that often get snow: the red top stays visible above the snow. Expect it in the mountains.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-bollard-red-band"
+      ],
+      "tell_apart": "The whole top is red, with no white head above it. Metal posts with a red roof and a plate mark buried power lines, not bends.",
+      "sources": [
+        {
+          "title": "Legifrance: road sign instruction, roadside posts",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-bollard-red-slanted-bands",
+      "category": "bollard",
+      "title": "White post with slanted red stripes",
+      "visual": {
+        "description": "A white roadside post with one to three slanted red stripes",
+        "features": [
+          "white post",
+          "slanted red stripes"
+        ]
+      },
+      "signifies": "The J10 post, which warns of a level crossing ahead.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-bollard-red-band"
+      ],
+      "tell_apart": "The stripes are slanted. The junction post has a single level band.",
+      "sources": [
+        {
+          "title": "Legifrance: road sign instruction, roadside posts",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-bollard-white-black-band",
+      "category": "bollard",
+      "title": "White post with a slanted black band",
+      "visual": {
+        "description": "A white roadside post with a triangular section and a sloped top, crossed near the top by a black band slanted toward the road that holds one white rectangular reflector",
+        "features": [
+          "white post",
+          "sloped top",
+          "black band slanted toward the road",
+          "white reflector"
+        ]
+      },
+      "signifies": "France's classic edge post, the J6. Each road authority is slowly removing them, so some roads have long rows of them and others none at all.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-bollard-red-band",
+        "fr-bollard-grey-collar"
+      ],
+      "tell_apart": "Look at the band. Here it is black and slanted. Swiss posts have a level band, Belgian posts have no band, and Spanish posts are wedges with a yellow-orange reflector.",
       "references": [
         {
           "file": "fr-bollard-white-black-band/01.jpg",
@@ -80,8 +316,47 @@
       ],
       "sources": [
         {
+          "title": "Legifrance: road sign instruction, roadside posts",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/"
+        },
+        {
           "title": "Plonk It: France",
           "url": "https://www.plonkit.net/france"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-kilometre-marker-red-top",
+      "category": "kilometre-marker",
+      "title": "Kilometre marker with a red top",
+      "visual": {
+        "description": "A white roadside marker block with a rounded red top showing a road number in white",
+        "features": [
+          "white block",
+          "rounded red top",
+          "white road number such as N7"
+        ]
+      },
+      "signifies": "Counts the kilometres along a national road, an 'N' road run by the state. A red top on a D road usually means an old national road that was handed to the département and never repainted.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-kilometre-marker-yellow-top"
+      ],
+      "tell_apart": "Red top with a road number starting with N, against yellow with D for departmental roads.",
+      "sources": [
+        {
+          "title": "Ornikar: road markers",
+          "url": "https://ornikar.com/code/cours/signalisation/verticale/bornes"
+        },
+        {
+          "title": "Wikipedia (French): road markers",
+          "url": "https://fr.wikipedia.org/wiki/Borne_routi%C3%A8re"
         }
       ],
       "status": "draft"
@@ -106,7 +381,8 @@
         }
       ],
       "lookalikes": [
-        "in-milestone-yellow-top"
+        "in-milestone-yellow-top",
+        "fr-kilometre-marker-red-top"
       ],
       "tell_apart": "Read the yellow top. Here it holds only the road number, starting with D. An Indian highway milestone has the highway number on top and a place name with its distance in kilometres on the white body.",
       "references": [
@@ -125,8 +401,133 @@
       ],
       "sources": [
         {
+          "title": "Ornikar: road markers",
+          "url": "https://ornikar.com/code/cours/signalisation/verticale/bornes"
+        },
+        {
           "title": "Plonk It: France",
           "url": "https://www.plonkit.net/france"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-utility-pole-blue-label",
+      "category": "utility-pole",
+      "title": "Wooden pole with a blue label",
+      "visual": {
+        "description": "A thin wooden utility pole with a bevelled top and a small blue numbered label partway up",
+        "features": [
+          "wooden pole",
+          "bevelled top",
+          "small blue label"
+        ]
+      },
+      "signifies": "A telephone pole of Orange, the French phone operator, whose rules put a numbered blue label on every one. Other small tags may sit near it: a yellow triangle, orange, black or green labels.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        }
+      ],
+      "tell_apart": "Neighbouring countries label their poles in white or other colours. The only other place known for blue pole labels is Queensland, Australia.",
+      "sources": [
+        {
+          "title": "Orange engineering rules for overhead supports",
+          "url": "https://www.vendeenumerique.fr/media/annexe_2b__regles_dingenierie_appuis_aeriens__087575900_1528_06092018.pdf"
+        },
+        {
+          "title": "GeoCoach: poles",
+          "url": "https://www.geocoach.me/theory/meta/poles"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-utility-pole-concrete-ladder",
+      "category": "utility-pole",
+      "title": "Concrete pole with recessed rungs",
+      "visual": {
+        "description": "A grey reinforced concrete utility pole whose faces have recessed rungs or indents, with no holes through it",
+        "features": [
+          "grey concrete",
+          "recessed rungs",
+          "no see-through holes"
+        ]
+      },
+      "signifies": "A power distribution pole, usually of Enedis. It often stands near a wooden telephone pole.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "also-seen"
+        }
+      ],
+      "lookalikes": [
+        "br-utility-pole-concrete-ladder"
+      ],
+      "tell_apart": "The rungs are indents, not slots or holes. Spain and Senegal use the same design. Poles you can see through point to Hungary, Romania or Poland.",
+      "sources": [
+        {
+          "title": "Geometas: poles",
+          "url": "https://geometas.com/metas/categories/poles"
+        },
+        {
+          "title": "GeoCoach: poles",
+          "url": "https://www.geocoach.me/theory/meta/poles"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "in-bollard-black-white-bands",
+      "category": "bollard",
+      "title": "Black and white banded post",
+      "visual": {
+        "description": "A short round roadside post painted in alternating black and white bands",
+        "features": [
+          "short round post",
+          "alternating black and white bands"
+        ]
+      },
+      "signifies": "India's standard guide post, set 30 to 70 metres apart on the bends of main roads outside towns. Neighbouring countries use similar posts, so it narrows things to South Asia.",
+      "regions": [
+        {
+          "country": "IN",
+          "strength": "typical"
+        }
+      ],
+      "tell_apart": "Nepal's striped concrete posts often have a red top. Bangladesh's are red and white. Sri Lanka's are short wide stones with a black base and white top.",
+      "sources": [
+        {
+          "title": "IRC:79-2019, road delineators",
+          "url": "https://law.resource.org/pub/in/bis/irc/irc.gov.in.079.2019.pdf"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "in-bollard-yellow-median",
+      "category": "bollard",
+      "title": "Black median marker with yellow panels",
+      "visual": {
+        "description": "A short black U-shaped flexible post with bright yellow reflective panels, standing in a row on a concrete median",
+        "features": [
+          "black U-shaped body",
+          "yellow reflective panels",
+          "on a median"
+        ]
+      },
+      "signifies": "A modern divided highway in India. They stand 2 metres apart in towns and 5 metres apart between them.",
+      "regions": [
+        {
+          "country": "IN",
+          "strength": "typical"
+        }
+      ],
+      "sources": [
+        {
+          "title": "IRC:79-2019, road delineators",
+          "url": "https://law.resource.org/pub/in/bis/irc/irc.gov.in.079.2019.pdf"
         }
       ],
       "status": "draft"
@@ -155,8 +556,78 @@
       "tell_apart": "Check the colour of the top: green for State Highways, yellow for National Highways.",
       "sources": [
         {
+          "title": "Road furniture, after the IRC:8 code",
+          "url": "https://www.yogipwd.com/2025/06/road-furniture.html"
+        },
+        {
           "title": "Plonk It: India",
           "url": "https://www.plonkit.net/india"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "in-milestone-orange-top",
+      "category": "kilometre-marker",
+      "title": "Milestone with an orange top",
+      "visual": {
+        "description": "A short white roadside stone with a rounded top section painted orange",
+        "features": [
+          "white stone body",
+          "orange rounded top"
+        ]
+      },
+      "signifies": "Marks distance along a rural or village road, many of them built under the national rural roads scheme.",
+      "regions": [
+        {
+          "country": "IN",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "in-milestone-yellow-top",
+        "in-milestone-green-top"
+      ],
+      "tell_apart": "Orange is deeper and redder than the yellow of National Highway stones.",
+      "sources": [
+        {
+          "title": "IRC SP:20, rural roads manual",
+          "url": "https://pdfcoffee.com/irc-sp-020-rural-roads-manual-pdf-free.html"
+        },
+        {
+          "title": "Udayavani: why milestones have different colours",
+          "url": "https://english.udayavani.com/article/why-milestones-on-indian-roads-have-different-colours/812878"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "in-milestone-white-top",
+      "category": "kilometre-marker",
+      "title": "Milestone with a white top",
+      "visual": {
+        "description": "A short white roadside stone with a plain white rounded top and black lettering",
+        "features": [
+          "white stone body",
+          "white rounded top",
+          "black lettering"
+        ]
+      },
+      "signifies": "Marks distance along a district road. A weaker hint than the coloured tops, since plain white markers exist in many countries.",
+      "regions": [
+        {
+          "country": "IN",
+          "strength": "also-seen"
+        }
+      ],
+      "lookalikes": [
+        "in-milestone-yellow-top"
+      ],
+      "tell_apart": "Look for a place name in Hindi or the local script above a distance in Western digits.",
+      "sources": [
+        {
+          "title": "Road furniture, after the IRC:8 code",
+          "url": "https://www.yogipwd.com/2025/06/road-furniture.html"
         }
       ],
       "status": "draft"
@@ -183,11 +654,230 @@
         "in-milestone-green-top",
         "fr-kilometre-marker-yellow-top"
       ],
-      "tell_apart": "Check the colour of the top: yellow for National Highways, green for State Highways. French departmental markers also have yellow tops, but they show only a road number starting with D, with no place name or distance on the body.",
+      "tell_apart": "Check the colour of the top: yellow for National Highways, green for State Highways. French departmental markers also have yellow tops, but they show only a road number starting with D. Indian stones name the next town in Hindi or the local script, with Western digits.",
       "sources": [
+        {
+          "title": "Road furniture, after the IRC:8 code",
+          "url": "https://www.yogipwd.com/2025/06/road-furniture.html"
+        },
         {
           "title": "Plonk It: India",
           "url": "https://www.plonkit.net/india"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "in-sign-back-striped-post",
+      "category": "sign-back",
+      "title": "Grey sign back on a striped post",
+      "visual": {
+        "description": "The grey back of a road sign on a post painted in black and white bands, with black at the bottom",
+        "features": [
+          "grey back",
+          "black and white banded post",
+          "black bottom band"
+        ]
+      },
+      "signifies": "Indian road signs stand on posts banded black and white, and the backs are grey. Bangladesh, Nepal, Sri Lanka and Malaysia stripe their posts too, so it points to South Asia rather than India alone.",
+      "regions": [
+        {
+          "country": "IN",
+          "strength": "also-seen"
+        }
+      ],
+      "sources": [
+        {
+          "title": "IRC:67-2012, road signs",
+          "url": "https://law.resource.org/pub/in/bis/irc/irc.gov.in.067.2012.pdf"
+        },
+        {
+          "title": "NHAI technical specification, volume II",
+          "url": "https://nhai.gov.in/nhai/Doc/27feb12/vol-II.pdf"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "in-utility-pole-black-white-base",
+      "category": "utility-pole",
+      "title": "Pole with a black and white banded base",
+      "visual": {
+        "description": "A utility pole beside the road with black and white horizontal bands painted around its lower part",
+        "features": [
+          "black and white bands",
+          "lower part of the pole"
+        ]
+      },
+      "signifies": "India's road code asks for these bands on poles close to the road, up to about 1.25 metres high.",
+      "regions": [
+        {
+          "country": "IN",
+          "strength": "typical"
+        }
+      ],
+      "tell_apart": "Delhi and Bihar paint their poles black and yellow instead.",
+      "sources": [
+        {
+          "title": "IRC:35-2015, road markings",
+          "url": "https://law.resource.org/pub/in/bis/irc/irc.gov.in.035.2015.pdf"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ru-bollard-black-cap-red-strip",
+      "category": "bollard",
+      "title": "White post with a black cap and red strip",
+      "visual": {
+        "description": "A white roadside post with a flat black band at the top and a narrow vertical red reflector just below it",
+        "features": [
+          "white post",
+          "flat black top band",
+          "narrow red reflector"
+        ]
+      },
+      "signifies": "Russia's standard signal post. On the right-hand side of the road the red reflector faces the driver. The same post is used in Kazakhstan and Georgia, so it points to the former Soviet countries rather than Russia alone.",
+      "regions": [
+        {
+          "country": "RU",
+          "strength": "also-seen"
+        }
+      ],
+      "lookalikes": [
+        "ru-bollard-slanted-band",
+        "fr-bollard-white-black-band"
+      ],
+      "tell_apart": "The black band is level and the reflector is a thin red strip. Ukraine's post has a slanted band with a wide red rectangle. The French J6 has a slanted band with a white reflector.",
+      "sources": [
+        {
+          "title": "GOST R 50970-2011, signal posts",
+          "url": "https://meganorm.ru/Data2/1/4293806/4293806271.htm"
+        },
+        {
+          "title": "Signlore: bollards",
+          "url": "https://signlore.org/en/bollards/"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ru-bollard-flag",
+      "category": "bollard",
+      "title": "Flag-shaped white post",
+      "visual": {
+        "description": "A thin flat white plate fixed to the side of an upright stick, like a small flag",
+        "features": [
+          "thin white plate",
+          "fixed to one side of a stick"
+        ]
+      },
+      "signifies": "Only found in Russia, from about Omsk eastwards through Siberia and the Far East. Ordinary posts are still common there too.",
+      "regions": [
+        {
+          "country": "RU",
+          "admin1": "Omsk",
+          "strength": "only"
+        },
+        {
+          "country": "RU",
+          "admin1": "Novosibirsk",
+          "strength": "only"
+        },
+        {
+          "country": "RU",
+          "admin1": "Kemerovo",
+          "strength": "only"
+        },
+        {
+          "country": "RU",
+          "admin1": "Irkutsk",
+          "strength": "only"
+        },
+        {
+          "country": "RU",
+          "admin1": "Primorskiy",
+          "strength": "only"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Plonk It: Russia",
+          "url": "https://www.plonkit.net/russia"
+        },
+        {
+          "title": "GeoCoach: world bollards",
+          "url": "https://www.geocoach.me/maps/027b9391-6ab0-406a-9271-ecf49022e0ae/geocoach-world-bollards-0c9b8d10"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ru-bollard-slanted-band",
+      "category": "bollard",
+      "title": "Bevelled post with a slanted black band",
+      "visual": {
+        "description": "A white roadside post with a top cut at an angle and a black band slanted parallel to it, holding a reflector",
+        "features": [
+          "white post",
+          "bevelled top",
+          "slanted black band"
+        ]
+      },
+      "signifies": "An older Russian post design that is still common. It is shared with other former Soviet countries.",
+      "regions": [
+        {
+          "country": "RU",
+          "strength": "also-seen"
+        }
+      ],
+      "lookalikes": [
+        "ru-bollard-black-cap-red-strip",
+        "fr-bollard-white-black-band"
+      ],
+      "tell_apart": "Russian reflectors are red on the right and white on the left. The Baltic states use white, orange or yellow ones, and the French J6 a white one.",
+      "sources": [
+        {
+          "title": "GOST R 50970-96, signal posts",
+          "url": "https://meganorm.ru/Data2/1/4294819/4294819152.htm"
+        },
+        {
+          "title": "Signlore: bollards",
+          "url": "https://signlore.org/en/bollards/"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "ru-kilometre-marker-blue-plate",
+      "category": "kilometre-marker",
+      "title": "Small blue plate with numbers",
+      "visual": {
+        "description": "A small blue rectangular roadside plate with white numerals and no letters",
+        "features": [
+          "small blue plate",
+          "white numerals only"
+        ]
+      },
+      "signifies": "Russia's kilometre sign, which gives the distance from the start of the road. Motorways use a green one.",
+      "regions": [
+        {
+          "country": "RU",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "br-kilometre-marker-blue-plate"
+      ],
+      "tell_apart": "Numbers only. Brazil's blue plate is larger and says 'km', inside a white border.",
+      "sources": [
+        {
+          "title": "GOST R 52290-2004, road signs",
+          "url": "https://legalacts.ru/doc/gost-r-52290-2004-natsionalnyi-standart-rossiiskoi-federatsii/"
+        },
+        {
+          "title": "Geometas: Russia",
+          "url": "https://www.geometas.com/metas/countries/russia"
         }
       ],
       "status": "draft"
