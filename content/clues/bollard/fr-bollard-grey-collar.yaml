@@ -27,6 +27,10 @@ references:
     mapillary_image_id: "214469236905788"
     creator: "Pierre_mlt"
     captured_at: "2020-10-23"
+  - file: fr-bollard-grey-collar/05.jpg
+    mapillary_image_id: "1579871612539213"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
 sources:
   - title: "Legifrance: road sign instruction, roadside posts"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/

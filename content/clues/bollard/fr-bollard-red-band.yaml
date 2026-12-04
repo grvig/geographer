@@ -10,6 +10,19 @@ regions:
     strength: typical
 lookalikes: [fr-bollard-white-black-band, fr-bollard-red-slanted-bands]
 tell_apart: "The red band runs level all the way round the post. The level-crossing post has slanted red stripes, and the J6 has a black band."
+references:
+  - file: fr-bollard-red-band/01.jpg
+    mapillary_image_id: "1018781752453078"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
+  - file: fr-bollard-red-band/02.jpg
+    mapillary_image_id: "967057151223161"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
+  - file: fr-bollard-red-band/03.jpg
+    mapillary_image_id: "1005757500761999"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
 sources:
   - title: "Legifrance: road sign instruction, roadside posts"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
