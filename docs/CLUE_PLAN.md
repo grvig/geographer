@@ -5,14 +5,18 @@ Geometas, GeoCoach, Signlore, GeoTips, LearnableMeta and others) checked against
 IISR, India's IRC codes, the US MUTCD, Brazil's CONTRAN and DNIT manuals, Russia's GOST). Facts only: every clue below
 is written in our own words, and the guide goes in `sources` as "Learn more".
 
-Today the library has four clues: the French J6 post, the French D-road marker and the Indian NH and SH milestones.
+The library started with four clues. The fixes below and the clues marked done in the backlog are now in.
+
+**Found on the way:** the four Burgundy reference photos of the old "J6" clue show the round post with a grey collar,
+not the J6. They now belong to `fr-bollard-grey-collar`, and `fr-bollard-white-black-band` is the real J6, with no
+photo yet. Burgundy's country roads are lined with the grey-collar post, with red-band J3 posts at junctions.
 
 ## Rules for every new clue
 
 1. **Confidence decides status.** A clue backed by an official standard, or by two independent guides, may go in as
    `draft` straight away. A clue from one guide only stays out of `clues.json` until a Mapillary crop confirms it;
    record it in this file instead.
-2. **No clue without a reference crop from the real place.** Find it with an analysis area inside the clue's region,
+2. **No clue becomes `reviewed` without a reference crop from the real place.** Find it with an analysis area inside the clue's region,
    run `detect`, then `reference <clue> <image> <dN>` from the curation queue.
 3. **Region names are the geocoder's.** `content validate` rejects anything else. Spellings that differ from everyday
    use:
@@ -73,20 +77,20 @@ Today the library has four clues: the French J6 post, the French D-road marker a
 
 ## Backlog by country
 
-Confidence: **H** means an official standard or several guides agree, **M** means one good guide, and **L** means
+Clues marked "(added)" are in the library as drafts. Confidence: **H** means an official standard or several guides agree, **M** means one good guide, and **L** means
 one weak source. Ids follow `<cc>-<category>-<looks>`. Strength is given as only, typical or also-seen.
 
 ### France
 
 | Id | Category | Looks | Regions · strength | Conf. | Source |
 |---|---|---|---|---|---|
-| fr-bollard-red-band | bollard | Round white post with a low pointed head and a wide red reflective band just below it | FR · typical | H | Legifrance art. 6-1, Signlore |
-| fr-bollard-grey-collar | bollard | White cylinder with a silver-grey reflective collar near the top, sometimes bracketed to a guardrail | FR · typical | M | Legifrance, Geometas |
-| fr-bollard-red-head | bollard | White cylinder with a red top section | FR, snowy mountain roads · typical | H | Legifrance |
-| fr-bollard-red-slanted-bands | bollard | White post with one to three slanted red bands | FR · typical | H | Legifrance |
-| fr-kilometre-marker-red-top | kilometre-marker | White marker block with a rounded red top showing a white road number | FR · typical | H | ornikar, fr.wikipedia |
-| fr-utility-pole-blue-label | utility-pole | Wooden pole with a bevelled top and a small blue numbered label | FR · typical | H | Orange engineering rules |
-| fr-utility-pole-concrete-ladder | utility-pole | Concrete pole with recessed rungs on its faces, no see-through holes | FR · also-seen | M | Geometas, GeoCoach |
+| fr-bollard-red-band (added) | bollard | Round white post with a low pointed head and a wide red reflective band just below it | FR · typical | H | Legifrance art. 6-1, Signlore |
+| fr-bollard-grey-collar (added) | bollard | White cylinder with a silver-grey reflective collar near the top, sometimes bracketed to a guardrail | FR · typical | M | Legifrance, Geometas |
+| fr-bollard-red-head (added) | bollard | White cylinder with a red top section | FR, snowy mountain roads · typical | H | Legifrance |
+| fr-bollard-red-slanted-bands (added) | bollard | White post with one to three slanted red bands | FR · typical | H | Legifrance |
+| fr-kilometre-marker-red-top (added) | kilometre-marker | White marker block with a rounded red top showing a white road number | FR · typical | H | ornikar, fr.wikipedia |
+| fr-utility-pole-blue-label (added) | utility-pole | Wooden pole with a bevelled top and a small blue numbered label | FR · typical | H | Orange engineering rules |
+| fr-utility-pole-concrete-ladder (added) | utility-pole | Concrete pole with recessed rungs on its faces, no see-through holes | FR · also-seen | M | Geometas, GeoCoach |
 | fr-sign-back-dark-green | sign-back | Dark green sign back on a dark green post | Brittany, Ile-de-France · typical | M | Plonk It |
 | fr-sign-back-grey-green | sign-back | Greyish-green sign back on a darker green post | Brittany, Aquitaine · typical | M | Plonk It |
 | fr-sign-back-pale-green | sign-back | Pale, almost turquoise sign back on a dark green post | Nord-Pas-de-Calais · typical | M | Plonk It |
@@ -110,11 +114,11 @@ Areas to add, each a box about 0.12° wide on the country roads outside the town
 
 | Id | Category | Looks | Regions · strength | Conf. | Source |
 |---|---|---|---|---|---|
-| in-milestone-white-top | kilometre-marker | Short white roadside stone with a white rounded top | IN · also-seen | M | IRC:8 (reproduced) |
-| in-milestone-orange-top | kilometre-marker | Short white roadside stone with an orange rounded top | IN · typical | M | IRC SP:20 |
-| in-bollard-black-white-bands | bollard | Short round post with alternating black and white bands | IN · typical | H | IRC:79-2019 |
-| in-bollard-yellow-median | bollard | Black U-shaped flexible post with yellow reflective panels on a median | IN · typical | H | IRC:79-2019 |
-| in-utility-pole-black-white-base | utility-pole | Pole with black and white bands around its lower part | IN · typical | H | IRC:35-2015 |
+| in-milestone-white-top (added) | kilometre-marker | Short white roadside stone with a white rounded top | IN · also-seen | M | IRC:8 (reproduced) |
+| in-milestone-orange-top (added) | kilometre-marker | Short white roadside stone with an orange rounded top | IN · typical | M | IRC SP:20 |
+| in-bollard-black-white-bands (added) | bollard | Short round post with alternating black and white bands | IN · typical | H | IRC:79-2019 |
+| in-bollard-yellow-median (added) | bollard | Black U-shaped flexible post with yellow reflective panels on a median | IN · typical | H | IRC:79-2019 |
+| in-utility-pole-black-white-base (added) | utility-pole | Pole with black and white bands around its lower part | IN · typical | H | IRC:35-2015 |
 | in-utility-pole-thin-yellow-stripes | utility-pole | Pole with five or more thin black and yellow stripes at the base | NCT · typical | M | Plonk It |
 | in-utility-pole-thick-yellow-stripes | utility-pole | Pole with four thick black and yellow stripes at the base | Bihar · typical | M | Plonk It, LearnableMeta |
 | in-utility-pole-concrete-trident | utility-pole | Concrete pole whose top splits into three prongs, an insulator on the middle tip | Karnataka · typical | M | Plonk It, LearnableMeta |
@@ -124,7 +128,7 @@ Areas to add, each a box about 0.12° wide on the country roads outside the town
 | in-utility-pole-inverted-triangle | utility-pole | Pole with a closed inverted triangle fitting just below the top | Maharashtra, Chhattisgarh · typical | M | Plonk It |
 | in-utility-pole-short-over-long-bar | utility-pole | Pole with a short crossbar above a longer one | Goa · typical | M | Plonk It |
 | in-utility-pole-twin-bars-braced | utility-pole | Two crossbars joined by thin verticals, the lower one braced | West Bengal · typical | M | Plonk It |
-| in-sign-back-striped-post | sign-back | Grey sign back on a post with black and white bands, black at the bottom | IN · also-seen | H | IRC:67-2012 |
+| in-sign-back-striped-post (added) | sign-back | Grey sign back on a post with black and white bands, black at the bottom | IN · also-seen | H | IRC:67-2012 |
 
 Look-alikes:
 - **Posts:** Nepal's striped concrete bollards with a red top, Bangladesh's red and white bollards, and Sri Lanka's
@@ -174,9 +178,9 @@ Areas (near the edge of town, where poles and delineators show):
 
 | Id | Category | Looks | Regions · strength | Conf. | Source |
 |---|---|---|---|---|---|
-| br-utility-pole-concrete-ladder | utility-pole | Flat concrete pole with long vertical slots and rungs in its lower part | BR · typical | H | Geometas, MetaSpotter, GeoTips |
-| br-sign-back-black | sign-back | Matte black sign back | BR · typical | H | CONTRAN vol. I |
-| br-kilometre-marker-blue-plate | kilometre-marker | Blue rectangular plate with a white inner border, "km" and a number in white | BR · typical | H | CONTRAN vol. III, DNIT |
+| br-utility-pole-concrete-ladder (added) | utility-pole | Flat concrete pole with long vertical slots and rungs in its lower part | BR · typical | H | Geometas, MetaSpotter, GeoTips |
+| br-sign-back-black (added) | sign-back | Matte black sign back | BR · typical | H | CONTRAN vol. I |
+| br-kilometre-marker-blue-plate (added) | kilometre-marker | Blue rectangular plate with a white inner border, "km" and a number in white | BR · typical | H | CONTRAN vol. III, DNIT |
 | br-utility-pole-round-concrete | utility-pole | Smooth round concrete pole | Sao Paulo · typical | M | Plonk It, geo-guide |
 | br-utility-pole-yellow-band-letter | utility-pole | Long yellow painted band with a black code starting with a letter | Bahia, Pernambuco · typical | M | Plonk It |
 | br-utility-pole-black-paint | utility-pole | Pole with a black painted patch carrying yellow or white text | Parana · typical | M | Plonk It |
@@ -195,10 +199,10 @@ Areas:
 
 | Id | Category | Looks | Regions · strength | Conf. | Source |
 |---|---|---|---|---|---|
-| ru-bollard-black-cap-red-strip | bollard | White post with a flat black top band and a narrow red reflector just below | RU · also-seen | H | GOST R 50970-2011, Signlore, GeoCoach |
-| ru-bollard-slanted-band | bollard | White post with a bevelled top and a black band slanted parallel to it | RU · also-seen | M | GOST R 50970-96, Signlore |
-| ru-bollard-flag | bollard | Thin flat white plate fixed to the side of an upright stick | Omsk eastward (Omsk, Novosibirsk, Kemerovo, Irkutsk, Primorskiy and others) · only | M | Plonk It, GeoCoach |
-| ru-kilometre-marker-blue-plate | kilometre-marker | Small blue rectangular plate with white numerals only | RU · typical | H | GOST R 52290-2004 |
+| ru-bollard-black-cap-red-strip (added) | bollard | White post with a flat black top band and a narrow red reflector just below | RU · also-seen | H | GOST R 50970-2011, Signlore, GeoCoach |
+| ru-bollard-slanted-band (added) | bollard | White post with a bevelled top and a black band slanted parallel to it | RU · also-seen | M | GOST R 50970-96, Signlore |
+| ru-bollard-flag (added) | bollard | Thin flat white plate fixed to the side of an upright stick | Omsk eastward (Omsk, Novosibirsk, Kemerovo, Irkutsk, Primorskiy and others) · only | M | Plonk It, GeoCoach |
+| ru-kilometre-marker-blue-plate (added) | kilometre-marker | Small blue rectangular plate with white numerals only | RU · typical | H | GOST R 52290-2004 |
 | ru-sign-back-black-post-base | sign-back | Sign on a white post whose lower part is painted black | Stavropol'skiy, Chechnya, Dagestan · typical | M | Plonk It |
 | ru-chevron-white-on-red | chevron | White arrows on a red sign | RU · also-seen | M | Plonk It (Ukraine, Kazakhstan) |
 
