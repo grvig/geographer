@@ -6,6 +6,7 @@
 #     mapillary:    Mapillary class values that map to this category
 #     owl:          OWLv2 text prompts, and the score threshold for this category
 #   negatives:      look-alikes that are not clues, for the matcher's "none of these"
+#   views:          parts of each crop (top, bottom) also matched on their own
 #   overlay_colour: outline colour in the viewer
 #   scene:          true for whole-scene clues (soil, vegetation), false for objects
 #
@@ -36,6 +37,8 @@
       prompts: ["a utility pole"]
       threshold: 0.3
   negatives: ["a tree trunk", "a street light pole", "a road sign on a metal pole"]
+  # State pole clues sit in the pole's head (India, Brazil) or foot (California).
+  views: [top, bottom]
   overlay_colour: "#38bdf8"
   scene: false
 

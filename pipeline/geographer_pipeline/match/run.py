@@ -3,9 +3,11 @@
 import json
 from pathlib import Path
 
+import numpy as np
+
 from geographer_pipeline.cache import area_embeddings, save_matches
 from geographer_pipeline.detect.crop import CROPS_DIR
-from geographer_pipeline.match.embed import embed_area
+from geographer_pipeline.match.embed import embed_area, embed_views
 from geographer_pipeline.match.location import is_consistent
 from geographer_pipeline.match.score import candidate_scores, decide
 
@@ -18,6 +20,7 @@ def match_area(
     clues: dict,
     settings,
     crops_dir: Path = CROPS_DIR,
+    views: dict | None = None,
 ) -> tuple[int, int]:
     embed_area(db, area, embedder, crops_dir)
     vectors = area_embeddings(db, area, embedder.name)
@@ -26,14 +29,18 @@ def match_area(
         " JOIN images i ON i.id = d.image_id WHERE i.area = ?",
         (area,),
     ).fetchall()
+    parts = embed_views(detections, views or {}, embedder, crops_dir)
     rows = []
     for row in detections:
         options = candidates.get(row["category"])
         if options is None:
             # The category was removed from the content since detection ran.
             continue
-        vector = vectors[(row["image_id"], row["id"])]
-        match = decide(options, candidate_scores(vector, options, settings), settings)
+        key = (row["image_id"], row["id"])
+        # Each candidate keeps its best score over the whole crop and its views.
+        found = [vectors[key], *parts.get(key, [])]
+        scores = np.max([candidate_scores(v, options, settings) for v in found], axis=0)
+        match = decide(options, scores, settings)
         # The location only labels the match; it never changes it.
         consistent = None
         if match.clue:

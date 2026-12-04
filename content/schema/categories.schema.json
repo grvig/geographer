@@ -52,6 +52,12 @@
         "uniqueItems": true,
         "items": { "type": "string", "minLength": 3 }
       },
+      "views": {
+        "description": "Parts of each crop matched on their own too, for clues in a pole's head or foot.",
+        "type": "array",
+        "uniqueItems": true,
+        "items": { "enum": ["top", "bottom"] }
+      },
       "overlay_colour": { "type": "string", "pattern": "^#[0-9a-f]{6}$" },
       "scene": { "type": "boolean" }
     }

@@ -129,8 +129,9 @@ def run_match(args: argparse.Namespace) -> int:
     candidates = build_candidates(categories, clues, embedder)
     by_id = {clue["id"]: clue for clue in clues}
     with connect() as db:
+        views = {category["id"]: category.get("views", []) for category in categories}
         total, matched = match_area(
-            db, area.name, embedder, candidates, by_id, settings
+            db, area.name, embedder, candidates, by_id, settings, views=views
         )
     print(f"{area.name}: {matched} of {total} objects matched to a clue")
     return 0

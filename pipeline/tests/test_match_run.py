@@ -58,3 +58,24 @@ def test_matches_red_crops_and_checks_their_location(tmp_path):
     # Running again replaces rather than duplicates.
     assert match_area(*args) == (2, 1)
     assert db.execute("SELECT count(*) FROM matches").fetchone()[0] == 2
+
+
+def test_matches_a_pole_by_its_foot(tmp_path):
+    db = connect(tmp_path / "cache.sqlite")
+    cache_images(FakeClient(), db, ["1"], "area")
+    geocode_images(db, "area")
+    pole = Detection("utility-pole", "owl", (0.5, 0.1, 0.6, 0.9), 0.5)
+    save_detections(db, "1", [("d1", pole)])
+    # Black on top, red at the foot: only the bottom view looks red.
+    crop = Image.new("RGB", (4, 20), (0, 0, 0))
+    crop.paste((255, 0, 0), (0, 12, 4, 20))
+    path = crop_path("1", "d1", tmp_path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    crop.save(path)
+    candidates = {
+        "utility-pole": [Candidate(None, NONE, TEXT), Candidate("fr-pole", RED, TEXT)]
+    }
+    clues = {"fr-pole": CLUES["fr-bollard"]}
+    args = (db, "area", FakeEmbedder(), candidates, clues, SETTINGS, tmp_path)
+    assert match_area(*args) == (1, 0)
+    assert match_area(*args, views={"utility-pole": ["bottom"]}) == (1, 1)
