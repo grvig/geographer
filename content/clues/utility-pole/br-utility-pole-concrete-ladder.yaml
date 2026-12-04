@@ -10,6 +10,23 @@ regions:
     strength: typical
 lookalikes: [fr-utility-pole-concrete-ladder]
 tell_apart: "The slots go right through the pole. Chile's similar poles have only one or two large openings at the base, Argentina's are A-shaped, and French ones have shallow indents."
+references:
+  - file: br-utility-pole-concrete-ladder/01.jpg
+    mapillary_image_id: "793973467017794"
+    creator: "georgenqueiroz"
+    captured_at: "2025-12-21"
+  - file: br-utility-pole-concrete-ladder/02.jpg
+    mapillary_image_id: "1782692869112291"
+    creator: "georgenqueiroz"
+    captured_at: "2025-12-21"
+  - file: br-utility-pole-concrete-ladder/03.jpg
+    mapillary_image_id: "7833777143305575"
+    creator: "Kaart_Local"
+    captured_at: "2023-09-26"
+  - file: br-utility-pole-concrete-ladder/04.jpg
+    mapillary_image_id: "1299142320776875"
+    creator: "Kaart_Local"
+    captured_at: "2023-09-26"
 sources:
   - title: "Geometas: poles"
     url: https://geometas.com/metas/categories/poles
