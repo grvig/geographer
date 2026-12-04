@@ -344,19 +344,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.19,
+          "confidence": 0.17,
           "alternatives": [
             {
-              "clue": "in-milestone-green-top",
-              "confidence": 0.19
+              "clue": "fr-kilometre-marker-red-top",
+              "confidence": 0.17
             },
             {
-              "clue": "in-milestone-yellow-top",
-              "confidence": 0.19
+              "clue": "br-kilometre-marker-blue-plate",
+              "confidence": 0.12
             },
             {
-              "clue": "fr-kilometre-marker-yellow-top",
-              "confidence": 0.15
+              "clue": "ru-kilometre-marker-blue-plate",
+              "confidence": 0.1
             }
           ],
           "consistent": null,
@@ -387,19 +387,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.6,
+          "confidence": 0.34,
           "alternatives": [
             {
               "clue": "fr-kilometre-marker-yellow-top",
-              "confidence": 0.6
+              "confidence": 0.34
             },
             {
-              "clue": "in-milestone-yellow-top",
-              "confidence": 0.11
+              "clue": "fr-kilometre-marker-red-top",
+              "confidence": 0.14
             },
             {
-              "clue": "in-milestone-green-top",
-              "confidence": 0.1
+              "clue": "in-milestone-white-top",
+              "confidence": 0.08
             }
           ],
           "consistent": null,
@@ -460,7 +460,7 @@
             ]
           },
           "clue": "fr-kilometre-marker-yellow-top",
-          "confidence": 0.99,
+          "confidence": 0.97,
           "alternatives": [],
           "consistent": true,
           "verified": false

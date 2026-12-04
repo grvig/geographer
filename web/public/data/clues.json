@@ -144,7 +144,7 @@
           "silver-grey collar"
         ]
       },
-      "signifies": "The J1 post, placed on the outside of a bend. It can also sit on a short bracket fixed to a guardrail.",
+      "signifies": "A French roadside post. Guides tie it to the J1, which marks the outside of a bend, but on Burgundy's country roads it lines long stretches. It can also sit on a short bracket fixed to a guardrail.",
       "regions": [
         {
           "country": "FR",
@@ -152,9 +152,42 @@
         }
       ],
       "lookalikes": [
-        "fr-bollard-red-band"
+        "fr-bollard-red-band",
+        "fr-bollard-white-black-band"
       ],
       "tell_apart": "The collar looks grey or silver in daylight, not red. Luxembourg's grey-reflector post is wedge-shaped rather than round.",
+      "references": [
+        {
+          "file": "fr-bollard-grey-collar/01.jpg",
+          "mapillary_image_id": "1179044179233282",
+          "creator": "Pierre_mlt",
+          "captured_at": "2020-10-23"
+        },
+        {
+          "file": "fr-bollard-grey-collar/02.jpg",
+          "mapillary_image_id": "342949020514335",
+          "creator": "Pierre_mlt",
+          "captured_at": "2020-10-23"
+        },
+        {
+          "file": "fr-bollard-grey-collar/03.jpg",
+          "mapillary_image_id": "1695422107308298",
+          "creator": "Pierre_mlt",
+          "captured_at": "2020-10-23"
+        },
+        {
+          "file": "fr-bollard-grey-collar/04.jpg",
+          "mapillary_image_id": "214469236905788",
+          "creator": "Pierre_mlt",
+          "captured_at": "2020-10-23"
+        },
+        {
+          "file": "fr-bollard-grey-collar/05.jpg",
+          "mapillary_image_id": "1579871612539213",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        }
+      ],
       "sources": [
         {
           "title": "Legifrance: road sign instruction, roadside posts",
@@ -191,6 +224,26 @@
         "fr-bollard-red-slanted-bands"
       ],
       "tell_apart": "The red band runs level all the way round the post. The level-crossing post has slanted red stripes, and the J6 has a black band.",
+      "references": [
+        {
+          "file": "fr-bollard-red-band/01.jpg",
+          "mapillary_image_id": "1018781752453078",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-bollard-red-band/02.jpg",
+          "mapillary_image_id": "967057151223161",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-bollard-red-band/03.jpg",
+          "mapillary_image_id": "1005757500761999",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        }
+      ],
       "sources": [
         {
           "title": "Legifrance: road sign instruction, roadside posts",
@@ -288,32 +341,6 @@
         "fr-bollard-grey-collar"
       ],
       "tell_apart": "Look at the band. Here it is black and slanted. Swiss posts have a level band, Belgian posts have no band, and Spanish posts are wedges with a yellow-orange reflector.",
-      "references": [
-        {
-          "file": "fr-bollard-white-black-band/01.jpg",
-          "mapillary_image_id": "1179044179233282",
-          "creator": "Pierre_mlt",
-          "captured_at": "2020-10-23"
-        },
-        {
-          "file": "fr-bollard-white-black-band/02.jpg",
-          "mapillary_image_id": "342949020514335",
-          "creator": "Pierre_mlt",
-          "captured_at": "2020-10-23"
-        },
-        {
-          "file": "fr-bollard-white-black-band/03.jpg",
-          "mapillary_image_id": "1695422107308298",
-          "creator": "Pierre_mlt",
-          "captured_at": "2020-10-23"
-        },
-        {
-          "file": "fr-bollard-white-black-band/04.jpg",
-          "mapillary_image_id": "214469236905788",
-          "creator": "Pierre_mlt",
-          "captured_at": "2020-10-23"
-        }
-      ],
       "sources": [
         {
           "title": "Legifrance: road sign instruction, roadside posts",

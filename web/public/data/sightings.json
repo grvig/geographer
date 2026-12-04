@@ -1,20 +1,12 @@
 {
   "schema_version": 1,
   "clues": {
-    "fr-bollard-white-black-band": {
-      "count": 15,
+    "fr-bollard-grey-collar": {
+      "count": 12,
       "examples": [
         {
           "country": "FR",
           "image": "307508814418051"
-        },
-        {
-          "country": "FR",
-          "image": "1442968556481339"
-        },
-        {
-          "country": "FR",
-          "image": "280196651311371"
         },
         {
           "country": "FR",
@@ -50,7 +42,32 @@
         },
         {
           "country": "FR",
-          "image": "913794442738590"
+          "image": "1695422107308298"
+        },
+        {
+          "country": "FR",
+          "image": "1387836888222941"
+        },
+        {
+          "country": "FR",
+          "image": "214469236905788"
+        }
+      ]
+    },
+    "fr-bollard-red-band": {
+      "count": 3,
+      "examples": [
+        {
+          "country": "FR",
+          "image": "1018781752453078"
+        },
+        {
+          "country": "FR",
+          "image": "967057151223161"
+        },
+        {
+          "country": "FR",
+          "image": "1005757500761999"
         }
       ]
     },

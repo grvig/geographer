@@ -9,9 +9,13 @@ The crops are shared under the same licence.
 
 | Crop | Creator | Taken | Original |
 | ---- | ------- | ----- | -------- |
-| `fr-bollard-white-black-band/01.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=1179044179233282) |
-| `fr-bollard-white-black-band/02.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=342949020514335) |
-| `fr-bollard-white-black-band/03.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=1695422107308298) |
-| `fr-bollard-white-black-band/04.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=214469236905788) |
+| `fr-bollard-grey-collar/01.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=1179044179233282) |
+| `fr-bollard-grey-collar/02.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=342949020514335) |
+| `fr-bollard-grey-collar/03.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=1695422107308298) |
+| `fr-bollard-grey-collar/04.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=214469236905788) |
+| `fr-bollard-grey-collar/05.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=1579871612539213) |
+| `fr-bollard-red-band/01.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=1018781752453078) |
+| `fr-bollard-red-band/02.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=967057151223161) |
+| `fr-bollard-red-band/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=1005757500761999) |
 | `fr-kilometre-marker-yellow-top/01.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=317463726614089) |
 | `fr-kilometre-marker-yellow-top/02.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=179953317363997) |

@@ -323,7 +323,7 @@
               0.6452
             ]
           },
-          "clue": "fr-bollard-white-black-band",
+          "clue": "fr-bollard-grey-collar",
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
@@ -353,8 +353,8 @@
               0.6081
             ]
           },
-          "clue": "fr-bollard-white-black-band",
-          "confidence": 0.95,
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 0.84,
           "alternatives": [],
           "consistent": true,
           "verified": false
@@ -383,7 +383,7 @@
               0.6068
             ]
           },
-          "clue": "fr-bollard-white-black-band",
+          "clue": "fr-bollard-grey-collar",
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
@@ -413,10 +413,19 @@
               0.6084
             ]
           },
-          "clue": "fr-bollard-white-black-band",
-          "confidence": 0.95,
-          "alternatives": [],
-          "consistent": true,
+          "clue": null,
+          "confidence": 0.65,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-grey-collar",
+              "confidence": 0.65
+            },
+            {
+              "clue": "fr-bollard-red-band",
+              "confidence": 0.33
+            }
+          ],
+          "consistent": null,
           "verified": false
         }
       ],
@@ -443,7 +452,7 @@
               0.6257
             ]
           },
-          "clue": "fr-bollard-white-black-band",
+          "clue": "fr-bollard-grey-collar",
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
@@ -462,8 +471,8 @@
               0.5524
             ]
           },
-          "clue": "fr-bollard-white-black-band",
-          "confidence": 0.93,
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 0.78,
           "alternatives": [],
           "consistent": true,
           "verified": false
@@ -492,9 +501,14 @@
               0.5957
             ]
           },
-          "clue": "fr-bollard-white-black-band",
-          "confidence": 0.99,
-          "alternatives": [],
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 0.89,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-red-band",
+              "confidence": 0.09
+            }
+          ],
           "consistent": true,
           "verified": false
         }
@@ -522,7 +536,7 @@
               0.6934
             ]
           },
-          "clue": "fr-bollard-white-black-band",
+          "clue": "fr-bollard-grey-collar",
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
@@ -541,10 +555,23 @@
               0.5791
             ]
           },
-          "clue": "fr-bollard-white-black-band",
-          "confidence": 0.86,
-          "alternatives": [],
-          "consistent": true,
+          "clue": null,
+          "confidence": 0.54,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-grey-collar",
+              "confidence": 0.54
+            },
+            {
+              "clue": "fr-bollard-red-band",
+              "confidence": 0.13
+            },
+            {
+              "clue": "ru-bollard-flag",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
           "verified": false
         }
       ],
