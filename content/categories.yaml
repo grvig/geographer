@@ -66,6 +66,6 @@
   label: Sign back
   detector:
     mapillary: [object--traffic-sign--back, object--traffic-sign--direction-back]
-  negatives: ["the front of a road sign", "an advertising board"]
+  negatives: ["the front of a road sign", "an advertising board", "the plain grey metal back of a road sign"]
   overlay_colour: "#c084fc"
   scene: false
