@@ -9,6 +9,12 @@ The crops are shared under the same licence.
 
 | Crop | Creator | Taken | Original |
 | ---- | ------- | ----- | -------- |
+| `br-sign-back-black/01.jpg` | Kaart_Local | 2023-09-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=1565184090988132) |
+| `br-sign-back-black/02.jpg` | Kaart_Local | 2023-09-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=911500897239201) |
+| `br-sign-back-black/03.jpg` | georgenqueiroz | 2025-12-21 | [Mapillary image](https://www.mapillary.com/app/?pKey=1982487645663978) |
+| `br-sign-back-black/04.jpg` | Kaart_Local | 2023-09-26 | [Mapillary image](https://www.mapillary.com/app/?pKey=1334019037230857) |
+| `br-sign-back-black/05.jpg` | MuitoAlemdasFronteiras | 2022-08-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=1308242139982700) |
+| `br-sign-back-black/06.jpg` | MuitoAlemdasFronteiras | 2022-08-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=150367374301653) |
 | `fr-bollard-grey-collar/01.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=1179044179233282) |
 | `fr-bollard-grey-collar/02.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=342949020514335) |
 | `fr-bollard-grey-collar/03.jpg` | Pierre_mlt | 2020-10-23 | [Mapillary image](https://www.mapillary.com/app/?pKey=1695422107308298) |

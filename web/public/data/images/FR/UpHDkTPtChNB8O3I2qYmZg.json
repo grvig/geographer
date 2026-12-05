@@ -308,15 +308,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.44,
+          "confidence": 0.33,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.44
+              "confidence": 0.33
             },
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.31
+              "confidence": 0.29
             }
           ],
           "consistent": null,
@@ -352,15 +352,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.44,
+          "confidence": 0.5,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.44
+              "confidence": 0.5
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.33
+              "confidence": 0.21
             }
           ],
           "consistent": null,

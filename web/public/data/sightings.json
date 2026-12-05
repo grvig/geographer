@@ -1,6 +1,59 @@
 {
   "schema_version": 1,
   "clues": {
+    "br-sign-back-black": {
+      "count": 30,
+      "examples": [
+        {
+          "country": "BR",
+          "image": "1314217242678220"
+        },
+        {
+          "country": "BR",
+          "image": "152638047386685"
+        },
+        {
+          "country": "BR",
+          "image": "1308242139982700"
+        },
+        {
+          "country": "BR",
+          "image": "106051015546813"
+        },
+        {
+          "country": "BR",
+          "image": "774173883701535"
+        },
+        {
+          "country": "BR",
+          "image": "197134499337013"
+        },
+        {
+          "country": "BR",
+          "image": "168794992333155"
+        },
+        {
+          "country": "BR",
+          "image": "798483728256383"
+        },
+        {
+          "country": "BR",
+          "image": "657880475385116"
+        },
+        {
+          "country": "BR",
+          "image": "150367374301653"
+        },
+        {
+          "country": "BR",
+          "image": "1267944370658528"
+        },
+        {
+          "country": "BR",
+          "image": "3704210569904733"
+        }
+      ]
+    },
     "fr-bollard-grey-collar": {
       "count": 12,
       "examples": [

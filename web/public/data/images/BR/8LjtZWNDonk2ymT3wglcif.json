@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "sequence": "8LjtZWNDonk2ymT3wglcif",
+  "images": [
+    {
+      "id": "1068157524901208",
+      "lat": -12.243749,
+      "lon": -38.939809,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1455931542524123",
+      "lat": -12.243749,
+      "lon": -38.939809,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1148757437086066",
+      "lat": -12.243749,
+      "lon": -38.939809,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}
