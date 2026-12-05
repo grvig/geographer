@@ -50,6 +50,9 @@ def clues_dir(tmp_path):
     """Real schemas and categories, plus a helper that writes one clue file."""
     shutil.copytree(CONTENT_DIR / "schema", tmp_path / "schema")
     shutil.copy(CONTENT_DIR / "categories.yaml", tmp_path)
+    # The categories name their look-alike photos, which must exist.
+    for folder in (CONTENT_DIR / "refs").glob("none-*"):
+        shutil.copytree(folder, tmp_path / "refs" / folder.name)
 
     def write(file_name, folder="bollard", **fields):
         clue = {

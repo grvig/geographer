@@ -67,5 +67,27 @@
   detector:
     mapillary: [object--traffic-sign--back, object--traffic-sign--direction-back]
   negatives: ["the front of a road sign", "an advertising board", "the plain grey metal back of a road sign"]
+  # Burgundy's plain grey backs, which the matcher took for Brazil's black ones.
+  negative_refs:
+    - file: none-sign-back/01.jpg
+      mapillary_image_id: "425615909596913"
+      creator: "Pierre_mlt"
+      captured_at: "2022-08-15"
+    - file: none-sign-back/02.jpg
+      mapillary_image_id: "318842150789216"
+      creator: "eric_s"
+      captured_at: "2023-08-10"
+    - file: none-sign-back/03.jpg
+      mapillary_image_id: "137915339362311"
+      creator: "eric_s"
+      captured_at: "2023-08-10"
+    - file: none-sign-back/04.jpg
+      mapillary_image_id: "802643267984115"
+      creator: "eric_s"
+      captured_at: "2023-08-10"
+    - file: none-sign-back/05.jpg
+      mapillary_image_id: "954232748991633"
+      creator: "eric_s"
+      captured_at: "2023-08-10"
   overlay_colour: "#c084fc"
   scene: false

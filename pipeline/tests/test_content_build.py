@@ -11,6 +11,9 @@ from geographer_pipeline.content.validate import CONTENT_DIR
 def make_content(tmp_path, clue_ids):
     shutil.copytree(CONTENT_DIR / "schema", tmp_path / "schema")
     shutil.copy(CONTENT_DIR / "categories.yaml", tmp_path)
+    # The categories name their look-alike photos, which must exist.
+    for folder in (CONTENT_DIR / "refs").glob("none-*"):
+        shutil.copytree(folder, tmp_path / "refs" / folder.name)
     (tmp_path / "clues" / "bollard").mkdir(parents=True)
     for clue_id in clue_ids:
         clue = {
@@ -38,7 +41,9 @@ def test_build_writes_sorted_clues_and_site_categories(tmp_path):
     bollard = data["categories"][0]
     assert set(bollard) == {"id", "label", "overlay_colour", "scene"}
     credits = (tmp_path / "ATTRIBUTION.md").read_text(encoding="utf-8")
-    assert "no reference photos yet" in credits
+    # The test clues have no photos, but the real categories' look-alike photos
+    # are still credited.
+    assert "| `none-" in credits
 
 
 def test_build_refuses_invalid_content(tmp_path, capsys):
