@@ -25,7 +25,7 @@
       # Other countries' bollards will need their own prompts once tested.
       prompts: ["a white roadside bollard post"]
       threshold: 0.4
-  negatives: ["a road sign on a metal pole", "a wooden fence post", "a tree trunk", "a concrete block"]
+  negatives: ["a road sign on a metal pole", "a wooden fence post", "a tree trunk", "a concrete block", "a concrete pillar beside a guardrail"]
   overlay_colour: "#f59e0b"
   scene: false
 
