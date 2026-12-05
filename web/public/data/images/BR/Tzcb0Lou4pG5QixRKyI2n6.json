@@ -1999,10 +1999,15 @@
               ]
             ]
           },
-          "clue": "br-sign-back-black",
-          "confidence": 0.94,
-          "alternatives": [],
-          "consistent": true,
+          "clue": null,
+          "confidence": 0.71,
+          "alternatives": [
+            {
+              "clue": "br-sign-back-black",
+              "confidence": 0.71
+            }
+          ],
+          "consistent": null,
           "verified": false
         },
         {
@@ -9222,15 +9227,15 @@
               ]
             ]
           },
-          "clue": "br-sign-back-black",
-          "confidence": 0.88,
+          "clue": null,
+          "confidence": 0.45,
           "alternatives": [
             {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.06
+              "clue": "br-sign-back-black",
+              "confidence": 0.45
             }
           ],
-          "consistent": true,
+          "consistent": null,
           "verified": false
         },
         {

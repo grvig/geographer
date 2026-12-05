@@ -2,39 +2,15 @@
   "schema_version": 1,
   "clues": {
     "br-sign-back-black": {
-      "count": 30,
+      "count": 15,
       "examples": [
-        {
-          "country": "BR",
-          "image": "1314217242678220"
-        },
-        {
-          "country": "BR",
-          "image": "152638047386685"
-        },
         {
           "country": "BR",
           "image": "1308242139982700"
         },
         {
           "country": "BR",
-          "image": "106051015546813"
-        },
-        {
-          "country": "BR",
           "image": "774173883701535"
-        },
-        {
-          "country": "BR",
-          "image": "197134499337013"
-        },
-        {
-          "country": "BR",
-          "image": "168794992333155"
-        },
-        {
-          "country": "BR",
-          "image": "798483728256383"
         },
         {
           "country": "BR",
@@ -50,7 +26,31 @@
         },
         {
           "country": "BR",
-          "image": "3704210569904733"
+          "image": "1001419334274815"
+        },
+        {
+          "country": "BR",
+          "image": "1699798070528732"
+        },
+        {
+          "country": "BR",
+          "image": "1092475942119671"
+        },
+        {
+          "country": "BR",
+          "image": "675235594680708"
+        },
+        {
+          "country": "BR",
+          "image": "777257354166160"
+        },
+        {
+          "country": "BR",
+          "image": "911500897239201"
+        },
+        {
+          "country": "BR",
+          "image": "1565184090988132"
         }
       ]
     },

@@ -94,15 +94,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.61,
+          "confidence": 0.33,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.61
+              "confidence": 0.33
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.18
+              "confidence": 0.1
             }
           ],
           "consistent": null,
@@ -1725,15 +1725,19 @@
               ]
             ]
           },
-          "clue": "br-sign-back-black",
-          "confidence": 0.76,
+          "clue": null,
+          "confidence": 0.46,
           "alternatives": [
             {
+              "clue": "br-sign-back-black",
+              "confidence": 0.46
+            },
+            {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.12
+              "confidence": 0.07
             }
           ],
-          "consistent": true,
+          "consistent": null,
           "verified": false
         },
         {
@@ -2378,15 +2382,19 @@
               ]
             ]
           },
-          "clue": "br-sign-back-black",
-          "confidence": 0.83,
+          "clue": null,
+          "confidence": 0.75,
           "alternatives": [
             {
+              "clue": "br-sign-back-black",
+              "confidence": 0.75
+            },
+            {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.09
+              "confidence": 0.08
             }
           ],
-          "consistent": true,
+          "consistent": null,
           "verified": false
         },
         {
@@ -3968,11 +3976,11 @@
             ]
           },
           "clue": "br-sign-back-black",
-          "confidence": 0.87,
+          "confidence": 0.75,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.06
+              "confidence": 0.05
             }
           ],
           "consistent": true,
@@ -4830,15 +4838,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.7,
+          "confidence": 0.5,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.7
+              "confidence": 0.5
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.15
+              "confidence": 0.11
             }
           ],
           "consistent": null,
@@ -7289,15 +7297,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.52,
+          "confidence": 0.29,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.52
+              "confidence": 0.29
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.23
+              "confidence": 0.13
             }
           ],
           "consistent": null,
@@ -11672,15 +11680,15 @@
               ]
             ]
           },
-          "clue": "br-sign-back-black",
-          "confidence": 0.84,
+          "clue": null,
+          "confidence": 0.4,
           "alternatives": [
             {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.07
+              "clue": "br-sign-back-black",
+              "confidence": 0.4
             }
           ],
-          "consistent": true,
+          "consistent": null,
           "verified": false
         },
         {
@@ -14297,10 +14305,15 @@
               ]
             ]
           },
-          "clue": "br-sign-back-black",
-          "confidence": 0.98,
-          "alternatives": [],
-          "consistent": true,
+          "clue": null,
+          "confidence": 0.7,
+          "alternatives": [
+            {
+              "clue": "br-sign-back-black",
+              "confidence": 0.7
+            }
+          ],
+          "consistent": null,
           "verified": false
         },
         {
@@ -18373,15 +18386,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.59,
+          "confidence": 0.29,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.59
+              "confidence": 0.29
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.19
+              "confidence": 0.09
             }
           ],
           "consistent": null,
@@ -21370,7 +21383,7 @@
             ]
           },
           "clue": "br-sign-back-black",
-          "confidence": 0.83,
+          "confidence": 0.81,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
@@ -23156,15 +23169,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.36,
+          "confidence": 0.27,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.36
+              "confidence": 0.27
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.26
+              "confidence": 0.2
             }
           ],
           "consistent": null,
@@ -23200,15 +23213,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.59,
+          "confidence": 0.44,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.59
+              "confidence": 0.44
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.16
+              "confidence": 0.12
             }
           ],
           "consistent": null,
@@ -24692,15 +24705,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.61,
+          "confidence": 0.29,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.61
+              "confidence": 0.29
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.18
+              "confidence": 0.08
             }
           ],
           "consistent": null,
@@ -25727,7 +25740,7 @@
             ]
           },
           "clue": "br-sign-back-black",
-          "confidence": 0.94,
+          "confidence": 0.9,
           "alternatives": [],
           "consistent": true,
           "verified": false
@@ -26499,7 +26512,7 @@
             ]
           },
           "clue": "br-sign-back-black",
-          "confidence": 0.95,
+          "confidence": 0.76,
           "alternatives": [],
           "consistent": true,
           "verified": false
@@ -27224,15 +27237,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.65,
+          "confidence": 0.64,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.65
+              "confidence": 0.64
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.15
+              "confidence": 0.14
             }
           ],
           "consistent": null,
@@ -29029,15 +29042,19 @@
               ]
             ]
           },
-          "clue": "br-sign-back-black",
-          "confidence": 0.85,
+          "clue": null,
+          "confidence": 0.64,
           "alternatives": [
             {
+              "clue": "br-sign-back-black",
+              "confidence": 0.64
+            },
+            {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.07
+              "confidence": 0.05
             }
           ],
-          "consistent": true,
+          "consistent": null,
           "verified": false
         },
         {
@@ -29907,7 +29924,7 @@
             ]
           },
           "clue": "br-sign-back-black",
-          "confidence": 0.95,
+          "confidence": 0.8,
           "alternatives": [],
           "consistent": true,
           "verified": false
@@ -33489,15 +33506,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.67,
+          "confidence": 0.37,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.67
+              "confidence": 0.37
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.15
+              "confidence": 0.08
             }
           ],
           "consistent": null,
@@ -35336,15 +35353,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.33,
+          "confidence": 0.27,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.33
+              "confidence": 0.27
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.3
+              "confidence": 0.25
             }
           ],
           "consistent": null,
@@ -36472,15 +36489,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.58,
+          "confidence": 0.31,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.58
+              "confidence": 0.31
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.2
+              "confidence": 0.11
             }
           ],
           "consistent": null,
@@ -37569,15 +37586,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.72,
+          "confidence": 0.39,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.72
+              "confidence": 0.39
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.14
+              "confidence": 0.07
             }
           ],
           "consistent": null,
@@ -37851,7 +37868,7 @@
             ]
           },
           "clue": "br-sign-back-black",
-          "confidence": 0.96,
+          "confidence": 0.85,
           "alternatives": [],
           "consistent": true,
           "verified": false
