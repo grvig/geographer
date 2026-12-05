@@ -1,7 +1,8 @@
-"""ATTRIBUTION.md: credits for every reference photo, generated from the clues."""
+"""ATTRIBUTION.md: credits for every reference photo, generated from the clues
+and from the categories' photos of look-alikes."""
 
 
-def attribution_markdown(clues: list[dict]) -> str:
+def attribution_markdown(clues: list[dict], categories: list[dict] = ()) -> str:
     lines = [
         "# Attribution",
         "",
@@ -13,16 +14,20 @@ def attribution_markdown(clues: list[dict]) -> str:
         "The crops are shared under the same licence.",
         "",
     ]
-    rows = []
+    references = []
     for clue in sorted(clues, key=lambda clue: clue["id"]):
-        for ref in clue.get("references", []):
-            # A pipe in a name would break the table.
-            creator = ref["creator"].replace("|", "\\|")
-            link = f"https://www.mapillary.com/app/?pKey={ref['mapillary_image_id']}"
-            rows.append(
-                f"| `{ref['file']}` | {creator} | {ref['captured_at']} "
-                f"| [Mapillary image]({link}) |"
-            )
+        references.extend(clue.get("references", []))
+    for category in categories:
+        references.extend(category.get("negative_refs", []))
+    rows = []
+    for ref in references:
+        # A pipe in a name would break the table.
+        creator = ref["creator"].replace("|", "\\|")
+        link = f"https://www.mapillary.com/app/?pKey={ref['mapillary_image_id']}"
+        rows.append(
+            f"| `{ref['file']}` | {creator} | {ref['captured_at']} "
+            f"| [Mapillary image]({link}) |"
+        )
     if not rows:
         lines.append("There are no reference photos yet.")
         return "\n".join(lines) + "\n"

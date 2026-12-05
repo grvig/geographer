@@ -61,6 +61,9 @@ def load_categories(content_dir: Path = CONTENT_DIR) -> tuple[list[dict], list[s
         if category["id"] in seen:
             errors.append(f"categories.yaml: duplicate id {category['id']}")
         seen.add(category["id"])
+        for reference in category.get("negative_refs", []):
+            if not (content_dir / "refs" / reference["file"]).is_file():
+                errors.append(f"categories.yaml: missing refs/{reference['file']}")
     return categories, errors
 
 

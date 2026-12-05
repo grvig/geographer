@@ -46,6 +46,8 @@ def build(content_dir: Path = CONTENT_DIR, out_path: Path = CLUES_JSON) -> int:
         shutil.copytree(content_dir / "refs", refs)
     # The credits sit at the repository root, next to the content folder.
     attribution = content_dir.parent / "ATTRIBUTION.md"
-    attribution.write_text(attribution_markdown(clues), encoding="utf-8", newline="\n")
+    attribution.write_text(
+        attribution_markdown(clues, categories), encoding="utf-8", newline="\n"
+    )
     print(f"Wrote {len(clues)} clues to {out_path}")
     return 0

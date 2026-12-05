@@ -28,6 +28,9 @@ def candidate_scores(vector: np.ndarray, candidates: list, settings) -> np.ndarr
         visual = settings.none_visual
         if candidate.references.size:
             visual = float((candidate.references @ vector).max())
+            # Look-alike photos can only make "none of these" stronger.
+            if candidate.clue is None:
+                visual = max(visual, settings.none_visual)
         text = float((candidate.texts @ vector).max())
         scores.append(settings.weight * visual + (1 - settings.weight) * text)
     return np.array(scores)

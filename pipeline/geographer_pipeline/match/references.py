@@ -15,6 +15,7 @@ class Candidate:
     # None stands for "none of these".
     clue: str | None
     # Reference photo vectors, one row each; empty when the clue has none yet.
+    # For "none of these", photos of look-alikes that are not clues.
     references: np.ndarray
     # Description vectors: one for a clue, one per negative for "none of these".
     texts: np.ndarray
@@ -30,7 +31,14 @@ def build_candidates(
     candidates = {}
     for category in categories:
         negatives = embedder.embed_texts(category["negatives"])
-        candidates[category["id"]] = [Candidate(None, nothing, negatives)]
+        files = [
+            content_dir / "refs" / ref["file"]
+            for ref in category.get("negative_refs", [])
+        ]
+        photos = nothing
+        if files:
+            photos = embedder.embed_images([Image.open(file) for file in files])
+        candidates[category["id"]] = [Candidate(None, photos, negatives)]
     for clue in sorted(clues, key=lambda clue: clue["id"]):
         files = [
             content_dir / "refs" / ref["file"] for ref in clue.get("references", [])

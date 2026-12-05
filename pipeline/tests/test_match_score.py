@@ -64,3 +64,14 @@ def test_abstains_when_two_clues_are_too_close():
 
 def test_a_category_without_clues_is_always_unknown():
     assert decide(three(None), np.array([0.7]), SETTINGS).clue is None
+
+
+def test_look_alike_photos_only_strengthen_none_of_these():
+    crop = unit(1, 0)
+    text = np.stack([unit(0, 1)])
+    near = Candidate(None, np.stack([unit(1, 0)]), text)
+    far = Candidate(None, np.stack([unit(0, 1)]), text)
+    scores = candidate_scores(crop, [near, far], SETTINGS)
+    # A matching look-alike photo lifts the visual score to 1; an unrelated one
+    # leaves the usual floor rather than dropping to 0.
+    assert scores == pytest.approx([0.75, 0.75 * 0.7])
