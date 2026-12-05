@@ -75,6 +75,21 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
 6. Add `guardrail`, `chevron` and `road-line` once the object clues for two countries are in.
 7. Keep this file current: tick clues off as they ship, and move dropped ones to "Not doing".
 
+## What the first areas taught
+
+- **Poles can't be matched by reference photos yet.** With photos of both, about 90% of poles in Feira de Santana
+  and in Burgundy sat closer to the French concrete pole than to Brazil's ladder pole: CLIP sees two grey concrete
+  poles. Pole clues stay text-only until the per-category probe (M6) is trained on labelled crops.
+- **"None of these" needs photos, not only words.** Burgundy's plain grey sign backs matched Brazil's black backs at
+  up to 0.99 confidence until the sign-back category got five grey backs as `negative_refs`. Do the same whenever a
+  common non-clue keeps winning.
+- **Pick roads, not towns.** Berdsk (near Novosibirsk) had 600 recent photos, but from three city drives with no
+  roadside posts, so it was dropped. Check what a sequence shows, not only how many photos it has.
+- **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
+  Recife 138,000; Curitiba 374,000; Ramanagara 8,600; Thrissur 27,000; Anand 2,600 (2016 only); Patna 1,700;
+  Redding 31,000; Bend 290,000; Provo 121,000; Santa Fe 24,000; Stillwater 6,200; Lamballe 18,000; Saint-Omer 4,600;
+  Briançon 20,000; Stavropol 8,500 (2017-2018); Omsk 93.
+
 ## Backlog by country
 
 Clues marked "(added)" are in the library as drafts. Confidence: **H** means an official standard or several guides agree, **M** means one good guide, and **L** means
@@ -191,7 +206,7 @@ Look-alikes:
 - **Blue plates:** Russia's plate has numbers only, with no "km" and no white inner border.
 
 Areas:
-- Feira de Santana (Bahia, around -38.97, -12.27).
+- Feira de Santana (Bahia, around -38.97, -12.27). **Done** (`feira`): black sign backs confirmed, with six reference photos.
 - Recife outskirts (Pernambuco, around -35.00, -8.05).
 - The existing Curitiba (Parana) and Sao Paulo entries, analysed on their edges.
 
@@ -226,3 +241,5 @@ Areas:
 - **Street lights** in all five countries: no usable source. Revisit when a guide covers them.
 - **Indian chevrons:** sources disagree on the colours (black on yellow, or yellow on black).
 - **US Florida concrete poles and Southwest metal poles:** utility press only.
+- **French sign-back colours** (dark green, greyish green, pale green, brown): written as drafts but kept out of the
+  library until Lamballe, Saint-Omer or Provins shows them; they are single-source.
