@@ -82,7 +82,8 @@ python -m geographer_pipeline run saulieu      # detect, match and export in one
 python -m geographer_pipeline status           # photos, objects and matches per area
 python -m geographer_pipeline debug 123 456    # draw detections into data/debug/
 python -m geographer_pipeline reference fr-bollard-white-black-band 123 d1   # crop -> reference photo
-python -m geographer_pipeline eval             # test matching on the reference photos
+python -m geographer_pipeline eval             # test matching on reference photos and labels
+python -m geographer_pipeline eval --sweep     # ...and try other abstain thresholds
 pytest && ruff check . && ruff format --check .
 ```
 

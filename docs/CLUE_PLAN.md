@@ -85,6 +85,19 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   common non-clue keeps winning.
 - **Pick roads, not towns.** Berdsk (near Novosibirsk) had 600 recent photos, but from three city drives with no
   roadside posts, so it was dropped. Check what a sequence shows, not only how many photos it has.
+- **Look at the picked sequences before detecting.** All 200 photos picked around Lamballe were dashcam runs on
+  the N12 dual carriageway, with no country-road furniture at all. A town's bypass can hold most of its photos. The
+  Brittany area moved to Quintin, where a sample of the picked sequences showed country lanes and a town centre.
+- **Old photos find few sign backs.** Quintin's photos are mostly from 2015, and Mapillary's detector found only five
+  sign backs there, all plain grey. The green-back drafts stay parked until a Breton area with newer photos, or
+  Saint-Omer, shows them.
+- **Thrissur had no milestones and no holed poles in town.** OWLv2's "milestones" were two rocks and a gas-pipeline
+  marker (labelled as rejects), and the poles are dark concrete with crossarms, which no clue covers. A dark Indian
+  sign back matched Brazil's black backs at 0.84, so Indian backs belong in the sign-back `negative_refs` next.
+- **The first sweep favours a stricter threshold.** Over 43 test objects (reference photos plus labels, 2026-12-06),
+  threshold 0.75 gave 29 right, 5 wrong and 9 missed; 0.9 gave 30 right, 1 wrong and 12 missed. The margin made no
+  difference. All four wrong answers dropped at 0.9 were look-alikes named with 0.76 to 0.89 confidence. Raise the
+  threshold to 0.9 once a few more labels confirm it.
 - **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
   Recife 138,000; Curitiba 374,000; Ramanagara 8,600; Thrissur 27,000; Anand 2,600 (2016 only); Patna 1,700;
   Redding 31,000; Bend 290,000; Provo 121,000; Santa Fe 24,000; Stillwater 6,200; Lamballe 18,000; Saint-Omer 4,600;
@@ -119,7 +132,7 @@ Look-alikes to put in `tell_apart`:
 - **Poles:** red-roofed RTE posts and yellow-roofed gas posts are not snow posts.
 
 Areas to add, each a box about 0.12° wide on the country roads outside the town (check coverage with `index` first):
-- Lamballe (Brittany, around -2.52, 48.47): sign backs.
+- Quintin (Brittany, -2.96 to -2.86, 48.36 to 48.46; added): J3 posts, but only grey sign backs so far.
 - Saint-Omer (Nord-Pas-de-Calais, around 2.25, 50.75): pale-green backs.
 - Provins (Ile-de-France, around 3.30, 48.56): brown posts.
 - Briançon (Provence-Alpes-Cote d'Azur, around 6.64, 44.90): red-head posts and chevrons.
@@ -153,7 +166,7 @@ Look-alikes:
 
 Areas:
 - Mysuru road out of Bengaluru (Karnataka, around 76.75, 12.45): tridents and milestones.
-- Thrissur (Kerala, around 76.21, 10.52): metal holed poles.
+- Thrissur (Kerala, around 76.21, 10.52; added): no holed poles in town. Try the rural roads east of it next.
 - Anand (Gujarat, around 72.95, 22.56): concrete holed poles.
 - Patna outskirts (Bihar, around 85.10, 25.58): thick stripes.
 - The Delhi area already listed (NCT).
@@ -242,4 +255,5 @@ Areas:
 - **Indian chevrons:** sources disagree on the colours (black on yellow, or yellow on black).
 - **US Florida concrete poles and Southwest metal poles:** utility press only.
 - **French sign-back colours** (dark green, greyish green, pale green, brown): written as drafts but kept out of the
-  library until Lamballe, Saint-Omer or Provins shows them; they are single-source.
+  library until Saint-Omer, Provins or a Breton area with newer photos shows them; they are single-source.
+  Quintin (2015 photos) showed only grey backs.
