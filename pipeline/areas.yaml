@@ -56,3 +56,5 @@ analysis:
   # Country roads around Quintin, Côtes-d'Armor: Brittany's green sign backs.
   # (Lamballe's imagery was nearly all the N12 dual carriageway.)
   - { name: quintin, country: FR, bbox: [-2.96, 48.36, -2.86, 48.46], limit: 200 }
+  # Thrissur, Kerala: concrete poles, milestones and banded posts on the way out of town.
+  - { name: thrissur, country: IN, bbox: [76.16, 10.47, 76.26, 10.57], limit: 200 }
