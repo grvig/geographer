@@ -33,6 +33,9 @@ def build_parser() -> argparse.ArgumentParser:
         "eval", help="test the matcher on reference photos and curation labels"
     )
     evaluate.add_argument("--device", default="cuda", help="cuda or cpu")
+    evaluate.add_argument(
+        "--sweep", action="store_true", help="also try other abstain settings"
+    )
     run = commands.add_parser(
         "run", help="detect, match and export an analysis area in one go"
     )
@@ -142,7 +145,13 @@ def run_eval(args: argparse.Namespace) -> int:
     from geographer_pipeline.cache import connect
     from geographer_pipeline.content.validate import load_categories, load_clues
     from geographer_pipeline.curate.labels import load_labels
-    from geographer_pipeline.eval.run import judge, labelled, leave_one_out, report
+    from geographer_pipeline.eval.run import (
+        judge,
+        labelled,
+        leave_one_out,
+        report,
+        sweep,
+    )
     from geographer_pipeline.match.clip import ClipEmbedder
     from geographer_pipeline.match.references import build_candidates
     from geographer_pipeline.match.run import area_scores
@@ -166,11 +175,16 @@ def run_eval(args: argparse.Namespace) -> int:
                     db, name, embedder, candidates, settings, views=views
                 )
                 samples += labelled(scored, labels, candidates)
+    references = leave_one_out(candidates, settings)
     print("Reference photos, each matched without itself:")
-    print(report(judge(leave_one_out(candidates, settings), settings)))
+    print(report(judge(references, settings)))
     print()
     print("Objects labelled in the curation tool:")
     print(report(judge(samples, settings)))
+    if args.sweep:
+        print()
+        print("Other abstain settings, over both:")
+        print(sweep(references + samples, settings))
     return 0
 
 

@@ -15,6 +15,10 @@ from geographer_pipeline.detect.geometry import iou
 from geographer_pipeline.export.shards import shape_box
 from geographer_pipeline.match.score import candidate_scores, decide
 
+# The abstain settings the sweep tries.
+THRESHOLDS = [0.5, 0.6, 0.75, 0.9]
+MARGINS = [0.0, 0.1, 0.2]
+
 
 @dataclass
 class Sample:
@@ -101,4 +105,25 @@ def report(results: list[Result]) -> str:
         lines.append("Most confused (truth -> predicted):")
         for (truth, predicted), count in confused.most_common(5):
             lines.append(f"  {truth or 'no clue'} -> {predicted}: {count}")
+    return "\n".join(lines)
+
+
+def sweep(samples: list[Sample], settings) -> str:
+    # What each pair of abstain settings would get right, wrong and miss. A
+    # wrong answer costs more than a missed one, so the loosest pair before the
+    # wrong answers climb is the one to pick.
+    lines = ["threshold  margin  right  wrong  missed"]
+    for threshold in THRESHOLDS:
+        for margin in MARGINS:
+            tried = replace(settings, threshold=threshold, margin=margin)
+            results = judge(samples, tried)
+            right = sum(1 for result in results if result.predicted == result.truth)
+            missed = sum(
+                1 for result in results if result.predicted is None and result.truth
+            )
+            wrong = len(results) - right - missed
+            line = f"{threshold:>9} {margin:>7} {right:>6} {wrong:>6} {missed:>7}"
+            if (threshold, margin) == (settings.threshold, settings.margin):
+                line += "  (current)"
+            lines.append(line)
     return "\n".join(lines)

@@ -1,6 +1,14 @@
 import numpy as np
 
-from geographer_pipeline.eval.run import Result, judge, labelled, leave_one_out, report
+from geographer_pipeline.eval.run import (
+    Result,
+    Sample,
+    judge,
+    labelled,
+    leave_one_out,
+    report,
+    sweep,
+)
 from geographer_pipeline.match.references import Candidate
 from geographer_pipeline.match.settings import Settings
 
@@ -71,3 +79,23 @@ def test_labelled_objects_are_tested_against_their_label():
         ("in-b", 2),
         (None, 3),
     ]
+
+
+def test_sweep_shows_what_stricter_settings_trade():
+    options = [
+        Candidate(None, NONE, TEXT),
+        Candidate("fr-a", NONE, TEXT),
+        Candidate("fr-b", NONE, TEXT),
+    ]
+    samples = [
+        Sample("bollard", "fr-a", options, np.array([0.0, 1.0, 0.0])),
+        # A close call between the two clues: about 62% for fr-a.
+        Sample("bollard", "fr-a", options, np.array([0.0, 0.51, 0.5])),
+        # Not a clue, but it looks exactly like one.
+        Sample("bollard", None, options, np.array([0.0, 0.9, 0.0])),
+    ]
+    text = sweep(samples, SETTINGS)
+    rows = {tuple(line.split()[:2]): line.split()[2:] for line in text.splitlines()}
+    assert rows[("0.5", "0.0")] == ["2", "1", "0"]
+    assert rows[("0.5", "0.1")] == ["2", "1", "0", "(current)"]
+    assert rows[("0.75", "0.0")] == ["1", "1", "1"]
