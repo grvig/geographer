@@ -30,7 +30,7 @@ def build_parser() -> argparse.ArgumentParser:
     match.add_argument("area", help="an analysis area name from areas.yaml")
     match.add_argument("--device", default="cuda", help="cuda or cpu")
     evaluate = commands.add_parser(
-        "eval", help="test the matcher on the clues' own reference photos"
+        "eval", help="test the matcher on reference photos and curation labels"
     )
     evaluate.add_argument("--device", default="cuda", help="cuda or cpu")
     run = commands.add_parser(
@@ -138,10 +138,14 @@ def run_match(args: argparse.Namespace) -> int:
 
 
 def run_eval(args: argparse.Namespace) -> int:
+    from geographer_pipeline.areas import load_analysis_areas
+    from geographer_pipeline.cache import connect
     from geographer_pipeline.content.validate import load_categories, load_clues
-    from geographer_pipeline.eval.run import leave_one_out, report
+    from geographer_pipeline.curate.labels import load_labels
+    from geographer_pipeline.eval.run import judge, labelled, leave_one_out, report
     from geographer_pipeline.match.clip import ClipEmbedder
     from geographer_pipeline.match.references import build_candidates
+    from geographer_pipeline.match.run import area_scores
     from geographer_pipeline.match.settings import load_settings
 
     clues, errors = load_clues()
@@ -152,7 +156,21 @@ def run_eval(args: argparse.Namespace) -> int:
     settings = load_settings()
     embedder = ClipEmbedder(settings.model, settings.pretrained, args.device)
     candidates = build_candidates(categories, clues, embedder)
-    print(report(leave_one_out(candidates, settings)))
+    views = {category["id"]: category.get("views", []) for category in categories}
+    samples = []
+    with connect() as db:
+        for name in load_analysis_areas():
+            labels = load_labels(name)
+            if labels:
+                scored = area_scores(
+                    db, name, embedder, candidates, settings, views=views
+                )
+                samples += labelled(scored, labels, candidates)
+    print("Reference photos, each matched without itself:")
+    print(report(judge(leave_one_out(candidates, settings), settings)))
+    print()
+    print("Objects labelled in the curation tool:")
+    print(report(judge(samples, settings)))
     return 0
 
 

@@ -12,6 +12,39 @@ from geographer_pipeline.match.location import is_consistent
 from geographer_pipeline.match.score import candidate_scores, decide
 
 
+def area_scores(
+    db,
+    area: str,
+    embedder,
+    candidates: dict,
+    settings,
+    crops_dir: Path = CROPS_DIR,
+    views: dict | None = None,
+) -> list:
+    """Each detection in the area with its scores for its category's candidates."""
+    embed_area(db, area, embedder, crops_dir)
+    vectors = area_embeddings(db, area, embedder.name)
+    detections = db.execute(
+        "SELECT d.image_id, d.id, d.category, d.shape, i.country, i.admin1"
+        " FROM detections d"
+        " JOIN images i ON i.id = d.image_id WHERE i.area = ?",
+        (area,),
+    ).fetchall()
+    parts = embed_views(detections, views or {}, embedder, crops_dir)
+    scored = []
+    for row in detections:
+        options = candidates.get(row["category"])
+        if options is None:
+            # The category was removed from the content since detection ran.
+            continue
+        key = (row["image_id"], row["id"])
+        # Each candidate keeps its best score over the whole crop and its views.
+        found = [vectors[key], *parts.get(key, [])]
+        scores = np.max([candidate_scores(v, options, settings) for v in found], axis=0)
+        scored.append((row, scores))
+    return scored
+
+
 def match_area(
     db,
     area: str,
@@ -22,24 +55,10 @@ def match_area(
     crops_dir: Path = CROPS_DIR,
     views: dict | None = None,
 ) -> tuple[int, int]:
-    embed_area(db, area, embedder, crops_dir)
-    vectors = area_embeddings(db, area, embedder.name)
-    detections = db.execute(
-        "SELECT d.image_id, d.id, d.category, i.country, i.admin1 FROM detections d"
-        " JOIN images i ON i.id = d.image_id WHERE i.area = ?",
-        (area,),
-    ).fetchall()
-    parts = embed_views(detections, views or {}, embedder, crops_dir)
+    scored = area_scores(db, area, embedder, candidates, settings, crops_dir, views)
     rows = []
-    for row in detections:
-        options = candidates.get(row["category"])
-        if options is None:
-            # The category was removed from the content since detection ran.
-            continue
-        key = (row["image_id"], row["id"])
-        # Each candidate keeps its best score over the whole crop and its views.
-        found = [vectors[key], *parts.get(key, [])]
-        scores = np.max([candidate_scores(v, options, settings) for v in found], axis=0)
+    for row, scores in scored:
+        options = candidates[row["category"]]
         match = decide(options, scores, settings)
         # The location only labels the match; it never changes it.
         consistent = None

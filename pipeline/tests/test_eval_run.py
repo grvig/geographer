@@ -1,6 +1,6 @@
 import numpy as np
 
-from geographer_pipeline.eval.run import Result, leave_one_out, report
+from geographer_pipeline.eval.run import Result, judge, labelled, leave_one_out, report
 from geographer_pipeline.match.references import Candidate
 from geographer_pipeline.match.settings import Settings
 
@@ -24,7 +24,7 @@ def test_each_reference_is_matched_without_itself():
             Candidate("in-bollard", np.stack([unit(1.5)]), TEXT),
         ]
     }
-    results = leave_one_out(candidates, SETTINGS)
+    results = judge(leave_one_out(candidates, SETTINGS), SETTINGS)
     assert [(r.truth, r.predicted) for r in results] == [
         ("fr-bollard", "fr-bollard"),
         ("fr-bollard", "fr-bollard"),
@@ -37,8 +37,37 @@ def test_report_counts_right_wrong_and_abstained():
         Result("bollard", "fr-a", "fr-a", 0.9),
         Result("bollard", "fr-a", "in-b", 0.7),
         Result("bollard", "in-b", None, 0.3),
+        # Not a clue at all: abstaining is right, naming a clue is wrong.
+        Result("bollard", None, None, 0.4),
+        Result("bollard", None, "fr-a", 0.8),
     ]
     text = report(results)
-    assert "bollard                3      1      1          1" in text
+    assert "bollard                5      2      2          1" in text
     assert "fr-a -> in-b: 1" in text
-    assert report([]) == "No reference photos to evaluate yet."
+    assert "no clue -> fr-a: 1" in text
+    assert report([]) == "Nothing to evaluate yet."
+
+
+def test_labelled_objects_are_tested_against_their_label():
+    candidates = {"bollard": [Candidate(None, NONE, TEXT)]}
+    shape = '{"type": "rect", "coords": [0.1, 0.1, 0.2, 0.3]}'
+    scored = [
+        ({"image_id": "1", "id": f"d{n}", "category": "bollard", "shape": shape}, n)
+        for n in range(5)
+    ]
+    box = [0.1, 0.1, 0.2, 0.3]
+    labels = {
+        ("1", "d0"): {"action": "accept", "box": box, "clue": "fr-a"},
+        # An accept from before labels stored the clue says nothing.
+        ("1", "d1"): {"action": "accept", "box": box},
+        ("1", "d2"): {"action": "relabel", "box": box, "clue": "in-b"},
+        ("1", "d3"): {"action": "unknown", "box": box},
+        # Labelled when d4 was another object.
+        ("1", "d4"): {"action": "reject", "box": [0.7, 0.7, 0.8, 0.8]},
+    }
+    samples = labelled(scored, labels, candidates)
+    assert [(s.truth, s.scores) for s in samples] == [
+        ("fr-a", 0),
+        ("in-b", 2),
+        (None, 3),
+    ]
