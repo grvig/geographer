@@ -23,6 +23,8 @@ The crops are shared under the same licence.
 | `fr-bollard-red-band/01.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=1018781752453078) |
 | `fr-bollard-red-band/02.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=967057151223161) |
 | `fr-bollard-red-band/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=1005757500761999) |
+| `fr-bollard-red-band/04.jpg` | hamlet | 2015-08-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=513414833030031) |
+| `fr-bollard-red-band/05.jpg` | hamlet | 2015-08-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=925315808282181) |
 | `fr-kilometre-marker-yellow-top/01.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=317463726614089) |
 | `fr-kilometre-marker-yellow-top/02.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=179953317363997) |
 | `none-sign-back/01.jpg` | Pierre_mlt | 2022-08-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=425615909596913) |
