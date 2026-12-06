@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "sequence": "_CW1qCtkmoUTuUpIm1GT3w",
+  "images": [
+    {
+      "id": "777849083090675",
+      "lat": 48.36087,
+      "lon": -2.870797,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1516,
+              0.0085,
+              0.1804,
+              0.4434
+            ]
+          },
+          "clue": null,
+          "confidence": 0.19,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

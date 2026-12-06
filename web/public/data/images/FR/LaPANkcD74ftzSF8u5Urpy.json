@@ -1,0 +1,1790 @@
+{
+  "schema_version": 1,
+  "sequence": "LaPANkcD74ftzSF8u5Urpy",
+  "images": [
+    {
+      "id": "1513130652556787",
+      "lat": 48.403414,
+      "lon": -2.909047,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5459,
+                0.2703
+              ],
+              [
+                0.5481,
+                0.2578
+              ],
+              [
+                0.55,
+                0.2703
+              ],
+              [
+                0.5486,
+                0.2747
+              ],
+              [
+                0.5459,
+                0.2703
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5835,
+                0.1733
+              ],
+              [
+                0.5891,
+                0.1858
+              ],
+              [
+                0.585,
+                0.209
+              ],
+              [
+                0.5791,
+                0.1912
+              ],
+              [
+                0.5835,
+                0.1733
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "941766860269300",
+      "lat": 48.403404,
+      "lon": -2.909193,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.532,
+                0.2605
+              ],
+              [
+                0.53,
+                0.2488
+              ],
+              [
+                0.533,
+                0.24
+              ],
+              [
+                0.5366,
+                0.2507
+              ],
+              [
+                0.5349,
+                0.2595
+              ],
+              [
+                0.532,
+                0.2605
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6121,
+                0.1147
+              ],
+              [
+                0.6101,
+                0.0933
+              ],
+              [
+                0.615,
+                0.0754
+              ],
+              [
+                0.6206,
+                0.0747
+              ],
+              [
+                0.626,
+                0.0898
+              ],
+              [
+                0.623,
+                0.1182
+              ],
+              [
+                0.6194,
+                0.1272
+              ],
+              [
+                0.6165,
+                0.1272
+              ],
+              [
+                0.6121,
+                0.1147
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "766712688536058",
+      "lat": 48.403399,
+      "lon": -2.90927,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3525,
+                0.3147
+              ],
+              [
+                0.3496,
+                0.3022
+              ],
+              [
+                0.3545,
+                0.3032
+              ],
+              [
+                0.3525,
+                0.3147
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.521,
+                0.241
+              ],
+              [
+                0.5205,
+                0.2302
+              ],
+              [
+                0.5239,
+                0.2214
+              ],
+              [
+                0.5281,
+                0.2312
+              ],
+              [
+                0.5276,
+                0.239
+              ],
+              [
+                0.5259,
+                0.2454
+              ],
+              [
+                0.5215,
+                0.2444
+              ],
+              [
+                0.521,
+                0.241
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6714,
+                0.0
+              ],
+              [
+                0.6846,
+                0.0
+              ],
+              [
+                0.678,
+                0.0232
+              ],
+              [
+                0.675,
+                0.0239
+              ],
+              [
+                0.6685,
+                0.0107
+              ],
+              [
+                0.6714,
+                0.0
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "676305427675310",
+      "lat": 48.403394,
+      "lon": -2.909347,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3374,
+                0.3306
+              ],
+              [
+                0.3335,
+                0.3279
+              ],
+              [
+                0.3335,
+                0.3235
+              ],
+              [
+                0.3425,
+                0.3218
+              ],
+              [
+                0.343,
+                0.3298
+              ],
+              [
+                0.3374,
+                0.3306
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.501,
+                0.3921
+              ],
+              [
+                0.5034,
+                0.3955
+              ],
+              [
+                0.502,
+                0.4009
+              ],
+              [
+                0.4995,
+                0.3972
+              ],
+              [
+                0.501,
+                0.3921
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5376,
+                0.2488
+              ],
+              [
+                0.5425,
+                0.2373
+              ],
+              [
+                0.5471,
+                0.248
+              ],
+              [
+                0.5439,
+                0.2693
+              ],
+              [
+                0.541,
+                0.2703
+              ],
+              [
+                0.5376,
+                0.2488
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1434717983954582",
+      "lat": 48.40339,
+      "lon": -2.909426,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3086,
+                0.3503
+              ],
+              [
+                0.304,
+                0.3503
+              ],
+              [
+                0.3035,
+                0.3396
+              ],
+              [
+                0.3086,
+                0.3403
+              ],
+              [
+                0.3086,
+                0.3503
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5496,
+                0.2231
+              ],
+              [
+                0.5549,
+                0.2017
+              ],
+              [
+                0.5605,
+                0.2141
+              ],
+              [
+                0.5596,
+                0.2373
+              ],
+              [
+                0.5559,
+                0.2463
+              ],
+              [
+                0.5525,
+                0.2417
+              ],
+              [
+                0.5496,
+                0.2231
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "178190778568387",
+      "lat": 48.403386,
+      "lon": -2.9095,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3301,
+                0.2908
+              ],
+              [
+                0.332,
+                0.2881
+              ],
+              [
+                0.3391,
+                0.2908
+              ],
+              [
+                0.3401,
+                0.3013
+              ],
+              [
+                0.3374,
+                0.3083
+              ],
+              [
+                0.3315,
+                0.3083
+              ],
+              [
+                0.3301,
+                0.2908
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6475,
+                0.1387
+              ],
+              [
+                0.6545,
+                0.1165
+              ],
+              [
+                0.6575,
+                0.1174
+              ],
+              [
+                0.6636,
+                0.1323
+              ],
+              [
+                0.6599,
+                0.1609
+              ],
+              [
+                0.6555,
+                0.1707
+              ],
+              [
+                0.6504,
+                0.1636
+              ],
+              [
+                0.6475,
+                0.1387
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "169372699468103",
+      "lat": 48.403381,
+      "lon": -2.909576,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3049,
+                0.2996
+              ],
+              [
+                0.3169,
+                0.2986
+              ],
+              [
+                0.3191,
+                0.3032
+              ],
+              [
+                0.3196,
+                0.3181
+              ],
+              [
+                0.3154,
+                0.3289
+              ],
+              [
+                0.3096,
+                0.3289
+              ],
+              [
+                0.3069,
+                0.3254
+              ],
+              [
+                0.3049,
+                0.2996
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7644,
+                0.0417
+              ],
+              [
+                0.7686,
+                0.0408
+              ],
+              [
+                0.7744,
+                0.0481
+              ],
+              [
+                0.7786,
+                0.0676
+              ],
+              [
+                0.772,
+                0.1067
+              ],
+              [
+                0.7634,
+                0.1245
+              ],
+              [
+                0.7561,
+                0.1128
+              ],
+              [
+                0.75,
+                0.0781
+              ],
+              [
+                0.7534,
+                0.064
+              ],
+              [
+                0.7644,
+                0.0417
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "647646290747524",
+      "lat": 48.403378,
+      "lon": -2.909653,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1541,
+                0.1821
+              ],
+              [
+                0.1541,
+                0.1582
+              ],
+              [
+                0.1704,
+                0.1565
+              ],
+              [
+                0.177,
+                0.1653
+              ],
+              [
+                0.1765,
+                0.2053
+              ],
+              [
+                0.1694,
+                0.2063
+              ],
+              [
+                0.1621,
+                0.2017
+              ],
+              [
+                0.1541,
+                0.1821
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4705,
+                0.3625
+              ],
+              [
+                0.4695,
+                0.3521
+              ],
+              [
+                0.4705,
+                0.3625
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7266,
+                0.2
+              ],
+              [
+                0.7351,
+                0.2141
+              ],
+              [
+                0.729,
+                0.239
+              ],
+              [
+                0.7234,
+                0.2339
+              ],
+              [
+                0.7209,
+                0.2205
+              ],
+              [
+                0.7266,
+                0.2
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7251,
+                0.3494
+              ],
+              [
+                0.7271,
+                0.3484
+              ],
+              [
+                0.7266,
+                0.3608
+              ],
+              [
+                0.7314,
+                0.3645
+              ],
+              [
+                0.7285,
+                0.375
+              ],
+              [
+                0.7251,
+                0.375
+              ],
+              [
+                0.7251,
+                0.3494
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.6,
+          "alternatives": [
+            {
+              "clue": "br-sign-back-black",
+              "confidence": 0.6
+            },
+            {
+              "clue": "in-sign-back-striped-post",
+              "confidence": 0.05
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1009879610025469",
+      "lat": 48.403374,
+      "lon": -2.909729,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0396,
+                0.2134
+              ],
+              [
+                0.0435,
+                0.208
+              ],
+              [
+                0.0549,
+                0.209
+              ],
+              [
+                0.051,
+                0.2292
+              ],
+              [
+                0.0386,
+                0.2275
+              ],
+              [
+                0.0396,
+                0.2134
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4031,
+                0.4507
+              ],
+              [
+                0.4055,
+                0.4426
+              ],
+              [
+                0.406,
+                0.4541
+              ],
+              [
+                0.4041,
+                0.4551
+              ],
+              [
+                0.4031,
+                0.4507
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6138,
+              0.1795,
+              0.6333,
+              0.5382
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.728,
+                0.2915
+              ],
+              [
+                0.7339,
+                0.2729
+              ],
+              [
+                0.7405,
+                0.2756
+              ],
+              [
+                0.7451,
+                0.2898
+              ],
+              [
+                0.739,
+                0.3181
+              ],
+              [
+                0.7356,
+                0.3191
+              ],
+              [
+                0.7305,
+                0.3083
+              ],
+              [
+                0.728,
+                0.2915
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7371,
+                0.4666
+              ],
+              [
+                0.7429,
+                0.4692
+              ],
+              [
+                0.7434,
+                0.4766
+              ],
+              [
+                0.7375,
+                0.4871
+              ],
+              [
+                0.7371,
+                0.4666
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.55,
+          "alternatives": [
+            {
+              "clue": "br-sign-back-black",
+              "confidence": 0.55
+            },
+            {
+              "clue": "in-sign-back-striped-post",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1146884712724400",
+      "lat": 48.403368,
+      "lon": -2.909795,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4341,
+                0.4409
+              ],
+              [
+                0.4326,
+                0.4319
+              ],
+              [
+                0.4351,
+                0.4294
+              ],
+              [
+                0.4341,
+                0.4409
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8921,
+                0.2134
+              ],
+              [
+                0.8904,
+                0.208
+              ],
+              [
+                0.895,
+                0.1929
+              ],
+              [
+                0.9026,
+                0.1777
+              ],
+              [
+                0.9055,
+                0.1777
+              ],
+              [
+                0.9185,
+                0.2009
+              ],
+              [
+                0.9141,
+                0.2275
+              ],
+              [
+                0.9094,
+                0.2356
+              ],
+              [
+                0.8999,
+                0.2363
+              ],
+              [
+                0.8921,
+                0.2134
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1619403645249595",
+      "lat": 48.403348,
+      "lon": -2.909863,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3296,
+                0.248
+              ],
+              [
+                0.3335,
+                0.2383
+              ],
+              [
+                0.3374,
+                0.2444
+              ],
+              [
+                0.3401,
+                0.2534
+              ],
+              [
+                0.3364,
+                0.2686
+              ],
+              [
+                0.3306,
+                0.2666
+              ],
+              [
+                0.3296,
+                0.248
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8245,
+                0.3823
+              ],
+              [
+                0.8274,
+                0.3867
+              ],
+              [
+                0.8264,
+                0.3965
+              ],
+              [
+                0.8235,
+                0.3965
+              ],
+              [
+                0.8225,
+                0.3921
+              ],
+              [
+                0.8245,
+                0.3823
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8296,
+                0.3457
+              ],
+              [
+                0.8325,
+                0.3359
+              ],
+              [
+                0.8359,
+                0.3413
+              ],
+              [
+                0.8359,
+                0.3538
+              ],
+              [
+                0.8315,
+                0.3618
+              ],
+              [
+                0.8296,
+                0.3457
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "157883580625393",
+      "lat": 48.403315,
+      "lon": -2.90992,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0125,
+                0.2043
+              ],
+              [
+                0.0271,
+                0.207
+              ],
+              [
+                0.0281,
+                0.2275
+              ],
+              [
+                0.0249,
+                0.2437
+              ],
+              [
+                0.0176,
+                0.2437
+              ],
+              [
+                0.01,
+                0.2373
+              ],
+              [
+                0.0125,
+                0.2043
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5515,
+                0.2241
+              ],
+              [
+                0.5564,
+                0.2312
+              ],
+              [
+                0.5576,
+                0.2437
+              ],
+              [
+                0.5544,
+                0.2578
+              ],
+              [
+                0.55,
+                0.2605
+              ],
+              [
+                0.5444,
+                0.2383
+              ],
+              [
+                0.5515,
+                0.2241
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1035610254126249",
+      "lat": 48.403268,
+      "lon": -2.909951,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2939,
+                0.4036
+              ],
+              [
+                0.2971,
+                0.4106
+              ],
+              [
+                0.2959,
+                0.4187
+              ],
+              [
+                0.2925,
+                0.4204
+              ],
+              [
+                0.2939,
+                0.4036
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2964,
+                0.345
+              ],
+              [
+                0.2935,
+                0.3467
+              ],
+              [
+                0.2964,
+                0.345
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3511,
+                0.384
+              ],
+              [
+                0.354,
+                0.3911
+              ],
+              [
+                0.3469,
+                0.3875
+              ],
+              [
+                0.3469,
+                0.384
+              ],
+              [
+                0.3511,
+                0.384
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.406,
+                0.3369
+              ],
+              [
+                0.4099,
+                0.3413
+              ],
+              [
+                0.4094,
+                0.3528
+              ],
+              [
+                0.4075,
+                0.3608
+              ],
+              [
+                0.4045,
+                0.3618
+              ],
+              [
+                0.4016,
+                0.344
+              ],
+              [
+                0.406,
+                0.3369
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "563588182412930",
+      "lat": 48.403217,
+      "lon": -2.909945,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5706,
+                0.3503
+              ],
+              [
+                0.5701,
+                0.3467
+              ],
+              [
+                0.574,
+                0.3484
+              ],
+              [
+                0.5706,
+                0.3503
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.572,
+                0.4204
+              ],
+              [
+                0.5754,
+                0.4258
+              ],
+              [
+                0.5735,
+                0.4373
+              ],
+              [
+                0.5706,
+                0.4329
+              ],
+              [
+                0.572,
+                0.4204
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5769,
+                0.3618
+              ],
+              [
+                0.5725,
+                0.3635
+              ],
+              [
+                0.5769,
+                0.3618
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.627,
+                0.4009
+              ],
+              [
+                0.6331,
+                0.4026
+              ],
+              [
+                0.6345,
+                0.4097
+              ],
+              [
+                0.6265,
+                0.4072
+              ],
+              [
+                0.627,
+                0.4009
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7095,
+                0.3396
+              ],
+              [
+                0.7129,
+                0.3396
+              ],
+              [
+                0.7151,
+                0.3494
+              ],
+              [
+                0.7134,
+                0.3652
+              ],
+              [
+                0.7114,
+                0.3716
+              ],
+              [
+                0.708,
+                0.3726
+              ],
+              [
+                0.7041,
+                0.3511
+              ],
+              [
+                0.7095,
+                0.3396
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

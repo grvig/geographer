@@ -1,0 +1,735 @@
+{
+  "schema_version": 1,
+  "sequence": "RD_X8wGLrPAXxGbM6G0jAQ",
+  "images": [
+    {
+      "id": "504720054240632",
+      "lat": 10.560003,
+      "lon": 76.174675,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2432,
+              0.0009,
+              0.2861,
+              0.3236
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1381653845547540",
+      "lat": 10.560002,
+      "lon": 76.174694,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2484,
+              0.0028,
+              0.2795,
+              0.2897
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1352550451795604",
+      "lat": 10.560004,
+      "lon": 76.174723,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1421,
+              0.0042,
+              0.1934,
+              0.3753
+            ]
+          },
+          "clue": null,
+          "confidence": 0.2,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "260579509129142",
+      "lat": 10.560007,
+      "lon": 76.174753,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "755817911800340",
+      "lat": 10.56002,
+      "lon": 76.174785,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "300887511404026",
+      "lat": 10.560037,
+      "lon": 76.174816,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0018,
+              0.0007,
+              0.2419,
+              0.694
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "471509837499895",
+      "lat": 10.560055,
+      "lon": 76.174839,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2648623842095636",
+      "lat": 10.560079,
+      "lon": 76.17486,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1956882684460476",
+      "lat": 10.560104,
+      "lon": 76.174882,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "291753695894934",
+      "lat": 10.560133,
+      "lon": 76.174897,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1137554630083818",
+      "lat": 10.560167,
+      "lon": 76.174911,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "484896709630943",
+      "lat": 10.560198,
+      "lon": 76.174923,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2804128156466562",
+      "lat": 10.560234,
+      "lon": 76.174932,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "282954190209592",
+      "lat": 10.560265,
+      "lon": 76.174936,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "244453924130822",
+      "lat": 10.560299,
+      "lon": 76.17494,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3418,
+              0.0417,
+              0.3745,
+              0.2767
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1373996066314313",
+      "lat": 10.560335,
+      "lon": 76.174946,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7275,
+              0.0016,
+              0.7441,
+              0.1597
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1131215700730353",
+      "lat": 10.56037,
+      "lon": 76.174944,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2850944871790600",
+      "lat": 10.560405,
+      "lon": 76.174941,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4739,
+              0.0007,
+              0.4954,
+              0.2487
+            ]
+          },
+          "clue": null,
+          "confidence": 0.2,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3822072421233292",
+      "lat": 10.560436,
+      "lon": 76.174937,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3208,
+              0.0,
+              0.3384,
+              0.1232
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4412,
+              0.0,
+              0.4558,
+              0.1641
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "200178931743067",
+      "lat": 10.560459,
+      "lon": 76.174928,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2791,
+              0.0,
+              0.3005,
+              0.1395
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "147136627297408",
+      "lat": 10.560469,
+      "lon": 76.174928,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "144751327544348",
+      "lat": 10.560477,
+      "lon": 76.174948,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2927037000911552",
+      "lat": 10.560477,
+      "lon": 76.174978,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "387716218942501",
+      "lat": 10.560474,
+      "lon": 76.175007,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "475356230403276",
+      "lat": 10.560477,
+      "lon": 76.175036,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "292479745707347",
+      "lat": 10.560478,
+      "lon": 76.175067,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "225823515982926",
+      "lat": 10.560479,
+      "lon": 76.175099,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3827038090727265",
+      "lat": 10.560479,
+      "lon": 76.175128,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "305301737818938",
+      "lat": 10.560479,
+      "lon": 76.175156,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "517790169218833",
+      "lat": 10.560474,
+      "lon": 76.175185,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "5343452769060444",
+      "lat": 10.560466,
+      "lon": 76.175218,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "524503988715544",
+      "lat": 10.560452,
+      "lon": 76.175241,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "172039781461330",
+      "lat": 10.56045,
+      "lon": 76.175271,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4156042121125340",
+      "lat": 10.560453,
+      "lon": 76.175301,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "229932572256302",
+      "lat": 10.560456,
+      "lon": 76.175334,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "373823247280947",
+      "lat": 10.560459,
+      "lon": 76.175366,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1447093018972675",
+      "lat": 10.560464,
+      "lon": 76.175399,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "317820626727595",
+      "lat": 10.560467,
+      "lon": 76.175429,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "731426620887808",
+      "lat": 10.56047,
+      "lon": 76.175456,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1425165397816285",
+      "lat": 10.560472,
+      "lon": 76.175486,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

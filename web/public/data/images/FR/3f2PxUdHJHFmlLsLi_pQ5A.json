@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "sequence": "3f2PxUdHJHFmlLsLi_pQ5A",
+  "images": [
+    {
+      "id": "368309191222721",
+      "lat": 48.402313,
+      "lon": -2.907743,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.897,
+              0.1961,
+              0.9097,
+              0.2798
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9277,
+              0.0026,
+              0.9727,
+              0.7116
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "861909574363695",
+      "lat": 48.402253,
+      "lon": -2.907341,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "751002449113991",
+      "lat": 48.402213,
+      "lon": -2.907072,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "129280309187755",
+      "lat": 48.402166,
+      "lon": -2.906758,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3846228715473413",
+      "lat": 48.402143,
+      "lon": -2.906144,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "395192888123097",
+      "lat": 48.402147,
+      "lon": -2.905882,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7876,
+              0.0007,
+              0.8032,
+              0.4964
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "469102871082856",
+      "lat": 48.402142,
+      "lon": -2.90542,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6885,
+              0.1759,
+              0.7119,
+              0.2658
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "494016128713563",
+      "lat": 48.402116,
+      "lon": -2.905348,
+      "country": "FR",
+      "admin1": "Brittany",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

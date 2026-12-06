@@ -108,8 +108,20 @@
       ]
     },
     "fr-bollard-red-band": {
-      "count": 3,
+      "count": 6,
       "examples": [
+        {
+          "country": "FR",
+          "image": "925315808282181"
+        },
+        {
+          "country": "FR",
+          "image": "513414833030031"
+        },
+        {
+          "country": "FR",
+          "image": "454048779226582"
+        },
         {
           "country": "FR",
           "image": "1018781752453078"

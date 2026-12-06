@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "sequence": "cx2nGZptw90NqYgj9EwNTg",
+  "images": [
+    {
+      "id": "751577155539811",
+      "lat": 10.522118,
+      "lon": 76.215063,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "529672574859400",
+      "lat": 10.522118,
+      "lon": 76.215063,
+      "country": "IN",
+      "admin1": "Kerala",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

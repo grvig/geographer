@@ -280,6 +280,18 @@
           "mapillary_image_id": "1005757500761999",
           "creator": "eric_s",
           "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-bollard-red-band/04.jpg",
+          "mapillary_image_id": "513414833030031",
+          "creator": "hamlet",
+          "captured_at": "2015-08-20"
+        },
+        {
+          "file": "fr-bollard-red-band/05.jpg",
+          "mapillary_image_id": "925315808282181",
+          "creator": "hamlet",
+          "captured_at": "2015-08-20"
         }
       ],
       "sources": [
