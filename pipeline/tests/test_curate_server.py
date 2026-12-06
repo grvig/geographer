@@ -106,6 +106,7 @@ def test_labelled_objects_leave_the_queue(world):
     response = post_label(api, "d2", "accept")
     assert response.status_code == 200
     assert response.json()["box"] == [0.5, 0.2, 0.55, 0.4]
+    assert response.json()["clue"] == BOLLARD
     assert post_label(api, "d1", "relabel", clue=BOLLARD).status_code == 200
     body = api.get("/api/queue", params={"area": "test"}).json()
     assert body["total"] == 0

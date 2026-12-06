@@ -81,6 +81,11 @@ def verdict(detection_id, action, box, **extra):
     ("label", "expected"),
     [
         (verdict("d1", "accept", [0.1, 0.2, 0.15, 0.4]), ("d1", None, True)),
+        # Accepted as fr-b, but the matcher has since stopped picking it.
+        (
+            verdict("d1", "accept", [0.1, 0.2, 0.15, 0.4], clue="fr-b"),
+            ("d1", "fr-b", True),
+        ),
         (
             verdict("d1", "relabel", [0.1, 0.2, 0.15, 0.4], clue="fr-b"),
             ("d1", "fr-b", True),

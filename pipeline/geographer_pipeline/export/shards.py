@@ -41,7 +41,11 @@ def apply_label(entry: dict, label: dict, row, clues: dict) -> dict | None:
     if label["action"] == "unknown":
         entry["clue"] = None
         entry["consistent"] = None
-    if label["action"] == "relabel":
+    # An accepted clue the matcher no longer picks counts as a relabel.
+    if (
+        label["action"] == "relabel"
+        or label.get("clue", entry["clue"]) != entry["clue"]
+    ):
         clue = clues.get(label["clue"])
         entry["clue"] = label["clue"]
         entry["confidence"] = 1.0

@@ -123,6 +123,9 @@ def create_app(paths: Paths = Paths()) -> FastAPI:
         }
         if request.action == "relabel":
             entry["clue"] = request.clue
+        # Kept so the label still says what was confirmed if matching changes.
+        if request.action == "accept":
+            entry["clue"] = row["clue"]
         return append_label(request.area, entry, paths.content / "labels")
 
     @app.post("/api/references")

@@ -17,13 +17,20 @@
       "items": { "type": "number", "minimum": 0, "maximum": 1 }
     },
     "action": {
-      "description": "accept: the match is right. relabel: it is the given clue. reject: not a real object of this category. unknown: a real object that matches no clue yet.",
+      "description": "accept: the match is right, and clue records which it was. relabel: it is the given clue. reject: not a real object of this category. unknown: a real object that matches no clue yet.",
       "enum": ["accept", "relabel", "reject", "unknown"]
     },
     "clue": { "type": "string", "pattern": "^[a-z]{2}-[a-z0-9]+(-[a-z0-9]+)*$" },
     "at": { "type": "string", "format": "date-time" }
   },
-  "if": { "properties": { "action": { "const": "relabel" } } },
-  "then": { "required": ["clue"] },
-  "else": { "not": { "required": ["clue"] } }
+  "allOf": [
+    {
+      "if": { "properties": { "action": { "const": "relabel" } } },
+      "then": { "required": ["clue"] }
+    },
+    {
+      "if": { "properties": { "action": { "enum": ["reject", "unknown"] } } },
+      "then": { "not": { "required": ["clue"] } }
+    }
+  ]
 }

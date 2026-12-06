@@ -39,7 +39,7 @@ def test_latest_label_for_a_detection_wins(labels_dir):
     "bad",
     [
         label("relabel"),
-        label("accept", clue="fr-bollard"),
+        label("reject", clue="fr-bollard"),
         label("maybe"),
         {**label("accept"), "box": [0.1, 0.2]},
     ],
