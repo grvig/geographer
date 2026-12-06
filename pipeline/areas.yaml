@@ -53,5 +53,6 @@ analysis:
   - { name: arnay, country: FR, bbox: [4.40, 47.08, 4.55, 47.18], limit: 200 }
   # Feira de Santana, Bahia: ladder poles, black sign backs and Bahia's yellow pole bands.
   - { name: feira, country: BR, bbox: [-39.02, -12.32, -38.92, -12.22], limit: 200 }
-  # Country roads around Lamballe, Côtes-d'Armor: Brittany's green sign backs.
-  - { name: lamballe, country: FR, bbox: [-2.57, 48.42, -2.47, 48.52], limit: 200 }
+  # Country roads around Quintin, Côtes-d'Armor: Brittany's green sign backs.
+  # (Lamballe's imagery was nearly all the N12 dual carriageway.)
+  - { name: quintin, country: FR, bbox: [-2.96, 48.36, -2.86, 48.46], limit: 200 }
