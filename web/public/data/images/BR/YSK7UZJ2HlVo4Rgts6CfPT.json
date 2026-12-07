@@ -3686,15 +3686,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.34,
+          "confidence": 0.21,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.34
+              "confidence": 0.21
             },
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.29
+              "confidence": 0.17
             }
           ],
           "consistent": null,

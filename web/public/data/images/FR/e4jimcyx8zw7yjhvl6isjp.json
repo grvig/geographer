@@ -343,24 +343,11 @@
               0.5947
             ]
           },
-          "clue": null,
-          "confidence": 0.17,
-          "alternatives": [
-            {
-              "clue": "fr-kilometre-marker-red-top",
-              "confidence": 0.17
-            },
-            {
-              "clue": "br-kilometre-marker-blue-plate",
-              "confidence": 0.12
-            },
-            {
-              "clue": "ru-kilometre-marker-blue-plate",
-              "confidence": 0.1
-            }
-          ],
-          "consistent": null,
-          "verified": false
+          "clue": "fr-kilometre-marker-yellow-top",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
         }
       ],
       "scene": []
@@ -386,24 +373,11 @@
               0.5993
             ]
           },
-          "clue": null,
-          "confidence": 0.34,
-          "alternatives": [
-            {
-              "clue": "fr-kilometre-marker-yellow-top",
-              "confidence": 0.34
-            },
-            {
-              "clue": "fr-kilometre-marker-red-top",
-              "confidence": 0.14
-            },
-            {
-              "clue": "in-milestone-white-top",
-              "confidence": 0.08
-            }
-          ],
-          "consistent": null,
-          "verified": false
+          "clue": "fr-kilometre-marker-yellow-top",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
         }
       ],
       "scene": []
@@ -433,7 +407,7 @@
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []
@@ -463,7 +437,7 @@
           "confidence": 0.97,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []
@@ -493,7 +467,7 @@
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []

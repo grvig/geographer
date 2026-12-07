@@ -1024,7 +1024,7 @@
             ]
           },
           "clue": null,
-          "confidence": 0.75,
+          "confidence": 0.0,
           "alternatives": [],
           "consistent": null,
           "verified": true

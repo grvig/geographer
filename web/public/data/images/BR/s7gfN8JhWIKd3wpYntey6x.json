@@ -6728,17 +6728,8 @@
             ]
           },
           "clue": null,
-          "confidence": 0.18,
-          "alternatives": [
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.18
-            },
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.14
-            }
-          ],
+          "confidence": 0.02,
+          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -8375,15 +8366,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.17,
+          "confidence": 0.14,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.17
+              "confidence": 0.14
             },
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.14
+              "confidence": 0.11
             }
           ],
           "consistent": null,
@@ -10440,15 +10431,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.33,
+          "confidence": 0.06,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.33
-            },
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.2
+              "confidence": 0.06
             }
           ],
           "consistent": null,
@@ -12491,17 +12478,8 @@
             ]
           },
           "clue": null,
-          "confidence": 0.42,
-          "alternatives": [
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.42
-            },
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.09
-            }
-          ],
+          "confidence": 0.03,
+          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -14372,15 +14350,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.5,
+          "confidence": 0.35,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.5
+              "confidence": 0.35
             },
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.23
+              "confidence": 0.16
             }
           ],
           "consistent": null,

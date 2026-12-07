@@ -327,7 +327,7 @@
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []
@@ -354,10 +354,10 @@
             ]
           },
           "clue": "fr-bollard-grey-collar",
-          "confidence": 0.84,
+          "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []
@@ -387,7 +387,7 @@
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []
@@ -413,20 +413,11 @@
               0.6084
             ]
           },
-          "clue": null,
-          "confidence": 0.65,
-          "alternatives": [
-            {
-              "clue": "fr-bollard-grey-collar",
-              "confidence": 0.65
-            },
-            {
-              "clue": "fr-bollard-red-band",
-              "confidence": 0.33
-            }
-          ],
-          "consistent": null,
-          "verified": false
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
         }
       ],
       "scene": []
@@ -456,7 +447,7 @@
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d2",
@@ -472,10 +463,10 @@
             ]
           },
           "clue": "fr-bollard-grey-collar",
-          "confidence": 0.78,
+          "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []
@@ -502,15 +493,10 @@
             ]
           },
           "clue": "fr-bollard-grey-collar",
-          "confidence": 0.89,
-          "alternatives": [
-            {
-              "clue": "fr-bollard-red-band",
-              "confidence": 0.09
-            }
-          ],
+          "confidence": 1.0,
+          "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         }
       ],
       "scene": []
@@ -540,7 +526,7 @@
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d2",
@@ -555,24 +541,11 @@
               0.5791
             ]
           },
-          "clue": null,
-          "confidence": 0.54,
-          "alternatives": [
-            {
-              "clue": "fr-bollard-grey-collar",
-              "confidence": 0.54
-            },
-            {
-              "clue": "fr-bollard-red-band",
-              "confidence": 0.13
-            },
-            {
-              "clue": "ru-bollard-flag",
-              "confidence": 0.06
-            }
-          ],
-          "consistent": null,
-          "verified": false
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
         }
       ],
       "scene": []

@@ -82,72 +82,7 @@
       "country": "FR",
       "admin1": "Bourgogne",
       "is_pano": false,
-      "detections": [
-        {
-          "id": "d1",
-          "category": "kilometre-marker",
-          "source": "owl",
-          "shape": {
-            "type": "rect",
-            "coords": [
-              0.8369,
-              0.5142,
-              0.8781,
-              0.5892
-            ]
-          },
-          "clue": null,
-          "confidence": 0.18,
-          "alternatives": [
-            {
-              "clue": "in-milestone-green-top",
-              "confidence": 0.18
-            },
-            {
-              "clue": "in-milestone-orange-top",
-              "confidence": 0.17
-            },
-            {
-              "clue": "in-milestone-yellow-top",
-              "confidence": 0.16
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "kilometre-marker",
-          "source": "owl",
-          "shape": {
-            "type": "rect",
-            "coords": [
-              0.8525,
-              0.5571,
-              0.9075,
-              0.6692
-            ]
-          },
-          "clue": null,
-          "confidence": 0.2,
-          "alternatives": [
-            {
-              "clue": "in-milestone-green-top",
-              "confidence": 0.2
-            },
-            {
-              "clue": "in-milestone-yellow-top",
-              "confidence": 0.18
-            },
-            {
-              "clue": "in-milestone-orange-top",
-              "confidence": 0.18
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        }
-      ],
+      "detections": [],
       "scene": []
     },
     {

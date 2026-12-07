@@ -136,15 +136,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.36,
+          "confidence": 0.13,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.36
+              "confidence": 0.13
             },
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.17
+              "confidence": 0.06
             }
           ],
           "consistent": null,
@@ -556,38 +556,6 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [
-        {
-          "id": "d1",
-          "category": "kilometre-marker",
-          "source": "owl",
-          "shape": {
-            "type": "rect",
-            "coords": [
-              0.1455,
-              0.5972,
-              0.1653,
-              0.6319
-            ]
-          },
-          "clue": null,
-          "confidence": 0.18,
-          "alternatives": [
-            {
-              "clue": "in-milestone-green-top",
-              "confidence": 0.18
-            },
-            {
-              "clue": "in-milestone-white-top",
-              "confidence": 0.16
-            },
-            {
-              "clue": "in-milestone-yellow-top",
-              "confidence": 0.14
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        },
         {
           "id": "d2",
           "category": "utility-pole",

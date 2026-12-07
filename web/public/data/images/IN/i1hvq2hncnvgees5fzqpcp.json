@@ -3197,38 +3197,6 @@
           ],
           "consistent": null,
           "verified": false
-        },
-        {
-          "id": "d3",
-          "category": "kilometre-marker",
-          "source": "owl",
-          "shape": {
-            "type": "rect",
-            "coords": [
-              0.5498,
-              0.5719,
-              0.5615,
-              0.6025
-            ]
-          },
-          "clue": null,
-          "confidence": 0.16,
-          "alternatives": [
-            {
-              "clue": "in-milestone-white-top",
-              "confidence": 0.16
-            },
-            {
-              "clue": "fr-kilometre-marker-red-top",
-              "confidence": 0.13
-            },
-            {
-              "clue": "in-milestone-green-top",
-              "confidence": 0.12
-            }
-          ],
-          "consistent": null,
-          "verified": false
         }
       ],
       "scene": []

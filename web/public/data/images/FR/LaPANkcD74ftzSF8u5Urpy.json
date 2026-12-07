@@ -898,17 +898,8 @@
             ]
           },
           "clue": null,
-          "confidence": 0.6,
-          "alternatives": [
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.6
-            },
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.05
-            }
-          ],
+          "confidence": 0.02,
+          "alternatives": [],
           "consistent": null,
           "verified": false
         }
@@ -1106,15 +1097,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.55,
+          "confidence": 0.1,
           "alternatives": [
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.55
-            },
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.16
+              "confidence": 0.1
             }
           ],
           "consistent": null,

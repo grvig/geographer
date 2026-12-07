@@ -2655,17 +2655,8 @@
             ]
           },
           "clue": null,
-          "confidence": 0.3,
-          "alternatives": [
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.3
-            },
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.17
-            }
-          ],
+          "confidence": 0.04,
+          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -2809,17 +2800,8 @@
             ]
           },
           "clue": null,
-          "confidence": 0.43,
-          "alternatives": [
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.43
-            },
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.14
-            }
-          ],
+          "confidence": 0.03,
+          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -3156,165 +3138,6 @@
             {
               "clue": "fr-utility-pole-blue-label",
               "confidence": 0.17
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "sign-back",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.7905,
-                0.438
-              ],
-              [
-                0.792,
-                0.4341
-              ],
-              [
-                0.8101,
-                0.4241
-              ],
-              [
-                0.8215,
-                0.4253
-              ],
-              [
-                0.821,
-                0.4341
-              ],
-              [
-                0.8076,
-                0.4407
-              ],
-              [
-                0.792,
-                0.4441
-              ],
-              [
-                0.7905,
-                0.438
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.84,
-          "alternatives": [],
-          "consistent": null,
-          "verified": true
-        },
-        {
-          "id": "d3",
-          "category": "sign-back",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.791,
-                0.4573
-              ],
-              [
-                0.7959,
-                0.4487
-              ],
-              [
-                0.8125,
-                0.4426
-              ],
-              [
-                0.8206,
-                0.4426
-              ],
-              [
-                0.823,
-                0.4473
-              ],
-              [
-                0.8215,
-                0.4534
-              ],
-              [
-                0.814,
-                0.4568
-              ],
-              [
-                0.792,
-                0.4626
-              ],
-              [
-                0.791,
-                0.4573
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.58,
-          "alternatives": [
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.58
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d4",
-          "category": "sign-back",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.7925,
-                0.4746
-              ],
-              [
-                0.7935,
-                0.468
-              ],
-              [
-                0.8,
-                0.4646
-              ],
-              [
-                0.8196,
-                0.4614
-              ],
-              [
-                0.8196,
-                0.4734
-              ],
-              [
-                0.8,
-                0.4788
-              ],
-              [
-                0.7976,
-                0.4727
-              ],
-              [
-                0.7949,
-                0.48
-              ],
-              [
-                0.7925,
-                0.4746
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.11,
-          "alternatives": [
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.11
             }
           ],
           "consistent": null,
@@ -5506,15 +5329,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.36,
+          "confidence": 0.06,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.36
-            },
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.12
+              "confidence": 0.06
             }
           ],
           "consistent": null,

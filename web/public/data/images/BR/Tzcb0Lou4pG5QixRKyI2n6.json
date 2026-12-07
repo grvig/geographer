@@ -1999,16 +1999,11 @@
               ]
             ]
           },
-          "clue": null,
-          "confidence": 0.71,
-          "alternatives": [
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.71
-            }
-          ],
-          "consistent": null,
-          "verified": false
+          "clue": "br-sign-back-black",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
         },
         {
           "id": "d7",
@@ -3488,7 +3483,7 @@
           "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d3",
@@ -9236,7 +9231,7 @@
             }
           ],
           "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d35",
@@ -22486,15 +22481,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.44,
+          "confidence": 0.41,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.44
+              "confidence": 0.41
             },
             {
               "clue": "br-sign-back-black",
-              "confidence": 0.16
+              "confidence": 0.15
             }
           ],
           "consistent": null,
@@ -23324,20 +23319,11 @@
               ]
             ]
           },
-          "clue": null,
-          "confidence": 0.44,
-          "alternatives": [
-            {
-              "clue": "in-sign-back-striped-post",
-              "confidence": 0.44
-            },
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.17
-            }
-          ],
-          "consistent": null,
-          "verified": false
+          "clue": "br-sign-back-black",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
         },
         {
           "id": "d11",
@@ -25684,15 +25670,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.41,
+          "confidence": 0.08,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.41
-            },
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.19
+              "confidence": 0.08
             }
           ],
           "consistent": null,
@@ -27874,15 +27856,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.52,
+          "confidence": 0.08,
           "alternatives": [
             {
               "clue": "in-sign-back-striped-post",
-              "confidence": 0.52
-            },
-            {
-              "clue": "br-sign-back-black",
-              "confidence": 0.11
+              "confidence": 0.08
             }
           ],
           "consistent": null,

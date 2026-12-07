@@ -2,15 +2,31 @@
   "schema_version": 1,
   "clues": {
     "br-sign-back-black": {
-      "count": 15,
+      "count": 26,
       "examples": [
+        {
+          "country": "BR",
+          "image": "152638047386685"
+        },
         {
           "country": "BR",
           "image": "1308242139982700"
         },
         {
           "country": "BR",
+          "image": "106051015546813"
+        },
+        {
+          "country": "BR",
+          "image": "862474384733035"
+        },
+        {
+          "country": "BR",
           "image": "774173883701535"
+        },
+        {
+          "country": "BR",
+          "image": "798483728256383"
         },
         {
           "country": "BR",
@@ -22,7 +38,7 @@
         },
         {
           "country": "BR",
-          "image": "1267944370658528"
+          "image": "370608605533639"
         },
         {
           "country": "BR",
@@ -30,36 +46,28 @@
         },
         {
           "country": "BR",
-          "image": "1699798070528732"
+          "image": "740686431232288"
         },
         {
           "country": "BR",
           "image": "1092475942119671"
-        },
-        {
-          "country": "BR",
-          "image": "675235594680708"
-        },
-        {
-          "country": "BR",
-          "image": "777257354166160"
-        },
-        {
-          "country": "BR",
-          "image": "911500897239201"
-        },
-        {
-          "country": "BR",
-          "image": "1565184090988132"
         }
       ]
     },
     "fr-bollard-grey-collar": {
-      "count": 12,
+      "count": 15,
       "examples": [
         {
           "country": "FR",
           "image": "307508814418051"
+        },
+        {
+          "country": "FR",
+          "image": "1442968556481339"
+        },
+        {
+          "country": "FR",
+          "image": "280196651311371"
         },
         {
           "country": "FR",
@@ -95,15 +103,7 @@
         },
         {
           "country": "FR",
-          "image": "1695422107308298"
-        },
-        {
-          "country": "FR",
-          "image": "1387836888222941"
-        },
-        {
-          "country": "FR",
-          "image": "214469236905788"
+          "image": "913794442738590"
         }
       ]
     },
@@ -137,8 +137,16 @@
       ]
     },
     "fr-kilometre-marker-yellow-top": {
-      "count": 3,
+      "count": 6,
       "examples": [
+        {
+          "country": "FR",
+          "image": "1102354240246489"
+        },
+        {
+          "country": "FR",
+          "image": "297709875352873"
+        },
         {
           "country": "FR",
           "image": "179953317363997"
@@ -150,6 +158,10 @@
         {
           "country": "FR",
           "image": "317463726614089"
+        },
+        {
+          "country": "FR",
+          "image": "678880747441970"
         }
       ]
     }
