@@ -4,10 +4,13 @@ Every step skips work already in the cache, so an interrupted run picks up
 where it stopped.
 """
 
+import math
 import random
 import shutil
 from collections import defaultdict
+from itertools import pairwise
 from pathlib import Path
+from statistics import median
 
 from PIL import Image
 
@@ -26,6 +29,22 @@ from geographer_pipeline.mapillary.tiles import (
 
 # Consecutive images taken from each sequence.
 RUN_LENGTH = 40
+# Slower than this is a walk or a bicycle ride, in metres per second (25 km/h).
+DRIVING_SPEED = 7
+
+
+def typical_speed(run: list) -> float:
+    # The median over the run's steps, so a red light or a GPS jump hardly counts.
+    speeds = []
+    for a, b in pairwise(run):
+        seconds = (b.captured_at - a.captured_at) / 1000
+        if seconds > 0:
+            east = (b.lon - a.lon) * math.cos(math.radians(a.lat))
+            metres = math.hypot(east, b.lat - a.lat) * 111_320
+            speeds.append(metres / seconds)
+    if not speeds:
+        return 0
+    return median(speeds)
 
 
 def pick_images(points, area, seed: int = 0) -> list[str]:
@@ -43,6 +62,8 @@ def pick_images(points, area, seed: int = 0) -> list[str]:
     chosen = []
     for sequence in sequences:
         run = sorted(by_sequence[sequence], key=lambda point: point.captured_at)
+        if area.drives_only and typical_speed(run) < DRIVING_SPEED:
+            continue
         room = area.limit - len(chosen)
         chosen.extend(point.id for point in run[: min(RUN_LENGTH, room)])
         if len(chosen) >= area.limit:

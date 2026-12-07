@@ -31,6 +31,9 @@ def build_parser() -> argparse.ArgumentParser:
     )
     preview.add_argument("area", help="an area name; any name with --bbox")
     preview.add_argument("--bbox", help="a box to try: --bbox=west,south,east,north")
+    preview.add_argument(
+        "--drives-only", action="store_true", help="with --bbox, leave out walks"
+    )
     match = commands.add_parser("match", help="match an area's objects to clues")
     match.add_argument("area", help="an analysis area name from areas.yaml")
     match.add_argument("--device", default="cuda", help="cuda or cpu")
@@ -124,7 +127,7 @@ def run_preview(args: argparse.Namespace) -> int:
 
     if args.bbox:
         bbox = [float(value) for value in args.bbox.split(",")]
-        area = AnalysisArea(args.area, "", bbox, limit=200)
+        area = AnalysisArea(args.area, "", bbox, 200, args.drives_only)
     else:
         area = find_area(args.area)
     if area is None:

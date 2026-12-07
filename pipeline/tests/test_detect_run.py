@@ -33,6 +33,15 @@ def test_picks_consecutive_runs_inside_the_area():
     assert pick_images(points, AREA) == ["2", "3", "1"]
 
 
+def test_can_leave_out_walks():
+    area = AnalysisArea("test", "FR", TILE_BBOX, limit=10, drives_only=True)
+    west = TILE_BBOX[0]
+    # One photo a second: about 1.5 m apart on foot, 15 m apart by car.
+    walk = [point(f"w{n}", "walk", n * 1000, west + n * 2e-5) for n in range(1, 5)]
+    ride = [point(f"r{n}", "ride", n * 1000, west + n * 2e-4) for n in range(1, 5)]
+    assert pick_images(walk + ride, area) == ["r1", "r2", "r3", "r4"]
+
+
 class FakeClient:
     def tile(self, z, x, y):
         features = [

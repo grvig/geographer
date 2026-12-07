@@ -21,6 +21,8 @@ class AnalysisArea:
     country: str
     bbox: list[float]
     limit: int
+    # Leave out photos taken on foot, for places known for hiking or old towns.
+    drives_only: bool = False
 
 
 @dataclass(frozen=True)
@@ -69,5 +71,11 @@ def load_analysis_areas(path: Path = AREAS_FILE) -> dict[str, AnalysisArea]:
         if country is None:
             raise ValueError(f"{name}: unknown country {entry['country']}")
         check_bbox(entry["bbox"], name, within=country.bbox)
-        areas[name] = AnalysisArea(name, country.code, entry["bbox"], entry["limit"])
+        areas[name] = AnalysisArea(
+            name,
+            country.code,
+            entry["bbox"],
+            entry["limit"],
+            entry.get("drives_only", False),
+        )
     return areas
