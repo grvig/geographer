@@ -1,7 +1,7 @@
 """The candidates a detection is matched against: every clue of its category,
 from every country, plus "none of these"."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import numpy as np
@@ -19,6 +19,8 @@ class Candidate:
     references: np.ndarray
     # Description vectors: one for a clue, one per negative for "none of these".
     texts: np.ndarray
+    # Where each reference photo came from, in the same order, for the eval.
+    sources: list[dict] = field(default_factory=list)
 
 
 def build_candidates(
@@ -31,21 +33,20 @@ def build_candidates(
     candidates = {}
     for category in categories:
         negatives = embedder.embed_texts(category["negatives"])
-        files = [
-            content_dir / "refs" / ref["file"]
-            for ref in category.get("negative_refs", [])
-        ]
+        sources = category.get("negative_refs", [])
+        files = [content_dir / "refs" / ref["file"] for ref in sources]
         photos = nothing
         if files:
             photos = embedder.embed_images([Image.open(file) for file in files])
-        candidates[category["id"]] = [Candidate(None, photos, negatives)]
+        candidates[category["id"]] = [Candidate(None, photos, negatives, sources)]
     for clue in sorted(clues, key=lambda clue: clue["id"]):
-        files = [
-            content_dir / "refs" / ref["file"] for ref in clue.get("references", [])
-        ]
+        sources = clue.get("references", [])
+        files = [content_dir / "refs" / ref["file"] for ref in sources]
         references = nothing
         if files:
             references = embedder.embed_images([Image.open(file) for file in files])
         texts = embedder.embed_texts([clue["visual"]["description"]])
-        candidates[clue["category"]].append(Candidate(clue["id"], references, texts))
+        candidates[clue["category"]].append(
+            Candidate(clue["id"], references, texts, sources)
+        )
     return candidates

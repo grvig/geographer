@@ -5,7 +5,7 @@ from geographer_pipeline.eval.run import (
     Sample,
     judge,
     labelled,
-    leave_one_out,
+    leave_drive_out,
     report,
     sweep,
 )
@@ -22,20 +22,27 @@ def unit(angle):
     return np.array([np.cos(angle), np.sin(angle)], dtype=np.float32)
 
 
-def test_each_reference_is_matched_without_itself():
-    # Two clues whose photos point in clearly different directions. A clue with
-    # a single photo has nothing left once that photo is held out.
+def photo(creator, day):
+    return {"creator": creator, "captured_at": day}
+
+
+def test_each_reference_is_matched_without_its_own_drive():
+    # fr-bollard has photos from two drives. in-bollard's two are from the same
+    # one, so nothing is left once that drive is held out.
+    french = [photo("ann", "2020-01-01"), photo("bob", "2020-01-01")]
+    indian = [photo("cy", "2021-05-05"), photo("cy", "2021-05-05")]
     candidates = {
         "bollard": [
             Candidate(None, NONE, TEXT),
-            Candidate("fr-bollard", np.stack([unit(0), unit(0.05)]), TEXT),
-            Candidate("in-bollard", np.stack([unit(1.5)]), TEXT),
+            Candidate("fr-bollard", np.stack([unit(0), unit(0.05)]), TEXT, french),
+            Candidate("in-bollard", np.stack([unit(1.5), unit(1.5)]), TEXT, indian),
         ]
     }
-    results = judge(leave_one_out(candidates, SETTINGS), SETTINGS)
+    results = judge(leave_drive_out(candidates, SETTINGS), SETTINGS)
     assert [(r.truth, r.predicted) for r in results] == [
         ("fr-bollard", "fr-bollard"),
         ("fr-bollard", "fr-bollard"),
+        ("in-bollard", None),
         ("in-bollard", None),
     ]
 
@@ -57,12 +64,16 @@ def test_report_counts_right_wrong_and_abstained():
 
 
 def test_labelled_objects_are_tested_against_their_label():
-    candidates = {"bollard": [Candidate(None, NONE, TEXT)]}
+    look_alike = {"mapillary_image_id": "2"}
+    candidates = {"bollard": [Candidate(None, NONE, TEXT, [look_alike])]}
     shape = '{"type": "rect", "coords": [0.1, 0.1, 0.2, 0.3]}'
     scored = [
         ({"image_id": "1", "id": f"d{n}", "category": "bollard", "shape": shape}, n)
         for n in range(5)
     ]
+    # This photo is one of the matcher's own look-alikes, so it proves nothing.
+    own = {"image_id": "2", "id": "d1", "category": "bollard", "shape": shape}
+    scored.append((own, 5))
     box = [0.1, 0.1, 0.2, 0.3]
     labels = {
         ("1", "d0"): {"action": "accept", "box": box, "clue": "fr-a"},
@@ -70,6 +81,7 @@ def test_labelled_objects_are_tested_against_their_label():
         ("1", "d1"): {"action": "accept", "box": box},
         ("1", "d2"): {"action": "relabel", "box": box, "clue": "in-b"},
         ("1", "d3"): {"action": "unknown", "box": box},
+        ("2", "d1"): {"action": "unknown", "box": box},
         # Labelled when d4 was another object.
         ("1", "d4"): {"action": "reject", "box": [0.7, 0.7, 0.8, 0.8]},
     }

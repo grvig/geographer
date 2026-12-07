@@ -1,8 +1,7 @@
 """Tests the matcher on what we know the answer for.
 
-Two kinds of test object: each clue's reference photos, taken out of the clue
-in turn so the matcher never sees the photo it is tested on, and detections a
-person has labelled in the curation tool.
+Two kinds of test object: each clue's reference photos, tested without any photo
+from the same drive, and detections a person has labelled in the curation tool.
 """
 
 import json
@@ -38,13 +37,19 @@ class Result:
     confidence: float
 
 
-def leave_one_out(candidates: dict, settings) -> list[Sample]:
+def drive(source: dict) -> tuple[str, str]:
+    # One person's photos from one day: often frames seconds apart, showing the
+    # same kind of post in the same light.
+    return source["creator"], source["captured_at"]
+
+
+def leave_drive_out(candidates: dict, settings) -> list[Sample]:
     samples = []
     for category, options in sorted(candidates.items()):
         for index, candidate in enumerate(options):
-            for row in range(len(candidate.references)):
-                vector = candidate.references[row]
-                kept = np.delete(candidate.references, row, axis=0)
+            drives = [drive(source) for source in candidate.sources]
+            for vector, own in zip(candidate.references, drives, strict=True):
+                kept = candidate.references[[other != own for other in drives]]
                 held_out = list(options)
                 held_out[index] = replace(candidate, references=kept)
                 scores = candidate_scores(vector, held_out, settings)
@@ -67,6 +72,10 @@ def labelled(scored: list, labels: dict, candidates: dict) -> list[Sample]:
         if iou(tuple(label["box"]), box) <= 0.5:
             continue
         options = candidates[row["category"]]
+        # A photo the matcher compares against would be tested on itself.
+        used = {s["mapillary_image_id"] for option in options for s in option.sources}
+        if row["image_id"] in used:
+            continue
         samples.append(Sample(row["category"], label.get("clue"), options, scores))
     return samples
 

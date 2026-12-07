@@ -148,7 +148,7 @@ def run_eval(args: argparse.Namespace) -> int:
     from geographer_pipeline.eval.run import (
         judge,
         labelled,
-        leave_one_out,
+        leave_drive_out,
         report,
         sweep,
     )
@@ -175,8 +175,8 @@ def run_eval(args: argparse.Namespace) -> int:
                     db, name, embedder, candidates, settings, views=views
                 )
                 samples += labelled(scored, labels, candidates)
-    references = leave_one_out(candidates, settings)
-    print("Reference photos, each matched without itself:")
+    references = leave_drive_out(candidates, settings)
+    print("Reference photos, each matched without photos from its own drive:")
     print(report(judge(references, settings)))
     print()
     print("Objects labelled in the curation tool:")
