@@ -94,10 +94,14 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
 - **Thrissur had no milestones and no holed poles in town.** OWLv2's "milestones" were two rocks and a gas-pipeline
   marker (labelled as rejects), and the poles are dark concrete with crossarms, which no clue covers. A dark Indian
   sign back matched Brazil's black backs at 0.84, so Indian backs belong in the sign-back `negative_refs` next.
-- **The first sweep favours a stricter threshold.** Over 43 test objects (reference photos plus labels, 2026-12-06),
-  threshold 0.75 gave 29 right, 5 wrong and 9 missed; 0.9 gave 30 right, 1 wrong and 12 missed. The margin made no
-  difference. All four wrong answers dropped at 0.9 were look-alikes named with 0.76 to 0.89 confidence. Raise the
-  threshold to 0.9 once a few more labels confirm it.
+- **A test photo must not help its own answer.** The first sweep (2026-12-06) was too kind: five labelled sign backs
+  were also the matcher's look-alike photos, and references stayed in while the next frame of the same drive was
+  tested. `eval` now skips the first and holds out the whole drive for the second.
+- **The threshold is 0.9.** Over 38 test objects (2026-12-07), 0.75 gave 20 right, 5 wrong and 13 missed; 0.9 gave 23
+  right, 1 wrong and 14 missed. The margin made no difference.
+- **More frames of one drive add little.** With its own drive held out, the matcher names only 4 of the 18 clue photos
+  at 0.9, all of them red-band posts, whose photos come from two regions. Prefer one photo each from several drives.
+  That may not be enough for sign backs: Brazil's black ones come from four drives and are still mostly missed.
 - **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
   Recife 138,000; Curitiba 374,000; Ramanagara 8,600; Thrissur 27,000; Anand 2,600 (2016 only); Patna 1,700;
   Redding 31,000; Bend 290,000; Provo 121,000; Santa Fe 24,000; Stillwater 6,200; Lamballe 18,000; Saint-Omer 4,600;

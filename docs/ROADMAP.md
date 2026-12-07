@@ -75,7 +75,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 
 ## M6: Eval and probe
 
-- [x] Held-out split and eval script (leave-one-out over reference photos, plus labelled detections)
+- [x] Held-out split and eval script (reference photos with their own drive held out, plus labelled detections)
 - [x] Report: per-category top-1 accuracy, abstention rate, most-confused pairs
 - [ ] Threshold, margin, temperature and weight tuning (`eval --sweep` tries threshold and margin; needs more labels)
 - [ ] Logistic-regression probe per category once there are enough labels

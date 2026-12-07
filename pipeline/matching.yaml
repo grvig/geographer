@@ -15,9 +15,9 @@ temperature: 0.02
 # Roughly what an unrelated roadside object scores against a clue's references
 # (measured on Burgundy crops: median 0.64, 90th percentile 0.70).
 none_visual: 0.70
-# Abstain when the best clue's confidence is below this. Raised from 0.5 after
-# Saulieu and Arnay (2026-11-30): correct bollard matches all scored 0.85+, while
-# a white post with a red band, which no clue covers, still reached 0.66.
-threshold: 0.75
+# Abstain when the best clue's confidence is below this. Raised from 0.75 after
+# `eval --sweep` (2026-12-07): over 38 test objects, 0.75 named 5 wrongly and 0.9
+# only 1, at the price of one more clue left unnamed.
+threshold: 0.9
 # ...or when the runner-up is closer than this.
 margin: 0.1
