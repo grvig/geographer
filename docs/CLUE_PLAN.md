@@ -91,17 +91,25 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
 - **Old photos find few sign backs.** Quintin's photos are mostly from 2015, and Mapillary's detector found only five
   sign backs there, all plain grey. The green-back drafts stay parked until a Breton area with newer photos, or
   Saint-Omer, shows them.
-- **Thrissur had no milestones and no holed poles in town.** OWLv2's "milestones" were two rocks and a gas-pipeline
-  marker (labelled as rejects), and the poles are dark concrete with crossarms, which no clue covers. A dark Indian
-  sign back matched Brazil's black backs at 0.84, so Indian backs belong in the sign-back `negative_refs` next.
+- **Thrissur had no milestones, and no holed poles among the crops checked.** OWLv2's "milestones" were rocks, a
+  cabinet and a gas-pipeline marker, and the larger poles are dark concrete or metal with crossarms, which no clue covers.
+  (An earlier note here said a dark Indian sign back matched Brazil's. It was the purple arms of a shop sign.)
 - **A test photo must not help its own answer.** The first sweep (2026-12-06) was too kind: five labelled sign backs
   were also the matcher's look-alike photos, and references stayed in while the next frame of the same drive was
   tested. `eval` now skips the first and holds out the whole drive for the second.
-- **The threshold is 0.9.** Over 38 test objects (2026-12-07), 0.75 gave 20 right, 5 wrong and 13 missed; 0.9 gave 23
-  right, 1 wrong and 14 missed. The margin made no difference.
-- **More frames of one drive add little.** With its own drive held out, the matcher names only 4 of the 18 clue photos
-  at 0.9, all of them red-band posts, whose photos come from two regions. Prefer one photo each from several drives.
-  That may not be enough for sign backs: Brazil's black ones come from four drives and are still mostly missed.
+- **The threshold is 0.9.** Over 91 test objects (2026-12-07), 0.75 gave 41 right, 4 wrong and 46 missed; 0.9 gave 41
+  right, 1 wrong and 49 missed. The margin made no difference at either.
+- **The matcher rarely recognises a clue in a new place.** With an object's own drive held out, about half the test
+  objects are missed. Most matches on the site are the reference photos, their neighbours, or labels made by hand.
+  Photos of each clue from more drives come first; Brazil's black sign backs (four drives, still mostly missed) are
+  the first candidate for the trained probe, with 27 checked examples.
+- **Walks crowd out roads.** Around Briançon most picked runs were hikes until `drives_only: true` left them out. Run
+  `preview` on a box before adding it.
+- **Areas tried and not published**, because nothing in them is a clue we have:
+  - Stavropol, north of the city (41.95 to 42.10, 45.12 to 45.25): 200 photos, no roadside posts.
+  - Briançon, north (6.45 to 6.62, 44.95 to 45.05): 81 sign backs, the ones checked plain grey, and no red-headed
+    posts. The winter drive shows tall black and white snow poles, a possible new clue once a source describes them.
+- **Suzdal gave the first Russian post** (slanted black band), from a sharp 2017 drive along the P-132.
 - **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
   Recife 138,000; Curitiba 374,000; Ramanagara 8,600; Thrissur 27,000; Anand 2,600 (2016 only); Patna 1,700;
   Redding 31,000; Bend 290,000; Provo 121,000; Santa Fe 24,000; Stillwater 6,200; Lamballe 18,000; Saint-Omer 4,600;
@@ -139,7 +147,8 @@ Areas to add, each a box about 0.12° wide on the country roads outside the town
 - Quintin (Brittany, -2.96 to -2.86, 48.36 to 48.46; added): J3 posts, but only grey sign backs so far.
 - Saint-Omer (Nord-Pas-de-Calais, around 2.25, 50.75): pale-green backs.
 - Provins (Ile-de-France, around 3.30, 48.56): brown posts.
-- Briançon (Provence-Alpes-Cote d'Azur, around 6.64, 44.90): red-head posts and chevrons.
+- Briançon (Provence-Alpes-Cote d'Azur): tried to the north without luck (see above); try the Lautaret road for
+  red-head posts and chevrons.
 - The existing saulieu and arnay areas: J3 posts and red-topped markers. Re-run `match` there once the clues exist.
 
 ### India
@@ -247,7 +256,8 @@ Look-alikes:
 Areas:
 - Novosibirsk outskirts (around 82.80, 54.95): flag posts.
 - Omsk outskirts (around 73.30, 54.95): flag posts.
-- Stavropol (around 41.97, 45.04): black-based posts.
+- Suzdal (Vladimir, 40.35 to 40.55, 56.35 to 56.50; added): slanted-band posts.
+- Stavropol (around 41.97, 45.04): black-based posts. None north of the city; try another side.
 - The existing Kazan entry, on its edges, for the standard post.
 
 ## Not doing yet
