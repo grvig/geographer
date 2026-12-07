@@ -58,3 +58,5 @@ analysis:
   - { name: quintin, country: FR, bbox: [-2.96, 48.36, -2.86, 48.46], limit: 200 }
   # Thrissur, Kerala: concrete poles, milestones and banded posts on the way out of town.
   - { name: thrissur, country: IN, bbox: [76.16, 10.47, 76.26, 10.57], limit: 200 }
+  # Country roads around Suzdal, Vladimir: roadside posts and kilometre plates.
+  - { name: suzdal, country: RU, bbox: [40.35, 56.35, 40.55, 56.50], limit: 200, drives_only: true }
