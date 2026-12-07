@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "sequence": "ywxMiyhdJjDc0Xqlr2UNwA",
+  "images": [
+    {
+      "id": "196306468994088",
+      "lat": 56.412278,
+      "lon": 40.477167,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "145515160872385",
+      "lat": 56.413833,
+      "lon": 40.477611,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "210412873939633",
+      "lat": 56.4165,
+      "lon": 40.477639,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

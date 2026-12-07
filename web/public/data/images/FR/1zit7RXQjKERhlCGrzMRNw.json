@@ -563,19 +563,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.11,
+          "confidence": 0.12,
           "alternatives": [
             {
               "clue": "fr-bollard-grey-collar",
-              "confidence": 0.11
+              "confidence": 0.12
             },
             {
               "clue": "fr-bollard-red-head",
-              "confidence": 0.11
+              "confidence": 0.12
             },
             {
               "clue": "ru-bollard-black-cap-red-strip",
-              "confidence": 0.1
+              "confidence": 0.11
             }
           ],
           "consistent": null,

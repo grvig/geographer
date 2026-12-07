@@ -164,6 +164,19 @@
           "image": "678880747441970"
         }
       ]
+    },
+    "ru-bollard-slanted-band": {
+      "count": 2,
+      "examples": [
+        {
+          "country": "RU",
+          "image": "6035664353117674"
+        },
+        {
+          "country": "RU",
+          "image": "243056420897408"
+        }
+      ]
     }
   }
 }

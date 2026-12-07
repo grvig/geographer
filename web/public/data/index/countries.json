@@ -21,7 +21,8 @@
     {
       "code": "RU",
       "name": "Russia",
-      "image_count": 500
+      "image_count": 500,
+      "analysed_count": 78
     },
     {
       "code": "FR",

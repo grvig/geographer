@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "sequence": "TwzNjp1mwKAqx1f4c3HOfg",
+  "images": [
+    {
+      "id": "946058302828368",
+      "lat": 56.350395,
+      "lon": 40.473404,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "283736916737719",
+      "lat": 56.350948,
+      "lon": 40.473236,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "331013461771489",
+      "lat": 56.351501,
+      "lon": 40.473049,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "771369213774562",
+      "lat": 56.352051,
+      "lon": 40.47287,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "280494537050863",
+      "lat": 56.3526,
+      "lon": 40.472706,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4061475430608651",
+      "lat": 56.353142,
+      "lon": 40.4725,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1443916562611306",
+      "lat": 56.353661,
+      "lon": 40.472275,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "883041358950106",
+      "lat": 56.354156,
+      "lon": 40.47205,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "862718677790314",
+      "lat": 56.354652,
+      "lon": 40.471828,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "5227867283950606",
+      "lat": 56.355122,
+      "lon": 40.471615,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "368926744444213",
+      "lat": 56.355625,
+      "lon": 40.471359,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "325862925624668",
+      "lat": 56.356243,
+      "lon": 40.470985,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1144540415959401",
+      "lat": 56.356731,
+      "lon": 40.470581,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "897673867456466",
+      "lat": 56.357227,
+      "lon": 40.470097,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "272494817952160",
+      "lat": 56.357708,
+      "lon": 40.469563,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "291547949121565",
+      "lat": 56.358231,
+      "lon": 40.46896,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "290453815964481",
+      "lat": 56.358784,
+      "lon": 40.468327,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "289954919397095",
+      "lat": 56.359341,
+      "lon": 40.467766,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "6035664353117674",
+      "lat": 56.359867,
+      "lon": 40.467274,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9795,
+              0.556,
+              1.0,
+              0.7681
+            ]
+          },
+          "clue": "ru-bollard-slanted-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "787688292120335",
+      "lat": 56.360538,
+      "lon": 40.466755,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "214610610470466",
+      "lat": 56.36108,
+      "lon": 40.466461,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "243056420897408",
+      "lat": 56.361576,
+      "lon": 40.466202,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.852,
+              0.5508,
+              0.8735,
+              0.7247
+            ]
+          },
+          "clue": "ru-bollard-slanted-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3996832167022387",
+      "lat": 56.362068,
+      "lon": 40.465977,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "150701950336489",
+      "lat": 56.362686,
+      "lon": 40.465725,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "958299898264226",
+      "lat": 56.363182,
+      "lon": 40.465511,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "505462903957507",
+      "lat": 56.363708,
+      "lon": 40.465309,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "313461397111202",
+      "lat": 56.36425,
+      "lon": 40.465122,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1163479134113229",
+      "lat": 56.364792,
+      "lon": 40.464909,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "306700211031422",
+      "lat": 56.365326,
+      "lon": 40.46471,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "306821357551547",
+      "lat": 56.365879,
+      "lon": 40.464493,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "910970929472913",
+      "lat": 56.366451,
+      "lon": 40.464268,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5525,
+              0.4838,
+              0.5642,
+              0.5142
+            ]
+          },
+          "clue": null,
+          "confidence": 0.15,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-red-slanted-bands",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-bollard-red-head",
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-bollard-grey-collar",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "487418662695583",
+      "lat": 56.367157,
+      "lon": 40.463989,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "374945017091287",
+      "lat": 56.367699,
+      "lon": 40.463791,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "463407444937988",
+      "lat": 56.368244,
+      "lon": 40.46357,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "482955469684807",
+      "lat": 56.368809,
+      "lon": 40.463318,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "289976106165615",
+      "lat": 56.36953,
+      "lon": 40.463024,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "505711033936775",
+      "lat": 56.370945,
+      "lon": 40.462437,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6434,
+              0.362,
+              0.658,
+              0.5395
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.36
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "5305366949538001",
+      "lat": 56.371544,
+      "lon": 40.462231,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7782,
+              0.0055,
+              0.917,
+              0.6703
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "938479356954884",
+      "lat": 56.37199,
+      "lon": 40.462048,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2955035094766804",
+      "lat": 56.372421,
+      "lon": 40.461891,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}
