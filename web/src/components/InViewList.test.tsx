@@ -92,6 +92,15 @@ describe("InViewList", () => {
     expect(unknown).not.toHaveTextContent("%");
   });
 
+  it("shows a score, or that someone checked the match", () => {
+    const checked = { ...detection("d3", "fr-bollard"), verified: true };
+    show(analysis({}), [detection("d1", "fr-bollard"), checked]);
+    const [scored, confirmed] = screen.getAllByRole("button");
+    expect(scored).toHaveTextContent("82%");
+    expect(confirmed).toHaveTextContent("Checked");
+    expect(confirmed).not.toHaveTextContent("%");
+  });
+
   it.each([
     [null, detections, "Checking this image"],
     [analysis({ failed: true, image: null }), [], "didn't load"],

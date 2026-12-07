@@ -71,6 +71,17 @@ function render(card: ReactElement) {
 }
 
 describe("ClueCard", () => {
+  it("shows the matcher's score until someone has checked the match", () => {
+    render(
+      <ClueCard
+        detection={detection({ verified: false })}
+        library={library}
+        imagePlace={inIndia}
+      />,
+    );
+    expect(screen.getByText(/^82% match/)).toBeInTheDocument();
+  });
+
   it("shows what the clue is, where it points and how sure the match is", () => {
     render(
       <ClueCard
@@ -82,7 +93,8 @@ describe("ClueCard", () => {
     expect(screen.getByRole("heading")).toHaveTextContent(
       "Yellow-top milestone",
     );
-    expect(screen.getByText(/82% match · checked by hand/)).toBeInTheDocument();
+    expect(screen.getByText(/^Checked by hand/)).toBeInTheDocument();
+    expect(screen.queryByText(/82% match/)).not.toBeInTheDocument();
     expect(screen.getByText("Typical of India")).toBeInTheDocument();
     expect(
       screen.getByText("Could also be: Green-top milestone (11%)"),

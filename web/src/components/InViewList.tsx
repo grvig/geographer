@@ -40,6 +40,10 @@ function Body({ analysis, detections, selectedId, onSelect }: Props) {
         if (clue) {
           name = clue.title;
         }
+        let certainty = `${Math.round(detection.confidence * 100)}%`;
+        if (detection.verified) {
+          certainty = "Checked";
+        }
         return (
           <li key={detection.id}>
             <button
@@ -55,11 +59,7 @@ function Body({ analysis, detections, selectedId, onSelect }: Props) {
               />
               <span className="flex-1">{name}</span>
               {/* Only a clue match has a confidence worth showing. */}
-              {clue && (
-                <span className="text-muted">
-                  {Math.round(detection.confidence * 100)}%
-                </span>
-              )}
+              {clue && <span className="text-muted">{certainty}</span>}
             </button>
           </li>
         );

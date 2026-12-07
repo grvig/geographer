@@ -66,6 +66,11 @@ export default function ClueCard({
     );
   }
 
+  // A person's verdict replaces the matcher's score, so no percentage goes with it.
+  let certainty = `${percent(detection.confidence)} match`;
+  if (detection.verified) {
+    certainty = "Checked by hand";
+  }
   const lookalikes = clue.lookalikes
     .map((id) => library.clues.get(id))
     .filter((other) => other !== undefined);
@@ -78,8 +83,7 @@ export default function ClueCard({
         </p>
         <h2 className="text-lg leading-snug font-semibold">{clue.title}</h2>
         <p className="text-ink">
-          {percent(detection.confidence)} match
-          {detection.verified && " · checked by hand"}
+          {certainty}
           {clue.status === "draft" && " · draft clue"}
         </p>
       </header>
