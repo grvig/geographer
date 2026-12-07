@@ -55,12 +55,8 @@
       ]
     },
     "fr-bollard-grey-collar": {
-      "count": 15,
+      "count": 14,
       "examples": [
-        {
-          "country": "FR",
-          "image": "307508814418051"
-        },
         {
           "country": "FR",
           "image": "1442968556481339"
@@ -104,6 +100,10 @@
         {
           "country": "FR",
           "image": "913794442738590"
+        },
+        {
+          "country": "FR",
+          "image": "1695422107308298"
         }
       ]
     },
