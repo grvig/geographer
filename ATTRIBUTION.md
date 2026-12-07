@@ -28,6 +28,7 @@ The crops are shared under the same licence.
 | `fr-kilometre-marker-yellow-top/01.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=317463726614089) |
 | `fr-kilometre-marker-yellow-top/02.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=179953317363997) |
 | `fr-kilometre-marker-yellow-top/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=678880747441970) |
+| `ru-bollard-slanted-band/01.jpg` | xmd5a | 2017-07-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=243056420897408) |
 | `none-bollard/01.jpg` | MuitoAlemdasFronteiras | 2022-08-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=862474384733035) |
 | `none-bollard/02.jpg` | operon85 | 2015-07-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=154743353248325) |
 | `none-sign-back/01.jpg` | Pierre_mlt | 2022-08-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=425615909596913) |

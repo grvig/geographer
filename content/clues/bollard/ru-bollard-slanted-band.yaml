@@ -10,6 +10,11 @@ regions:
     strength: also-seen
 lookalikes: [ru-bollard-black-cap-red-strip, fr-bollard-white-black-band]
 tell_apart: "Russian reflectors are red on the right and white on the left. The Baltic states use white, orange or yellow ones, and the French J6 a white one."
+references:
+  - file: ru-bollard-slanted-band/01.jpg
+    mapillary_image_id: "243056420897408"
+    creator: "xmd5a"
+    captured_at: "2017-07-16"
 sources:
   - title: "GOST R 50970-96, signal posts"
     url: https://meganorm.ru/Data2/1/4294819/4294819152.htm

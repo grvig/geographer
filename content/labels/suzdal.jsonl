@@ -1,0 +1,3 @@
+{"image_id": "243056420897408", "detection_id": "d1", "box": [0.852, 0.5508, 0.8735, 0.7247], "action": "relabel", "clue": "ru-bollard-slanted-band", "at": "2026-12-07T10:30:10+00:00"}
+{"image_id": "6035664353117674", "detection_id": "d1", "box": [0.9795, 0.556, 1.0, 0.7681], "action": "relabel", "clue": "ru-bollard-slanted-band", "at": "2026-12-07T10:30:10+00:00"}
+{"image_id": "470805610845225", "detection_id": "d1", "box": [0.7363, 0.6567, 0.7842, 0.7826], "action": "reject", "at": "2026-12-07T10:30:10+00:00"}
