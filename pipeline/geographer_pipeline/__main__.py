@@ -154,7 +154,7 @@ def run_eval(args: argparse.Namespace) -> int:
     )
     from geographer_pipeline.match.clip import ClipEmbedder
     from geographer_pipeline.match.references import build_candidates
-    from geographer_pipeline.match.run import area_scores
+    from geographer_pipeline.match.run import area_vectors
     from geographer_pipeline.match.settings import load_settings
 
     clues, errors = load_clues()
@@ -171,15 +171,13 @@ def run_eval(args: argparse.Namespace) -> int:
         for name in load_analysis_areas():
             labels = load_labels(name)
             if labels:
-                scored = area_scores(
-                    db, name, embedder, candidates, settings, views=views
-                )
-                samples += labelled(scored, labels, candidates)
+                found = area_vectors(db, name, embedder, views=views)
+                samples += labelled(found, labels, candidates, settings)
     references = leave_drive_out(candidates, settings)
-    print("Reference photos, each matched without photos from its own drive:")
+    print("Reference photos, matched without their own drive:")
     print(report(judge(references, settings)))
     print()
-    print("Objects labelled in the curation tool:")
+    print("Labelled objects, matched without their own drive:")
     print(report(judge(samples, settings)))
     if args.sweep:
         print()

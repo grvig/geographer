@@ -14,14 +14,17 @@ from geographer_pipeline.content.validate import CONTENT_DIR
 from geographer_pipeline.detect.crop import CROPS_DIR, crop_path
 
 
+def capture_day(image) -> str:
+    return datetime.fromtimestamp(image["captured_at"] / 1000, UTC).date().isoformat()
+
+
 def reference_lines(file: str, image) -> list[str]:
-    taken = datetime.fromtimestamp(image["captured_at"] / 1000, UTC)
     return [
         f"  - file: {file}",
         f'    mapillary_image_id: "{image["id"]}"',
         # JSON strings are valid YAML, and escape any odd characters in names.
         f"    creator: {json.dumps(image['creator'])}",
-        f'    captured_at: "{taken.date().isoformat()}"',
+        f'    captured_at: "{capture_day(image)}"',
     ]
 
 

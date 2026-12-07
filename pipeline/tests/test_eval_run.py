@@ -63,34 +63,37 @@ def test_report_counts_right_wrong_and_abstained():
     assert report([]) == "Nothing to evaluate yet."
 
 
-def test_labelled_objects_are_tested_against_their_label():
-    look_alike = {"mapillary_image_id": "2"}
-    candidates = {"bollard": [Candidate(None, NONE, TEXT, [look_alike])]}
+def test_labelled_objects_are_matched_without_their_own_drive():
+    # Photo 2 is a reference itself, and was taken on the same drive as photo 1.
+    own = {"mapillary_image_id": "2", **photo("ann", "1970-01-01")}
+    other = {"mapillary_image_id": "9", **photo("bob", "1970-01-01")}
+    candidates = {
+        "bollard": [
+            Candidate(None, NONE, TEXT),
+            Candidate("fr-a", np.stack([unit(0), unit(1.5)]), TEXT, [own, other]),
+        ]
+    }
     shape = '{"type": "rect", "coords": [0.1, 0.1, 0.2, 0.3]}'
-    scored = [
-        ({"image_id": "1", "id": f"d{n}", "category": "bollard", "shape": shape}, n)
-        for n in range(5)
-    ]
-    # This photo is one of the matcher's own look-alikes, so it proves nothing.
-    own = {"image_id": "2", "id": "d1", "category": "bollard", "shape": shape}
-    scored.append((own, 5))
+
+    def found(image_id, detection_id):
+        row = {"image_id": image_id, "id": detection_id, "category": "bollard"}
+        taken = {"creator": "ann", "captured_at": 0, "shape": shape}
+        return {**row, **taken}, [unit(0)]
+
     box = [0.1, 0.1, 0.2, 0.3]
     labels = {
-        ("1", "d0"): {"action": "accept", "box": box, "clue": "fr-a"},
+        ("1", "d1"): {"action": "accept", "box": box, "clue": "fr-a"},
         # An accept from before labels stored the clue says nothing.
-        ("1", "d1"): {"action": "accept", "box": box},
-        ("1", "d2"): {"action": "relabel", "box": box, "clue": "in-b"},
+        ("1", "d2"): {"action": "accept", "box": box},
         ("1", "d3"): {"action": "unknown", "box": box},
-        ("2", "d1"): {"action": "unknown", "box": box},
         # Labelled when d4 was another object.
         ("1", "d4"): {"action": "reject", "box": [0.7, 0.7, 0.8, 0.8]},
+        ("2", "d1"): {"action": "accept", "box": box, "clue": "fr-a"},
     }
-    samples = labelled(scored, labels, candidates)
-    assert [(s.truth, s.scores) for s in samples] == [
-        ("fr-a", 0),
-        ("in-b", 2),
-        (None, 3),
-    ]
+    samples = labelled([found(*key) for key in labels], labels, candidates, SETTINGS)
+    assert [sample.truth for sample in samples] == ["fr-a", None]
+    # Only bob's photo is left to compare with, and it looks nothing like it.
+    assert samples[0].scores[1] < 0.1
 
 
 def test_sweep_shows_what_stricter_settings_trade():
