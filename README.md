@@ -75,6 +75,7 @@ Run commands from `pipeline/`:
 ```sh
 python -m geographer_pipeline index         # start points for every country in areas.yaml
 python -m geographer_pipeline index IN FR   # or just some of them
+python -m geographer_pipeline preview saulieu  # see what its photos show, before detecting
 python -m geographer_pipeline detect saulieu   # find objects in an analysis area
 python -m geographer_pipeline match saulieu    # match its objects to clues
 python -m geographer_pipeline export saulieu   # write its shards for the site

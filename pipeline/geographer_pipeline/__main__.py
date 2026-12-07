@@ -26,6 +26,11 @@ def build_parser() -> argparse.ArgumentParser:
     detect.add_argument(
         "--redo", action="store_true", help="detect again in images already done"
     )
+    preview = commands.add_parser(
+        "preview", help="draw the photos an analysis area would use"
+    )
+    preview.add_argument("area", help="an area name; any name with --bbox")
+    preview.add_argument("--bbox", help="a box to try: --bbox=west,south,east,north")
     match = commands.add_parser("match", help="match an area's objects to clues")
     match.add_argument("area", help="an analysis area name from areas.yaml")
     match.add_argument("--device", default="cuda", help="cuda or cpu")
@@ -108,6 +113,29 @@ def run_detect(args: argparse.Namespace) -> int:
     owl = OwlDetector(categories, args.device)
     with connect() as db:
         detect_area(client, db, area, owl, class_map(categories), redo=args.redo)
+    return 0
+
+
+def run_preview(args: argparse.Namespace) -> int:
+    from geographer_pipeline.areas import AnalysisArea
+    from geographer_pipeline.detect.debug import DEBUG_DIR
+    from geographer_pipeline.detect.preview import preview_area
+    from geographer_pipeline.mapillary.client import MapillaryClient, load_token
+
+    if args.bbox:
+        bbox = [float(value) for value in args.bbox.split(",")]
+        area = AnalysisArea(args.area, "", bbox, limit=200)
+    else:
+        area = find_area(args.area)
+    if area is None:
+        return 2
+    sheet, lines = preview_area(MapillaryClient(load_token()), area)
+    DEBUG_DIR.mkdir(parents=True, exist_ok=True)
+    path = DEBUG_DIR / f"preview-{area.name}.jpg"
+    sheet.save(path)
+    for line in lines:
+        print(line)
+    print(f"Wrote {path}")
     return 0
 
 
@@ -322,6 +350,8 @@ def main(argv: list[str] | None = None) -> int:
         return run_curate(args)
     if args.command == "status":
         return run_status(args)
+    if args.command == "preview":
+        return run_preview(args)
     if args.command == "debug":
         return run_debug(args)
     return 0

@@ -50,6 +50,13 @@ def pick_images(points, area, seed: int = 0) -> list[str]:
     return chosen
 
 
+def area_points(client, area) -> list:
+    points = []
+    for x, y in tiles_for_bbox(area.bbox):
+        points.extend(decode_image_points(client.tile(ZOOM, x, y), ZOOM, x, y))
+    return points
+
+
 def detect_area(
     client,
     db,
@@ -60,9 +67,7 @@ def detect_area(
     crops_dir: Path = CROPS_DIR,
     redo: bool = False,
 ) -> int:
-    points = []
-    for x, y in tiles_for_bbox(area.bbox):
-        points.extend(decode_image_points(client.tile(ZOOM, x, y), ZOOM, x, y))
+    points = area_points(client, area)
     ids = pick_images(points, area)
     print(f"{area.name}: {len(points)} images in the area, {len(ids)} picked")
     cache_images(client, db, ids, area.name)
