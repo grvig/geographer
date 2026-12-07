@@ -26,6 +26,16 @@
       prompts: ["a white roadside bollard post"]
       threshold: 0.4
   negatives: ["a road sign on a metal pole", "a wooden fence post", "a tree trunk", "a concrete block", "a concrete pillar beside a guardrail"]
+  # A concrete barrier post in Bahia, and a green flexible post in Brittany.
+  negative_refs:
+    - file: none-bollard/01.jpg
+      mapillary_image_id: "862474384733035"
+      creator: "MuitoAlemdasFronteiras"
+      captured_at: "2022-08-25"
+    - file: none-bollard/02.jpg
+      mapillary_image_id: "154743353248325"
+      creator: "operon85"
+      captured_at: "2015-07-20"
   overlay_colour: "#f59e0b"
   scene: false
 
@@ -89,5 +99,9 @@
       mapillary_image_id: "954232748991633"
       creator: "eric_s"
       captured_at: "2023-08-10"
+    - file: none-sign-back/06.jpg
+      mapillary_image_id: "647599960506704"
+      creator: "Wodner"
+      captured_at: "2023-03-04"
   overlay_colour: "#c084fc"
   scene: false

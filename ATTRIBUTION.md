@@ -27,8 +27,12 @@ The crops are shared under the same licence.
 | `fr-bollard-red-band/05.jpg` | hamlet | 2015-08-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=925315808282181) |
 | `fr-kilometre-marker-yellow-top/01.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=317463726614089) |
 | `fr-kilometre-marker-yellow-top/02.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=179953317363997) |
+| `fr-kilometre-marker-yellow-top/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=678880747441970) |
+| `none-bollard/01.jpg` | MuitoAlemdasFronteiras | 2022-08-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=862474384733035) |
+| `none-bollard/02.jpg` | operon85 | 2015-07-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=154743353248325) |
 | `none-sign-back/01.jpg` | Pierre_mlt | 2022-08-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=425615909596913) |
 | `none-sign-back/02.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=318842150789216) |
 | `none-sign-back/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=137915339362311) |
 | `none-sign-back/04.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=802643267984115) |
 | `none-sign-back/05.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=954232748991633) |
+| `none-sign-back/06.jpg` | Wodner | 2023-03-04 | [Mapillary image](https://www.mapillary.com/app/?pKey=647599960506704) |
