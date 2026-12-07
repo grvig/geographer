@@ -10,3 +10,23 @@
 {"image_id": "954232748991633", "detection_id": "d1", "box": [0.229, 0.4734, 0.2471, 0.5166], "action": "unknown", "at": "2026-12-05T03:00:53+00:00"}
 {"image_id": "802643267984115", "detection_id": "d1", "box": [0.3501, 0.488, 0.365, 0.522], "action": "unknown", "at": "2026-12-05T03:00:53+00:00"}
 {"image_id": "297955236145257", "detection_id": "d2", "box": [0.1096, 0.5212, 0.1216, 0.5566], "action": "unknown", "at": "2026-12-05T03:00:53+00:00"}
+{"image_id": "601558265522825", "detection_id": "d4", "box": [0.7734, 0.5094, 0.7871, 0.5537], "action": "accept", "clue": "fr-bollard-grey-collar", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "318842150789216", "detection_id": "d6", "box": [0.7358, 0.5137, 0.7495, 0.5521], "action": "accept", "clue": "fr-bollard-grey-collar", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1304484260154533", "detection_id": "d8", "box": [0.9438, 0.4954, 0.9644, 0.5573], "action": "accept", "clue": "fr-bollard-grey-collar", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1579871612539213", "detection_id": "d2", "box": [0.2053, 0.515, 0.2195, 0.5938], "action": "accept", "clue": "fr-bollard-grey-collar", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1018781752453078", "detection_id": "d8", "box": [0.6899, 0.5199, 0.7085, 0.624], "action": "accept", "clue": "fr-bollard-red-band", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "967057151223161", "detection_id": "d5", "box": [0.1752, 0.5469, 0.1869, 0.6237], "action": "accept", "clue": "fr-bollard-red-band", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1005757500761999", "detection_id": "d2", "box": [0.0477, 0.5592, 0.0634, 0.6621], "action": "accept", "clue": "fr-bollard-red-band", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "332178059142949", "detection_id": "d5", "box": [0.9248, 0.5117, 0.9443, 0.5697], "action": "relabel", "clue": "fr-bollard-grey-collar", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "280196651311371", "detection_id": "d6", "box": [0.9302, 0.4919, 0.9546, 0.5635], "action": "relabel", "clue": "fr-bollard-grey-collar", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1442968556481339", "detection_id": "d2", "box": [0.7041, 0.5146, 0.7168, 0.5518], "action": "relabel", "clue": "fr-bollard-grey-collar", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "678880747441970", "detection_id": "d2", "box": [0.6357, 0.5495, 0.6523, 0.582], "action": "relabel", "clue": "fr-kilometre-marker-yellow-top", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1107159617344081", "detection_id": "d10", "box": [0.7991, 0.3147, 0.8506, 0.3987], "action": "unknown", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "694819125812134", "detection_id": "d2", "box": [0.386, 0.4946, 0.3931, 0.5134], "action": "unknown", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "967057151223161", "detection_id": "d4", "box": [0.124, 0.5139, 0.1509, 0.552], "action": "unknown", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "281526981175416", "detection_id": "d5", "box": [0.5076, 0.47, 0.5154, 0.4773], "action": "unknown", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "848866430008069", "detection_id": "d1", "box": [0.1531, 0.4519, 0.1785, 0.4741], "action": "unknown", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "947620476311551", "detection_id": "d10", "box": [0.8999, 0.4313, 0.9751, 0.5921], "action": "reject", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "136351531750938", "detection_id": "d1", "box": [0.8369, 0.5142, 0.8781, 0.5892], "action": "reject", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "136351531750938", "detection_id": "d2", "box": [0.8525, 0.5571, 0.9075, 0.6692], "action": "reject", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1039168287445232", "detection_id": "d1", "box": [0.0215, 0.6159, 0.0498, 0.6725], "action": "reject", "at": "2026-12-07T09:55:10+00:00"}

@@ -1,1 +1,30 @@
 {"image_id": "862474384733035", "detection_id": "d32", "box": [0.6748, 0.6221, 0.6904, 0.665], "action": "reject", "at": "2026-12-05T02:55:52+00:00"}
+{"image_id": "1334019037230857", "detection_id": "d3", "box": [0.2166, 0.5271, 0.2329, 0.5796], "action": "accept", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "911500897239201", "detection_id": "d1", "box": [0.2214, 0.3625, 0.2881, 0.4194], "action": "accept", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1565184090988132", "detection_id": "d1", "box": [0.061, 0.1484, 0.1726, 0.2534], "action": "accept", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1982487645663978", "detection_id": "d2", "box": [0.084, 0.4746, 0.123, 0.5034], "action": "accept", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1308242139982700", "detection_id": "d2", "box": [0.127, 0.5466, 0.1479, 0.5974], "action": "accept", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "150367374301653", "detection_id": "d41", "box": [0.9304, 0.5466, 0.9546, 0.6033], "action": "accept", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "657880475385116", "detection_id": "d2", "box": [0.0979, 0.5613, 0.115, 0.6101], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "774173883701535", "detection_id": "d1", "box": [0.146, 0.5793, 0.1604, 0.6101], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "777257354166160", "detection_id": "d1", "box": [0.293, 0.4373, 0.3406, 0.481], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "675235594680708", "detection_id": "d4", "box": [0.3855, 0.5483, 0.4075, 0.5681], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "4404276426463423", "detection_id": "d7", "box": [0.3545, 0.5359, 0.3799, 0.5608], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1470324616873423", "detection_id": "d7", "box": [0.3286, 0.479, 0.365, 0.512], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "763263950116586", "detection_id": "d6", "box": [0.3311, 0.4888, 0.3579, 0.5107], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "370608605533639", "detection_id": "d2", "box": [0.354, 0.6301, 0.3616, 0.656], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1001419334274815", "detection_id": "d2", "box": [0.3149, 0.5981, 0.3254, 0.6375], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "106051015546813", "detection_id": "d4", "box": [0.199, 0.5706, 0.2075, 0.5874], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "849810023492248", "detection_id": "d5", "box": [0.321, 0.5378, 0.3301, 0.5698], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "4404276426463423", "detection_id": "d4", "box": [0.2991, 0.6001, 0.3181, 0.6445], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "862474384733035", "detection_id": "d14", "box": [0.261, 0.5854, 0.2786, 0.5979], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "798483728256383", "detection_id": "d15", "box": [0.9771, 0.5813, 0.9961, 0.6187], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1092475942119671", "detection_id": "d7", "box": [0.4104, 0.5645, 0.4294, 0.5823], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "740686431232288", "detection_id": "d1", "box": [0.2424, 0.5964, 0.2561, 0.6418], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "379553214404804", "detection_id": "d3", "box": [0.2876, 0.5715, 0.2996, 0.6106], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "152638047386685", "detection_id": "d3", "box": [0.0659, 0.5474, 0.0879, 0.6213], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "818943267773813", "detection_id": "d10", "box": [0.2749, 0.4993, 0.2871, 0.5139], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "3664185933864486", "detection_id": "d6", "box": [0.3315, 0.6213, 0.3425, 0.6497], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "2616684111824164", "detection_id": "d6", "box": [0.353, 0.6001, 0.3589, 0.624], "action": "relabel", "clue": "br-sign-back-black", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "1562520028275733", "detection_id": "d34", "box": [0.7371, 0.4553, 0.7581, 0.4993], "action": "unknown", "at": "2026-12-07T09:55:10+00:00"}
+{"image_id": "621267392859867", "detection_id": "d5", "box": [0.2834, 0.5759, 0.2976, 0.6067], "action": "unknown", "at": "2026-12-07T09:55:10+00:00"}
