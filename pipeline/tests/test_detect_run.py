@@ -1,3 +1,4 @@
+import base64
 import io
 import json
 
@@ -9,7 +10,7 @@ from test_mapillary_images import image_data
 from geographer_pipeline.areas import AnalysisArea
 from geographer_pipeline.cache import area_images, connect
 from geographer_pipeline.detect.geometry import Detection
-from geographer_pipeline.detect.run import detect_area, pick_images
+from geographer_pipeline.detect.run import detect_area, detect_category, pick_images
 from geographer_pipeline.mapillary.tiles import ImagePoint
 
 AREA = AnalysisArea("test", "FR", TILE_BBOX, limit=3)
@@ -92,3 +93,24 @@ def test_detects_crops_and_resumes(tmp_path):
     assert detect_area(*run, tmp_path / "raw", tmp_path / "crops", redo=True) == 1
     assert owl.calls == 2
     assert not stale.exists()
+
+
+def test_adds_one_category_without_renumbering_the_rest(tmp_path):
+    db = connect(tmp_path / "cache.sqlite")
+    client = FakeClient()
+    dirs = (tmp_path / "raw", tmp_path / "crops")
+    detect_area(client, db, AREA, FakeOwl(), {}, *dirs)
+    square = "POLYGON((0 0, 400 0, 400 400, 0 400, 0 0))"
+    tile = mapbox_vector_tile.encode(
+        [{"name": "sign", "features": [{"geometry": square, "properties": {}}]}]
+    )
+    sign = {"value": "sign--chevron", "geometry": base64.b64encode(tile).decode()}
+    light = {"value": "object--street-light", "geometry": sign["geometry"]}
+    client.graph = lambda path, fields: {"data": [sign, light]}
+    classes = {"sign--chevron": "chevron", "object--street-light": "street-light"}
+    # Run twice: the second run replaces the first one's sign.
+    for new_id in ("d2", "d3"):
+        assert detect_category(client, db, AREA, "chevron", classes, *dirs) == 1
+        rows = db.execute("SELECT id, category FROM detections ORDER BY id").fetchall()
+        assert [tuple(row) for row in rows] == [("d1", "bollard"), (new_id, "chevron")]
+        assert (tmp_path / "crops" / "11" / f"{new_id}.jpg").exists()

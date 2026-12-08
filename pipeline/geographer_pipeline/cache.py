@@ -131,16 +131,37 @@ def area_images(db: sqlite3.Connection, area: str) -> list[sqlite3.Row]:
     ).fetchall()
 
 
-def save_detections(db: sqlite3.Connection, image_id: str, detections: list) -> None:
-    # detections: (id, Detection) pairs. Replaces whatever the image had before.
+def insert_detections(db: sqlite3.Connection, image_id: str, detections: list) -> None:
     rows = [
         (image_id, detection_id, d.category, d.source, json.dumps(d.shape()), d.score)
         for detection_id, d in detections
     ]
+    db.executemany("INSERT INTO detections VALUES (?, ?, ?, ?, ?, ?)", rows)
+
+
+def save_detections(db: sqlite3.Connection, image_id: str, detections: list) -> None:
+    # detections: (id, Detection) pairs. Replaces whatever the image had before.
     with db:
         db.execute("DELETE FROM detections WHERE image_id = ?", (image_id,))
-        db.executemany("INSERT INTO detections VALUES (?, ?, ?, ?, ?, ?)", rows)
+        insert_detections(db, image_id, detections)
         db.execute("UPDATE images SET detected = 1 WHERE id = ?", (image_id,))
+
+
+def replace_category(
+    db: sqlite3.Connection, image_id: str, category: str, detections: list
+) -> list:
+    # Swaps one category's objects and leaves the rest alone. New ids carry on
+    # after the highest one, so labels on other objects keep pointing at them.
+    old = image_detections(db, image_id)
+    last = max((int(row["id"][1:]) for row in old), default=0)
+    named = [(f"d{number}", d) for number, d in enumerate(detections, last + 1)]
+    with db:
+        db.execute(
+            "DELETE FROM detections WHERE image_id = ? AND category = ?",
+            (image_id, category),
+        )
+        insert_detections(db, image_id, named)
+    return named
 
 
 def image_detections(db: sqlite3.Connection, image_id: str) -> list[sqlite3.Row]:

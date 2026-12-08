@@ -26,6 +26,9 @@ def build_parser() -> argparse.ArgumentParser:
     detect.add_argument(
         "--redo", action="store_true", help="detect again in images already done"
     )
+    detect.add_argument(
+        "--only", help="add one Mapillary category to images already done"
+    )
     preview = commands.add_parser(
         "preview", help="draw the photos an analysis area would use"
     )
@@ -102,7 +105,7 @@ def run_detect(args: argparse.Namespace) -> int:
     from geographer_pipeline.content.validate import load_categories
     from geographer_pipeline.detect.mapillary import class_map
     from geographer_pipeline.detect.owl import OwlDetector
-    from geographer_pipeline.detect.run import detect_area
+    from geographer_pipeline.detect.run import detect_area, detect_category
     from geographer_pipeline.mapillary.client import MapillaryClient, load_token
 
     area = find_area(args.area)
@@ -113,9 +116,18 @@ def run_detect(args: argparse.Namespace) -> int:
         print("\n".join(errors))
         return 1
     client = MapillaryClient(load_token())
+    classes = class_map(categories)
+    if args.only:
+        if args.only not in classes.values():
+            print(f"{args.only} is not a category with Mapillary classes")
+            return 2
+        with connect() as db:
+            total = detect_category(client, db, area, args.only, classes)
+        print(f"{area.name}: {total} objects added as {args.only}")
+        return 0
     owl = OwlDetector(categories, args.device)
     with connect() as db:
-        detect_area(client, db, area, owl, class_map(categories), redo=args.redo)
+        detect_area(client, db, area, owl, classes, redo=args.redo)
     return 0
 
 

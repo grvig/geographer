@@ -14,7 +14,11 @@ from statistics import median
 
 from PIL import Image
 
-from geographer_pipeline.cache import area_images, save_detections
+from geographer_pipeline.cache import (
+    area_images,
+    replace_category,
+    save_detections,
+)
 from geographer_pipeline.detect.crop import CROPS_DIR, crop_path, save_crop
 from geographer_pipeline.detect.mapillary import fetch_mapillary_detections
 from geographer_pipeline.detect.merge import merge_detections
@@ -109,3 +113,29 @@ def detect_area(
         save_detections(db, row["id"], named)
         print(f"  {number}/{len(pending)} {row['id']}: {len(found)} objects")
     return len(pending)
+
+
+def detect_category(
+    client,
+    db,
+    area,
+    category: str,
+    classes: dict[str, str],
+    raw_dir: Path = RAW_DIR,
+    crops_dir: Path = CROPS_DIR,
+) -> int:
+    """Adds one Mapillary category to photos that are already analysed."""
+    values = {value: name for value, name in classes.items() if name == category}
+    total = 0
+    for row in area_images(db, area.name):
+        if not row["detected"]:
+            continue
+        found = fetch_mapillary_detections(client, row["id"], values)
+        named = replace_category(db, row["id"], category, found)
+        if named:
+            image = Image.open(raw_path(row["id"], raw_dir)).convert("RGB")
+            for detection_id, detection in named:
+                path = crop_path(row["id"], detection_id, crops_dir)
+                save_crop(image, detection.box, path)
+        total += len(named)
+    return total
