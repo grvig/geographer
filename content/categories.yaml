@@ -105,3 +105,21 @@
       captured_at: "2023-03-04"
   overlay_colour: "#c084fc"
   scene: false
+
+- id: chevron
+  label: Chevron sign
+  detector:
+    # Mapillary numbers the looks: g1 is black on yellow, g2 and g4 are white on
+    # blue, g5 is white on red (checked on 67 signs in five countries).
+    mapillary:
+      - complementary--chevron-left--g1
+      - complementary--chevron-right--g1
+      - complementary--chevron-left--g2
+      - complementary--chevron-right--g2
+      - complementary--chevron-left--g4
+      - complementary--chevron-right--g4
+      - complementary--chevron-left--g5
+      - complementary--chevron-right--g5
+  negatives: ["a one-way arrow sign", "an advertising board", "a direction sign with place names", "a striped barrier"]
+  overlay_colour: "#22d3ee"
+  scene: false

@@ -1,0 +1,22 @@
+id: fr-chevron-white-on-blue
+category: chevron
+title: White chevrons on blue
+visual:
+  description: "A blue road sign with white chevron arrows pointing sideways"
+  features: [blue background, white chevrons, one or several in a row]
+signifies: "France's bend marker, code J4. Long panels usually carry three chevrons, and a single one sits on a square panel. Spain uses the same colours."
+regions:
+  - country: FR
+    strength: typical
+  - country: ES
+    strength: typical
+lookalikes: [ru-chevron-white-on-red, us-chevron-black-on-yellow]
+tell_apart: "Spanish panels have two or four chevrons, so three in a row leans towards France. Italy and Switzerland put white chevrons on black."
+sources:
+  - title: "Legifrance: road sign instruction, roadside posts and panels"
+    url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
+  - title: "VroomVroom: bend markers"
+    url: https://www.vroomvroom.fr/code/cours/signalisation/verticale/balises-virages
+  - title: "GeoGuessr notes: chevrons"
+    url: https://dingyiyi0226.github.io/geoguessr-note/docs/chevron/
+status: draft

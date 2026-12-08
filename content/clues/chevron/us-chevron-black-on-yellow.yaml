@@ -1,0 +1,24 @@
+id: us-chevron-black-on-yellow
+category: chevron
+title: Black chevron on yellow
+visual:
+  description: "A yellow road sign with a single black chevron arrow pointing sideways"
+  features: [yellow background, one black chevron, upright rectangle]
+signifies: "One sign per post, repeated along the outside of a bend. It is the standard design in the United States, and Brazil and India use it too, so it rules out most of Europe rather than naming one country."
+regions:
+  - country: US
+    strength: typical
+  - country: BR
+    strength: typical
+  - country: IN
+    strength: typical
+lookalikes: [fr-chevron-white-on-blue, ru-chevron-white-on-red]
+tell_apart: "Turn around and look at the back: Brazil's are painted matte black, American and Indian ones are usually plain grey."
+sources:
+  - title: "MUTCD, chapter 2C: chevron alignment sign"
+    url: https://mutcd.fhwa.dot.gov/htm/2009/part2/part2c.htm
+  - title: "DNIT road sign manual"
+    url: https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/743_manualsinalizacaorodoviaria-30-04-2021.pdf
+  - title: "GeoCoach: chevrons"
+    url: https://www.geocoach.me/theory/meta/chevron
+status: draft

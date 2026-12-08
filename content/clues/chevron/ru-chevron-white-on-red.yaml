@@ -1,0 +1,24 @@
+id: ru-chevron-white-on-red
+category: chevron
+title: White chevron on red
+visual:
+  description: "A red road sign with white chevron arrows pointing sideways"
+  features: [red background, white chevron, white edge]
+signifies: "Russia's sign for a sharp bend, 1.34. Ukraine and Estonia use the same design."
+regions:
+  - country: RU
+    strength: typical
+  - country: UA
+    strength: typical
+  - country: EE
+    strength: typical
+lookalikes: [fr-chevron-white-on-blue, us-chevron-black-on-yellow]
+tell_apart: "Kazakhstan mostly uses black on yellow, except where a road ends at a T-junction."
+sources:
+  - title: "GOST R 52290-2004, road signs"
+    url: https://legalacts.ru/doc/gost-r-52290-2004-natsionalnyi-standart-rossiiskoi-federatsii/
+  - title: "Plonk It: Ukraine"
+    url: https://www.plonkit.net/ukraine
+  - title: "Plonk It: Kazakhstan"
+    url: https://www.plonkit.net/kazakhstan
+status: draft
