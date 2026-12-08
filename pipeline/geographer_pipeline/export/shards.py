@@ -14,6 +14,9 @@ SCHEMA_VERSION = 1
 # About 4 px on a 2048 px image: invisible in the viewer, and it shrinks
 # Mapillary's outlines several times over.
 OUTLINE_TOLERANCE = 0.002
+# Objects shorter and narrower than this on a 2048 px photo are specks: nobody
+# can see what they are, and their outlines only clutter the view.
+MIN_SIZE_PX = 20
 SHARD_DIR = Path(__file__).resolve().parents[3] / "web" / "public" / "data" / "images"
 
 
@@ -31,6 +34,12 @@ def shape_box(shape: dict) -> tuple:
     if shape["type"] == "rect":
         return tuple(shape["coords"])
     return polygon_box(shape["coords"])
+
+
+def size_px(box: tuple, width: int, height: int) -> float:
+    # The object's longer side once the photo is scaled to 2048 px.
+    scale = 2048 / max(width, height)
+    return max((box[2] - box[0]) * width, (box[3] - box[1]) * height) * scale
 
 
 def apply_label(entry: dict, label: dict, row, clues: dict) -> dict | None:
@@ -84,6 +93,8 @@ def shard_image(row, detections, matches: dict, labels: dict, clues: dict) -> di
         box = shape_box(json.loads(detection["shape"]))
         if label and iou(tuple(label["box"]), box) > 0.5:
             entry = apply_label(entry, label, row, clues)
+        elif size_px(box, row["width"], row["height"]) < MIN_SIZE_PX:
+            continue
         if entry:
             entries.append(entry)
     return {

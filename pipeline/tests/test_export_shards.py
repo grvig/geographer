@@ -72,6 +72,19 @@ def test_keeps_hand_drawn_images_and_rebuilds_the_rest(tmp_path):
     assert images[0]["detections"][0]["clue"] is None
 
 
+def test_leaves_out_specks_unless_a_person_checked_them(tmp_path):
+    db = analysed_cache(tmp_path)
+    # 0.004 of 4000 px is 8 px once the photo is scaled to 2048; 0.02 is 41 px.
+    speck = Detection("sign-back", "mapillary", (0.1, 0.1, 0.104, 0.104), 1.0)
+    checked = Detection("sign-back", "mapillary", (0.3, 0.1, 0.304, 0.104), 1.0)
+    thin = Detection("utility-pole", "mapillary", (0.5, 0.1, 0.502, 0.12), 1.0)
+    save_detections(db, "1", [("d1", speck), ("d2", checked), ("d3", thin)])
+    labels = verdict("d2", "unknown", [0.3, 0.1, 0.304, 0.104])
+    [path] = export_area(db, AREA, tmp_path / "images", labels)
+    image = json.loads(path.read_text(encoding="utf-8"))["images"][0]
+    assert [entry["id"] for entry in image["detections"]] == ["d2", "d3"]
+
+
 def verdict(detection_id, action, box, **extra):
     label = {"detection_id": detection_id, "action": action, "box": box}
     return {("1", detection_id): {**label, **extra}}
