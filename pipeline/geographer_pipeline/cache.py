@@ -171,15 +171,6 @@ def image_detections(db: sqlite3.Connection, image_id: str) -> list[sqlite3.Row]
     ).fetchall()
 
 
-def images_with_detections(db: sqlite3.Connection, area: str) -> list[str]:
-    rows = db.execute(
-        "SELECT DISTINCT image_id FROM detections"
-        " JOIN images ON images.id = detections.image_id WHERE images.area = ?",
-        (area,),
-    )
-    return [row["image_id"] for row in rows]
-
-
 def unembedded_detections(db: sqlite3.Connection, area: str, model: str) -> list:
     return db.execute(
         "SELECT d.image_id, d.id FROM detections d"

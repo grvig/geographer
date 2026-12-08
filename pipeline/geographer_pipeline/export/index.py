@@ -55,9 +55,10 @@ def write_index(country: Country, ids: list[str], out_dir: Path) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{country.code}.json"
     # Resampling start points must not forget which images were analysed.
-    analysed = []
+    old = {}
     if path.exists():
-        analysed = json.loads(path.read_text(encoding="utf-8")).get("analysed", [])
+        old = json.loads(path.read_text(encoding="utf-8"))
+    analysed = old.get("analysed", [])
     index = {
         "schema_version": SCHEMA_VERSION,
         "country": country.code,
@@ -65,6 +66,7 @@ def write_index(country: Country, ids: list[str], out_dir: Path) -> None:
         "bbox": country.bbox,
         "images": ids,
         "analysed": analysed,
+        "with_clues": old.get("with_clues", []),
     }
     write_json(path, index)
     update_country(
@@ -102,11 +104,20 @@ def build_indexes(client, countries, out_dir, tiles_per_area, limit, seed) -> in
     return failed
 
 
-def add_analysed(code: str, ids: list[str], out_dir: Path = INDEX_DIR) -> int:
+def refresh_analysed(code: str, shard_dir: Path, out_dir: Path = INDEX_DIR) -> int:
+    """Lists the country's photos with objects, and those with a clue."""
+    analysed = set()
+    with_clues = set()
+    for path in (shard_dir / code).glob("*.json"):
+        for image in json.loads(path.read_text(encoding="utf-8"))["images"]:
+            if image["detections"]:
+                analysed.add(image["id"])
+            if any(detection["clue"] for detection in image["detections"]):
+                with_clues.add(image["id"])
     path = out_dir / f"{code}.json"
     index = json.loads(path.read_text(encoding="utf-8"))
-    analysed = sorted(set(index.get("analysed", [])) | set(ids), key=int)
-    index["analysed"] = analysed
+    index["analysed"] = sorted(analysed, key=int)
+    index["with_clues"] = sorted(with_clues, key=int)
     write_json(path, index)
     # The site only offers countries with analysed images.
     update_country(out_dir, code, analysed_count=len(analysed))

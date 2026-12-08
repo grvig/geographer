@@ -5,8 +5,8 @@ import mapbox_vector_tile
 
 from geographer_pipeline.areas import Area, Country
 from geographer_pipeline.export.index import (
-    add_analysed,
     build_indexes,
+    refresh_analysed,
     sample_image_ids,
     write_index,
     write_json,
@@ -76,15 +76,33 @@ def test_country_without_images_is_reported_not_written(tmp_path):
     assert not (tmp_path / "XX.json").exists()
 
 
-def test_analysed_images_survive_resampling(tmp_path):
+def write_shard(folder, name, images):
+    # images: photo id -> the clue of each of its objects.
+    folder.mkdir(parents=True, exist_ok=True)
+    entries = [
+        {"id": image_id, "detections": [{"clue": clue} for clue in clues]}
+        for image_id, clues in images.items()
+    ]
+    shard = json.dumps({"images": entries})
+    (folder / f"{name}.json").write_text(shard, encoding="utf-8")
+
+
+def test_analysed_images_come_from_the_shards_and_survive_resampling(tmp_path):
     france = country("FR", [Area("A", TILE_BBOX)])
     write_index(france, ["1", "2"], tmp_path)
-    assert add_analysed("FR", ["30", "4"], tmp_path) == 2
-    assert add_analysed("FR", ["4", "5"], tmp_path) == 3
+    shards = tmp_path / "images"
+    write_shard(shards / "FR", "a", {"30": [None, "fr-a"], "4": [None], "8": []})
+    write_shard(shards / "FR", "b", {"5": [None], "6": ["fr-a"]})
+    write_shard(shards / "IN", "c", {"9": ["fr-a"]})
+    assert refresh_analysed("FR", shards, tmp_path) == 4
+    # A photo that no longer has any objects stops being a start point.
+    write_shard(shards / "FR", "b", {"5": [None], "6": []})
+    assert refresh_analysed("FR", shards, tmp_path) == 3
     write_index(france, ["7"], tmp_path)
     index = json.loads((tmp_path / "FR.json").read_text(encoding="utf-8"))
     assert index["images"] == ["7"]
     assert index["analysed"] == ["4", "5", "30"]
+    assert index["with_clues"] == ["30"]
     listing = json.loads((tmp_path / "countries.json").read_text(encoding="utf-8"))
     assert listing["countries"] == [
         {"code": "FR", "name": "Country FR", "image_count": 1, "analysed_count": 3}

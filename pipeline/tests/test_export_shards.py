@@ -6,7 +6,6 @@ from test_mapillary_images import FakeClient
 from geographer_pipeline.areas import AnalysisArea
 from geographer_pipeline.cache import (
     connect,
-    images_with_detections,
     save_detections,
     save_matches,
 )
@@ -54,7 +53,6 @@ def test_writes_one_shard_per_sequence_with_unknown_objects(tmp_path):
         "verified": False,
     }
     assert shard["images"][1]["detections"] == []
-    assert images_with_detections(db, AREA.name) == ["1"]
 
 
 def test_keeps_hand_drawn_images_and_rebuilds_the_rest(tmp_path):
