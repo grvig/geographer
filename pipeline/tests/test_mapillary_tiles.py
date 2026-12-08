@@ -1,8 +1,11 @@
+from types import SimpleNamespace
+
 import mapbox_vector_tile
 import pytest
 
 from geographer_pipeline.mapillary.tiles import (
     decode_image_points,
+    sign_points,
     tile_to_lonlat,
     tile_xy,
     tiles_for_bbox,
@@ -57,3 +60,25 @@ def test_decodes_points_with_top_left_origin():
 def test_tile_without_image_layer_has_no_points():
     data = mapbox_vector_tile.encode([{"name": "sequence", "features": []}])
     assert decode_image_points(data, 14, 0, 0) == []
+
+
+def test_finds_signs_by_value():
+    x, y = tile_xy(*BENGALURU)
+    chevron = "complementary--chevron-left--g1"
+    features = [
+        {"geometry": "POINT(0 0)", "properties": {"value": chevron}},
+        {"geometry": "POINT(9 9)", "properties": {"value": "regulatory--stop--g1"}},
+    ]
+    layers = [{"name": "traffic_sign", "features": features}]
+    asked = []
+
+    def tile(z, x, y, tileset):
+        asked.append((z, x, y, tileset))
+        return mapbox_vector_tile.encode(layers, default_options={"y_coord_down": True})
+
+    west, north = tile_to_lonlat(14, x, y, 0, 0, 4096)
+    bbox = [*BENGALURU, *BENGALURU]
+    client = SimpleNamespace(tile=tile)
+    (sign,) = sign_points(client, bbox, {chevron})
+    assert sign == pytest.approx((west, north))
+    assert asked == [(14, x, y, "mly_map_feature_traffic_sign")]

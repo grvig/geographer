@@ -60,8 +60,8 @@ class MapillaryClient:
             return response
         raise MapillaryError(f"No response from {name}")
 
-    def tile(self, z: int, x: int, y: int) -> bytes:
-        url = f"{TILES_URL}/maps/vtp/mly1_public/2/{z}/{x}/{y}"
+    def tile(self, z: int, x: int, y: int, tileset: str = "mly1_public") -> bytes:
+        url = f"{TILES_URL}/maps/vtp/{tileset}/2/{z}/{x}/{y}"
         return self.get(url, {"access_token": self.token}).content
 
     def graph(self, path: str, fields: list[str], **params) -> dict:
