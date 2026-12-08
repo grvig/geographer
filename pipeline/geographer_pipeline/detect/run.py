@@ -19,6 +19,7 @@ from geographer_pipeline.cache import (
     replace_category,
     save_detections,
 )
+from geographer_pipeline.detect.brightness import is_dark
 from geographer_pipeline.detect.crop import CROPS_DIR, crop_path, save_crop
 from geographer_pipeline.detect.mapillary import fetch_mapillary_detections
 from geographer_pipeline.detect.merge import merge_detections
@@ -51,7 +52,7 @@ def typical_speed(run: list) -> float:
     return median(speeds)
 
 
-def pick_images(points, area, seed: int = 0) -> list[str]:
+def pick_images(client, points, area, seed: int = 0) -> list[str]:
     # Runs of consecutive images rather than a scatter, so walking along a road
     # in the viewer keeps finding analysed images. Panoramas are left out for
     # now: crops from them are distorted.
@@ -69,7 +70,11 @@ def pick_images(points, area, seed: int = 0) -> list[str]:
         if area.drives_only and typical_speed(run) < DRIVING_SPEED:
             continue
         room = area.limit - len(chosen)
-        chosen.extend(point.id for point in run[: min(RUN_LENGTH, room)])
+        run = run[: min(RUN_LENGTH, room)]
+        # One photo from the middle speaks for the run.
+        if is_dark(client, run[len(run) // 2].id):
+            continue
+        chosen.extend(point.id for point in run)
         if len(chosen) >= area.limit:
             break
     return chosen
@@ -93,7 +98,7 @@ def detect_area(
     redo: bool = False,
 ) -> int:
     points = area_points(client, area)
-    ids = pick_images(points, area)
+    ids = pick_images(client, points, area)
     print(f"{area.name}: {len(points)} images in the area, {len(ids)} picked")
     cache_images(client, db, ids, area.name)
     download_images(client, ids, raw_dir)

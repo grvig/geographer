@@ -23,26 +23,6 @@ def point(image_id, sequence, captured_at, lon=None, is_pano=False):
     return ImagePoint(image_id, lon, lat, is_pano, captured_at, sequence)
 
 
-def test_picks_consecutive_runs_inside_the_area():
-    points = [
-        point("1", "a", 3),
-        point("2", "a", 1),
-        point("3", "a", 2),
-        point("4", "b", 1, is_pano=True),
-        point("5", "b", 2, lon=TILE_BBOX[2] + 1),
-    ]
-    assert pick_images(points, AREA) == ["2", "3", "1"]
-
-
-def test_can_leave_out_walks():
-    area = AnalysisArea("test", "FR", TILE_BBOX, limit=10, drives_only=True)
-    west = TILE_BBOX[0]
-    # One photo a second: about 1.5 m apart on foot, 15 m apart by car.
-    walk = [point(f"w{n}", "walk", n * 1000, west + n * 2e-5) for n in range(1, 5)]
-    ride = [point(f"r{n}", "ride", n * 1000, west + n * 2e-4) for n in range(1, 5)]
-    assert pick_images(walk + ride, area) == ["r1", "r2", "r3", "r4"]
-
-
 class FakeClient:
     def tile(self, z, x, y):
         features = [
@@ -55,14 +35,45 @@ class FakeClient:
         return mapbox_vector_tile.encode(layers, default_options={"y_coord_down": True})
 
     def graph(self, path, fields, **params):
+        if fields == ["thumb_256_url"]:
+            return {"thumb_256_url": path}
         if path == "images":
             return {"data": [image_data(i) for i in params["image_ids"].split(",")]}
         return {"data": []}
 
     def download(self, url):
+        colour = "grey"
+        if url.startswith("night"):
+            colour = "black"
         buffer = io.BytesIO()
-        Image.new("RGB", (400, 300), "grey").save(buffer, "JPEG")
+        Image.new("RGB", (400, 300), colour).save(buffer, "JPEG")
         return buffer.getvalue()
+
+
+def test_picks_consecutive_runs_inside_the_area():
+    points = [
+        point("1", "a", 3),
+        point("2", "a", 1),
+        point("3", "a", 2),
+        point("4", "b", 1, is_pano=True),
+        point("5", "b", 2, lon=TILE_BBOX[2] + 1),
+    ]
+    assert pick_images(FakeClient(), points, AREA) == ["2", "3", "1"]
+
+
+def test_can_leave_out_walks():
+    area = AnalysisArea("test", "FR", TILE_BBOX, limit=10, drives_only=True)
+    west = TILE_BBOX[0]
+    # One photo a second: about 1.5 m apart on foot, 15 m apart by car.
+    walk = [point(f"w{n}", "walk", n * 1000, west + n * 2e-5) for n in range(1, 5)]
+    ride = [point(f"r{n}", "ride", n * 1000, west + n * 2e-4) for n in range(1, 5)]
+    assert pick_images(FakeClient(), walk + ride, area) == ["r1", "r2", "r3", "r4"]
+
+
+def test_leaves_out_night_drives():
+    night = [point(f"night{n}", "a", n) for n in range(3)]
+    day = [point(f"day{n}", "b", n) for n in range(2)]
+    assert pick_images(FakeClient(), night + day, AREA) == ["day0", "day1"]
 
 
 class FakeOwl:

@@ -19,7 +19,7 @@ HEIGHT = 390
 
 def preview_area(client, area) -> tuple[Image.Image, list[str]]:
     points = area_points(client, area)
-    picked = set(pick_images(points, area))
+    picked = set(pick_images(client, points, area))
     runs = {}
     for point in sorted(points, key=lambda point: point.captured_at):
         if point.id in picked:
