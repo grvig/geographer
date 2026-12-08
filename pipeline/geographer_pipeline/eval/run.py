@@ -1,21 +1,16 @@
 """Tests the matcher on what we know the answer for.
 
-Two kinds of test object: the reference photos, and detections a person has
-labelled in the curation tool. Each is matched without any reference from its
-own drive, the way an object in a new place would be.
+Each example (see match.examples) is matched without any reference from its own
+drive, the way an object in a new place would be.
 """
 
-import json
 from collections import Counter
 from dataclasses import dataclass, replace
 
 import numpy as np
 
-from geographer_pipeline.content.refs import capture_day
-from geographer_pipeline.detect.geometry import iou
-from geographer_pipeline.export.shards import shape_box
 from geographer_pipeline.match.run import best_scores
-from geographer_pipeline.match.score import candidate_scores, decide
+from geographer_pipeline.match.score import decide
 
 # The abstain settings the sweep tries.
 THRESHOLDS = [0.5, 0.6, 0.75, 0.9]
@@ -40,57 +35,24 @@ class Result:
     confidence: float
 
 
-def without_drive(options: list, creator: str, day: str) -> list:
-    # A drive is one person's photos from one day: often frames seconds apart,
-    # showing the same kind of post in the same light.
+def without_drive(options: list, drive: tuple[str, str]) -> list:
     held_out = []
     for option in options:
         kept = [
             row
             for row, source in enumerate(option.sources)
-            if (source["creator"], source["captured_at"]) != (creator, day)
+            if (source["creator"], source["captured_at"]) != drive
         ]
         held_out.append(replace(option, references=option.references[kept]))
     return held_out
 
 
-def leave_drive_out(candidates: dict, settings) -> list[Sample]:
+def score_examples(examples: list, candidates: dict, settings) -> list[Sample]:
     samples = []
-    for category, options in sorted(candidates.items()):
-        for candidate in options:
-            for vector, source in zip(
-                candidate.references, candidate.sources, strict=True
-            ):
-                held_out = without_drive(
-                    options, source["creator"], source["captured_at"]
-                )
-                scores = candidate_scores(vector, held_out, settings)
-                samples.append(Sample(category, candidate.clue, held_out, scores))
-    return samples
-
-
-def labelled(found: list, labels: dict, candidates: dict, settings) -> list[Sample]:
-    # found: (detection row, vectors) pairs from match.run.area_vectors.
-    samples = []
-    for row, vectors in found:
-        label = labels.get((row["image_id"], row["id"]))
-        if label is None:
-            continue
-        # Older accepts didn't record which clue they confirmed.
-        if label["action"] == "accept" and "clue" not in label:
-            continue
-        # Detection was rerun and the id now points at another object.
-        box = shape_box(json.loads(row["shape"]))
-        if iou(tuple(label["box"]), box) <= 0.5:
-            continue
-        options = candidates[row["category"]]
-        # Reference photos are already tested by leave_drive_out.
-        used = {s["mapillary_image_id"] for option in options for s in option.sources}
-        if row["image_id"] in used:
-            continue
-        held_out = without_drive(options, row["creator"], capture_day(row))
-        scores = best_scores(vectors, held_out, settings)
-        samples.append(Sample(row["category"], label.get("clue"), held_out, scores))
+    for example in examples:
+        held_out = without_drive(candidates[example.category], example.drive)
+        scores = best_scores(example.vectors, held_out, settings)
+        samples.append(Sample(example.category, example.truth, held_out, scores))
     return samples
 
 

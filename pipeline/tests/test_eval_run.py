@@ -4,11 +4,11 @@ from geographer_pipeline.eval.run import (
     Result,
     Sample,
     judge,
-    labelled,
-    leave_drive_out,
     report,
+    score_examples,
     sweep,
 )
+from geographer_pipeline.match.examples import label_examples, reference_examples
 from geographer_pipeline.match.references import Candidate
 from geographer_pipeline.match.settings import Settings
 
@@ -38,7 +38,8 @@ def test_each_reference_is_matched_without_its_own_drive():
             Candidate("in-bollard", np.stack([unit(1.5), unit(1.5)]), TEXT, indian),
         ]
     }
-    results = judge(leave_drive_out(candidates, SETTINGS), SETTINGS)
+    examples = reference_examples(candidates)
+    results = judge(score_examples(examples, candidates, SETTINGS), SETTINGS)
     assert [(r.truth, r.predicted) for r in results] == [
         ("fr-bollard", "fr-bollard"),
         ("fr-bollard", "fr-bollard"),
@@ -90,7 +91,8 @@ def test_labelled_objects_are_matched_without_their_own_drive():
         ("1", "d4"): {"action": "reject", "box": [0.7, 0.7, 0.8, 0.8]},
         ("2", "d1"): {"action": "accept", "box": box, "clue": "fr-a"},
     }
-    samples = labelled([found(*key) for key in labels], labels, candidates, SETTINGS)
+    examples = label_examples([found(*key) for key in labels], labels, candidates)
+    samples = score_examples(examples, candidates, SETTINGS)
     assert [sample.truth for sample in samples] == ["fr-a", None]
     # Only bob's photo is left to compare with, and it looks nothing like it.
     assert samples[0].scores[1] < 0.1

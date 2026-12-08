@@ -195,14 +195,9 @@ def run_eval(args: argparse.Namespace) -> int:
     from geographer_pipeline.cache import connect
     from geographer_pipeline.content.validate import load_categories, load_clues
     from geographer_pipeline.curate.labels import load_labels
-    from geographer_pipeline.eval.run import (
-        judge,
-        labelled,
-        leave_drive_out,
-        report,
-        sweep,
-    )
+    from geographer_pipeline.eval.run import judge, report, score_examples, sweep
     from geographer_pipeline.match.clip import ClipEmbedder
+    from geographer_pipeline.match.examples import label_examples, reference_examples
     from geographer_pipeline.match.references import build_candidates
     from geographer_pipeline.match.run import area_vectors
     from geographer_pipeline.match.settings import load_settings
@@ -216,14 +211,15 @@ def run_eval(args: argparse.Namespace) -> int:
     embedder = ClipEmbedder(settings.model, settings.pretrained, args.device)
     candidates = build_candidates(categories, clues, embedder)
     views = {category["id"]: category.get("views", []) for category in categories}
-    samples = []
+    labelled = []
     with connect() as db:
         for name in load_analysis_areas():
             labels = load_labels(name)
             if labels:
                 found = area_vectors(db, name, embedder, views=views)
-                samples += labelled(found, labels, candidates, settings)
-    references = leave_drive_out(candidates, settings)
+                labelled += label_examples(found, labels, candidates)
+    references = score_examples(reference_examples(candidates), candidates, settings)
+    samples = score_examples(labelled, candidates, settings)
     print("Reference photos, matched without their own drive:")
     print(report(judge(references, settings)))
     print()
