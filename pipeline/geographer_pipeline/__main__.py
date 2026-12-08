@@ -195,7 +195,13 @@ def run_eval(args: argparse.Namespace) -> int:
     from geographer_pipeline.cache import connect
     from geographer_pipeline.content.validate import load_categories, load_clues
     from geographer_pipeline.curate.labels import load_labels
-    from geographer_pipeline.eval.run import judge, report, score_examples, sweep
+    from geographer_pipeline.eval.run import (
+        judge,
+        probe_sweep,
+        report,
+        score_examples,
+        sweep,
+    )
     from geographer_pipeline.match.clip import ClipEmbedder
     from geographer_pipeline.match.examples import label_examples, reference_examples
     from geographer_pipeline.match.references import build_candidates
@@ -218,7 +224,8 @@ def run_eval(args: argparse.Namespace) -> int:
             if labels:
                 found = area_vectors(db, name, embedder, views=views)
                 labelled += label_examples(found, labels, candidates)
-    references = score_examples(reference_examples(candidates), candidates, settings)
+    photos = reference_examples(candidates)
+    references = score_examples(photos, candidates, settings)
     samples = score_examples(labelled, candidates, settings)
     print("Reference photos, matched without their own drive:")
     print(report(judge(references, settings)))
@@ -229,6 +236,9 @@ def run_eval(args: argparse.Namespace) -> int:
         print()
         print("Other abstain settings, over both:")
         print(sweep(references + samples, settings))
+        print()
+        print("Classifiers trained without the object's drive, over both:")
+        print(probe_sweep(photos + labelled))
     return 0
 
 

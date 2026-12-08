@@ -4,11 +4,16 @@ from geographer_pipeline.eval.run import (
     Result,
     Sample,
     judge,
+    probe_sweep,
     report,
     score_examples,
     sweep,
 )
-from geographer_pipeline.match.examples import label_examples, reference_examples
+from geographer_pipeline.match.examples import (
+    Example,
+    label_examples,
+    reference_examples,
+)
 from geographer_pipeline.match.references import Candidate
 from geographer_pipeline.match.settings import Settings
 
@@ -116,3 +121,20 @@ def test_sweep_shows_what_stricter_settings_trade():
     assert rows[("0.5", "0.0")] == ["2", "1", "0"]
     assert rows[("0.5", "0.1")] == ["2", "1", "0", "(current)"]
     assert rows[("0.75", "0.0")] == ["1", "1", "1"]
+
+
+def test_classifiers_are_judged_on_drives_they_have_not_seen():
+    def drive(creator, truth, x, count=15):
+        return [
+            Example("sign-back", truth, (creator, "2020-01-01"), [unit(x)])
+            for _ in range(count)
+        ]
+
+    examples = drive("ann", "br-a", 0) + drive("bob", "br-a", 0.1)
+    examples += drive("cy", None, 3) + drive("dee", None, 2.9)
+    # One drive's plain backs look just like the clue.
+    examples += drive("eve", None, 0, count=2)
+    rows = [line.split() for line in probe_sweep(examples).splitlines()]
+    assert rows[1] == ["sign-back", "0.5", "60", "2", "0"]
+    # A single clue drive leaves nothing to learn from once it is held out.
+    assert len(probe_sweep(drive("ann", "br-a", 0)).splitlines()) == 1

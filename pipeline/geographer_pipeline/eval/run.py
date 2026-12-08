@@ -9,12 +9,14 @@ from dataclasses import dataclass, replace
 
 import numpy as np
 
+from geographer_pipeline.match.probe import train_probe
 from geographer_pipeline.match.run import best_scores
 from geographer_pipeline.match.score import decide
 
 # The abstain settings the sweep tries.
 THRESHOLDS = [0.5, 0.6, 0.75, 0.9]
 MARGINS = [0.0, 0.1, 0.2]
+PROBE_THRESHOLDS = [0.5, 0.6, 0.7, 0.8, 0.9]
 
 
 @dataclass
@@ -64,6 +66,47 @@ def judge(samples: list[Sample], settings) -> list[Result]:
             Result(sample.category, sample.truth, match.clue, match.confidence)
         )
     return results
+
+
+def probe_matches(examples: list) -> list[tuple]:
+    # (example, match) pairs, each from a classifier trained without that
+    # example's drive. A category whose training set is too small is left out.
+    pairs = []
+    for category in sorted({example.category for example in examples}):
+        mine = [example for example in examples if example.category == category]
+        for drive in sorted({example.drive for example in mine}):
+            rest = [example for example in mine if example.drive != drive]
+            probe = train_probe(rest, 0.0)
+            if probe is None:
+                continue
+            tested = [example for example in mine if example.drive == drive]
+            pairs += [(e, probe.match(e.vectors[0])) for e in tested]
+    return pairs
+
+
+def probe_sweep(examples: list) -> str:
+    """How the classifiers would do at several thresholds."""
+    lines = ["category          threshold  right  wrong  missed"]
+    pairs = probe_matches(examples)
+    for category in sorted({example.category for example, _ in pairs}):
+        for threshold in PROBE_THRESHOLDS:
+            right = wrong = missed = 0
+            for example, match in pairs:
+                if example.category != category:
+                    continue
+                named = None
+                if match.confidence >= threshold:
+                    named = match.clue
+                if named == example.truth:
+                    right += 1
+                elif named is None:
+                    missed += 1
+                else:
+                    wrong += 1
+            lines.append(
+                f"{category:<17} {threshold:>9} {right:>6} {wrong:>6} {missed:>7}"
+            )
+    return "\n".join(lines)
 
 
 def report(results: list[Result]) -> str:
