@@ -9,7 +9,7 @@ import io
 from PIL import Image, ImageDraw
 
 from geographer_pipeline.content.refs import capture_day
-from geographer_pipeline.detect.run import area_points, pick_images
+from geographer_pipeline.detect.run import area_points, area_signs, pick_images
 from geographer_pipeline.mapillary.images import fetch_images
 
 COLUMNS = 3
@@ -17,9 +17,12 @@ WIDTH = 480
 HEIGHT = 390
 
 
-def preview_area(client, area) -> tuple[Image.Image, list[str]]:
+def preview_area(
+    client, area, classes: dict[str, str]
+) -> tuple[Image.Image, list[str]]:
     points = area_points(client, area)
-    picked = set(pick_images(client, points, area))
+    signs = area_signs(client, area, classes)
+    picked = set(pick_images(client, points, area, signs))
     runs = {}
     for point in sorted(points, key=lambda point: point.captured_at):
         if point.id in picked:

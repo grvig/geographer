@@ -76,6 +76,19 @@ def test_leaves_out_night_drives():
     assert pick_images(FakeClient(), night + day, AREA) == ["day0", "day1"]
 
 
+def test_can_pick_only_the_stretch_past_a_sign():
+    area = AnalysisArea("test", "FR", TILE_BBOX, limit=30, near="chevron")
+    west = TILE_BBOX[0]
+    # About 20 m between photos; the sign stands beside the 80th.
+    road = [point(f"a{n}", "a", n, west + n * 2e-4) for n in range(100)]
+    elsewhere = [point(f"b{n}", "b", n, west) for n in range(5)]
+    sign = (road[80].lon, road[80].lat)
+    picked = pick_images(FakeClient(), road + elsewhere, area, [sign])
+    assert len(picked) == 30
+    assert "a80" in picked
+    assert picked[0] not in ("a0", "b0")
+
+
 class FakeOwl:
     def __init__(self):
         self.calls = 0

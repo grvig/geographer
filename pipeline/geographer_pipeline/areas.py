@@ -23,6 +23,8 @@ class AnalysisArea:
     limit: int
     # Leave out photos taken on foot, for places known for hiking or old towns.
     drives_only: bool = False
+    # Only take stretches of road that pass a mapped sign of this category.
+    near: str | None = None
 
 
 @dataclass(frozen=True)
@@ -77,5 +79,6 @@ def load_analysis_areas(path: Path = AREAS_FILE) -> dict[str, AnalysisArea]:
             entry["bbox"],
             entry["limit"],
             entry.get("drives_only", False),
+            entry.get("near"),
         )
     return areas

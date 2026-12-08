@@ -37,6 +37,9 @@ def build_parser() -> argparse.ArgumentParser:
     preview.add_argument(
         "--drives-only", action="store_true", help="with --bbox, leave out walks"
     )
+    preview.add_argument(
+        "--near", help="with --bbox, only roads past a mapped sign of this category"
+    )
     match = commands.add_parser("match", help="match an area's objects to clues")
     match.add_argument("area", help="an analysis area name from areas.yaml")
     match.add_argument("--device", default="cuda", help="cuda or cpu")
@@ -133,18 +136,22 @@ def run_detect(args: argparse.Namespace) -> int:
 
 def run_preview(args: argparse.Namespace) -> int:
     from geographer_pipeline.areas import AnalysisArea
+    from geographer_pipeline.content.validate import load_categories
     from geographer_pipeline.detect.debug import DEBUG_DIR
+    from geographer_pipeline.detect.mapillary import class_map
     from geographer_pipeline.detect.preview import preview_area
     from geographer_pipeline.mapillary.client import MapillaryClient, load_token
 
     if args.bbox:
         bbox = [float(value) for value in args.bbox.split(",")]
-        area = AnalysisArea(args.area, "", bbox, 200, args.drives_only)
+        area = AnalysisArea(args.area, "", bbox, 200, args.drives_only, args.near)
     else:
         area = find_area(args.area)
     if area is None:
         return 2
-    sheet, lines = preview_area(MapillaryClient(load_token()), area)
+    categories, _ = load_categories()
+    client = MapillaryClient(load_token())
+    sheet, lines = preview_area(client, area, class_map(categories))
     DEBUG_DIR.mkdir(parents=True, exist_ok=True)
     path = DEBUG_DIR / f"preview-{area.name}.jpg"
     sheet.save(path)

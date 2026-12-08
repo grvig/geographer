@@ -29,6 +29,7 @@ from geographer_pipeline.mapillary.images import cache_images
 from geographer_pipeline.mapillary.tiles import (
     ZOOM,
     decode_image_points,
+    sign_points,
     tiles_for_bbox,
 )
 
@@ -36,6 +37,9 @@ from geographer_pipeline.mapillary.tiles import (
 RUN_LENGTH = 40
 # Slower than this is a walk or a bicycle ride, in metres per second (25 km/h).
 DRIVING_SPEED = 7
+# The side of a grid cell in degrees, about 55 m. A photo counts as passing a
+# sign from the same cell or a neighbouring one.
+SIGN_CELL = 0.0005
 
 
 def typical_speed(run: list) -> float:
@@ -52,7 +56,27 @@ def typical_speed(run: list) -> float:
     return median(speeds)
 
 
-def pick_images(client, points, area, seed: int = 0) -> list[str]:
+def grid_cell(lon: float, lat: float) -> tuple[int, int]:
+    return math.floor(lon / SIGN_CELL), math.floor(lat / SIGN_CELL)
+
+
+def cells_around(signs: list[tuple]) -> set[tuple[int, int]]:
+    cells = set()
+    for lon, lat in signs:
+        x, y = grid_cell(lon, lat)
+        cells.update((x + dx, y + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+    return cells
+
+
+def stretch_past_sign(run: list, cells: set) -> list:
+    # The run's photos around the first sign it passes, or none.
+    for index, point in enumerate(run):
+        if grid_cell(point.lon, point.lat) in cells:
+            return run[max(0, index - RUN_LENGTH // 2) :]
+    return []
+
+
+def pick_images(client, points, area, signs=(), seed: int = 0) -> list[str]:
     # Runs of consecutive images rather than a scatter, so walking along a road
     # in the viewer keeps finding analysed images. Panoramas are left out for
     # now: crops from them are distorted.
@@ -62,12 +86,17 @@ def pick_images(client, points, area, seed: int = 0) -> list[str]:
         inside = west <= point.lon <= east and south <= point.lat <= north
         if inside and not point.is_pano:
             by_sequence[point.sequence].append(point)
+    cells = cells_around(signs)
     sequences = sorted(by_sequence)
     random.Random(seed).shuffle(sequences)
     chosen = []
     for sequence in sequences:
         run = sorted(by_sequence[sequence], key=lambda point: point.captured_at)
         if area.drives_only and typical_speed(run) < DRIVING_SPEED:
+            continue
+        if area.near:
+            run = stretch_past_sign(run, cells)
+        if not run:
             continue
         room = area.limit - len(chosen)
         run = run[: min(RUN_LENGTH, room)]
@@ -87,6 +116,13 @@ def area_points(client, area) -> list:
     return points
 
 
+def area_signs(client, area, classes: dict[str, str]) -> list[tuple]:
+    if area.near is None:
+        return []
+    values = {value for value, category in classes.items() if category == area.near}
+    return sign_points(client, area.bbox, values)
+
+
 def detect_area(
     client,
     db,
@@ -98,7 +134,7 @@ def detect_area(
     redo: bool = False,
 ) -> int:
     points = area_points(client, area)
-    ids = pick_images(client, points, area)
+    ids = pick_images(client, points, area, area_signs(client, area, classes))
     print(f"{area.name}: {len(points)} images in the area, {len(ids)} picked")
     cache_images(client, db, ids, area.name)
     download_images(client, ids, raw_dir)
