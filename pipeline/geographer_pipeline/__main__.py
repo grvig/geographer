@@ -161,10 +161,27 @@ def run_preview(args: argparse.Namespace) -> int:
     return 0
 
 
+def labelled_examples(db, embedder, candidates: dict, views: dict) -> list:
+    from geographer_pipeline.areas import load_analysis_areas
+    from geographer_pipeline.curate.labels import load_labels
+    from geographer_pipeline.match.examples import label_examples
+    from geographer_pipeline.match.run import area_vectors
+
+    examples = []
+    for name in load_analysis_areas():
+        labels = load_labels(name)
+        if labels:
+            found = area_vectors(db, name, embedder, views=views)
+            examples += label_examples(found, labels, candidates)
+    return examples
+
+
 def run_match(args: argparse.Namespace) -> int:
     from geographer_pipeline.cache import connect
     from geographer_pipeline.content.validate import load_categories, load_clues
     from geographer_pipeline.match.clip import ClipEmbedder
+    from geographer_pipeline.match.examples import reference_examples
+    from geographer_pipeline.match.probe import train_probes
     from geographer_pipeline.match.references import build_candidates
     from geographer_pipeline.match.run import match_area
     from geographer_pipeline.match.settings import load_settings
@@ -183,18 +200,25 @@ def run_match(args: argparse.Namespace) -> int:
     by_id = {clue["id"]: clue for clue in clues}
     with connect() as db:
         views = {category["id"]: category.get("views", []) for category in categories}
+        examples = reference_examples(candidates)
+        examples += labelled_examples(db, embedder, candidates, {})
         total, matched = match_area(
-            db, area.name, embedder, candidates, by_id, settings, views=views
+            db,
+            area.name,
+            embedder,
+            candidates,
+            by_id,
+            settings,
+            views=views,
+            probes=train_probes(examples, settings),
         )
     print(f"{area.name}: {matched} of {total} objects matched to a clue")
     return 0
 
 
 def run_eval(args: argparse.Namespace) -> int:
-    from geographer_pipeline.areas import load_analysis_areas
     from geographer_pipeline.cache import connect
     from geographer_pipeline.content.validate import load_categories, load_clues
-    from geographer_pipeline.curate.labels import load_labels
     from geographer_pipeline.eval.run import (
         judge,
         probe_sweep,
@@ -203,9 +227,8 @@ def run_eval(args: argparse.Namespace) -> int:
         sweep,
     )
     from geographer_pipeline.match.clip import ClipEmbedder
-    from geographer_pipeline.match.examples import label_examples, reference_examples
+    from geographer_pipeline.match.examples import reference_examples
     from geographer_pipeline.match.references import build_candidates
-    from geographer_pipeline.match.run import area_vectors
     from geographer_pipeline.match.settings import load_settings
 
     clues, errors = load_clues()
@@ -217,13 +240,8 @@ def run_eval(args: argparse.Namespace) -> int:
     embedder = ClipEmbedder(settings.model, settings.pretrained, args.device)
     candidates = build_candidates(categories, clues, embedder)
     views = {category["id"]: category.get("views", []) for category in categories}
-    labelled = []
     with connect() as db:
-        for name in load_analysis_areas():
-            labels = load_labels(name)
-            if labels:
-                found = area_vectors(db, name, embedder, views=views)
-                labelled += label_examples(found, labels, candidates)
+        labelled = labelled_examples(db, embedder, candidates, views)
     photos = reference_examples(candidates)
     references = score_examples(photos, candidates, settings)
     samples = score_examples(labelled, candidates, settings)

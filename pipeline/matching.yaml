@@ -21,3 +21,7 @@ none_visual: 0.70
 threshold: 0.9
 # ...or when the runner-up is closer than this.
 margin: 0.1
+# Categories matched by a classifier trained on the labels and reference photos,
+# each with the confidence it needs to name a clue. It only knows clues with 15
+# or more examples. See the classifier table of `eval --sweep`.
+probes: {}

@@ -58,3 +58,14 @@ def train_probe(examples: list, threshold: float) -> Probe | None:
     model = LogisticRegression(C=STRENGTH, class_weight="balanced", max_iter=1000)
     model.fit(np.stack([example.vectors[0] for example in known]), truths)
     return Probe(model, threshold)
+
+
+def train_probes(examples: list, settings) -> dict[str, Probe]:
+    """A classifier for each category the settings name, where labels allow one."""
+    probes = {}
+    for category, threshold in settings.probes.items():
+        mine = [example for example in examples if example.category == category]
+        probe = train_probe(mine, threshold)
+        if probe:
+            probes[category] = probe
+    return probes

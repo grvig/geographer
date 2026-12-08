@@ -50,14 +50,20 @@ def match_area(
     settings,
     crops_dir: Path = CROPS_DIR,
     views: dict | None = None,
+    probes: dict | None = None,
 ) -> tuple[int, int]:
+    probes = probes or {}
     rows = []
     for row, vectors in area_vectors(db, area, embedder, crops_dir, views):
         options = candidates.get(row["category"])
         if options is None:
             # The category was removed from the content since detection ran.
             continue
-        match = decide(options, best_scores(vectors, options, settings), settings)
+        probe = probes.get(row["category"])
+        if probe:
+            match = probe.match(vectors[0])
+        else:
+            match = decide(options, best_scores(vectors, options, settings), settings)
         # The location only labels the match; it never changes it.
         consistent = None
         if match.clue:

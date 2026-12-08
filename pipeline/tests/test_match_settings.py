@@ -14,6 +14,7 @@ def test_shipped_settings_load():
     [
         ("weight: 1.5", "weight must be between 0 and 1"),
         ("temperature: 0", "temperature must be above 0"),
+        ("probes: {sign-back: 2}", "probes.sign-back must be between 0 and 1"),
     ],
 )
 def test_out_of_range_values_are_rejected(tmp_path, change, message):

@@ -1,6 +1,6 @@
 """Matching settings from pipeline/matching.yaml."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
@@ -17,6 +17,8 @@ class Settings:
     none_visual: float
     threshold: float
     margin: float
+    # Categories matched by a classifier, and the confidence it has to reach.
+    probes: dict[str, float] = field(default_factory=dict)
 
 
 def load_settings(path: Path = SETTINGS_FILE) -> Settings:
@@ -27,6 +29,11 @@ def load_settings(path: Path = SETTINGS_FILE) -> Settings:
         if not 0 <= value <= 1:
             raise ValueError(
                 f"{path.name}: {name} must be between 0 and 1, not {value}"
+            )
+    for category, value in settings.probes.items():
+        if not 0 <= value <= 1:
+            raise ValueError(
+                f"{path.name}: probes.{category} must be between 0 and 1, not {value}"
             )
     if settings.temperature <= 0:
         raise ValueError(f"{path.name}: temperature must be above 0")

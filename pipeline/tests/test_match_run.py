@@ -1,4 +1,5 @@
 import json
+from types import SimpleNamespace
 
 import numpy as np
 from PIL import Image
@@ -12,6 +13,7 @@ from geographer_pipeline.geocode import geocode_images
 from geographer_pipeline.mapillary.images import cache_images
 from geographer_pipeline.match.references import Candidate
 from geographer_pipeline.match.run import match_area
+from geographer_pipeline.match.score import Match
 from geographer_pipeline.match.settings import Settings
 
 SETTINGS = Settings("m", "p", 1.0, 0.02, 0.9, 0.5, 0.1)
@@ -58,6 +60,11 @@ def test_matches_red_crops_and_checks_their_location(tmp_path):
     # Running again replaces rather than duplicates.
     assert match_area(*args) == (2, 1)
     assert db.execute("SELECT count(*) FROM matches").fetchone()[0] == 2
+    # A category with a classifier asks it instead of the reference photos.
+    probe = SimpleNamespace(match=lambda vector: Match("in-bollard", 0.8, []))
+    assert match_area(*args, probes={"bollard": probe}) == (2, 2)
+    rows = db.execute("SELECT clue, consistent FROM matches").fetchall()
+    assert [tuple(row) for row in rows] == [("in-bollard", 0), ("in-bollard", 0)]
 
 
 def test_matches_a_pole_by_its_foot(tmp_path):
