@@ -1,7 +1,11 @@
 import json
 
 from geographer_pipeline.export import sightings
-from geographer_pipeline.export.sightings import collect_sightings, write_sightings
+from geographer_pipeline.export.sightings import (
+    collect_sightings,
+    spread,
+    write_sightings,
+)
 
 
 def shard(images):
@@ -35,3 +39,12 @@ def test_lists_each_clue_once_per_photo(tmp_path, monkeypatch):
     written = json.loads(out.read_text(encoding="utf-8"))
     assert written["clues"]["fr-a"]["count"] == 2
     assert len(written["clues"]["fr-a"]["examples"]) == 1
+
+
+def test_examples_are_spread_over_countries_and_drives():
+    spots = [{"country": "BR", "image": str(n)} for n in range(30)]
+    spots += [{"country": "US", "image": str(n)} for n in range(30, 60)]
+    chosen = spread(spots)
+    assert len(chosen) == sightings.EXAMPLES
+    assert [spot["country"] for spot in chosen].count("US") == 6
+    assert spread(spots[:2]) == spots[:2]

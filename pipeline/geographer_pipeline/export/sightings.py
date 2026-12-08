@@ -17,6 +17,13 @@ SIGHTINGS_FILE = SHARD_DIR.parent / "sightings.json"
 EXAMPLES = 12
 
 
+def spread(spots: list[dict]) -> list[dict]:
+    # Evenly through the list, which is in order of country and drive: the first
+    # dozen would often be one car's photos of a single bend.
+    count = min(EXAMPLES, len(spots))
+    return [spots[n * len(spots) // count] for n in range(count)]
+
+
 def collect_sightings(shard_dir: Path = SHARD_DIR) -> dict:
     found: dict[str, list[dict]] = {}
     for path in sorted(shard_dir.glob("*/*.json")):
@@ -28,7 +35,7 @@ def collect_sightings(shard_dir: Path = SHARD_DIR) -> dict:
                 found.setdefault(clue, []).append(spot)
     sightings = {}
     for clue, spots in sorted(found.items()):
-        sightings[clue] = {"count": len(spots), "examples": spots[:EXAMPLES]}
+        sightings[clue] = {"count": len(spots), "examples": spread(spots)}
     return {"schema_version": SCHEMA_VERSION, "clues": sightings}
 
 
