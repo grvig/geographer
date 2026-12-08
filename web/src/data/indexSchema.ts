@@ -28,6 +28,8 @@ export const countryIndexSchema = z.object({
   images: z.array(imageId).min(1),
   // Images the pipeline has analysed and found objects in.
   analysed: z.array(imageId).default([]),
+  // Those where an object was matched to a clue.
+  with_clues: z.array(imageId).default([]),
 });
 
 export type CountryList = z.infer<typeof countryListSchema>;

@@ -14,6 +14,7 @@ const india: CountryIndex = {
   bbox: [68.1, 6.7, 97.4, 35.5],
   images: ["101", "202", "303"],
   analysed: [],
+  with_clues: [],
 };
 
 function stubFetch(status: number, body: unknown) {
@@ -53,6 +54,13 @@ describe("pickRandomImage", () => {
     const analysed = { ...india, analysed: ["404", "505"] };
     expect(pickRandomImage(analysed, () => 0)).toBe("404");
     expect(pickRandomImage(analysed, () => 0.99)).toBe("505");
+  });
+
+  it("lands on a photo with a clue most of the time", () => {
+    const index = { ...india, analysed: ["404", "505"], with_clues: ["505"] };
+    expect(pickRandomImage(index, () => 0)).toBe("505");
+    const rolls = [0.8, 0];
+    expect(pickRandomImage(index, () => rolls.shift()!)).toBe("404");
   });
 });
 

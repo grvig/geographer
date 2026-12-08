@@ -51,11 +51,18 @@ export async function loadCountryIndex(code: string): Promise<CountryIndex> {
   return fetchJson(`${dataRoot}/index/${code}.json`, countryIndexSchema);
 }
 
+// How often a jump lands on a photo with a clue. Not always: there are far fewer
+// of those, and the same handful of bends would keep coming back.
+const CLUE_SHARE = 0.75;
+
 export function pickRandomImage(index: CountryIndex, random = Math.random) {
   // Start where there is something to see, once the country has analysed images.
   let pool = index.images;
   if (index.analysed.length > 0) {
     pool = index.analysed;
+  }
+  if (index.with_clues.length > 0 && random() < CLUE_SHARE) {
+    pool = index.with_clues;
   }
   const position = Math.floor(random() * pool.length);
   return pool[position] ?? pool[0]!;

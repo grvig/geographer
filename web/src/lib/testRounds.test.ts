@@ -10,6 +10,7 @@ function index(country: string, images: string[], analysed: string[] = []) {
     bbox: [0, 0, 1, 1],
     images,
     analysed,
+    with_clues: [],
   };
   return value;
 }
