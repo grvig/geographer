@@ -609,37 +609,6 @@
           "verified": false
         },
         {
-          "id": "d5",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.2561,
-                0.48
-              ],
-              [
-                0.262,
-                0.478
-              ],
-              [
-                0.2625,
-                0.4827
-              ],
-              [
-                0.2561,
-                0.48
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d6",
           "category": "utility-pole",
           "source": "mapillary",

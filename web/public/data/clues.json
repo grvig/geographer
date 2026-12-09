@@ -30,6 +30,12 @@
       "label": "Sign back",
       "overlay_colour": "#c084fc",
       "scene": false
+    },
+    {
+      "id": "chevron",
+      "label": "Chevron sign",
+      "overlay_colour": "#22d3ee",
+      "scene": false
     }
   ],
   "clues": [
@@ -399,6 +405,50 @@
         {
           "title": "Plonk It: France",
           "url": "https://www.plonkit.net/france"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-chevron-white-on-blue",
+      "category": "chevron",
+      "title": "White chevrons on blue",
+      "visual": {
+        "description": "A blue road sign with white chevron arrows pointing sideways",
+        "features": [
+          "blue background",
+          "white chevrons",
+          "one or several in a row"
+        ]
+      },
+      "signifies": "France's bend marker, code J4. Long panels usually carry three chevrons, and a single one sits on a square panel. Spain uses the same colours.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        },
+        {
+          "country": "ES",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "ru-chevron-white-on-red",
+        "us-chevron-black-on-yellow"
+      ],
+      "tell_apart": "Spanish panels have two or four chevrons, so three in a row leans towards France. Italy and Switzerland put white chevrons on black.",
+      "sources": [
+        {
+          "title": "Legifrance: road sign instruction, roadside posts and panels",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/"
+        },
+        {
+          "title": "VroomVroom: bend markers",
+          "url": "https://www.vroomvroom.fr/code/cours/signalisation/verticale/balises-virages"
+        },
+        {
+          "title": "GeoGuessr notes: chevrons",
+          "url": "https://dingyiyi0226.github.io/geoguessr-note/docs/chevron/"
         }
       ],
       "status": "draft"
@@ -940,6 +990,54 @@
       "status": "draft"
     },
     {
+      "id": "ru-chevron-white-on-red",
+      "category": "chevron",
+      "title": "White chevron on red",
+      "visual": {
+        "description": "A red road sign with white chevron arrows pointing sideways",
+        "features": [
+          "red background",
+          "white chevron",
+          "white edge"
+        ]
+      },
+      "signifies": "Russia's sign for a sharp bend, 1.34. Ukraine and Estonia use the same design.",
+      "regions": [
+        {
+          "country": "RU",
+          "strength": "typical"
+        },
+        {
+          "country": "UA",
+          "strength": "typical"
+        },
+        {
+          "country": "EE",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-chevron-white-on-blue",
+        "us-chevron-black-on-yellow"
+      ],
+      "tell_apart": "Kazakhstan mostly uses black on yellow, except where a road ends at a T-junction.",
+      "sources": [
+        {
+          "title": "GOST R 52290-2004, road signs",
+          "url": "https://legalacts.ru/doc/gost-r-52290-2004-natsionalnyi-standart-rossiiskoi-federatsii/"
+        },
+        {
+          "title": "Plonk It: Ukraine",
+          "url": "https://www.plonkit.net/ukraine"
+        },
+        {
+          "title": "Plonk It: Kazakhstan",
+          "url": "https://www.plonkit.net/kazakhstan"
+        }
+      ],
+      "status": "draft"
+    },
+    {
       "id": "ru-kilometre-marker-blue-plate",
       "category": "kilometre-marker",
       "title": "Small blue plate with numbers",
@@ -969,6 +1067,139 @@
         {
           "title": "Geometas: Russia",
           "url": "https://www.geometas.com/metas/countries/russia"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "us-chevron-black-on-yellow",
+      "category": "chevron",
+      "title": "Black chevron on yellow",
+      "visual": {
+        "description": "A yellow road sign with a single black chevron arrow pointing sideways",
+        "features": [
+          "yellow background",
+          "one black chevron",
+          "upright rectangle"
+        ]
+      },
+      "signifies": "One sign per post, repeated along the outside of a bend. It is the standard design in the United States, and Brazil and India use it too, so it rules out most of Europe rather than naming one country.",
+      "regions": [
+        {
+          "country": "US",
+          "strength": "typical"
+        },
+        {
+          "country": "BR",
+          "strength": "typical"
+        },
+        {
+          "country": "IN",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-chevron-white-on-blue",
+        "ru-chevron-white-on-red"
+      ],
+      "tell_apart": "Turn around and look at the back: Brazil's are painted matte black, American and Indian ones are usually plain grey.",
+      "references": [
+        {
+          "file": "us-chevron-black-on-yellow/01.jpg",
+          "mapillary_image_id": "1035236755691548",
+          "creator": "georgenqueiroz",
+          "captured_at": "2026-06-20"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/02.jpg",
+          "mapillary_image_id": "2018354688799473",
+          "creator": "georgenqueiroz",
+          "captured_at": "2026-06-20"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/03.jpg",
+          "mapillary_image_id": "1328696764430670",
+          "creator": "marker_geo",
+          "captured_at": "2023-11-05"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/04.jpg",
+          "mapillary_image_id": "879540240004948",
+          "creator": "marker_geo",
+          "captured_at": "2023-11-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "MUTCD, chapter 2C: chevron alignment sign",
+          "url": "https://mutcd.fhwa.dot.gov/htm/2009/part2/part2c.htm"
+        },
+        {
+          "title": "DNIT road sign manual",
+          "url": "https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/743_manualsinalizacaorodoviaria-30-04-2021.pdf"
+        },
+        {
+          "title": "GeoCoach: chevrons",
+          "url": "https://www.geocoach.me/theory/meta/chevron"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "us-utility-pole-yellow-stripes",
+      "category": "utility-pole",
+      "title": "Wooden pole with three yellow stripes",
+      "visual": {
+        "description": "The lower part of a wooden utility pole with three thin yellow bands around it",
+        "features": [
+          "wooden pole",
+          "three thin yellow bands",
+          "near the foot"
+        ]
+      },
+      "signifies": "California, and the strongest pole clue in the United States. They are found across the state except in its far north-east corner.",
+      "regions": [
+        {
+          "country": "US",
+          "admin1": "California",
+          "strength": "typical"
+        },
+        {
+          "country": "US",
+          "admin1": "Oregon",
+          "area": "Grants Pass",
+          "strength": "also-seen"
+        }
+      ],
+      "tell_apart": "The stripes are thin and plain. Utah, Wyoming, Idaho and most of Oregon have thick yellow metal plates with lettering instead.",
+      "references": [
+        {
+          "file": "us-utility-pole-yellow-stripes/01.jpg",
+          "mapillary_image_id": "1018750156095242",
+          "creator": "marker_geo",
+          "captured_at": "2023-11-05"
+        },
+        {
+          "file": "us-utility-pole-yellow-stripes/02.jpg",
+          "mapillary_image_id": "209312700778182",
+          "creator": "marker_geo",
+          "captured_at": "2017-11-19"
+        },
+        {
+          "file": "us-utility-pole-yellow-stripes/03.jpg",
+          "mapillary_image_id": "4192442904151033",
+          "creator": "marker_geo",
+          "captured_at": "2017-10-18"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Plonk It: United States",
+          "url": "https://www.plonkit.net/united-states"
+        },
+        {
+          "title": "Notable utility poles",
+          "url": "https://docs.google.com/document/d/1_H5ignyvO42ACFfr7n02o0x2EyPYUhD-vgMNbnQANe4"
         }
       ],
       "status": "draft"

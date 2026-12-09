@@ -11,41 +11,6 @@
       "is_pano": false,
       "detections": [
         {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5459,
-                0.2703
-              ],
-              [
-                0.5481,
-                0.2578
-              ],
-              [
-                0.55,
-                0.2703
-              ],
-              [
-                0.5486,
-                0.2747
-              ],
-              [
-                0.5459,
-                0.2703
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d2",
           "category": "street-light",
           "source": "mapillary",
@@ -193,37 +158,6 @@
       "is_pano": false,
       "detections": [
         {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.3525,
-                0.3147
-              ],
-              [
-                0.3496,
-                0.3022
-              ],
-              [
-                0.3545,
-                0.3032
-              ],
-              [
-                0.3525,
-                0.3147
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d2",
           "category": "street-light",
           "source": "mapillary",
@@ -360,41 +294,6 @@
           "verified": false
         },
         {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.501,
-                0.3921
-              ],
-              [
-                0.5034,
-                0.3955
-              ],
-              [
-                0.502,
-                0.4009
-              ],
-              [
-                0.4995,
-                0.3972
-              ],
-              [
-                0.501,
-                0.3921
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d3",
           "category": "street-light",
           "source": "mapillary",
@@ -444,41 +343,6 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [
-        {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.3086,
-                0.3503
-              ],
-              [
-                0.304,
-                0.3503
-              ],
-              [
-                0.3035,
-                0.3396
-              ],
-              [
-                0.3086,
-                0.3403
-              ],
-              [
-                0.3086,
-                0.3503
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
         {
           "id": "d2",
           "category": "street-light",
@@ -795,33 +659,6 @@
           "verified": false
         },
         {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4705,
-                0.3625
-              ],
-              [
-                0.4695,
-                0.3521
-              ],
-              [
-                0.4705,
-                0.3625
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d3",
           "category": "street-light",
           "source": "mapillary",
@@ -944,41 +781,6 @@
               [
                 0.0396,
                 0.2134
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4031,
-                0.4507
-              ],
-              [
-                0.4055,
-                0.4426
-              ],
-              [
-                0.406,
-                0.4541
-              ],
-              [
-                0.4041,
-                0.4551
-              ],
-              [
-                0.4031,
-                0.4507
               ]
             ]
           },
@@ -1119,37 +921,6 @@
       "is_pano": false,
       "detections": [
         {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4341,
-                0.4409
-              ],
-              [
-                0.4326,
-                0.4319
-              ],
-              [
-                0.4351,
-                0.4294
-              ],
-              [
-                0.4341,
-                0.4409
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d2",
           "category": "street-light",
           "source": "mapillary",
@@ -1249,45 +1020,6 @@
               [
                 0.3296,
                 0.248
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.8245,
-                0.3823
-              ],
-              [
-                0.8274,
-                0.3867
-              ],
-              [
-                0.8264,
-                0.3965
-              ],
-              [
-                0.8235,
-                0.3965
-              ],
-              [
-                0.8225,
-                0.3921
-              ],
-              [
-                0.8245,
-                0.3823
               ]
             ]
           },
@@ -1445,103 +1177,6 @@
       "is_pano": false,
       "detections": [
         {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.2939,
-                0.4036
-              ],
-              [
-                0.2971,
-                0.4106
-              ],
-              [
-                0.2959,
-                0.4187
-              ],
-              [
-                0.2925,
-                0.4204
-              ],
-              [
-                0.2939,
-                0.4036
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.2964,
-                0.345
-              ],
-              [
-                0.2935,
-                0.3467
-              ],
-              [
-                0.2964,
-                0.345
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d3",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.3511,
-                0.384
-              ],
-              [
-                0.354,
-                0.3911
-              ],
-              [
-                0.3469,
-                0.3875
-              ],
-              [
-                0.3469,
-                0.384
-              ],
-              [
-                0.3511,
-                0.384
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d4",
           "category": "street-light",
           "source": "mapillary",
@@ -1595,134 +1230,6 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [
-        {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5706,
-                0.3503
-              ],
-              [
-                0.5701,
-                0.3467
-              ],
-              [
-                0.574,
-                0.3484
-              ],
-              [
-                0.5706,
-                0.3503
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.572,
-                0.4204
-              ],
-              [
-                0.5754,
-                0.4258
-              ],
-              [
-                0.5735,
-                0.4373
-              ],
-              [
-                0.5706,
-                0.4329
-              ],
-              [
-                0.572,
-                0.4204
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d3",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5769,
-                0.3618
-              ],
-              [
-                0.5725,
-                0.3635
-              ],
-              [
-                0.5769,
-                0.3618
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d4",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.627,
-                0.4009
-              ],
-              [
-                0.6331,
-                0.4026
-              ],
-              [
-                0.6345,
-                0.4097
-              ],
-              [
-                0.6265,
-                0.4072
-              ],
-              [
-                0.627,
-                0.4009
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
         {
           "id": "d5",
           "category": "street-light",

@@ -2,55 +2,55 @@
   "schema_version": 1,
   "clues": {
     "br-sign-back-black": {
-      "count": 26,
+      "count": 104,
       "examples": [
+        {
+          "country": "BR",
+          "image": "636737040755652"
+        },
+        {
+          "country": "BR",
+          "image": "574144374184622"
+        },
         {
           "country": "BR",
           "image": "152638047386685"
         },
         {
           "country": "BR",
-          "image": "1308242139982700"
+          "image": "168794992333155"
         },
         {
           "country": "BR",
-          "image": "106051015546813"
+          "image": "3704210569904733"
         },
         {
           "country": "BR",
-          "image": "862474384733035"
+          "image": "911500897239201"
         },
         {
           "country": "BR",
-          "image": "774173883701535"
+          "image": "1797726900636486"
         },
         {
           "country": "BR",
-          "image": "798483728256383"
+          "image": "1554559126399023"
         },
         {
           "country": "BR",
-          "image": "657880475385116"
+          "image": "1001647355911273"
         },
         {
           "country": "BR",
-          "image": "150367374301653"
+          "image": "570986734770531"
         },
         {
           "country": "BR",
-          "image": "370608605533639"
+          "image": "343117848033462"
         },
         {
           "country": "BR",
-          "image": "1001419334274815"
-        },
-        {
-          "country": "BR",
-          "image": "740686431232288"
-        },
-        {
-          "country": "BR",
-          "image": "1092475942119671"
+          "image": "818943267773813"
         }
       ]
     },
@@ -83,10 +83,6 @@
         },
         {
           "country": "FR",
-          "image": "1579871612539213"
-        },
-        {
-          "country": "FR",
           "image": "1179044179233282"
         },
         {
@@ -104,6 +100,10 @@
         {
           "country": "FR",
           "image": "1695422107308298"
+        },
+        {
+          "country": "FR",
+          "image": "1387836888222941"
         }
       ]
     },
@@ -133,6 +133,19 @@
         {
           "country": "FR",
           "image": "1005757500761999"
+        }
+      ]
+    },
+    "fr-chevron-white-on-blue": {
+      "count": 2,
+      "examples": [
+        {
+          "country": "FR",
+          "image": "297955236145257"
+        },
+        {
+          "country": "FR",
+          "image": "1385193185378388"
         }
       ]
     },
@@ -175,6 +188,112 @@
         {
           "country": "RU",
           "image": "243056420897408"
+        }
+      ]
+    },
+    "us-chevron-black-on-yellow": {
+      "count": 14,
+      "examples": [
+        {
+          "country": "BR",
+          "image": "1519868666289699"
+        },
+        {
+          "country": "BR",
+          "image": "2018354688799473"
+        },
+        {
+          "country": "BR",
+          "image": "1714782499561584"
+        },
+        {
+          "country": "BR",
+          "image": "1900884223901889"
+        },
+        {
+          "country": "BR",
+          "image": "1035236755691548"
+        },
+        {
+          "country": "BR",
+          "image": "1331443275838063"
+        },
+        {
+          "country": "US",
+          "image": "323463070420116"
+        },
+        {
+          "country": "US",
+          "image": "1018750156095242"
+        },
+        {
+          "country": "US",
+          "image": "1328696764430670"
+        },
+        {
+          "country": "US",
+          "image": "1059511091748019"
+        },
+        {
+          "country": "US",
+          "image": "2170990096426875"
+        },
+        {
+          "country": "US",
+          "image": "1398036514403618"
+        }
+      ]
+    },
+    "us-utility-pole-yellow-stripes": {
+      "count": 24,
+      "examples": [
+        {
+          "country": "US",
+          "image": "648806814096224"
+        },
+        {
+          "country": "US",
+          "image": "1036813384173571"
+        },
+        {
+          "country": "US",
+          "image": "1328696764430670"
+        },
+        {
+          "country": "US",
+          "image": "304597774501718"
+        },
+        {
+          "country": "US",
+          "image": "813629689570337"
+        },
+        {
+          "country": "US",
+          "image": "1402552740128895"
+        },
+        {
+          "country": "US",
+          "image": "302672127977932"
+        },
+        {
+          "country": "US",
+          "image": "1119257121904724"
+        },
+        {
+          "country": "US",
+          "image": "2498401080466894"
+        },
+        {
+          "country": "US",
+          "image": "4274578859301179"
+        },
+        {
+          "country": "US",
+          "image": "251501400095657"
+        },
+        {
+          "country": "US",
+          "image": "780092659361300"
         }
       ]
     }

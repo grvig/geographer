@@ -280,7 +280,7 @@
           "confidence": 0.02,
           "alternatives": [],
           "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d2",
@@ -324,7 +324,7 @@
             }
           ],
           "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d3",
@@ -385,33 +385,6 @@
           ],
           "consistent": null,
           "verified": false
-        },
-        {
-          "id": "d4",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.7046,
-                0.5107
-              ],
-              [
-                0.7036,
-                0.5085
-              ],
-              [
-                0.7046,
-                0.5107
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
         }
       ],
       "scene": []
@@ -423,47 +396,7 @@
       "country": "FR",
       "admin1": "Bourgogne",
       "is_pano": false,
-      "detections": [
-        {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5806,
-                0.5432
-              ],
-              [
-                0.5791,
-                0.5432
-              ],
-              [
-                0.5791,
-                0.542
-              ],
-              [
-                0.5811,
-                0.5413
-              ],
-              [
-                0.5815,
-                0.5432
-              ],
-              [
-                0.5806,
-                0.5432
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        }
-      ],
+      "detections": [],
       "scene": []
     },
     {
@@ -525,33 +458,6 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [
-        {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4785,
-                0.5547
-              ],
-              [
-                0.4805,
-                0.5547
-              ],
-              [
-                0.4785,
-                0.5547
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
         {
           "id": "d2",
           "category": "utility-pole",
@@ -632,60 +538,6 @@
               "confidence": 0.17
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4775,
-                0.5513
-              ],
-              [
-                0.4756,
-                0.5527
-              ],
-              [
-                0.4775,
-                0.5513
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d3",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4775,
-                0.5581
-              ],
-              [
-                0.4785,
-                0.5554
-              ],
-              [
-                0.4775,
-                0.5581
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -791,33 +643,6 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [
-        {
-          "id": "d1",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4875,
-                0.5527
-              ],
-              [
-                0.4851,
-                0.5508
-              ],
-              [
-                0.4875,
-                0.5527
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
         {
           "id": "d2",
           "category": "utility-pole",
@@ -1025,45 +850,6 @@
       "is_pano": false,
       "detections": [
         {
-          "id": "d1",
-          "category": "sign-back",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4524,
-                0.5732
-              ],
-              [
-                0.4504,
-                0.5674
-              ],
-              [
-                0.4565,
-                0.5674
-              ],
-              [
-                0.4541,
-                0.5732
-              ],
-              [
-                0.4529,
-                0.5681
-              ],
-              [
-                0.4524,
-                0.5732
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.01,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d2",
           "category": "utility-pole",
           "source": "mapillary",
@@ -1144,33 +930,6 @@
           "verified": false
         },
         {
-          "id": "d4",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4856,
-                0.55
-              ],
-              [
-                0.4814,
-                0.5513
-              ],
-              [
-                0.4856,
-                0.55
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d5",
           "category": "utility-pole",
           "source": "mapillary",
@@ -1211,37 +970,6 @@
               "confidence": 0.14
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d6",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4944,
-                0.532
-              ],
-              [
-                0.49,
-                0.5334
-              ],
-              [
-                0.49,
-                0.5312
-              ],
-              [
-                0.4944,
-                0.532
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -1338,42 +1066,7 @@
             }
           ],
           "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "sign-back",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4495,
-                0.5693
-              ],
-              [
-                0.4529,
-                0.5686
-              ],
-              [
-                0.4529,
-                0.5728
-              ],
-              [
-                0.4495,
-                0.5728
-              ],
-              [
-                0.4495,
-                0.5693
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.01,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d3",
@@ -1456,68 +1149,6 @@
           "verified": false
         },
         {
-          "id": "d5",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4851,
-                0.542
-              ],
-              [
-                0.4885,
-                0.5413
-              ],
-              [
-                0.4851,
-                0.542
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d6",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4875,
-                0.5474
-              ],
-              [
-                0.4875,
-                0.5459
-              ],
-              [
-                0.4885,
-                0.5459
-              ],
-              [
-                0.4885,
-                0.5481
-              ],
-              [
-                0.4875,
-                0.5474
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d7",
           "category": "utility-pole",
           "source": "mapillary",
@@ -1594,37 +1225,6 @@
               "confidence": 0.15
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d9",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4939,
-                0.5186
-              ],
-              [
-                0.498,
-                0.5208
-              ],
-              [
-                0.4934,
-                0.5208
-              ],
-              [
-                0.4939,
-                0.5186
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -1729,42 +1329,7 @@
             }
           ],
           "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "sign-back",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.436,
-                0.5593
-              ],
-              [
-                0.4409,
-                0.5601
-              ],
-              [
-                0.4409,
-                0.5647
-              ],
-              [
-                0.436,
-                0.5654
-              ],
-              [
-                0.436,
-                0.5593
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.04,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d3",
@@ -1883,33 +1448,6 @@
           "verified": false
         },
         {
-          "id": "d6",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.491,
-                0.5312
-              ],
-              [
-                0.4875,
-                0.5334
-              ],
-              [
-                0.491,
-                0.5312
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d7",
           "category": "utility-pole",
           "source": "mapillary",
@@ -1986,33 +1524,6 @@
               "confidence": 0.16
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d9",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4966,
-                0.5054
-              ],
-              [
-                0.501,
-                0.5046
-              ],
-              [
-                0.4966,
-                0.5054
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -2113,69 +1624,7 @@
             }
           ],
           "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "sign-back",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4146,
-                0.5701
-              ],
-              [
-                0.4209,
-                0.5706
-              ],
-              [
-                0.4204,
-                0.5779
-              ],
-              [
-                0.4146,
-                0.5779
-              ],
-              [
-                0.4146,
-                0.5701
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.01,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d3",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4985,
-                0.5432
-              ],
-              [
-                0.4951,
-                0.5408
-              ],
-              [
-                0.4985,
-                0.5432
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d4",
@@ -2262,33 +1711,6 @@
               "confidence": 0.18
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d6",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.509,
-                0.5046
-              ],
-              [
-                0.5034,
-                0.5046
-              ],
-              [
-                0.509,
-                0.5046
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -2405,7 +1827,7 @@
             }
           ],
           "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d2",
@@ -2445,7 +1867,7 @@
             }
           ],
           "consistent": null,
-          "verified": false
+          "verified": true
         },
         {
           "id": "d3",
@@ -2608,60 +2030,6 @@
           "verified": false
         },
         {
-          "id": "d7",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.467,
-                0.5393
-              ],
-              [
-                0.4685,
-                0.5408
-              ],
-              [
-                0.467,
-                0.5393
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d8",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4985,
-                0.5447
-              ],
-              [
-                0.4944,
-                0.5459
-              ],
-              [
-                0.4985,
-                0.5447
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d9",
           "category": "utility-pole",
           "source": "mapillary",
@@ -2738,37 +2106,6 @@
               "confidence": 0.17
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d11",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5071,
-                0.4915
-              ],
-              [
-                0.5081,
-                0.4893
-              ],
-              [
-                0.5139,
-                0.4907
-              ],
-              [
-                0.5071,
-                0.4915
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -2944,37 +2281,6 @@
           "verified": false
         },
         {
-          "id": "d3",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.46,
-                0.5254
-              ],
-              [
-                0.46,
-                0.5281
-              ],
-              [
-                0.457,
-                0.5273
-              ],
-              [
-                0.46,
-                0.5254
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d4",
           "category": "utility-pole",
           "source": "mapillary",
@@ -3055,37 +2361,6 @@
               "confidence": 0.17
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d6",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5129,
-                0.468
-              ],
-              [
-                0.521,
-                0.4666
-              ],
-              [
-                0.5215,
-                0.4688
-              ],
-              [
-                0.5129,
-                0.468
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -3337,104 +2612,6 @@
               "confidence": 0.16
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d5",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4966,
-                0.5454
-              ],
-              [
-                0.4939,
-                0.5432
-              ],
-              [
-                0.4966,
-                0.5454
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d6",
-          "category": "utility-pole",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4971,
-                0.5439
-              ],
-              [
-                0.501,
-                0.542
-              ],
-              [
-                0.501,
-                0.5454
-              ],
-              [
-                0.4971,
-                0.5439
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.29,
-          "alternatives": [
-            {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.29
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.2
-            },
-            {
-              "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.16
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d7",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5015,
-                0.5339
-              ],
-              [
-                0.498,
-                0.5359
-              ],
-              [
-                0.5015,
-                0.5339
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -4075,64 +3252,6 @@
           "verified": false
         },
         {
-          "id": "d3",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5039,
-                0.5386
-              ],
-              [
-                0.5049,
-                0.5413
-              ],
-              [
-                0.5024,
-                0.5413
-              ],
-              [
-                0.5039,
-                0.5386
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d4",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5076,
-                0.5259
-              ],
-              [
-                0.5105,
-                0.5239
-              ],
-              [
-                0.5076,
-                0.5259
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d5",
           "category": "utility-pole",
           "source": "mapillary",
@@ -4527,37 +3646,6 @@
               "confidence": 0.16
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d4",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5171,
-                0.5266
-              ],
-              [
-                0.5166,
-                0.5239
-              ],
-              [
-                0.5205,
-                0.5259
-              ],
-              [
-                0.5171,
-                0.5266
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -5161,33 +4249,6 @@
           "verified": false
         },
         {
-          "id": "d5",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.7759,
-                0.5027
-              ],
-              [
-                0.7825,
-                0.5034
-              ],
-              [
-                0.7759,
-                0.5027
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d6",
           "category": "utility-pole",
           "source": "mapillary",
@@ -5331,33 +4392,6 @@
               "confidence": 0.16
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.293,
-                0.532
-              ],
-              [
-                0.2986,
-                0.5293
-              ],
-              [
-                0.293,
-                0.532
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -5573,33 +4607,6 @@
           "verified": false
         },
         {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.3689,
-                0.5312
-              ],
-              [
-                0.375,
-                0.5281
-              ],
-              [
-                0.3689,
-                0.5312
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
-        },
-        {
           "id": "d3",
           "category": "utility-pole",
           "source": "mapillary",
@@ -5739,37 +4746,6 @@
               "confidence": 0.17
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4351,
-                0.5073
-              ],
-              [
-                0.4409,
-                0.5054
-              ],
-              [
-                0.4414,
-                0.5081
-              ],
-              [
-                0.4351,
-                0.5073
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -5921,37 +4897,6 @@
               "confidence": 0.15
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4509,
-                0.4915
-              ],
-              [
-                0.4551,
-                0.49
-              ],
-              [
-                0.4575,
-                0.4927
-              ],
-              [
-                0.4509,
-                0.4915
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -6111,37 +5056,6 @@
               "confidence": 0.14
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4365,
-                0.4607
-              ],
-              [
-                0.4456,
-                0.4592
-              ],
-              [
-                0.4456,
-                0.4614
-              ],
-              [
-                0.4365,
-                0.4607
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },
@@ -7120,88 +6034,7 @@
       "country": "FR",
       "admin1": "Bourgogne",
       "is_pano": false,
-      "detections": [
-        {
-          "id": "d1",
-          "category": "utility-pole",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5295,
-                0.5281
-              ],
-              [
-                0.5305,
-                0.5347
-              ],
-              [
-                0.5295,
-                0.5281
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.24,
-          "alternatives": [
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.24
-            },
-            {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.22
-            },
-            {
-              "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.18
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "utility-pole",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.5295,
-                0.5339
-              ],
-              [
-                0.53,
-                0.5432
-              ],
-              [
-                0.5295,
-                0.5339
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.21,
-          "alternatives": [
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
-            },
-            {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.21
-            },
-            {
-              "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.19
-            }
-          ],
-          "consistent": null,
-          "verified": false
-        }
-      ],
+      "detections": [],
       "scene": []
     },
     {
@@ -7610,33 +6443,6 @@
           ],
           "consistent": null,
           "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4875,
-                0.4827
-              ],
-              [
-                0.4939,
-                0.4839
-              ],
-              [
-                0.4875,
-                0.4827
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
-          "consistent": null,
-          "verified": false
         }
       ],
       "scene": []
@@ -7698,41 +6504,6 @@
               "confidence": 0.15
             }
           ],
-          "consistent": null,
-          "verified": false
-        },
-        {
-          "id": "d2",
-          "category": "street-light",
-          "source": "mapillary",
-          "shape": {
-            "type": "polygon",
-            "coords": [
-              [
-                0.4641,
-                0.458
-              ],
-              [
-                0.469,
-                0.4568
-              ],
-              [
-                0.4709,
-                0.4592
-              ],
-              [
-                0.4646,
-                0.4607
-              ],
-              [
-                0.4641,
-                0.458
-              ]
-            ]
-          },
-          "clue": null,
-          "confidence": 0.0,
-          "alternatives": [],
           "consistent": null,
           "verified": false
         },

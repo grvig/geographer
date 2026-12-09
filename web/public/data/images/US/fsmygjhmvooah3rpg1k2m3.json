@@ -1,0 +1,1171 @@
+{
+  "schema_version": 1,
+  "sequence": "fsmygjhmvooah3rpg1k2m3",
+  "images": [
+    {
+      "id": "163022185824333",
+      "lat": 40.490067,
+      "lon": -122.403202,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5656,
+              0.1507,
+              0.5792,
+              0.3894
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2576554755987435",
+      "lat": 40.490075,
+      "lon": -122.403038,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "200106408619522",
+      "lat": 40.490081,
+      "lon": -122.402873,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "182333643772307",
+      "lat": 40.490089,
+      "lon": -122.402713,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "209312700778182",
+      "lat": 40.490095,
+      "lon": -122.402551,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.851,
+              0.0022,
+              0.8969,
+              0.5819
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "304597774501718",
+      "lat": 40.490099,
+      "lon": -122.402351,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6453,
+              0.0029,
+              0.6677,
+              0.4384
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "896447777805062",
+      "lat": 40.490101,
+      "lon": -122.402202,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5859,
+              0.127,
+              0.5995,
+              0.2079
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5917,
+              0.1322,
+              0.6073,
+              0.3951
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "510346813663352",
+      "lat": 40.490107,
+      "lon": -122.40205,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1427435457630707",
+      "lat": 40.490115,
+      "lon": -122.401906,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "221247919403210",
+      "lat": 40.490127,
+      "lon": -122.401744,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.962,
+              0.0041,
+              0.9958,
+              0.5468
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "813629689570337",
+      "lat": 40.490142,
+      "lon": -122.401585,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6578,
+              0.0,
+              0.6734,
+              0.387
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "543385700379671",
+      "lat": 40.490157,
+      "lon": -122.401422,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5797,
+              0.0786,
+              0.5922,
+              0.3662
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "994825827719340",
+      "lat": 40.490174,
+      "lon": -122.401242,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "464414461556726",
+      "lat": 40.490189,
+      "lon": -122.401082,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5354,
+              0.0037,
+              0.5521,
+              0.3769
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2980378042238554",
+      "lat": 40.490207,
+      "lon": -122.400911,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1985695358249278",
+      "lat": 40.490231,
+      "lon": -122.400688,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1099168380587374",
+      "lat": 40.490256,
+      "lon": -122.400511,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3956,
+              0.0014,
+              0.4224,
+              0.4019
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "813277639293325",
+      "lat": 40.49028,
+      "lon": -122.400376,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "460171578578806",
+      "lat": 40.490305,
+      "lon": -122.400198,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4492,
+              0.1789,
+              0.4625,
+              0.2333
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1149212078824505",
+      "lat": 40.49033,
+      "lon": -122.400018,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1402552740128895",
+      "lat": 40.490356,
+      "lon": -122.399838,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2341,
+              0.0022,
+              0.2592,
+              0.4683
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "499729434541524",
+      "lat": 40.490383,
+      "lon": -122.399656,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3932,
+              0.0,
+              0.4109,
+              0.3507
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.34
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "970936823713743",
+      "lat": 40.49041,
+      "lon": -122.399471,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "465692701208599",
+      "lat": 40.490438,
+      "lon": -122.399285,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "224260286170282",
+      "lat": 40.490465,
+      "lon": -122.399096,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "174373101253835",
+      "lat": 40.490488,
+      "lon": -122.398908,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "767165967322385",
+      "lat": 40.4905,
+      "lon": -122.398713,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4984,
+              0.1081,
+              0.5122,
+              0.365
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "479947729918623",
+      "lat": 40.490394,
+      "lon": -122.398244,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "474074543859338",
+      "lat": 40.490321,
+      "lon": -122.398088,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "307745134260433",
+      "lat": 40.490226,
+      "lon": -122.397942,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7427,
+                0.1658
+              ],
+              [
+                0.75,
+                0.3816
+              ],
+              [
+                0.7478,
+                0.4185
+              ],
+              [
+                0.7422,
+                0.4185
+              ],
+              [
+                0.7407,
+                0.4128
+              ],
+              [
+                0.7375,
+                0.2361
+              ],
+              [
+                0.7271,
+                0.0203
+              ],
+              [
+                0.7288,
+                0.012
+              ],
+              [
+                0.7322,
+                0.012
+              ],
+              [
+                0.7339,
+                0.0186
+              ],
+              [
+                0.7427,
+                0.1658
+              ]
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "461569304915646",
+      "lat": 40.490126,
+      "lon": -122.397797,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5849,
+              0.0939,
+              0.6047,
+              0.3771
+            ]
+          },
+          "clue": null,
+          "confidence": 0.54,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.54
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "211428453881894",
+      "lat": 40.49003,
+      "lon": -122.397659,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5099,
+              0.0027,
+              0.5526,
+              0.3667
+            ]
+          },
+          "clue": null,
+          "confidence": 0.74,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.74
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5569,
+                0.2742
+              ],
+              [
+                0.5625,
+                0.3647
+              ],
+              [
+                0.5598,
+                0.3638
+              ],
+              [
+                0.5525,
+                0.2527
+              ],
+              [
+                0.5496,
+                0.1936
+              ],
+              [
+                0.5515,
+                0.1853
+              ],
+              [
+                0.5569,
+                0.2742
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "312474003859362",
+      "lat": 40.489926,
+      "lon": -122.39751,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5255,
+              0.2127,
+              0.5448,
+              0.3454
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "302672127977932",
+      "lat": 40.489833,
+      "lon": -122.397372,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2285,
+              0.003,
+              0.2669,
+              0.5079
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "527155264995961",
+      "lat": 40.489737,
+      "lon": -122.397226,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3909,
+              0.0814,
+              0.4076,
+              0.3921
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "473137807298348",
+      "lat": 40.489643,
+      "lon": -122.397074,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "298407951732630",
+      "lat": 40.489538,
+      "lon": -122.396898,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "806832756623378",
+      "lat": 40.489448,
+      "lon": -122.39674,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2331,
+              0.0,
+              0.2656,
+              0.4627
+            ]
+          },
+          "clue": "us-utility-pole-yellow-stripes",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "856743874880335",
+      "lat": 40.489355,
+      "lon": -122.396562,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4072,
+                0.2788
+              ],
+              [
+                0.4048,
+                0.0908
+              ],
+              [
+                0.415,
+                0.3518
+              ],
+              [
+                0.415,
+                0.3713
+              ],
+              [
+                0.4114,
+                0.373
+              ],
+              [
+                0.4099,
+                0.3694
+              ],
+              [
+                0.4072,
+                0.2788
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.33
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "461975025081934",
+      "lat": 40.489247,
+      "lon": -122.396341,
+      "country": "US",
+      "admin1": "California",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4985,
+                0.2944
+              ],
+              [
+                0.5005,
+                0.3398
+              ],
+              [
+                0.4985,
+                0.2944
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}
