@@ -72,7 +72,7 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
 4. For each area, add reference crops to the clues found there, and move the single-source clues that turn up into
    YAML.
 5. Run `eval` after each country. Raise the threshold or add negatives when a look-alike pair gets confused.
-6. Add `guardrail`, `chevron` and `road-line` once the object clues for two countries are in.
+6. `chevron` is in. Add `guardrail` and `road-line` once the object clues for two countries are in.
 7. Keep this file current: tick clues off as they ship, and move dropped ones to "Not doing".
 
 ## What the first areas taught
@@ -103,6 +103,13 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   objects are missed. Most matches on the site are the reference photos, their neighbours, or labels made by hand.
   Photos of each clue from more drives come first; Brazil's black sign backs (four drives, still mostly missed) are
   the first candidate for the trained probe, with 27 checked examples.
+- The sign-back probe now has 288 examples. With whole drives held out it gets 165 right and 4 wrong at a
+  threshold of 0.9, where the reference photos get 139 right and none wrong. It stays off until more drives
+  remove those errors.
+- A dark, blocky reference photo matches every other dark, blocky photo. One such photo of a striped pole
+  caused about 30 wrong matches around Redding, so check a new reference's matches before exporting.
+- The blue French chevrons found so far are too small for a reference photo. Pick a French area with
+  `near: chevron` to get closer ones.
 - **Walks crowd out roads.** Around Briançon most picked runs were hikes until `drives_only: true` left them out. Run
   `preview` on a box before adding it.
 - **Areas tried and not published**, because nothing in them is a clue we have:

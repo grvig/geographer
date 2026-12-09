@@ -77,6 +77,7 @@ python -m geographer_pipeline index         # start points for every country in 
 python -m geographer_pipeline index IN FR   # or just some of them
 python -m geographer_pipeline preview saulieu  # see what its photos show, before detecting
 python -m geographer_pipeline detect saulieu   # find objects in an analysis area
+python -m geographer_pipeline detect saulieu --only chevron   # add one new category to a finished area
 python -m geographer_pipeline match saulieu    # match its objects to clues
 python -m geographer_pipeline export saulieu   # write its shards for the site
 python -m geographer_pipeline run saulieu      # detect, match and export in one go
@@ -84,7 +85,7 @@ python -m geographer_pipeline status           # photos, objects and matches per
 python -m geographer_pipeline debug 123 456    # draw detections into data/debug/
 python -m geographer_pipeline reference fr-bollard-white-black-band 123 d1   # crop -> reference photo
 python -m geographer_pipeline eval             # test matching on reference photos and labels
-python -m geographer_pipeline eval --sweep     # ...and try other abstain thresholds
+python -m geographer_pipeline eval --sweep     # ...and try other thresholds and the trained classifiers
 pytest && ruff check . && ruff format --check .
 ```
 

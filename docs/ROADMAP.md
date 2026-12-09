@@ -62,7 +62,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 - [x] Softmax confidence and abstaining, with "none of these" per category
 - [x] Offline reverse geocoding and the look-alike flag
 - [x] Alternatives shown in the card, and closest guesses on unknown objects
-- [ ] **MVP:** India plus about 3 more countries; bollards, utility poles and 1–2 more categories (analysed so far: France, Brazil, India and Russia, but India has no matched clue yet and poles match nowhere)
+- [ ] **MVP:** India plus about 3 more countries; bollards, utility poles and 1–2 more categories (analysed so far: France, Brazil, India, Russia and the United States. Poles now match in California, though rarely; India has no matched clue yet)
 
 ## M5: Curation tool
 
@@ -78,7 +78,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 - [x] Held-out split and eval script (reference photos with their own drive held out, plus labelled detections)
 - [x] Report: per-category top-1 accuracy, abstention rate, most-confused pairs
 - [ ] Threshold, margin, temperature and weight tuning (threshold and margin done with `eval --sweep`; temperature and weight are still the start values)
-- [ ] Logistic-regression probe per category once there are enough labels
+- [x] Logistic-regression probe per category once there are enough labels (built and judged on unseen drives; switched off until it beats the references)
 
 ## M7: Scene clues
 
