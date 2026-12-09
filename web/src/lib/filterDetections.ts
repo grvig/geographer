@@ -13,8 +13,9 @@ export const DEFAULT_FILTERS: Filters = {
   verifiedOnly: false,
 };
 
+// What passes the filters, objects with a clue first.
 export function filterDetections(detections: Detection[], filters: Filters) {
-  return detections.filter((detection) => {
+  const shown = detections.filter((detection) => {
     if (filters.hiddenCategories.includes(detection.category)) {
       return false;
     }
@@ -23,4 +24,8 @@ export function filterDetections(detections: Detection[], filters: Filters) {
     }
     return detection.verified || !filters.verifiedOnly;
   });
+  return [
+    ...shown.filter((detection) => detection.clue),
+    ...shown.filter((detection) => !detection.clue),
+  ];
 }

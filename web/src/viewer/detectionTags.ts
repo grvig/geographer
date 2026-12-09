@@ -29,11 +29,15 @@ export function toTags(
     const colour = hexToNumber(
       categoryColours.get(detection.category) ?? FALLBACK_COLOUR,
     );
+    // An object that points somewhere stands out; the rest stay in the background.
+    let look = { lineWidth: 1, lineOpacity: 0.5, fillOpacity: 0.04 };
+    if (detection.clue) {
+      look = { lineWidth: 3, lineOpacity: 1, fillOpacity: 0.18 };
+    }
     return new OutlineTag(detection.id, geometryFor(detection.shape), {
       lineColor: colour,
-      lineWidth: 2,
       fillColor: colour,
-      fillOpacity: 0.12,
+      ...look,
     });
   });
 }

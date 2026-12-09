@@ -14,7 +14,7 @@ vi.mock("mapillary-js", () => ({
     constructor(
       public id: string,
       public geometry: unknown,
-      public options: { lineColor: number },
+      public options: { lineColor: number; lineWidth: number },
     ) {}
   },
 }));
@@ -66,6 +66,16 @@ describe("toTags", () => {
       [1, 1],
       [0, 0],
     ]);
+  });
+
+  it("draws objects with a clue more strongly than unknown ones", () => {
+    const shape: Detection["shape"] = { type: "rect", coords: [0, 0, 1, 1] };
+    const unknown = detection("d1", "bollard", shape);
+    const known = { ...unknown, id: "d2", clue: "fr-bollard" };
+    const [faint, strong] = toTags([unknown, known], new Map()) as unknown as {
+      options: { lineWidth: number };
+    }[];
+    expect(strong!.options.lineWidth).toBeGreaterThan(faint!.options.lineWidth);
   });
 
   it("converts hex colours to numbers", () => {

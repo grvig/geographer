@@ -36,6 +36,12 @@ describe("filterDetections", () => {
     ]);
   });
 
+  it("puts objects with a clue first", () => {
+    const known = detection("known", { clue: "fr-bollard" });
+    const sorted = filterDetections([...all, known], DEFAULT_FILTERS);
+    expect(ids(sorted)).toEqual(["known", "pole", "weak", "checked"]);
+  });
+
   it("applies each filter", () => {
     const hidden = { ...DEFAULT_FILTERS, hiddenCategories: ["utility-pole"] };
     expect(ids(filterDetections(all, hidden))).toEqual(["weak", "checked"]);
