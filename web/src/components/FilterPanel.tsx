@@ -63,6 +63,17 @@ export default function FilterPanel({ categories, filters, onChange }: Props) {
       <label className="flex items-center gap-2">
         <input
           type="checkbox"
+          checked={filters.cluesOnly}
+          onChange={(event) =>
+            onChange({ ...filters, cluesOnly: event.target.checked })
+          }
+          className="accent-accent"
+        />
+        Only objects with a clue
+      </label>
+      <label className="flex items-center gap-2">
+        <input
+          type="checkbox"
           checked={filters.verifiedOnly}
           onChange={(event) =>
             onChange({ ...filters, verifiedOnly: event.target.checked })

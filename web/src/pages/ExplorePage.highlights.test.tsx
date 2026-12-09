@@ -144,6 +144,13 @@ describe("ExplorePage highlights", () => {
     expect(screen.getByText(/hidden by the filters/)).toBeInTheDocument();
   });
 
+  it("can hide objects without a clue, and remembers that", async () => {
+    await openImage();
+    fireEvent.click(screen.getByLabelText("Only objects with a clue"));
+    expect(screen.getByText("1 outlines")).toBeInTheDocument();
+    expect(localStorage.getItem("geographer.clues-only")).toBe("true");
+  });
+
   it("pins a card when an object is picked from the In view list", async () => {
     await openImage();
     fireEvent.click(screen.getByRole("button", { name: /French bollard/ }));

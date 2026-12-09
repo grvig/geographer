@@ -5,12 +5,15 @@ export type Filters = {
   // 0–1, compared with each detection's confidence.
   minConfidence: number;
   verifiedOnly: boolean;
+  // Hide objects that don't match any clue.
+  cluesOnly: boolean;
 };
 
 export const DEFAULT_FILTERS: Filters = {
   hiddenCategories: [],
   minConfidence: 0,
   verifiedOnly: false,
+  cluesOnly: false,
 };
 
 // What passes the filters, objects with a clue first.
@@ -24,8 +27,9 @@ export function filterDetections(detections: Detection[], filters: Filters) {
     }
     return detection.verified || !filters.verifiedOnly;
   });
-  return [
-    ...shown.filter((detection) => detection.clue),
-    ...shown.filter((detection) => !detection.clue),
-  ];
+  const known = shown.filter((detection) => detection.clue);
+  if (filters.cluesOnly) {
+    return known;
+  }
+  return [...known, ...shown.filter((detection) => !detection.clue)];
 }

@@ -36,6 +36,7 @@ import { useTitle } from "../lib/useTitle";
 
 const NO_DETECTIONS: Detection[] = [];
 const PANEL_KEY = "geographer.in-view-open";
+const CLUES_ONLY_KEY = "geographer.clues-only";
 const EXPLORE_KEYS: [string, string][] = [
   ["N", "Jump to a new spot"],
   ["H", "Hide or show the outlines"],
@@ -61,7 +62,13 @@ export default function ExplorePage() {
   const [image, setImage] = useState<ViewerImage | null>(null);
   const [bearing, setBearing] = useState(0);
   const analysis = useAnalysis(country, image);
-  const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);
+  const [filters, setFilters] = useState<Filters>(() => ({
+    ...DEFAULT_FILTERS,
+    cluesOnly: readFlag(CLUES_ONLY_KEY, false),
+  }));
+  useEffect(() => {
+    writeFlag(CLUES_ONLY_KEY, filters.cluesOnly);
+  }, [filters.cluesOnly]);
   const [highlightsOn, setHighlightsOn] = useState(true);
   // The street fills the screen; the list and filters wait behind a button.
   // Remembered between visits, in this browser only.

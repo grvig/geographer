@@ -40,6 +40,10 @@ describe("filterDetections", () => {
     const known = detection("known", { clue: "fr-bollard" });
     const sorted = filterDetections([...all, known], DEFAULT_FILTERS);
     expect(ids(sorted)).toEqual(["known", "pole", "weak", "checked"]);
+    const cluesOnly = { ...DEFAULT_FILTERS, cluesOnly: true };
+    expect(ids(filterDetections([...all, known], cluesOnly))).toEqual([
+      "known",
+    ]);
   });
 
   it("applies each filter", () => {
