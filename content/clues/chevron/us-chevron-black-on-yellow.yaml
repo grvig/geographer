@@ -14,6 +14,23 @@ regions:
     strength: typical
 lookalikes: [fr-chevron-white-on-blue, ru-chevron-white-on-red]
 tell_apart: "Turn around and look at the back: Brazil's are painted matte black, American and Indian ones are usually plain grey."
+references:
+  - file: us-chevron-black-on-yellow/01.jpg
+    mapillary_image_id: "1035236755691548"
+    creator: "georgenqueiroz"
+    captured_at: "2026-06-20"
+  - file: us-chevron-black-on-yellow/02.jpg
+    mapillary_image_id: "2018354688799473"
+    creator: "georgenqueiroz"
+    captured_at: "2026-06-20"
+  - file: us-chevron-black-on-yellow/03.jpg
+    mapillary_image_id: "1328696764430670"
+    creator: "marker_geo"
+    captured_at: "2023-11-05"
+  - file: us-chevron-black-on-yellow/04.jpg
+    mapillary_image_id: "879540240004948"
+    creator: "marker_geo"
+    captured_at: "2023-11-05"
 sources:
   - title: "MUTCD, chapter 2C: chevron alignment sign"
     url: https://mutcd.fhwa.dot.gov/htm/2009/part2/part2c.htm

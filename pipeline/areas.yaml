@@ -60,3 +60,7 @@ analysis:
   - { name: thrissur, country: IN, bbox: [76.16, 10.47, 76.26, 10.57], limit: 200 }
   # Country roads around Suzdal, Vladimir: roadside posts and kilometre plates.
   - { name: suzdal, country: RU, bbox: [40.35, 56.35, 40.55, 56.50], limit: 200, drives_only: true }
+  # Highways around Feira de Santana, Bahia, where they pass chevrons.
+  - { name: feira-roads, country: BR, bbox: [-39.10, -12.40, -38.85, -12.20], limit: 200, drives_only: true, near: chevron }
+  # Country roads around Redding, California, where they pass chevrons.
+  - { name: redding, country: US, bbox: [-122.55, 40.45, -122.25, 40.75], limit: 200, drives_only: true, near: chevron }

@@ -29,6 +29,13 @@ The crops are shared under the same licence.
 | `fr-kilometre-marker-yellow-top/02.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=179953317363997) |
 | `fr-kilometre-marker-yellow-top/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=678880747441970) |
 | `ru-bollard-slanted-band/01.jpg` | xmd5a | 2017-07-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=243056420897408) |
+| `us-chevron-black-on-yellow/01.jpg` | georgenqueiroz | 2026-06-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=1035236755691548) |
+| `us-chevron-black-on-yellow/02.jpg` | georgenqueiroz | 2026-06-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=2018354688799473) |
+| `us-chevron-black-on-yellow/03.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1328696764430670) |
+| `us-chevron-black-on-yellow/04.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=879540240004948) |
+| `us-utility-pole-yellow-stripes/01.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1018750156095242) |
+| `us-utility-pole-yellow-stripes/02.jpg` | marker_geo | 2017-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=209312700778182) |
+| `us-utility-pole-yellow-stripes/03.jpg` | marker_geo | 2017-10-18 | [Mapillary image](https://www.mapillary.com/app/?pKey=4192442904151033) |
 | `none-bollard/01.jpg` | MuitoAlemdasFronteiras | 2022-08-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=862474384733035) |
 | `none-bollard/02.jpg` | operon85 | 2015-07-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=154743353248325) |
 | `none-sign-back/01.jpg` | Pierre_mlt | 2022-08-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=425615909596913) |
