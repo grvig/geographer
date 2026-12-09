@@ -1,0 +1,35 @@
+id: us-utility-pole-yellow-stripes
+category: utility-pole
+title: Wooden pole with three yellow stripes
+visual:
+  description: "The lower part of a wooden utility pole with three thin yellow bands around it"
+  features: [wooden pole, three thin yellow bands, near the foot]
+signifies: "California, and the strongest pole clue in the United States. They are found across the state except in its far north-east corner."
+regions:
+  - country: US
+    admin1: California
+    strength: typical
+  - country: US
+    admin1: Oregon
+    area: Grants Pass
+    strength: also-seen
+tell_apart: "The stripes are thin and plain. Utah, Wyoming, Idaho and most of Oregon have thick yellow metal plates with lettering instead."
+references:
+  - file: us-utility-pole-yellow-stripes/01.jpg
+    mapillary_image_id: "1018750156095242"
+    creator: "marker_geo"
+    captured_at: "2023-11-05"
+  - file: us-utility-pole-yellow-stripes/02.jpg
+    mapillary_image_id: "209312700778182"
+    creator: "marker_geo"
+    captured_at: "2017-11-19"
+  - file: us-utility-pole-yellow-stripes/03.jpg
+    mapillary_image_id: "4192442904151033"
+    creator: "marker_geo"
+    captured_at: "2017-10-18"
+sources:
+  - title: "Plonk It: United States"
+    url: https://www.plonkit.net/united-states
+  - title: "Notable utility poles"
+    url: https://docs.google.com/document/d/1_H5ignyvO42ACFfr7n02o0x2EyPYUhD-vgMNbnQANe4
+status: draft
