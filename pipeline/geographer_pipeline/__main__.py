@@ -63,6 +63,11 @@ def build_parser() -> argparse.ArgumentParser:
     reference.add_argument("clue", help="clue id, e.g. fr-bollard-white-black-band")
     reference.add_argument("image", help="Mapillary image id")
     reference.add_argument("detection", help="detection id in that image, e.g. d2")
+    reference.add_argument(
+        "--view",
+        choices=["top", "bottom"],
+        help="keep only this part of the crop, e.g. the foot of a pole",
+    )
     curate = commands.add_parser(
         "curate", help="start the local server behind the site's /curate page"
     )
@@ -302,7 +307,9 @@ def run_reference(args: argparse.Namespace) -> int:
 
     with connect() as db:
         try:
-            file = add_reference(db, args.clue, args.image, args.detection)
+            file = add_reference(
+                db, args.clue, args.image, args.detection, view=args.view
+            )
         except ValueError as error:
             print(error)
             return 1

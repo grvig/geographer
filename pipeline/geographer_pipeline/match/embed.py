@@ -15,6 +15,12 @@ CHUNK = 128
 VIEWS = {"top": (0.0, 0.35), "bottom": (0.65, 1.0)}
 
 
+def view_of(image, view: str):
+    top, bottom = VIEWS[view]
+    rows = (round(image.height * top), round(image.height * bottom))
+    return image.crop((0, rows[0], image.width, rows[1]))
+
+
 def embed_area(db, area: str, embedder, crops_dir: Path = CROPS_DIR) -> int:
     rows = unembedded_detections(db, area, embedder.name)
     for start in range(0, len(rows), CHUNK):
@@ -34,14 +40,7 @@ def embed_views(rows, views: dict, embedder, crops_dir: Path = CROPS_DIR) -> dic
         images = []
         for row, view in chunk:
             image = Image.open(crop_path(row["image_id"], row["id"], crops_dir))
-            top, bottom = VIEWS[view]
-            box = (
-                0,
-                round(image.height * top),
-                image.width,
-                round(image.height * bottom),
-            )
-            images.append(image.crop(box))
+            images.append(view_of(image, view))
         for (row, _), vector in zip(chunk, embedder.embed_images(images), strict=True):
             found[(row["image_id"], row["id"])].append(vector)
     return found

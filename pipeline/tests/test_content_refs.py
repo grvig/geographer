@@ -45,6 +45,12 @@ def test_copies_the_crop_and_lists_it_in_the_clue(setup):
     assert errors == []
 
 
+def test_can_keep_only_the_foot_of_the_crop(setup):
+    db, content, crops = setup
+    file = add_reference(db, CLUE, "7", "d1", content, crops, view="bottom")
+    assert Image.open(content / "refs" / file).size == (10, 7)
+
+
 def test_refuses_duplicates_and_unknown_things(setup):
     db, content, crops = setup
     add_reference(db, CLUE, "7", "d1", content, crops)

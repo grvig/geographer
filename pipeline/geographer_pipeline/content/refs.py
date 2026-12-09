@@ -10,8 +10,11 @@ import shutil
 from datetime import UTC, datetime
 from pathlib import Path
 
+from PIL import Image
+
 from geographer_pipeline.content.validate import CONTENT_DIR
 from geographer_pipeline.detect.crop import CROPS_DIR, crop_path
+from geographer_pipeline.match.embed import view_of
 
 
 def capture_day(image) -> str:
@@ -52,6 +55,7 @@ def add_reference(
     detection_id: str,
     content_dir: Path = CONTENT_DIR,
     crops_dir: Path = CROPS_DIR,
+    view: str | None = None,
 ) -> str:
     matches = list((content_dir / "clues").glob(f"*/{clue_id}.yaml"))
     if not matches:
@@ -67,7 +71,12 @@ def add_reference(
     folder.mkdir(parents=True, exist_ok=True)
     number = len(list(folder.glob("*.jpg"))) + 1
     file = f"{clue_id}/{number:02d}.jpg"
-    shutil.copyfile(crop, content_dir / "refs" / file)
+    if view:
+        # Only the part that shows the clue, such as the stripes on a pole's foot.
+        part = view_of(Image.open(crop), view)
+        part.save(content_dir / "refs" / file, quality=92)
+    else:
+        shutil.copyfile(crop, content_dir / "refs" / file)
     new_text = insert_reference(text, reference_lines(file, image))
     matches[0].write_text(new_text, encoding="utf-8", newline="\n")
     return file
