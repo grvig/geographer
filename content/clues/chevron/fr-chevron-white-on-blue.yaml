@@ -12,6 +12,15 @@ regions:
     strength: typical
 lookalikes: [ru-chevron-white-on-red, us-chevron-black-on-yellow]
 tell_apart: "Spanish panels have two or four chevrons, so three in a row leans towards France. Italy and Switzerland put white chevrons on black."
+references:
+  - file: fr-chevron-white-on-blue/01.jpg
+    mapillary_image_id: "1008881036713513"
+    creator: "thepriben"
+    captured_at: "2019-12-29"
+  - file: fr-chevron-white-on-blue/02.jpg
+    mapillary_image_id: "294251239014355"
+    creator: "jitenshaniko"
+    captured_at: "2019-08-16"
 sources:
   - title: "Legifrance: road sign instruction, roadside posts and panels"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/

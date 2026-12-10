@@ -64,3 +64,5 @@ analysis:
   - { name: feira-roads, country: BR, bbox: [-39.10, -12.40, -38.85, -12.20], limit: 200, drives_only: true, near: chevron }
   # Country roads around Redding, California, where they pass chevrons.
   - { name: redding, country: US, bbox: [-122.55, 40.45, -122.25, 40.75], limit: 200, drives_only: true, near: chevron }
+  # Lanes around Vézelay, Burgundy, where they pass the blue curve chevrons.
+  - { name: vezelay, country: FR, bbox: [3.65, 47.40, 3.85, 47.55], limit: 200, drives_only: true, near: chevron }
