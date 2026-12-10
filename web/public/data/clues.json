@@ -230,6 +230,12 @@
           "mapillary_image_id": "1579871612539213",
           "creator": "eric_s",
           "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-bollard-grey-collar/06.jpg",
+          "mapillary_image_id": "2854673104747015",
+          "creator": "thepriben",
+          "captured_at": "2019-12-29"
         }
       ],
       "sources": [
@@ -298,6 +304,12 @@
           "mapillary_image_id": "925315808282181",
           "creator": "hamlet",
           "captured_at": "2015-08-20"
+        },
+        {
+          "file": "fr-bollard-red-band/06.jpg",
+          "mapillary_image_id": "304063904566577",
+          "creator": "thepriben",
+          "captured_at": "2019-12-29"
         }
       ],
       "sources": [
@@ -437,6 +449,20 @@
         "us-chevron-black-on-yellow"
       ],
       "tell_apart": "Spanish panels have two or four chevrons, so three in a row leans towards France. Italy and Switzerland put white chevrons on black.",
+      "references": [
+        {
+          "file": "fr-chevron-white-on-blue/01.jpg",
+          "mapillary_image_id": "1008881036713513",
+          "creator": "thepriben",
+          "captured_at": "2019-12-29"
+        },
+        {
+          "file": "fr-chevron-white-on-blue/02.jpg",
+          "mapillary_image_id": "294251239014355",
+          "creator": "jitenshaniko",
+          "captured_at": "2019-08-16"
+        }
+      ],
       "sources": [
         {
           "title": "Legifrance: road sign instruction, roadside posts and panels",
