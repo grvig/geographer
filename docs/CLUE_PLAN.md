@@ -108,8 +108,10 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   remove those errors.
 - A dark, blocky reference photo matches every other dark, blocky photo. One such photo of a striped pole
   caused about 30 wrong matches around Redding, so check a new reference's matches before exporting.
-- The blue French chevrons found so far are too small for a reference photo. Pick a French area with
-  `near: chevron` to get closer ones.
+- The lanes around Vézelay (picked with `near: chevron`) gave the first close French chevrons, and 45 white
+  posts from a new drive, both grey-collar and red-band ones.
+- India still has no matched clue. The drives around Ramanagara and on the NH48 are blurry dashcam footage that
+  shows poles but no painted bases or milestones; look at `preview` before detecting another Indian area.
 - **Walks crowd out roads.** Around Briançon most picked runs were hikes until `drives_only: true` left them out. Run
   `preview` on a box before adding it.
 - **Areas tried and not published**, because nothing in them is a clue we have:
