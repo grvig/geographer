@@ -51,7 +51,8 @@ const france = {
   name: "France",
   bbox: [-5, 41, 10, 51],
   images: ["11", "12", "13", "14", "15", "16"],
-  analysed: ["14"],
+  analysed: ["13", "14"],
+  with_clues: ["14"],
 };
 
 // Every photo in the test country sits in one analysed sequence with a
@@ -263,7 +264,7 @@ describe("TestPage", () => {
     await renderRoute("/test?places=analysed");
     await screen.findByRole("button", { name: "Click the map to guess" });
     expect(viewer.imageId).toBe("14");
-    // Only one analysed photo exists here, so the test has a single round.
+    // Only one analysed photo has a clue here, so the test has a single round.
     expect(screen.getByText(/Round 1 of 1/)).toBeInTheDocument();
   });
 

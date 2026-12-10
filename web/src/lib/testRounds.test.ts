@@ -2,7 +2,12 @@ import { describe, expect, it } from "vitest";
 import type { CountryIndex } from "../data/indexSchema";
 import { analysedOnly, clueRounds, pickRounds } from "./testRounds";
 
-function index(country: string, images: string[], analysed: string[] = []) {
+function index(
+  country: string,
+  images: string[],
+  analysed: string[] = [],
+  withClues: string[] = [],
+) {
   const value: CountryIndex = {
     schema_version: 1,
     country,
@@ -10,7 +15,7 @@ function index(country: string, images: string[], analysed: string[] = []) {
     bbox: [0, 0, 1, 1],
     images,
     analysed,
-    with_clues: [],
+    with_clues: withClues,
   };
   return value;
 }
@@ -42,8 +47,11 @@ describe("pickRounds", () => {
     expect(pickRounds([])).toEqual([]);
   });
 
-  it("can keep to analysed photos only", () => {
-    const indexes = [index("FR", ["1", "2"], ["3", "4"]), index("IN", ["5"])];
+  it("can keep to analysed photos with a clue", () => {
+    const indexes = [
+      index("FR", ["1", "2"], ["3", "4", "6"], ["3", "4"]),
+      index("IN", ["5"], ["7"]),
+    ];
     const pool = analysedOnly(indexes);
     expect(pool.map((each) => each.country)).toEqual(["FR"]);
     const ids = pickRounds(pool)
