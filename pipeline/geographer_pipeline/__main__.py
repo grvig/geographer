@@ -77,6 +77,10 @@ def build_parser() -> argparse.ArgumentParser:
     )
     curate.add_argument("--port", type=int, default=8765)
     commands.add_parser("status", help="list each area's photos, objects and matches")
+    sheet = commands.add_parser(
+        "sheet", help="draw every object matched to a clue, to check its matches"
+    )
+    sheet.add_argument("clue")
     debug = commands.add_parser("debug", help="draw cached detections on images")
     debug.add_argument("images", nargs="+", help="Mapillary image ids")
     return parser
@@ -372,6 +376,25 @@ def run_status(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_sheet(args: argparse.Namespace) -> int:
+    from geographer_pipeline.cache import connect
+    from geographer_pipeline.curate.labels import load_labels
+    from geographer_pipeline.curate.sheet import clue_matches, draw_sheet
+    from geographer_pipeline.detect.debug import DEBUG_DIR
+
+    with connect() as db:
+        rows = clue_matches(db, args.clue)
+    labels = {}
+    for area in {row["area"] for row in rows}:
+        labels.update(load_labels(area))
+    DEBUG_DIR.mkdir(parents=True, exist_ok=True)
+    path = DEBUG_DIR / f"sheet-{args.clue}.jpg"
+    draw_sheet(rows, labels).save(path)
+    done = [row for row in rows if (row["image_id"], row["detection_id"]) in labels]
+    print(f"{len(rows)} objects, {len(done)} checked by hand: {path}")
+    return 0
+
+
 def run_debug(args: argparse.Namespace) -> int:
     from PIL import Image
 
@@ -410,6 +433,8 @@ def main(argv: list[str] | None = None) -> int:
         return run_index(args)
     if args.command == "detect":
         return run_detect(args)
+    if args.command == "sheet":
+        return run_sheet(args)
     if args.command == "drop-dark":
         return run_drop_dark(args)
     if args.command == "match":
