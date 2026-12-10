@@ -43,7 +43,7 @@ def class_map(categories: list[dict]) -> dict[str, str]:
     # Mapillary class value, e.g. "object--street-light", to our category id.
     mapping = {}
     for category in categories:
-        for value in category["detector"].get("mapillary", []):
+        for value in category.get("detector", {}).get("mapillary", []):
             mapping[value] = category["id"]
     return mapping
 

@@ -42,6 +42,15 @@ def test_category_schema_errors_name_the_field(content):
     assert any("'scene' is a required property" in error for error in errors)
 
 
+def test_only_scene_categories_may_go_without_a_detector(content):
+    base = "{id: x, label: X, negatives: [a dirt road], overlay_colour: '#fff000'"
+    base += ", scene: %s}"
+    _, errors = load_categories(content(f"- {base % 'true'}\n"))
+    assert errors == []
+    _, errors = load_categories(content(f"- {base % 'false'}\n"))
+    assert any("'detector' is a required property" in error for error in errors)
+
+
 TYPICAL = {"strength": "typical"}
 
 

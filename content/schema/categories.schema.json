@@ -8,7 +8,9 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": ["id", "label", "detector", "negatives", "overlay_colour", "scene"],
+    "required": ["id", "label", "negatives", "overlay_colour", "scene"],
+    "if": { "properties": { "scene": { "const": false } } },
+    "then": { "required": ["detector"] },
     "properties": {
       "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
       "label": { "type": "string", "minLength": 1 },

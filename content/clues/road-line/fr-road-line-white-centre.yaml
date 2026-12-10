@@ -1,0 +1,24 @@
+id: fr-road-line-white-centre
+category: road-line
+title: All-white road lines
+visual:
+  description: "A paved road whose centre line and edge lines are all painted white"
+  features: [white centre line, white edge lines, no yellow]
+signifies: "France and Russia paint their permanent lines white; yellow is kept for temporary works or no-parking marks. India's rural highways have white centre lines too. White lines alone rule out the Americas rather than naming one country."
+regions:
+  - country: FR
+    strength: typical
+  - country: RU
+    strength: typical
+  - country: IN
+    strength: also-seen
+lookalikes: [us-road-line-yellow-centre, fr-road-line-long-dashed-edge]
+tell_apart: "In France look for the edge line: short dashes with gaps a little longer than the dashes."
+sources:
+  - title: "Instruction interministérielle sur la signalisation routière, part 7: markings"
+    url: https://equipementsdelaroute.cerema.fr/IMG/pdf/iisr_7epartie_vc_20250404.pdf
+  - title: "Russian traffic rules, appendix 2: road markings"
+    url: https://pddmaster.ru/documents/pdd/pr-2-1-pdd
+  - title: "GeoTips: Europe"
+    url: https://geotips.net/europe/
+status: draft

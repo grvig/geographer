@@ -123,3 +123,11 @@
   negatives: ["a one-way arrow sign", "an advertising board", "a direction sign with place names", "a striped barrier"]
   overlay_colour: "#22d3ee"
   scene: false
+
+# Whole-scene clues have no detector: the lower part of every photo, where the
+# road and its lines are, is matched against them.
+- id: road-line
+  label: Road lines
+  negatives: ["a dirt road with no painted lines", "a paved street with no lines", "a pavement or footpath", "a car bonnet and dashboard"]
+  overlay_colour: "#facc15"
+  scene: true

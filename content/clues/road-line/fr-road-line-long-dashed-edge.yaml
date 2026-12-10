@@ -1,0 +1,18 @@
+id: fr-road-line-long-dashed-edge
+category: road-line
+title: Dashed white edge line
+visual:
+  description: "A country road with a white edge line broken into short dashes with slightly longer gaps between them"
+  features: [white edge line, broken into dashes, dashes about as long as the gaps]
+signifies: "On ordinary French roads the edge line is dashed, about 3 metres of paint then 3.5 metres of gap. Most other countries draw a solid edge line."
+regions:
+  - country: FR
+    strength: typical
+lookalikes: [fr-road-line-white-centre]
+tell_apart: "Narrow French lanes often have no edge line at all. Russian roads sometimes have dashed edge lines too, with longer dashes."
+sources:
+  - title: "Vroomvroom: the edge line"
+    url: https://www.vroomvroom.fr/code/cours/signalisation/marquage-sol/ligne-rive
+  - title: "Instruction interministérielle sur la signalisation routière, part 7: markings"
+    url: https://equipementsdelaroute.cerema.fr/IMG/pdf/iisr_7epartie_vc_20250404.pdf
+status: draft

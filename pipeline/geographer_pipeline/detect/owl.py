@@ -21,7 +21,7 @@ class OwlDetector:
         # Every prompt points back to its category and that category's threshold.
         self.prompts = {}
         for category in categories:
-            owl = category["detector"].get("owl")
+            owl = category.get("detector", {}).get("owl")
             if owl:
                 for prompt in owl["prompts"]:
                     self.prompts[prompt] = (category["id"], owl["threshold"])

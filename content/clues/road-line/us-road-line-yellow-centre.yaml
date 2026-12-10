@@ -1,0 +1,22 @@
+id: us-road-line-yellow-centre
+category: road-line
+title: Yellow centre line, white edge lines
+visual:
+  description: "A paved road with a yellow line, often doubled, down its middle and white lines along its edges"
+  features: [yellow centre line, often double, white edge lines]
+signifies: "Yellow separates traffic going opposite ways, white marks the edge and lanes going the same way. Both the United States and Brazil write this into their national marking rules, so it points to the Americas and rules out Europe, Russia and most of India."
+regions:
+  - country: US
+    strength: typical
+  - country: BR
+    strength: typical
+lookalikes: [fr-road-line-white-centre]
+tell_apart: "Argentina, Canada and Mexico also use yellow centre lines. Delhi and some Indian city streets have yellow centre lines too, with yellow kerbs and edges."
+sources:
+  - title: "MUTCD, chapter 3B: pavement and kerb markings"
+    url: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm
+  - title: "CONTRAN road sign manual, volume IV: road markings"
+    url: https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/microsoft-word-04-mbst-vol-iv-sinaliza_347_343o-horizontal_f.pdf
+  - title: "GeoTips: North America"
+    url: https://geotips.net/north-america/
+status: draft
