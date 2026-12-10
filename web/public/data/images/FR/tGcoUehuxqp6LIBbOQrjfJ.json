@@ -3391,7 +3391,7 @@
             ]
           },
           "clue": "fr-bollard-grey-collar",
-          "confidence": 0.96,
+          "confidence": 0.94,
           "alternatives": [],
           "consistent": true,
           "verified": true
@@ -3736,7 +3736,7 @@
             ]
           },
           "clue": "fr-bollard-grey-collar",
-          "confidence": 0.94,
+          "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
           "verified": true

@@ -1,0 +1,992 @@
+{
+  "schema_version": 1,
+  "sequence": "3xw50iij7nlbc1n4db8dnp",
+  "images": [
+    {
+      "id": "276722927525865",
+      "lat": 47.513335,
+      "lon": 3.837946,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1733,
+                0.5608
+              ],
+              [
+                0.1685,
+                0.7036
+              ],
+              [
+                0.165,
+                0.7063
+              ],
+              [
+                0.1709,
+                0.5195
+              ],
+              [
+                0.1738,
+                0.5171
+              ],
+              [
+                0.1733,
+                0.5608
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "278077743966481",
+      "lat": 47.513357,
+      "lon": 3.837885,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1262,
+                0.5381
+              ],
+              [
+                0.1194,
+                0.7146
+              ],
+              [
+                0.1184,
+                0.7183
+              ],
+              [
+                0.1145,
+                0.7183
+              ],
+              [
+                0.1233,
+                0.5027
+              ],
+              [
+                0.1243,
+                0.4998
+              ],
+              [
+                0.1274,
+                0.5012
+              ],
+              [
+                0.1262,
+                0.5381
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2847428968806845",
+      "lat": 47.513427,
+      "lon": 3.837688,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "293378465751515",
+      "lat": 47.513453,
+      "lon": 3.837614,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0534,
+              0.6549,
+              0.0698,
+              0.7526
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.647,
+              0.6224,
+              0.6646,
+              0.7591
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "969572840514945",
+      "lat": 47.513527,
+      "lon": 3.837411,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1287,
+                0.5613
+              ],
+              [
+                0.1201,
+                0.7219
+              ],
+              [
+                0.1179,
+                0.718
+              ],
+              [
+                0.1189,
+                0.6663
+              ],
+              [
+                0.1282,
+                0.4624
+              ],
+              [
+                0.1294,
+                0.4521
+              ],
+              [
+                0.1331,
+                0.4556
+              ],
+              [
+                0.1287,
+                0.5613
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5811,
+              0.6178,
+              0.5928,
+              0.7142
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "745447026117478",
+      "lat": 47.513553,
+      "lon": 3.837339,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0396,
+                0.7358
+              ],
+              [
+                0.0374,
+                0.7488
+              ],
+              [
+                0.0347,
+                0.7375
+              ],
+              [
+                0.0417,
+                0.5605
+              ],
+              [
+                0.0505,
+                0.4124
+              ],
+              [
+                0.0544,
+                0.4087
+              ],
+              [
+                0.0562,
+                0.4153
+              ],
+              [
+                0.0396,
+                0.7358
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6611,
+              0.6133,
+              0.6826,
+              0.7695
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "476052920279980",
+      "lat": 47.513634,
+      "lon": 3.837116,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "912428806220506",
+      "lat": 47.513685,
+      "lon": 3.836975,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "753339432034388",
+      "lat": 47.513709,
+      "lon": 3.836912,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1649162911936441",
+      "lat": 47.513772,
+      "lon": 3.836736,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "533560307646584",
+      "lat": 47.513783,
+      "lon": 3.836681,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "277826914085986",
+      "lat": 47.513828,
+      "lon": 3.836565,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1902,
+                0.6211
+              ],
+              [
+                0.1931,
+                0.697
+              ],
+              [
+                0.1897,
+                0.699
+              ],
+              [
+                0.1887,
+                0.6965
+              ],
+              [
+                0.1819,
+                0.5049
+              ],
+              [
+                0.1848,
+                0.51
+              ],
+              [
+                0.1902,
+                0.6211
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "845510416321067",
+      "lat": 47.513884,
+      "lon": 3.836422,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "5536778959698062",
+      "lat": 47.513924,
+      "lon": 3.836321,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "145434547593874",
+      "lat": 47.513985,
+      "lon": 3.836163,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "891352358089164",
+      "lat": 47.514059,
+      "lon": 3.835971,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0457,
+                0.5352
+              ],
+              [
+                0.0476,
+                0.5083
+              ],
+              [
+                0.0505,
+                0.5068
+              ],
+              [
+                0.051,
+                0.5122
+              ],
+              [
+                0.0427,
+                0.6848
+              ],
+              [
+                0.0393,
+                0.6897
+              ],
+              [
+                0.0408,
+                0.6011
+              ],
+              [
+                0.0457,
+                0.5352
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "292481569140883",
+      "lat": 47.514149,
+      "lon": 3.835733,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "458158848742393",
+      "lat": 47.514192,
+      "lon": 3.835605,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "609483579990496",
+      "lat": 47.514303,
+      "lon": 3.835355,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "523397892350954",
+      "lat": 47.51438,
+      "lon": 3.835185,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8481,
+              0.6097,
+              0.8794,
+              0.8034
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "448567323103891",
+      "lat": 47.514479,
+      "lon": 3.834953,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4771,
+                0.6204
+              ],
+              [
+                0.4917,
+                0.6204
+              ],
+              [
+                0.4917,
+                0.6387
+              ],
+              [
+                0.4771,
+                0.6387
+              ],
+              [
+                0.4771,
+                0.6204
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6313,
+              0.6354,
+              0.6431,
+              0.7174
+            ]
+          },
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "160018056124046",
+      "lat": 47.514605,
+      "lon": 3.834699,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4055200101207572",
+      "lat": 47.514596,
+      "lon": 3.834358,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "795152754537981",
+      "lat": 47.514723,
+      "lon": 3.834208,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6118,
+              0.6361,
+              0.6284,
+              0.7337
+            ]
+          },
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "250402240195080",
+      "lat": 47.514779,
+      "lon": 3.833869,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.876,
+              0.64,
+              0.917,
+              0.8561
+            ]
+          },
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "303227047842914",
+      "lat": 47.514825,
+      "lon": 3.833604,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "492758148805008",
+      "lat": 47.514834,
+      "lon": 3.833336,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6436,
+              0.6396,
+              0.6602,
+              0.7376
+            ]
+          },
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2914861005433934",
+      "lat": 47.514994,
+      "lon": 3.832959,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7256,
+              0.6439,
+              0.7471,
+              0.7832
+            ]
+          },
+          "clue": "fr-bollard-grey-collar",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2566109800351874",
+      "lat": 47.514911,
+      "lon": 3.832685,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "369555081079361",
+      "lat": 47.514834,
+      "lon": 3.832331,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "282840016812047",
+      "lat": 47.514794,
+      "lon": 3.832002,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "459413168479762",
+      "lat": 47.514687,
+      "lon": 3.831519,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "496122014914551",
+      "lat": 47.514675,
+      "lon": 3.831496,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "845108192881063",
+      "lat": 47.514643,
+      "lon": 3.83115,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "182237357092935",
+      "lat": 47.514602,
+      "lon": 3.830733,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2624575187803206",
+      "lat": 47.514495,
+      "lon": 3.830454,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "363230698457507",
+      "lat": 47.514468,
+      "lon": 3.830086,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "502877320734134",
+      "lat": 47.514421,
+      "lon": 3.829894,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "392214541829344",
+      "lat": 47.514371,
+      "lon": 3.829391,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "300561624985942",
+      "lat": 47.514348,
+      "lon": 3.829071,
+      "country": "FR",
+      "admin1": "Bourgogne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}
