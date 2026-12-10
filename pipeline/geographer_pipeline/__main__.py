@@ -256,6 +256,7 @@ def run_eval(args: argparse.Namespace) -> int:
         report,
         score_examples,
         sweep,
+        weight_sweep,
     )
     from geographer_pipeline.match.clip import ClipEmbedder
     from geographer_pipeline.match.examples import reference_examples
@@ -285,6 +286,9 @@ def run_eval(args: argparse.Namespace) -> int:
         print()
         print("Other abstain settings, over both:")
         print(sweep(references + samples, settings))
+        print()
+        print("Other weights and temperatures, over both:")
+        print(weight_sweep(photos + labelled, candidates, settings))
         print()
         print("Classifiers trained without the object's drive, over both:")
         print(probe_sweep(photos + labelled))

@@ -8,6 +8,7 @@ from geographer_pipeline.eval.run import (
     report,
     score_examples,
     sweep,
+    weight_sweep,
 )
 from geographer_pipeline.match.examples import (
     Example,
@@ -138,3 +139,20 @@ def test_classifiers_are_judged_on_drives_they_have_not_seen():
     assert rows[1] == ["sign-back", "0.5", "60", "2", "0"]
     # A single clue drive leaves nothing to learn from once it is held out.
     assert len(probe_sweep(drive("ann", "br-a", 0)).splitlines()) == 1
+
+
+def test_weight_sweep_rescores_photos_against_descriptions():
+    # fr-a looks like the crop; fr-b's description reads like it.
+    others = [photo("bob", "1970-01-01")]
+    candidates = {
+        "bollard": [
+            Candidate(None, NONE, TEXT),
+            Candidate("fr-a", np.stack([unit(0.3)]), np.stack([unit(1.5)]), others),
+            Candidate("fr-b", np.stack([unit(1.2)]), np.stack([unit(0)]), others),
+        ]
+    }
+    examples = [Example("bollard", "fr-a", ("ann", "1970-01-01"), [unit(0)])]
+    text = weight_sweep(examples, candidates, SETTINGS)
+    rows = {tuple(line.split()[:2]): line.split()[2:] for line in text.splitlines()}
+    assert rows[("1.0", "0.02")] == ["1", "0", "0", "(current)"]
+    assert rows[("0.5", "0.02")] == ["0", "1", "0"]

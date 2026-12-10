@@ -17,6 +17,10 @@ from geographer_pipeline.match.score import decide
 THRESHOLDS = [0.5, 0.6, 0.75, 0.9]
 MARGINS = [0.0, 0.1, 0.2]
 PROBE_THRESHOLDS = [0.5, 0.6, 0.7, 0.8, 0.9]
+# The scoring settings it tries: how much the photos count against the
+# description, and how sharply the softmax picks a winner.
+WEIGHTS = [0.5, 0.65, 0.75, 0.85, 1.0]
+TEMPERATURES = [0.01, 0.02, 0.04]
 
 
 @dataclass
@@ -136,6 +140,12 @@ def report(results: list[Result]) -> str:
     return "\n".join(lines)
 
 
+def tally(results: list[Result]) -> tuple[int, int, int]:
+    right = sum(1 for result in results if result.predicted == result.truth)
+    missed = sum(1 for result in results if result.predicted is None and result.truth)
+    return right, len(results) - right - missed, missed
+
+
 def sweep(samples: list[Sample], settings) -> str:
     # What each pair of abstain settings would get right, wrong and miss. A
     # wrong answer costs more than a missed one, so the loosest pair before the
@@ -144,14 +154,26 @@ def sweep(samples: list[Sample], settings) -> str:
     for threshold in THRESHOLDS:
         for margin in MARGINS:
             tried = replace(settings, threshold=threshold, margin=margin)
-            results = judge(samples, tried)
-            right = sum(1 for result in results if result.predicted == result.truth)
-            missed = sum(
-                1 for result in results if result.predicted is None and result.truth
-            )
-            wrong = len(results) - right - missed
+            right, wrong, missed = tally(judge(samples, tried))
             line = f"{threshold:>9} {margin:>7} {right:>6} {wrong:>6} {missed:>7}"
             if (threshold, margin) == (settings.threshold, settings.margin):
+                line += "  (current)"
+            lines.append(line)
+    return "\n".join(lines)
+
+
+def weight_sweep(examples: list, candidates: dict, settings) -> str:
+    # Every weight means scoring all the examples again, at the current
+    # abstain settings.
+    lines = ["weight  temperature  right  wrong  missed"]
+    for weight in WEIGHTS:
+        weighted = replace(settings, weight=weight)
+        samples = score_examples(examples, candidates, weighted)
+        for temperature in TEMPERATURES:
+            tried = replace(weighted, temperature=temperature)
+            right, wrong, missed = tally(judge(samples, tried))
+            line = f"{weight:>6} {temperature:>12} {right:>6} {wrong:>6} {missed:>7}"
+            if (weight, temperature) == (settings.weight, settings.temperature):
                 line += "  (current)"
             lines.append(line)
     return "\n".join(lines)
