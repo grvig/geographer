@@ -131,6 +131,15 @@ def area_images(db: sqlite3.Connection, area: str) -> list[sqlite3.Row]:
     ).fetchall()
 
 
+def forget_sequences(db: sqlite3.Connection, sequences: list[str]) -> int:
+    # Detections, embeddings and matches go with their images.
+    with db:
+        cursor = db.executemany(
+            "DELETE FROM images WHERE sequence = ?", [(s,) for s in sequences]
+        )
+    return cursor.rowcount
+
+
 def insert_detections(db: sqlite3.Connection, image_id: str, detections: list) -> None:
     rows = [
         (image_id, detection_id, d.category, d.source, json.dumps(d.shape()), d.score)

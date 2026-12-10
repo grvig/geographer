@@ -40,6 +40,10 @@ def build_parser() -> argparse.ArgumentParser:
     preview.add_argument(
         "--near", help="with --bbox, only roads past a mapped sign of this category"
     )
+    drop_dark = commands.add_parser(
+        "drop-dark", help="forget an area's night drives and their shards"
+    )
+    drop_dark.add_argument("area")
     match = commands.add_parser("match", help="match an area's objects to clues")
     match.add_argument("area", help="an analysis area name from areas.yaml")
     match.add_argument("--device", default="cuda", help="cuda or cpu")
@@ -179,6 +183,24 @@ def labelled_examples(db, embedder, candidates: dict, views: dict) -> list:
             found = area_vectors(db, name, embedder, views=views)
             examples += label_examples(found, labels, candidates)
     return examples
+
+
+def run_drop_dark(args: argparse.Namespace) -> int:
+    from geographer_pipeline.cache import area_images, connect, forget_sequences
+    from geographer_pipeline.detect.brightness import dark_sequences
+    from geographer_pipeline.export.shards import SHARD_DIR
+    from geographer_pipeline.mapillary.client import MapillaryClient, load_token
+
+    area = find_area(args.area)
+    if area is None:
+        return 2
+    with connect() as db:
+        dark = dark_sequences(MapillaryClient(load_token()), area_images(db, area.name))
+        count = forget_sequences(db, dark)
+    for sequence in dark:
+        (SHARD_DIR / area.country / f"{sequence}.json").unlink(missing_ok=True)
+    print(f"{area.name}: dropped {count} photos from {len(dark)} night drives")
+    return 0
 
 
 def run_match(args: argparse.Namespace) -> int:
@@ -388,6 +410,8 @@ def main(argv: list[str] | None = None) -> int:
         return run_index(args)
     if args.command == "detect":
         return run_detect(args)
+    if args.command == "drop-dark":
+        return run_drop_dark(args)
     if args.command == "match":
         return run_match(args)
     if args.command == "eval":

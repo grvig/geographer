@@ -17,3 +17,15 @@ def is_dark(client, image_id: str) -> bool:
     url = client.graph(image_id, ["thumb_256_url"])["thumb_256_url"]
     image = Image.open(io.BytesIO(client.download(url))).convert("L")
     return ImageStat.Stat(image).mean[0] < DARK
+
+
+def dark_sequences(client, images) -> list[str]:
+    """Sequences among cached images whose middle photo is dark."""
+    runs = {}
+    for image in images:
+        runs.setdefault(image["sequence"], []).append(image["id"])
+    return [
+        sequence
+        for sequence, ids in runs.items()
+        if is_dark(client, ids[len(ids) // 2])
+    ]
