@@ -216,6 +216,7 @@ def run_match(args: argparse.Namespace) -> int:
     from geographer_pipeline.match.references import build_candidates
     from geographer_pipeline.match.run import match_area
     from geographer_pipeline.match.settings import load_settings
+    from geographer_pipeline.scene.match import match_scenes
 
     area = find_area(args.area)
     if area is None:
@@ -243,7 +244,10 @@ def run_match(args: argparse.Namespace) -> int:
             views=views,
             probes=train_probes(examples, settings),
         )
+        scene_ids = [category["id"] for category in categories if category["scene"]]
+        scenes = match_scenes(db, area.name, embedder, candidates, scene_ids, settings)
     print(f"{area.name}: {matched} of {total} objects matched to a clue")
+    print(f"{area.name}: {scenes} scene clues found")
     return 0
 
 

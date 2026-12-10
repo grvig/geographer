@@ -68,6 +68,16 @@ CREATE TABLE matches (
         REFERENCES detections (image_id, id) ON DELETE CASCADE
 );
 """,
+    """
+-- The scene clue found in each photo, per scene category; none when it abstained.
+CREATE TABLE scenes (
+    image_id TEXT NOT NULL REFERENCES images (id) ON DELETE CASCADE,
+    category TEXT NOT NULL,
+    clue TEXT NOT NULL,
+    confidence REAL NOT NULL,
+    PRIMARY KEY (image_id, category)
+);
+""",
 ]
 SCHEMA_VERSION = len(MIGRATIONS)
 
@@ -222,6 +232,22 @@ def save_matches(db: sqlite3.Connection, area: str, rows: list) -> None:
             (area,),
         )
         db.executemany("INSERT INTO matches VALUES (?, ?, ?, ?, ?, ?)", rows)
+
+
+def save_scenes(db: sqlite3.Connection, area: str, rows: list) -> None:
+    with db:
+        db.execute(
+            "DELETE FROM scenes WHERE image_id IN"
+            " (SELECT id FROM images WHERE area = ?)",
+            (area,),
+        )
+        db.executemany("INSERT INTO scenes VALUES (?, ?, ?, ?)", rows)
+
+
+def image_scenes(db: sqlite3.Connection, image_id: str) -> list[sqlite3.Row]:
+    return db.execute(
+        "SELECT * FROM scenes WHERE image_id = ? ORDER BY confidence DESC", (image_id,)
+    ).fetchall()
 
 
 def image_matches(db: sqlite3.Connection, image_id: str) -> dict[str, sqlite3.Row]:
