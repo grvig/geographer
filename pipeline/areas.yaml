@@ -72,3 +72,5 @@ analysis:
   - { name: sergiev, country: RU, bbox: [38.05, 56.25, 38.35, 56.45], limit: 200, drives_only: true, near: chevron }
   # Highways around Nagpur, Maharashtra, from sharp 2020 and 2026 drives.
   - { name: nagpur, country: IN, bbox: [78.95, 21.00, 79.20, 21.25], limit: 200, drives_only: true }
+  # Foothill roads around Auburn, California, where they pass chevrons, from sharp 2025 drives.
+  - { name: auburn, country: US, bbox: [-121.15, 38.70, -120.80, 38.98], limit: 200, drives_only: true, near: chevron }

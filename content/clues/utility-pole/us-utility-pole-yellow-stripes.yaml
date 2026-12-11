@@ -27,6 +27,26 @@ references:
     mapillary_image_id: "4192442904151033"
     creator: "marker_geo"
     captured_at: "2017-10-18"
+  - file: us-utility-pole-yellow-stripes/04.jpg
+    mapillary_image_id: "1090813819698196"
+    creator: "marker_geo"
+    captured_at: "2025-07-21"
+  - file: us-utility-pole-yellow-stripes/05.jpg
+    mapillary_image_id: "722854520627448"
+    creator: "marker_geo"
+    captured_at: "2025-07-21"
+  - file: us-utility-pole-yellow-stripes/06.jpg
+    mapillary_image_id: "768125995606209"
+    creator: "marker_geo"
+    captured_at: "2025-07-21"
+  - file: us-utility-pole-yellow-stripes/07.jpg
+    mapillary_image_id: "1786950058641204"
+    creator: "marker_geo"
+    captured_at: "2025-07-18"
+  - file: us-utility-pole-yellow-stripes/08.jpg
+    mapillary_image_id: "1828598061421119"
+    creator: "marker_geo"
+    captured_at: "2025-07-28"
 sources:
   - title: "Plonk It: United States"
     url: https://www.plonkit.net/united-states

@@ -31,6 +31,14 @@ references:
     mapillary_image_id: "879540240004948"
     creator: "marker_geo"
     captured_at: "2023-11-05"
+  - file: us-chevron-black-on-yellow/05.jpg
+    mapillary_image_id: "1847329489174909"
+    creator: "marker_geo"
+    captured_at: "2025-07-21"
+  - file: us-chevron-black-on-yellow/06.jpg
+    mapillary_image_id: "760563426456167"
+    creator: "marker_geo"
+    captured_at: "2025-07-21"
 sources:
   - title: "MUTCD, chapter 2C: chevron alignment sign"
     url: https://mutcd.fhwa.dot.gov/htm/2009/part2/part2c.htm
