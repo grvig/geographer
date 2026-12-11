@@ -89,3 +89,5 @@ def test_build_copies_reference_photos_and_drops_stale_ones(tmp_path):
     assert build(content, tmp_path / "out" / "clues.json") == 0
     assert (tmp_path / "out" / "refs" / "fr-a" / "01.jpg").read_bytes() == b"jpeg"
     assert not stale.exists()
+    assert (content / "refs" / "none-bollard").is_dir()
+    assert not (tmp_path / "out" / "refs" / "none-bollard").exists()

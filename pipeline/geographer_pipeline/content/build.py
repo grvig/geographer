@@ -39,11 +39,13 @@ def build(content_dir: Path = CONTENT_DIR, out_path: Path = CLUES_JSON) -> int:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     write_json(out_path, data)
     # The site shows reference photos from data/refs/<file>. A fresh copy each
-    # time drops photos that were removed from the content.
+    # time drops photos that were removed from the content. The "none of these"
+    # photos stay behind: only the matcher uses them.
     refs = out_path.parent / "refs"
     shutil.rmtree(refs, ignore_errors=True)
     if (content_dir / "refs").is_dir():
-        shutil.copytree(content_dir / "refs", refs)
+        unused = shutil.ignore_patterns("none-*")
+        shutil.copytree(content_dir / "refs", refs, ignore=unused)
     # The credits sit at the repository root, next to the content folder.
     attribution = content_dir.parent / "ATTRIBUTION.md"
     attribution.write_text(
