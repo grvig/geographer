@@ -2,51 +2,51 @@
   "schema_version": 1,
   "clues": {
     "br-sign-back-black": {
-      "count": 104,
+      "count": 143,
       "examples": [
         {
           "country": "BR",
-          "image": "636737040755652"
+          "image": "1437999370087030"
         },
         {
           "country": "BR",
-          "image": "574144374184622"
+          "image": "287002937642079"
         },
         {
           "country": "BR",
-          "image": "152638047386685"
+          "image": "620115729353058"
         },
         {
           "country": "BR",
-          "image": "168794992333155"
+          "image": "106051015546813"
         },
         {
           "country": "BR",
-          "image": "3704210569904733"
+          "image": "1373237683320209"
         },
         {
           "country": "BR",
-          "image": "911500897239201"
+          "image": "1565184090988132"
         },
         {
           "country": "BR",
-          "image": "1797726900636486"
+          "image": "600104592600137"
         },
         {
           "country": "BR",
-          "image": "1554559126399023"
+          "image": "1007691001086142"
         },
         {
           "country": "BR",
-          "image": "1001647355911273"
+          "image": "905303314547007"
         },
         {
           "country": "BR",
-          "image": "570986734770531"
+          "image": "1486092856084316"
         },
         {
           "country": "BR",
-          "image": "343117848033462"
+          "image": "184842480643836"
         },
         {
           "country": "BR",
@@ -54,8 +54,61 @@
         }
       ]
     },
+    "br-utility-pole-concrete-ladder": {
+      "count": 25,
+      "examples": [
+        {
+          "country": "BR",
+          "image": "858422639260135"
+        },
+        {
+          "country": "BR",
+          "image": "725809438881069"
+        },
+        {
+          "country": "BR",
+          "image": "195617593589411"
+        },
+        {
+          "country": "BR",
+          "image": "1556588331540258"
+        },
+        {
+          "country": "BR",
+          "image": "665548129182099"
+        },
+        {
+          "country": "BR",
+          "image": "938445314754848"
+        },
+        {
+          "country": "BR",
+          "image": "1266862897755542"
+        },
+        {
+          "country": "BR",
+          "image": "1639873713082813"
+        },
+        {
+          "country": "BR",
+          "image": "1099842108395730"
+        },
+        {
+          "country": "BR",
+          "image": "714157904110439"
+        },
+        {
+          "country": "BR",
+          "image": "683921537168725"
+        },
+        {
+          "country": "BR",
+          "image": "244097318419498"
+        }
+      ]
+    },
     "fr-bollard-grey-collar": {
-      "count": 38,
+      "count": 39,
       "examples": [
         {
           "country": "FR",
@@ -83,11 +136,11 @@
         },
         {
           "country": "FR",
-          "image": "2854673104747015"
+          "image": "189116743072432"
         },
         {
           "country": "FR",
-          "image": "498538928160841"
+          "image": "1179044179233282"
         },
         {
           "country": "FR",
@@ -108,7 +161,7 @@
       ]
     },
     "fr-bollard-red-band": {
-      "count": 15,
+      "count": 21,
       "examples": [
         {
           "country": "FR",
@@ -120,10 +173,6 @@
         },
         {
           "country": "FR",
-          "image": "745447026117478"
-        },
-        {
-          "country": "FR",
           "image": "523397892350954"
         },
         {
@@ -132,7 +181,7 @@
         },
         {
           "country": "FR",
-          "image": "454048779226582"
+          "image": "2807794829437955"
         },
         {
           "country": "FR",
@@ -140,11 +189,7 @@
         },
         {
           "country": "FR",
-          "image": "304063904566577"
-        },
-        {
-          "country": "FR",
-          "image": "459632871771785"
+          "image": "803875973840227"
         },
         {
           "country": "FR",
@@ -152,7 +197,15 @@
         },
         {
           "country": "FR",
-          "image": "1018781752453078"
+          "image": "320684789455408"
+        },
+        {
+          "country": "FR",
+          "image": "3937928346272706"
+        },
+        {
+          "country": "FR",
+          "image": "300081785007000"
         },
         {
           "country": "FR",
@@ -160,8 +213,98 @@
         }
       ]
     },
+    "fr-bollard-red-head": {
+      "count": 10,
+      "examples": [
+        {
+          "country": "FR",
+          "image": "1210665536107075"
+        },
+        {
+          "country": "FR",
+          "image": "1279302505885712"
+        },
+        {
+          "country": "FR",
+          "image": "528340508646477"
+        },
+        {
+          "country": "FR",
+          "image": "738347047571375"
+        },
+        {
+          "country": "FR",
+          "image": "689722402179792"
+        },
+        {
+          "country": "FR",
+          "image": "704800263874016"
+        },
+        {
+          "country": "FR",
+          "image": "121331013632184"
+        },
+        {
+          "country": "FR",
+          "image": "679204943529833"
+        },
+        {
+          "country": "FR",
+          "image": "140267918122801"
+        },
+        {
+          "country": "FR",
+          "image": "1376802516033956"
+        }
+      ]
+    },
+    "fr-bollard-white-black-band": {
+      "count": 10,
+      "examples": [
+        {
+          "country": "FR",
+          "image": "4557294374286463"
+        },
+        {
+          "country": "FR",
+          "image": "302074351295792"
+        },
+        {
+          "country": "FR",
+          "image": "1165929107165401"
+        },
+        {
+          "country": "FR",
+          "image": "275254320968558"
+        },
+        {
+          "country": "FR",
+          "image": "473331783962721"
+        },
+        {
+          "country": "FR",
+          "image": "958404374935241"
+        },
+        {
+          "country": "FR",
+          "image": "1360323297701434"
+        },
+        {
+          "country": "FR",
+          "image": "174155604623050"
+        },
+        {
+          "country": "FR",
+          "image": "5731890460184772"
+        },
+        {
+          "country": "FR",
+          "image": "374231600738864"
+        }
+      ]
+    },
     "fr-chevron-white-on-blue": {
-      "count": 5,
+      "count": 35,
       "examples": [
         {
           "country": "FR",
@@ -169,7 +312,35 @@
         },
         {
           "country": "FR",
+          "image": "382120203155627"
+        },
+        {
+          "country": "FR",
+          "image": "1815312008635486"
+        },
+        {
+          "country": "FR",
+          "image": "961984481317782"
+        },
+        {
+          "country": "FR",
+          "image": "938576283377484"
+        },
+        {
+          "country": "FR",
           "image": "294251239014355"
+        },
+        {
+          "country": "FR",
+          "image": "749762575663259"
+        },
+        {
+          "country": "FR",
+          "image": "1191114027986782"
+        },
+        {
+          "country": "FR",
+          "image": "155603703241815"
         },
         {
           "country": "FR",
@@ -177,16 +348,16 @@
         },
         {
           "country": "FR",
-          "image": "297955236145257"
+          "image": "482821426107587"
         },
         {
           "country": "FR",
-          "image": "1385193185378388"
+          "image": "193340925855068"
         }
       ]
     },
     "fr-kilometre-marker-yellow-top": {
-      "count": 6,
+      "count": 7,
       "examples": [
         {
           "country": "FR",
@@ -210,7 +381,179 @@
         },
         {
           "country": "FR",
+          "image": "2920189524965519"
+        },
+        {
+          "country": "FR",
           "image": "678880747441970"
+        }
+      ]
+    },
+    "fr-road-line-long-dashed-edge": {
+      "count": 110,
+      "examples": [
+        {
+          "country": "FR",
+          "image": "460162975098698"
+        },
+        {
+          "country": "FR",
+          "image": "316121226737446"
+        },
+        {
+          "country": "FR",
+          "image": "182237357092935"
+        },
+        {
+          "country": "FR",
+          "image": "1122684171576269"
+        },
+        {
+          "country": "FR",
+          "image": "203964554652041"
+        },
+        {
+          "country": "FR",
+          "image": "912442772886705"
+        },
+        {
+          "country": "FR",
+          "image": "962966191173690"
+        },
+        {
+          "country": "FR",
+          "image": "3169823483247535"
+        },
+        {
+          "country": "FR",
+          "image": "294343072393679"
+        },
+        {
+          "country": "FR",
+          "image": "312817273698264"
+        },
+        {
+          "country": "FR",
+          "image": "484712619247003"
+        },
+        {
+          "country": "FR",
+          "image": "760430944667326"
+        }
+      ]
+    },
+    "fr-road-line-white-centre": {
+      "count": 68,
+      "examples": [
+        {
+          "country": "IN",
+          "image": "1440638620897836"
+        },
+        {
+          "country": "IN",
+          "image": "1671384267637698"
+        },
+        {
+          "country": "IN",
+          "image": "1413414916772663"
+        },
+        {
+          "country": "IN",
+          "image": "913357438176982"
+        },
+        {
+          "country": "IN",
+          "image": "1418633149489962"
+        },
+        {
+          "country": "IN",
+          "image": "3106972156180646"
+        },
+        {
+          "country": "IN",
+          "image": "1613640186430889"
+        },
+        {
+          "country": "RU",
+          "image": "512420486837130"
+        },
+        {
+          "country": "RU",
+          "image": "168270865125769"
+        },
+        {
+          "country": "RU",
+          "image": "1042005356330421"
+        },
+        {
+          "country": "RU",
+          "image": "197915522156262"
+        },
+        {
+          "country": "RU",
+          "image": "1280390939045751"
+        }
+      ]
+    },
+    "in-kerb-black-yellow": {
+      "count": 65,
+      "examples": [
+        {
+          "country": "IN",
+          "image": "1824737678187051"
+        },
+        {
+          "country": "IN",
+          "image": "929510863057734"
+        },
+        {
+          "country": "IN",
+          "image": "2004464193838571"
+        },
+        {
+          "country": "IN",
+          "image": "1849517409081395"
+        },
+        {
+          "country": "IN",
+          "image": "2761275164243589"
+        },
+        {
+          "country": "IN",
+          "image": "1089372624140208"
+        },
+        {
+          "country": "IN",
+          "image": "851121552284386"
+        },
+        {
+          "country": "IN",
+          "image": "298625338500433"
+        },
+        {
+          "country": "IN",
+          "image": "280709810378264"
+        },
+        {
+          "country": "IN",
+          "image": "818877568981824"
+        },
+        {
+          "country": "IN",
+          "image": "675618353274571"
+        },
+        {
+          "country": "IN",
+          "image": "746242066062369"
+        }
+      ]
+    },
+    "in-milestone-yellow-top": {
+      "count": 1,
+      "examples": [
+        {
+          "country": "IN",
+          "image": "825431953201762"
         }
       ]
     },
@@ -227,40 +570,159 @@
         }
       ]
     },
+    "ru-chevron-white-on-red": {
+      "count": 6,
+      "examples": [
+        {
+          "country": "RU",
+          "image": "876488619880870"
+        },
+        {
+          "country": "RU",
+          "image": "3905002512911601"
+        },
+        {
+          "country": "RU",
+          "image": "777401459642440"
+        },
+        {
+          "country": "RU",
+          "image": "1010278333157707"
+        },
+        {
+          "country": "RU",
+          "image": "371419410806336"
+        },
+        {
+          "country": "RU",
+          "image": "540852306901325"
+        }
+      ]
+    },
     "us-chevron-black-on-yellow": {
-      "count": 14,
+      "count": 65,
       "examples": [
         {
           "country": "BR",
-          "image": "1519868666289699"
+          "image": "3996359157343979"
         },
         {
           "country": "BR",
-          "image": "2018354688799473"
+          "image": "1103761167581530"
+        },
+        {
+          "country": "BR",
+          "image": "1755770565257453"
+        },
+        {
+          "country": "BR",
+          "image": "905767448427301"
+        },
+        {
+          "country": "BR",
+          "image": "942381918041735"
+        },
+        {
+          "country": "BR",
+          "image": "438883305977329"
         },
         {
           "country": "BR",
           "image": "1714782499561584"
         },
         {
-          "country": "BR",
-          "image": "1900884223901889"
+          "country": "IN",
+          "image": "800229819312165"
         },
         {
-          "country": "BR",
-          "image": "1035236755691548"
+          "country": "IN",
+          "image": "1036735355797258"
         },
         {
-          "country": "BR",
-          "image": "1331443275838063"
+          "country": "IN",
+          "image": "1613640186430889"
         },
         {
           "country": "US",
-          "image": "323463070420116"
+          "image": "710286955176518"
         },
         {
           "country": "US",
           "image": "1018750156095242"
+        }
+      ]
+    },
+    "us-road-line-yellow-centre": {
+      "count": 116,
+      "examples": [
+        {
+          "country": "BR",
+          "image": "322241535930050"
+        },
+        {
+          "country": "BR",
+          "image": "5652729668134267"
+        },
+        {
+          "country": "BR",
+          "image": "4023292374403108"
+        },
+        {
+          "country": "US",
+          "image": "1010565571011058"
+        },
+        {
+          "country": "US",
+          "image": "1074621774801021"
+        },
+        {
+          "country": "US",
+          "image": "4256513111335023"
+        },
+        {
+          "country": "US",
+          "image": "182333643772307"
+        },
+        {
+          "country": "US",
+          "image": "994825827719340"
+        },
+        {
+          "country": "US",
+          "image": "224260286170282"
+        },
+        {
+          "country": "US",
+          "image": "473137807298348"
+        },
+        {
+          "country": "US",
+          "image": "1384596089466476"
+        },
+        {
+          "country": "US",
+          "image": "1248218816382981"
+        }
+      ]
+    },
+    "us-utility-pole-yellow-stripes": {
+      "count": 58,
+      "examples": [
+        {
+          "country": "US",
+          "image": "621647710979584"
+        },
+        {
+          "country": "US",
+          "image": "1116643280374930"
+        },
+        {
+          "country": "US",
+          "image": "1111961390896314"
+        },
+        {
+          "country": "US",
+          "image": "1786950058641204"
         },
         {
           "country": "US",
@@ -268,68 +730,31 @@
         },
         {
           "country": "US",
-          "image": "1059511091748019"
-        },
-        {
-          "country": "US",
-          "image": "2170990096426875"
-        },
-        {
-          "country": "US",
-          "image": "1398036514403618"
-        }
-      ]
-    },
-    "us-utility-pole-yellow-stripes": {
-      "count": 25,
-      "examples": [
-        {
-          "country": "BR",
-          "image": "1395140062121519"
-        },
-        {
-          "country": "US",
-          "image": "316847257759673"
-        },
-        {
-          "country": "US",
-          "image": "1018750156095242"
-        },
-        {
-          "country": "US",
-          "image": "209312700778182"
-        },
-        {
-          "country": "US",
-          "image": "221247919403210"
-        },
-        {
-          "country": "US",
           "image": "543385700379671"
         },
         {
           "country": "US",
-          "image": "307745134260433"
+          "image": "1119257121904724"
         },
         {
           "country": "US",
-          "image": "806832756623378"
+          "image": "4274578859301179"
         },
         {
           "country": "US",
-          "image": "482776506278933"
+          "image": "2270905040023713"
         },
         {
           "country": "US",
-          "image": "459519415117853"
+          "image": "722854520627448"
         },
         {
           "country": "US",
-          "image": "519466909226308"
+          "image": "1441795780577932"
         },
         {
           "country": "US",
-          "image": "1032278230641688"
+          "image": "1057314723203991"
         }
       ]
     }

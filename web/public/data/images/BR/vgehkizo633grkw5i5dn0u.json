@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "sequence": "vgehkizo633grkw5i5dn0u",
+  "images": [
+    {
+      "id": "269094681587960",
+      "lat": -25.593187,
+      "lon": -48.911331,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "502586174433493",
+      "lat": -25.5932,
+      "lon": -48.911262,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1195169350919380",
+      "lat": -25.593212,
+      "lon": -48.911194,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "283985160052968",
+      "lat": -25.593229,
+      "lon": -48.91111,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

@@ -36,6 +36,18 @@
       "label": "Chevron sign",
       "overlay_colour": "#22d3ee",
       "scene": false
+    },
+    {
+      "id": "road-line",
+      "label": "Road lines",
+      "overlay_colour": "#facc15",
+      "scene": true
+    },
+    {
+      "id": "kerb",
+      "label": "Painted kerb",
+      "overlay_colour": "#ef4444",
+      "scene": false
     }
   ],
   "clues": [
@@ -128,6 +140,18 @@
           "mapillary_image_id": "150367374301653",
           "creator": "MuitoAlemdasFronteiras",
           "captured_at": "2022-08-25"
+        },
+        {
+          "file": "br-sign-back-black/07.jpg",
+          "mapillary_image_id": "947366257321845",
+          "creator": "ANTT",
+          "captured_at": "2024-12-16"
+        },
+        {
+          "file": "br-sign-back-black/08.jpg",
+          "mapillary_image_id": "1245831186719170",
+          "creator": "ANTT",
+          "captured_at": "2024-12-16"
         }
       ],
       "sources": [
@@ -165,6 +189,38 @@
         "fr-utility-pole-concrete-ladder"
       ],
       "tell_apart": "The slots go right through the pole. Chile's similar poles have only one or two large openings at the base, Argentina's are A-shaped, and French ones have shallow indents.",
+      "references": [
+        {
+          "file": "br-utility-pole-concrete-ladder/01.jpg",
+          "mapillary_image_id": "3218084291829596",
+          "creator": "Kaart_Local",
+          "captured_at": "2023-10-09"
+        },
+        {
+          "file": "br-utility-pole-concrete-ladder/02.jpg",
+          "mapillary_image_id": "1556588331540258",
+          "creator": "Kaart_Local",
+          "captured_at": "2023-10-09"
+        },
+        {
+          "file": "br-utility-pole-concrete-ladder/03.jpg",
+          "mapillary_image_id": "905303314547007",
+          "creator": "Kaart_Local",
+          "captured_at": "2023-09-27"
+        },
+        {
+          "file": "br-utility-pole-concrete-ladder/04.jpg",
+          "mapillary_image_id": "1849680472179280",
+          "creator": "Kaart_Local",
+          "captured_at": "2023-10-11"
+        },
+        {
+          "file": "br-utility-pole-concrete-ladder/05.jpg",
+          "mapillary_image_id": "793973467017794",
+          "creator": "georgenqueiroz",
+          "captured_at": "2025-12-21"
+        }
+      ],
       "sources": [
         {
           "title": "Geometas: poles",
@@ -310,6 +366,12 @@
           "mapillary_image_id": "304063904566577",
           "creator": "thepriben",
           "captured_at": "2019-12-29"
+        },
+        {
+          "file": "fr-bollard-red-band/07.jpg",
+          "mapillary_image_id": "391478588649299",
+          "creator": "mprins",
+          "captured_at": "2020-07-16"
         }
       ],
       "sources": [
@@ -346,6 +408,26 @@
         "fr-bollard-red-band"
       ],
       "tell_apart": "The whole top is red, with no white head above it. Metal posts with a red roof and a plate mark buried power lines, not bends.",
+      "references": [
+        {
+          "file": "fr-bollard-red-head/01.jpg",
+          "mapillary_image_id": "1376802516033956",
+          "creator": "bernardvoyageur",
+          "captured_at": "2019-11-12"
+        },
+        {
+          "file": "fr-bollard-red-head/02.jpg",
+          "mapillary_image_id": "689722402179792",
+          "creator": "pyrog",
+          "captured_at": "2022-03-15"
+        },
+        {
+          "file": "fr-bollard-red-head/03.jpg",
+          "mapillary_image_id": "1210665536107075",
+          "creator": "tanonin",
+          "captured_at": "2021-07-19"
+        }
+      ],
       "sources": [
         {
           "title": "Legifrance: road sign instruction, roadside posts",
@@ -409,6 +491,26 @@
         "fr-bollard-grey-collar"
       ],
       "tell_apart": "Look at the band. Here it is black and slanted. Swiss posts have a level band, Belgian posts have no band, and Spanish posts are wedges with a yellow-orange reflector.",
+      "references": [
+        {
+          "file": "fr-bollard-white-black-band/01.jpg",
+          "mapillary_image_id": "374231600738864",
+          "creator": "bernardvoyageur",
+          "captured_at": "2019-11-12"
+        },
+        {
+          "file": "fr-bollard-white-black-band/02.jpg",
+          "mapillary_image_id": "4557294374286463",
+          "creator": "globeur",
+          "captured_at": "2019-01-03"
+        },
+        {
+          "file": "fr-bollard-white-black-band/03.jpg",
+          "mapillary_image_id": "958404374935241",
+          "creator": "joostjakob",
+          "captured_at": "2020-06-29"
+        }
+      ],
       "sources": [
         {
           "title": "Legifrance: road sign instruction, roadside posts",
@@ -461,6 +563,24 @@
           "mapillary_image_id": "294251239014355",
           "creator": "jitenshaniko",
           "captured_at": "2019-08-16"
+        },
+        {
+          "file": "fr-chevron-white-on-blue/03.jpg",
+          "mapillary_image_id": "852598155675490",
+          "creator": "bernardvoyageur",
+          "captured_at": "2019-11-12"
+        },
+        {
+          "file": "fr-chevron-white-on-blue/04.jpg",
+          "mapillary_image_id": "233909811828659",
+          "creator": "globeur",
+          "captured_at": "2019-01-03"
+        },
+        {
+          "file": "fr-chevron-white-on-blue/05.jpg",
+          "mapillary_image_id": "1815312008635486",
+          "creator": "joostjakob",
+          "captured_at": "2020-06-29"
         }
       ],
       "sources": [
@@ -556,6 +676,12 @@
           "mapillary_image_id": "678880747441970",
           "creator": "eric_s",
           "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-kilometre-marker-yellow-top/04.jpg",
+          "mapillary_image_id": "2920189524965519",
+          "creator": "jerome_pietri",
+          "captured_at": "2018-08-10"
         }
       ],
       "sources": [
@@ -566,6 +692,213 @@
         {
           "title": "Plonk It: France",
           "url": "https://www.plonkit.net/france"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-road-line-long-dashed-edge",
+      "category": "road-line",
+      "title": "Dashed white edge line",
+      "visual": {
+        "description": "A country road with a white edge line broken into short dashes with slightly longer gaps between them",
+        "features": [
+          "white edge line",
+          "broken into dashes",
+          "dashes about as long as the gaps"
+        ]
+      },
+      "signifies": "On ordinary French roads the edge line is dashed, about 3 metres of paint then 3.5 metres of gap. Most other countries draw a solid edge line.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-road-line-white-centre"
+      ],
+      "tell_apart": "Narrow French lanes often have no edge line at all. Russian roads sometimes have dashed edge lines too, with longer dashes.",
+      "references": [
+        {
+          "file": "fr-road-line-long-dashed-edge/01.jpg",
+          "mapillary_image_id": "392214541829344",
+          "creator": "thepriben",
+          "captured_at": "2018-12-29"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/02.jpg",
+          "mapillary_image_id": "729080737787418",
+          "creator": "hamlet",
+          "captured_at": "2015-08-20"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/03.jpg",
+          "mapillary_image_id": "515175649499593",
+          "creator": "thepriben",
+          "captured_at": "2019-12-29"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/04.jpg",
+          "mapillary_image_id": "1385545391993983",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/05.jpg",
+          "mapillary_image_id": "996541288589155",
+          "creator": "mprins",
+          "captured_at": "2024-07-18"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/06.jpg",
+          "mapillary_image_id": "206716104405196",
+          "creator": "pgiraud",
+          "captured_at": "2018-07-01"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/07.jpg",
+          "mapillary_image_id": "1122684171576269",
+          "creator": "jitenshaniko",
+          "captured_at": "2019-08-16"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/08.jpg",
+          "mapillary_image_id": "3528248057279745",
+          "creator": "operon85",
+          "captured_at": "2015-07-20"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/09.jpg",
+          "mapillary_image_id": "466575851084086",
+          "creator": "tanonin",
+          "captured_at": "2020-08-29"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/10.jpg",
+          "mapillary_image_id": "1249252972180550",
+          "creator": "tanonin",
+          "captured_at": "2021-07-19"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/11.jpg",
+          "mapillary_image_id": "155603703241815",
+          "creator": "bernardvoyageur",
+          "captured_at": "2019-11-12"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/12.jpg",
+          "mapillary_image_id": "760817437948683",
+          "creator": "joostjakob",
+          "captured_at": "2020-06-29"
+        },
+        {
+          "file": "fr-road-line-long-dashed-edge/13.jpg",
+          "mapillary_image_id": "484712619247003",
+          "creator": "jerome_pietri",
+          "captured_at": "2018-08-10"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vroomvroom: the edge line",
+          "url": "https://www.vroomvroom.fr/code/cours/signalisation/marquage-sol/ligne-rive"
+        },
+        {
+          "title": "Instruction interministérielle sur la signalisation routière, part 7: markings",
+          "url": "https://equipementsdelaroute.cerema.fr/IMG/pdf/iisr_7epartie_vc_20250404.pdf"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "fr-road-line-white-centre",
+      "category": "road-line",
+      "title": "All-white road lines",
+      "visual": {
+        "description": "A paved road whose centre line and edge lines are all painted white",
+        "features": [
+          "white centre line",
+          "white edge lines",
+          "no yellow"
+        ]
+      },
+      "signifies": "France and Russia paint their permanent lines white; yellow is kept for temporary works or no-parking marks. India's rural highways have white centre lines too. White lines alone rule out the Americas rather than naming one country.",
+      "regions": [
+        {
+          "country": "FR",
+          "strength": "typical"
+        },
+        {
+          "country": "RU",
+          "strength": "typical"
+        },
+        {
+          "country": "IN",
+          "strength": "also-seen"
+        }
+      ],
+      "lookalikes": [
+        "us-road-line-yellow-centre",
+        "fr-road-line-long-dashed-edge"
+      ],
+      "tell_apart": "In France look for the edge line: short dashes with gaps a little longer than the dashes.",
+      "references": [
+        {
+          "file": "fr-road-line-white-centre/01.jpg",
+          "mapillary_image_id": "473799403908959",
+          "creator": "a525ao37",
+          "captured_at": "2020-08-27"
+        },
+        {
+          "file": "fr-road-line-white-centre/02.jpg",
+          "mapillary_image_id": "1195800997535875",
+          "creator": "helenv",
+          "captured_at": "2016-11-19"
+        },
+        {
+          "file": "fr-road-line-white-centre/03.jpg",
+          "mapillary_image_id": "1424209141249734",
+          "creator": "stephanep",
+          "captured_at": "2017-07-27"
+        },
+        {
+          "file": "fr-road-line-white-centre/04.jpg",
+          "mapillary_image_id": "26523562433922733",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        },
+        {
+          "file": "fr-road-line-white-centre/05.jpg",
+          "mapillary_image_id": "1224829684849485",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-road-line-white-centre/06.jpg",
+          "mapillary_image_id": "307266638498866",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        },
+        {
+          "file": "fr-road-line-white-centre/07.jpg",
+          "mapillary_image_id": "678880747441970",
+          "creator": "eric_s",
+          "captured_at": "2023-08-10"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Instruction interministérielle sur la signalisation routière, part 7: markings",
+          "url": "https://equipementsdelaroute.cerema.fr/IMG/pdf/iisr_7epartie_vc_20250404.pdf"
+        },
+        {
+          "title": "Russian traffic rules, appendix 2: road markings",
+          "url": "https://pddmaster.ru/documents/pdd/pr-2-1-pdd"
+        },
+        {
+          "title": "GeoTips: Europe",
+          "url": "https://geotips.net/europe/"
         }
       ],
       "status": "draft"
@@ -687,6 +1020,83 @@
         {
           "title": "IRC:79-2019, road delineators",
           "url": "https://law.resource.org/pub/in/bis/irc/irc.gov.in.079.2019.pdf"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "in-kerb-black-yellow",
+      "category": "kerb",
+      "title": "Black and yellow striped kerb",
+      "visual": {
+        "description": "A concrete kerb or median edge painted in alternating black and yellow blocks",
+        "features": [
+          "black and yellow blocks",
+          "along a kerb or median"
+        ]
+      },
+      "signifies": "Indian towns and highways paint kerbs, medians and traffic islands in alternating black and yellow blocks so they show up at night. Of the countries here, only India does this widely.",
+      "regions": [
+        {
+          "country": "IN",
+          "strength": "typical"
+        }
+      ],
+      "tell_apart": "Black and white kerbs are used in many countries and are not this clue. Look for yellow, not white, between the black blocks.",
+      "references": [
+        {
+          "file": "in-kerb-black-yellow/01.jpg",
+          "mapillary_image_id": "1293041526039586",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        },
+        {
+          "file": "in-kerb-black-yellow/02.jpg",
+          "mapillary_image_id": "1262337315331548",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        },
+        {
+          "file": "in-kerb-black-yellow/03.jpg",
+          "mapillary_image_id": "778953874993571",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        },
+        {
+          "file": "in-kerb-black-yellow/04.jpg",
+          "mapillary_image_id": "3130339717157562",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        },
+        {
+          "file": "in-kerb-black-yellow/05.jpg",
+          "mapillary_image_id": "1207569558122329",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        },
+        {
+          "file": "in-kerb-black-yellow/06.jpg",
+          "mapillary_image_id": "1118327490430922",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        },
+        {
+          "file": "in-kerb-black-yellow/07.jpg",
+          "mapillary_image_id": "1470029631994837",
+          "creator": "Amol_Pawar",
+          "captured_at": "2026-11-03"
+        },
+        {
+          "file": "in-kerb-black-yellow/08.jpg",
+          "mapillary_image_id": "1685136108363326",
+          "creator": "roadroid",
+          "captured_at": "2017-05-25"
+        }
+      ],
+      "sources": [
+        {
+          "title": "GeoGuide: India",
+          "url": "https://geo-guide.vercel.app/countries/IND"
         }
       ],
       "status": "draft"
@@ -814,6 +1224,14 @@
         "fr-kilometre-marker-yellow-top"
       ],
       "tell_apart": "Check the colour of the top: yellow for National Highways, green for State Highways. French departmental markers also have yellow tops, but they show only a road number starting with D. Indian stones name the next town in Hindi or the local script, with Western digits.",
+      "references": [
+        {
+          "file": "in-milestone-yellow-top/01.jpg",
+          "mapillary_image_id": "825431953201762",
+          "creator": "Absawant",
+          "captured_at": "2026-03-24"
+        }
+      ],
       "sources": [
         {
           "title": "Road furniture, after the IRC:8 code",
@@ -1047,6 +1465,26 @@
         "us-chevron-black-on-yellow"
       ],
       "tell_apart": "Kazakhstan mostly uses black on yellow, except where a road ends at a T-junction.",
+      "references": [
+        {
+          "file": "ru-chevron-white-on-red/01.jpg",
+          "mapillary_image_id": "1010278333157707",
+          "creator": "petunder",
+          "captured_at": "2020-03-26"
+        },
+        {
+          "file": "ru-chevron-white-on-red/02.jpg",
+          "mapillary_image_id": "3905002512911601",
+          "creator": "petunder",
+          "captured_at": "2020-03-26"
+        },
+        {
+          "file": "ru-chevron-white-on-red/03.jpg",
+          "mapillary_image_id": "540852306901325",
+          "creator": "betajib",
+          "captured_at": "2018-04-05"
+        }
+      ],
       "sources": [
         {
           "title": "GOST R 52290-2004, road signs",
@@ -1153,6 +1591,30 @@
           "mapillary_image_id": "879540240004948",
           "creator": "marker_geo",
           "captured_at": "2023-11-05"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/05.jpg",
+          "mapillary_image_id": "1847329489174909",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-21"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/06.jpg",
+          "mapillary_image_id": "760563426456167",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-21"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/07.jpg",
+          "mapillary_image_id": "942381918041735",
+          "creator": "ANTT",
+          "captured_at": "2025-02-18"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/08.jpg",
+          "mapillary_image_id": "1394251612661475",
+          "creator": "BhavinShah",
+          "captured_at": "2026-08-08"
         }
       ],
       "sources": [
@@ -1167,6 +1629,111 @@
         {
           "title": "GeoCoach: chevrons",
           "url": "https://www.geocoach.me/theory/meta/chevron"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "us-road-line-yellow-centre",
+      "category": "road-line",
+      "title": "Yellow centre line, white edge lines",
+      "visual": {
+        "description": "A paved road with a yellow line, often doubled, down its middle and white lines along its edges",
+        "features": [
+          "yellow centre line",
+          "often double",
+          "white edge lines"
+        ]
+      },
+      "signifies": "Yellow separates traffic going opposite ways, white marks the edge and lanes going the same way. On a divided highway the yellow line moves to the left edge, next to the median. Both the United States and Brazil write this into their national marking rules, so it points to the Americas and rules out Europe, Russia and most of India.",
+      "regions": [
+        {
+          "country": "US",
+          "strength": "typical"
+        },
+        {
+          "country": "BR",
+          "strength": "typical"
+        }
+      ],
+      "lookalikes": [
+        "fr-road-line-white-centre"
+      ],
+      "tell_apart": "Argentina, Canada and Mexico also use yellow centre lines. Delhi and some Indian city streets have yellow centre lines too, with yellow kerbs and edges.",
+      "references": [
+        {
+          "file": "us-road-line-yellow-centre/01.jpg",
+          "mapillary_image_id": "372354397487727",
+          "creator": "marker_geo",
+          "captured_at": "2017-10-18"
+        },
+        {
+          "file": "us-road-line-yellow-centre/02.jpg",
+          "mapillary_image_id": "1815851728861841",
+          "creator": "marker_geo",
+          "captured_at": "2023-11-05"
+        },
+        {
+          "file": "us-road-line-yellow-centre/03.jpg",
+          "mapillary_image_id": "527155264995961",
+          "creator": "marker_geo",
+          "captured_at": "2017-11-19"
+        },
+        {
+          "file": "us-road-line-yellow-centre/04.jpg",
+          "mapillary_image_id": "473137807298348",
+          "creator": "marker_geo",
+          "captured_at": "2017-11-19"
+        },
+        {
+          "file": "us-road-line-yellow-centre/05.jpg",
+          "mapillary_image_id": "1469141990752042",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-28"
+        },
+        {
+          "file": "us-road-line-yellow-centre/06.jpg",
+          "mapillary_image_id": "1098903602339063",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-17"
+        },
+        {
+          "file": "us-road-line-yellow-centre/07.jpg",
+          "mapillary_image_id": "2939861059592065",
+          "creator": "projevias",
+          "captured_at": "2021-02-01"
+        },
+        {
+          "file": "us-road-line-yellow-centre/08.jpg",
+          "mapillary_image_id": "2624907631139805",
+          "creator": "projevias",
+          "captured_at": "2021-02-01"
+        },
+        {
+          "file": "us-road-line-yellow-centre/09.jpg",
+          "mapillary_image_id": "281698900349883",
+          "creator": "valdo16jr",
+          "captured_at": "2019-07-15"
+        },
+        {
+          "file": "us-road-line-yellow-centre/10.jpg",
+          "mapillary_image_id": "297665331897629",
+          "creator": "valdo16jr",
+          "captured_at": "2019-07-22"
+        }
+      ],
+      "sources": [
+        {
+          "title": "MUTCD, chapter 3B: pavement and kerb markings",
+          "url": "https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm"
+        },
+        {
+          "title": "CONTRAN road sign manual, volume IV: road markings",
+          "url": "https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/microsoft-word-04-mbst-vol-iv-sinaliza_347_343o-horizontal_f.pdf"
+        },
+        {
+          "title": "GeoTips: North America",
+          "url": "https://geotips.net/north-america/"
         }
       ],
       "status": "draft"
@@ -1216,6 +1783,36 @@
           "mapillary_image_id": "4192442904151033",
           "creator": "marker_geo",
           "captured_at": "2017-10-18"
+        },
+        {
+          "file": "us-utility-pole-yellow-stripes/04.jpg",
+          "mapillary_image_id": "1090813819698196",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-21"
+        },
+        {
+          "file": "us-utility-pole-yellow-stripes/05.jpg",
+          "mapillary_image_id": "722854520627448",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-21"
+        },
+        {
+          "file": "us-utility-pole-yellow-stripes/06.jpg",
+          "mapillary_image_id": "768125995606209",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-21"
+        },
+        {
+          "file": "us-utility-pole-yellow-stripes/07.jpg",
+          "mapillary_image_id": "1786950058641204",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-18"
+        },
+        {
+          "file": "us-utility-pole-yellow-stripes/08.jpg",
+          "mapillary_image_id": "1828598061421119",
+          "creator": "marker_geo",
+          "captured_at": "2025-07-28"
         }
       ],
       "sources": [

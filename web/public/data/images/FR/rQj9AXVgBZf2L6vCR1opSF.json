@@ -1,0 +1,4649 @@
+{
+  "schema_version": 1,
+  "sequence": "rQj9AXVgBZf2L6vCR1opSF",
+  "images": [
+    {
+      "id": "1070025807166330",
+      "lat": 46.791316,
+      "lon": 6.006592,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.134,
+                0.4294
+              ],
+              [
+                0.137,
+                0.3325
+              ],
+              [
+                0.1426,
+                0.3306
+              ],
+              [
+                0.1431,
+                0.3333
+              ],
+              [
+                0.1399,
+                0.3342
+              ],
+              [
+                0.1375,
+                0.4231
+              ],
+              [
+                0.1379,
+                0.584
+              ],
+              [
+                0.1345,
+                0.583
+              ],
+              [
+                0.134,
+                0.5725
+              ],
+              [
+                0.134,
+                0.4294
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2366,
+                0.4773
+              ],
+              [
+                0.239,
+                0.5459
+              ],
+              [
+                0.2366,
+                0.4773
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.2,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2676,
+                0.5049
+              ],
+              [
+                0.2686,
+                0.5386
+              ],
+              [
+                0.2676,
+                0.5049
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2744,
+                0.5112
+              ],
+              [
+                0.2771,
+                0.5386
+              ],
+              [
+                0.2744,
+                0.5112
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.281,
+                0.5352
+              ],
+              [
+                0.2825,
+                0.5164
+              ],
+              [
+                0.281,
+                0.5352
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.16,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2844,
+                0.5039
+              ],
+              [
+                0.2866,
+                0.5032
+              ],
+              [
+                0.2871,
+                0.5298
+              ],
+              [
+                0.2844,
+                0.5039
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1210665536107075",
+      "lat": 46.791148,
+      "lon": 6.006658,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1226,
+                0.5076
+              ],
+              [
+                0.125,
+                0.5076
+              ],
+              [
+                0.1265,
+                0.5156
+              ],
+              [
+                0.125,
+                0.5396
+              ],
+              [
+                0.1206,
+                0.5129
+              ],
+              [
+                0.1226,
+                0.5076
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.41
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2256,
+                0.4517
+              ],
+              [
+                0.2285,
+                0.4541
+              ],
+              [
+                0.23,
+                0.5591
+              ],
+              [
+                0.2275,
+                0.551
+              ],
+              [
+                0.2256,
+                0.4517
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.29,
+                0.4968
+              ],
+              [
+                0.2905,
+                0.4934
+              ],
+              [
+                0.292,
+                0.4951
+              ],
+              [
+                0.292,
+                0.5369
+              ],
+              [
+                0.29,
+                0.4968
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.738,
+              0.525,
+              0.7771,
+              0.8574
+            ]
+          },
+          "clue": "fr-bollard-red-head",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "362501405575863",
+      "lat": 46.790984,
+      "lon": 6.006738,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1201,
+                0.4204
+              ],
+              [
+                0.1206,
+                0.385
+              ],
+              [
+                0.1245,
+                0.3733
+              ],
+              [
+                0.1255,
+                0.5991
+              ],
+              [
+                0.1221,
+                0.5974
+              ],
+              [
+                0.1216,
+                0.5884
+              ],
+              [
+                0.1201,
+                0.4204
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1265,
+                0.5271
+              ],
+              [
+                0.1255,
+                0.5039
+              ],
+              [
+                0.1294,
+                0.5049
+              ],
+              [
+                0.1306,
+                0.5103
+              ],
+              [
+                0.1294,
+                0.5308
+              ],
+              [
+                0.1326,
+                0.5574
+              ],
+              [
+                0.1265,
+                0.5271
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2871,
+                0.4844
+              ],
+              [
+                0.2896,
+                0.4863
+              ],
+              [
+                0.2891,
+                0.5439
+              ],
+              [
+                0.2871,
+                0.4844
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3296,
+                0.4978
+              ],
+              [
+                0.3325,
+                0.5234
+              ],
+              [
+                0.3296,
+                0.4978
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "288915892822912",
+      "lat": 46.790821,
+      "lon": 6.006818,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1155,
+                0.5271
+              ],
+              [
+                0.1145,
+                0.5005
+              ],
+              [
+                0.1189,
+                0.5012
+              ],
+              [
+                0.1206,
+                0.5076
+              ],
+              [
+                0.1201,
+                0.5439
+              ],
+              [
+                0.1169,
+                0.5459
+              ],
+              [
+                0.1155,
+                0.5271
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.32
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2566,
+                0.4729
+              ],
+              [
+                0.259,
+                0.4631
+              ],
+              [
+                0.259,
+                0.5483
+              ],
+              [
+                0.2566,
+                0.5449
+              ],
+              [
+                0.2566,
+                0.4729
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2976,
+                0.5022
+              ],
+              [
+                0.2976,
+                0.4978
+              ],
+              [
+                0.2996,
+                0.5012
+              ],
+              [
+                0.3015,
+                0.5369
+              ],
+              [
+                0.2976,
+                0.5022
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.325,
+                0.4897
+              ],
+              [
+                0.3269,
+                0.521
+              ],
+              [
+                0.325,
+                0.4897
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "1249252972180550",
+      "lat": 46.790651,
+      "lon": 6.0069,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0996,
+                0.5459
+              ],
+              [
+                0.1021,
+                0.5715
+              ],
+              [
+                0.0996,
+                0.5459
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1135,
+                0.5032
+              ],
+              [
+                0.114,
+                0.4961
+              ],
+              [
+                0.1179,
+                0.4961
+              ],
+              [
+                0.1189,
+                0.5422
+              ],
+              [
+                0.115,
+                0.5413
+              ],
+              [
+                0.1135,
+                0.5032
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1885,
+                0.5334
+              ],
+              [
+                0.1904,
+                0.3999
+              ],
+              [
+                0.197,
+                0.4009
+              ],
+              [
+                0.197,
+                0.4045
+              ],
+              [
+                0.1931,
+                0.4507
+              ],
+              [
+                0.1919,
+                0.5823
+              ],
+              [
+                0.1895,
+                0.583
+              ],
+              [
+                0.1885,
+                0.5786
+              ],
+              [
+                0.1885,
+                0.5334
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.291,
+                0.488
+              ],
+              [
+                0.291,
+                0.4844
+              ],
+              [
+                0.293,
+                0.4854
+              ],
+              [
+                0.2964,
+                0.5369
+              ],
+              [
+                0.291,
+                0.488
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "3169823483247535",
+      "lat": 46.790494,
+      "lon": 6.006976,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.103,
+                0.4988
+              ],
+              [
+                0.1074,
+                0.4995
+              ],
+              [
+                0.1084,
+                0.5085
+              ],
+              [
+                0.1084,
+                0.5449
+              ],
+              [
+                0.104,
+                0.5459
+              ],
+              [
+                0.103,
+                0.4988
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2644,
+                0.4712
+              ],
+              [
+                0.2661,
+                0.4692
+              ],
+              [
+                0.2671,
+                0.4746
+              ],
+              [
+                0.2715,
+                0.5459
+              ],
+              [
+                0.2644,
+                0.4712
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3064,
+                0.5308
+              ],
+              [
+                0.3086,
+                0.4941
+              ],
+              [
+                0.312,
+                0.5298
+              ],
+              [
+                0.3091,
+                0.5066
+              ],
+              [
+                0.3064,
+                0.5308
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3264,
+                0.4844
+              ],
+              [
+                0.3269,
+                0.4773
+              ],
+              [
+                0.3286,
+                0.4844
+              ],
+              [
+                0.3296,
+                0.5164
+              ],
+              [
+                0.3264,
+                0.4844
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "289789702750702",
+      "lat": 46.790341,
+      "lon": 6.00705,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.05,
+                0.5662
+              ],
+              [
+                0.0525,
+                0.5938
+              ],
+              [
+                0.05,
+                0.5662
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.19,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0916,
+                0.52
+              ],
+              [
+                0.0911,
+                0.5076
+              ],
+              [
+                0.0959,
+                0.5066
+              ],
+              [
+                0.0969,
+                0.5564
+              ],
+              [
+                0.0935,
+                0.5493
+              ],
+              [
+                0.0916,
+                0.52
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.34
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2065,
+                0.4517
+              ],
+              [
+                0.209,
+                0.4568
+              ],
+              [
+                0.2166,
+                0.5681
+              ],
+              [
+                0.2141,
+                0.5662
+              ],
+              [
+                0.2124,
+                0.5493
+              ],
+              [
+                0.2065,
+                0.4517
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2925,
+                0.521
+              ],
+              [
+                0.2959,
+                0.4951
+              ],
+              [
+                0.2986,
+                0.5396
+              ],
+              [
+                0.2949,
+                0.5103
+              ],
+              [
+                0.2925,
+                0.5405
+              ],
+              [
+                0.2925,
+                0.521
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.321,
+                0.4836
+              ],
+              [
+                0.3235,
+                0.4817
+              ],
+              [
+                0.3235,
+                0.519
+              ],
+              [
+                0.321,
+                0.4836
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.31
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "3003535073217618",
+      "lat": 46.790176,
+      "lon": 6.007508,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0234,
+                0.5581
+              ],
+              [
+                0.0254,
+                0.5857
+              ],
+              [
+                0.0234,
+                0.5581
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.2,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0825,
+                0.5049
+              ],
+              [
+                0.083,
+                0.4988
+              ],
+              [
+                0.085,
+                0.5005
+              ],
+              [
+                0.0874,
+                0.4978
+              ],
+              [
+                0.0901,
+                0.5093
+              ],
+              [
+                0.0896,
+                0.5459
+              ],
+              [
+                0.0859,
+                0.5493
+              ],
+              [
+                0.0825,
+                0.5049
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2729,
+                0.5334
+              ],
+              [
+                0.2771,
+                0.4817
+              ],
+              [
+                0.2825,
+                0.5422
+              ],
+              [
+                0.28,
+                0.5405
+              ],
+              [
+                0.2771,
+                0.5005
+              ],
+              [
+                0.2749,
+                0.5413
+              ],
+              [
+                0.2729,
+                0.5449
+              ],
+              [
+                0.2729,
+                0.5334
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3201,
+                0.4817
+              ],
+              [
+                0.3206,
+                0.4746
+              ],
+              [
+                0.3225,
+                0.4756
+              ],
+              [
+                0.324,
+                0.5173
+              ],
+              [
+                0.3201,
+                0.4817
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "623308715720591",
+      "lat": 46.790016,
+      "lon": 6.007638,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0701,
+                0.5112
+              ],
+              [
+                0.071,
+                0.5039
+              ],
+              [
+                0.075,
+                0.5032
+              ],
+              [
+                0.0779,
+                0.5137
+              ],
+              [
+                0.0791,
+                0.5564
+              ],
+              [
+                0.073,
+                0.5581
+              ],
+              [
+                0.0701,
+                0.5112
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2285,
+                0.521
+              ],
+              [
+                0.23,
+                0.4961
+              ],
+              [
+                0.2319,
+                0.52
+              ],
+              [
+                0.2271,
+                0.5681
+              ],
+              [
+                0.2285,
+                0.521
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.19,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2305,
+                0.4961
+              ],
+              [
+                0.231,
+                0.4641
+              ],
+              [
+                0.2361,
+                0.4648
+              ],
+              [
+                0.2395,
+                0.5681
+              ],
+              [
+                0.2339,
+                0.4941
+              ],
+              [
+                0.231,
+                0.5164
+              ],
+              [
+                0.2305,
+                0.4961
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.39
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3125,
+                0.512
+              ],
+              [
+                0.314,
+                0.4924
+              ],
+              [
+                0.3149,
+                0.5217
+              ],
+              [
+                0.3125,
+                0.5234
+              ],
+              [
+                0.3125,
+                0.512
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.17,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.314,
+                0.48
+              ],
+              [
+                0.3164,
+                0.4739
+              ],
+              [
+                0.3181,
+                0.4988
+              ],
+              [
+                0.3191,
+                0.521
+              ],
+              [
+                0.3164,
+                0.5227
+              ],
+              [
+                0.314,
+                0.48
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "390145536033546",
+      "lat": 46.789856,
+      "lon": 6.007768,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0587,
+              0.3873,
+              0.0814,
+              0.5755
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.38
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0605,
+                0.5547
+              ],
+              [
+                0.0674,
+                0.4268
+              ],
+              [
+                0.072,
+                0.4089
+              ],
+              [
+                0.0659,
+                0.5662
+              ],
+              [
+                0.0605,
+                0.5725
+              ],
+              [
+                0.0605,
+                0.5547
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.072,
+                0.3823
+              ],
+              [
+                0.0779,
+                0.3823
+              ],
+              [
+                0.0774,
+                0.4614
+              ],
+              [
+                0.0811,
+                0.5413
+              ],
+              [
+                0.0791,
+                0.5574
+              ],
+              [
+                0.0759,
+                0.5574
+              ],
+              [
+                0.0745,
+                0.5298
+              ],
+              [
+                0.072,
+                0.3823
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3035,
+                0.5066
+              ],
+              [
+                0.3054,
+                0.4924
+              ],
+              [
+                0.3049,
+                0.5378
+              ],
+              [
+                0.3035,
+                0.5066
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3064,
+                0.5183
+              ],
+              [
+                0.3059,
+                0.5049
+              ],
+              [
+                0.3081,
+                0.5059
+              ],
+              [
+                0.3096,
+                0.5342
+              ],
+              [
+                0.3064,
+                0.5183
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3076,
+                0.4739
+              ],
+              [
+                0.3101,
+                0.4712
+              ],
+              [
+                0.313,
+                0.5334
+              ],
+              [
+                0.3101,
+                0.5281
+              ],
+              [
+                0.3076,
+                0.4739
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3186,
+                0.5244
+              ],
+              [
+                0.3174,
+                0.5059
+              ],
+              [
+                0.3186,
+                0.5244
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.14,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d9",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.323,
+                0.5022
+              ],
+              [
+                0.325,
+                0.5254
+              ],
+              [
+                0.323,
+                0.5022
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "1059261998182107",
+      "lat": 46.78972,
+      "lon": 6.007857,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2219,
+                0.4692
+              ],
+              [
+                0.2246,
+                0.4719
+              ],
+              [
+                0.2361,
+                0.5378
+              ],
+              [
+                0.2385,
+                0.5645
+              ],
+              [
+                0.2219,
+                0.4692
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.293,
+                0.5369
+              ],
+              [
+                0.2939,
+                0.4836
+              ],
+              [
+                0.293,
+                0.5369
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2949,
+                0.4995
+              ],
+              [
+                0.2959,
+                0.4888
+              ],
+              [
+                0.3,
+                0.5396
+              ],
+              [
+                0.2949,
+                0.4995
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3015,
+                0.4631
+              ],
+              [
+                0.3044,
+                0.4622
+              ],
+              [
+                0.3059,
+                0.5359
+              ],
+              [
+                0.3015,
+                0.4631
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.303,
+                0.4968
+              ],
+              [
+                0.3044,
+                0.5352
+              ],
+              [
+                0.303,
+                0.4968
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3125,
+                0.5066
+              ],
+              [
+                0.3149,
+                0.5281
+              ],
+              [
+                0.3125,
+                0.5066
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.14,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.322,
+                0.5164
+              ],
+              [
+                0.3215,
+                0.5039
+              ],
+              [
+                0.322,
+                0.5164
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.15,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3269,
+                0.5164
+              ],
+              [
+                0.3279,
+                0.5059
+              ],
+              [
+                0.3286,
+                0.5234
+              ],
+              [
+                0.3269,
+                0.5164
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.19,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d9",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4824,
+                0.448
+              ],
+              [
+                0.4819,
+                0.4294
+              ],
+              [
+                0.4866,
+                0.4258
+              ],
+              [
+                0.4885,
+                0.4587
+              ],
+              [
+                0.4824,
+                0.448
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "913613002919639",
+      "lat": 46.789533,
+      "lon": 6.00799,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0354,
+                0.52
+              ],
+              [
+                0.0371,
+                0.5059
+              ],
+              [
+                0.0391,
+                0.5085
+              ],
+              [
+                0.0425,
+                0.5066
+              ],
+              [
+                0.0444,
+                0.5164
+              ],
+              [
+                0.0449,
+                0.5635
+              ],
+              [
+                0.042,
+                0.5671
+              ],
+              [
+                0.0381,
+                0.5645
+              ],
+              [
+                0.0354,
+                0.52
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.43,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.43
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.075,
+                0.4089
+              ],
+              [
+                0.0779,
+                0.4072
+              ],
+              [
+                0.0796,
+                0.4133
+              ],
+              [
+                0.0884,
+                0.4951
+              ],
+              [
+                0.1101,
+                0.6338
+              ],
+              [
+                0.1089,
+                0.6445
+              ],
+              [
+                0.105,
+                0.6365
+              ],
+              [
+                0.0925,
+                0.5581
+              ],
+              [
+                0.075,
+                0.4089
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2786,
+                0.4915
+              ],
+              [
+                0.2805,
+                0.4729
+              ],
+              [
+                0.2876,
+                0.5432
+              ],
+              [
+                0.2871,
+                0.5503
+              ],
+              [
+                0.2854,
+                0.5459
+              ],
+              [
+                0.2805,
+                0.4951
+              ],
+              [
+                0.2795,
+                0.551
+              ],
+              [
+                0.2786,
+                0.4915
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2964,
+                0.4541
+              ],
+              [
+                0.3,
+                0.4534
+              ],
+              [
+                0.301,
+                0.5422
+              ],
+              [
+                0.2964,
+                0.4541
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2996,
+                0.4685
+              ],
+              [
+                0.302,
+                0.5396
+              ],
+              [
+                0.2996,
+                0.4685
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3096,
+                0.5022
+              ],
+              [
+                0.3125,
+                0.5261
+              ],
+              [
+                0.3096,
+                0.5022
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.321,
+                0.5012
+              ],
+              [
+                0.3245,
+                0.5308
+              ],
+              [
+                0.321,
+                0.5012
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3286,
+                0.5066
+              ],
+              [
+                0.3306,
+                0.5298
+              ],
+              [
+                0.3286,
+                0.5066
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.12,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "1088261978244561",
+      "lat": 46.789358,
+      "lon": 6.008154,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2371,
+                0.5466
+              ],
+              [
+                0.2405,
+                0.4346
+              ],
+              [
+                0.251,
+                0.5564
+              ],
+              [
+                0.248,
+                0.551
+              ],
+              [
+                0.2424,
+                0.4844
+              ],
+              [
+                0.24,
+                0.5608
+              ],
+              [
+                0.2375,
+                0.5618
+              ],
+              [
+                0.2371,
+                0.5466
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2805,
+                0.4319
+              ],
+              [
+                0.283,
+                0.4319
+              ],
+              [
+                0.2839,
+                0.4268
+              ],
+              [
+                0.2859,
+                0.4338
+              ],
+              [
+                0.2905,
+                0.5405
+              ],
+              [
+                0.2866,
+                0.5315
+              ],
+              [
+                0.2834,
+                0.4436
+              ],
+              [
+                0.2805,
+                0.4453
+              ],
+              [
+                0.2834,
+                0.4355
+              ],
+              [
+                0.2805,
+                0.4319
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2991,
+                0.4915
+              ],
+              [
+                0.303,
+                0.5359
+              ],
+              [
+                0.2991,
+                0.4915
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3164,
+                0.4907
+              ],
+              [
+                0.3191,
+                0.521
+              ],
+              [
+                0.3164,
+                0.4907
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.2,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3259,
+                0.5012
+              ],
+              [
+                0.3274,
+                0.5281
+              ],
+              [
+                0.3259,
+                0.5012
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.16,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5056,
+                0.4187
+              ],
+              [
+                0.5105,
+                0.4133
+              ],
+              [
+                0.5125,
+                0.4319
+              ],
+              [
+                0.5061,
+                0.4399
+              ],
+              [
+                0.5056,
+                0.4187
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "1018480488944118",
+      "lat": 46.789179,
+      "lon": 6.008299,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0979,
+                0.5779
+              ],
+              [
+                0.1001,
+                0.4382
+              ],
+              [
+                0.104,
+                0.3672
+              ],
+              [
+                0.1069,
+                0.3608
+              ],
+              [
+                0.104,
+                0.6274
+              ],
+              [
+                0.1035,
+                0.6355
+              ],
+              [
+                0.0991,
+                0.6355
+              ],
+              [
+                0.0979,
+                0.5779
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1064,
+                0.3457
+              ],
+              [
+                0.1079,
+                0.3359
+              ],
+              [
+                0.1111,
+                0.3423
+              ],
+              [
+                0.1245,
+                0.6213
+              ],
+              [
+                0.1216,
+                0.6177
+              ],
+              [
+                0.1189,
+                0.5955
+              ],
+              [
+                0.1145,
+                0.5369
+              ],
+              [
+                0.1064,
+                0.3457
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.35
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2566,
+                0.4019
+              ],
+              [
+                0.2595,
+                0.4019
+              ],
+              [
+                0.261,
+                0.3948
+              ],
+              [
+                0.2654,
+                0.3955
+              ],
+              [
+                0.2661,
+                0.3992
+              ],
+              [
+                0.2671,
+                0.553
+              ],
+              [
+                0.2634,
+                0.5459
+              ],
+              [
+                0.2605,
+                0.4221
+              ],
+              [
+                0.2571,
+                0.4214
+              ],
+              [
+                0.2571,
+                0.415
+              ],
+              [
+                0.261,
+                0.4106
+              ],
+              [
+                0.2566,
+                0.4019
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2805,
+                0.4827
+              ],
+              [
+                0.283,
+                0.4836
+              ],
+              [
+                0.2876,
+                0.5439
+              ],
+              [
+                0.2805,
+                0.4827
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3086,
+                0.488
+              ],
+              [
+                0.3135,
+                0.5308
+              ],
+              [
+                0.3086,
+                0.488
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.322,
+                0.4988
+              ],
+              [
+                0.323,
+                0.521
+              ],
+              [
+                0.322,
+                0.4988
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3455,
+                0.5183
+              ],
+              [
+                0.345,
+                0.5005
+              ],
+              [
+                0.3455,
+                0.5183
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.15,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.11
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5171,
+                0.415
+              ],
+              [
+                0.5225,
+                0.4097
+              ],
+              [
+                0.5249,
+                0.4214
+              ],
+              [
+                0.522,
+                0.4675
+              ],
+              [
+                0.5186,
+                0.4675
+              ],
+              [
+                0.5171,
+                0.415
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "348599000387045",
+      "lat": 46.788997,
+      "lon": 6.008439,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2119,
+                0.3477
+              ],
+              [
+                0.2141,
+                0.345
+              ],
+              [
+                0.219,
+                0.3467
+              ],
+              [
+                0.2185,
+                0.3342
+              ],
+              [
+                0.2134,
+                0.3289
+              ],
+              [
+                0.2246,
+                0.3181
+              ],
+              [
+                0.228,
+                0.5432
+              ],
+              [
+                0.2275,
+                0.5654
+              ],
+              [
+                0.2246,
+                0.5688
+              ],
+              [
+                0.2224,
+                0.5688
+              ],
+              [
+                0.219,
+                0.4888
+              ],
+              [
+                0.219,
+                0.3494
+              ],
+              [
+                0.2124,
+                0.3521
+              ],
+              [
+                0.2119,
+                0.3477
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2476,
+                0.4561
+              ],
+              [
+                0.2571,
+                0.5537
+              ],
+              [
+                0.2534,
+                0.5422
+              ],
+              [
+                0.2476,
+                0.4561
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3015,
+                0.4729
+              ],
+              [
+                0.3064,
+                0.5271
+              ],
+              [
+                0.3015,
+                0.4729
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3201,
+                0.4941
+              ],
+              [
+                0.322,
+                0.521
+              ],
+              [
+                0.3201,
+                0.4941
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3464,
+                0.4915
+              ],
+              [
+                0.3484,
+                0.5156
+              ],
+              [
+                0.3464,
+                0.4915
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5334,
+                0.4045
+              ],
+              [
+                0.54,
+                0.3982
+              ],
+              [
+                0.5415,
+                0.4036
+              ],
+              [
+                0.542,
+                0.4463
+              ],
+              [
+                0.5354,
+                0.4443
+              ],
+              [
+                0.5344,
+                0.4409
+              ],
+              [
+                0.5334,
+                0.4045
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "297581075148888",
+      "lat": 46.788814,
+      "lon": 6.008591,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0769,
+                0.5876
+              ],
+              [
+                0.0769,
+                0.4133
+              ],
+              [
+                0.0811,
+                0.3164
+              ],
+              [
+                0.0925,
+                0.1716
+              ],
+              [
+                0.0979,
+                0.1235
+              ],
+              [
+                0.1006,
+                0.1201
+              ],
+              [
+                0.1084,
+                0.1333
+              ],
+              [
+                0.0979,
+                0.2178
+              ],
+              [
+                0.0884,
+                0.3955
+              ],
+              [
+                0.0935,
+                0.6196
+              ],
+              [
+                0.0911,
+                0.625
+              ],
+              [
+                0.0801,
+                0.624
+              ],
+              [
+                0.0786,
+                0.6213
+              ],
+              [
+                0.0769,
+                0.5876
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1278,
+              0.3815,
+              0.1478,
+              0.6106
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2834,
+                0.4614
+              ],
+              [
+                0.2844,
+                0.4568
+              ],
+              [
+                0.2859,
+                0.4604
+              ],
+              [
+                0.291,
+                0.5352
+              ],
+              [
+                0.2834,
+                0.4614
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3125,
+                0.4854
+              ],
+              [
+                0.3154,
+                0.519
+              ],
+              [
+                0.3125,
+                0.4854
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.17,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.345,
+                0.4888
+              ],
+              [
+                0.3474,
+                0.5146
+              ],
+              [
+                0.345,
+                0.4888
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.19,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5491,
+                0.3894
+              ],
+              [
+                0.552,
+                0.3911
+              ],
+              [
+                0.5549,
+                0.3867
+              ],
+              [
+                0.5586,
+                0.4072
+              ],
+              [
+                0.5581,
+                0.4268
+              ],
+              [
+                0.5496,
+                0.4355
+              ],
+              [
+                0.5471,
+                0.417
+              ],
+              [
+                0.5491,
+                0.3894
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    }
+  ]
+}

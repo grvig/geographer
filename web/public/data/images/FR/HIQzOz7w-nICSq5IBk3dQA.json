@@ -54,19 +54,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.26,
+          "confidence": 0.64,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.26
+              "confidence": 0.64
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.16
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.16
+              "confidence": 0.09
             }
           ],
           "consistent": null,
@@ -97,19 +97,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.19,
+          "confidence": 0.34,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.19
+              "confidence": 0.34
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
             },
             {
               "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.18
-            },
-            {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.18
+              "confidence": 0.13
             }
           ],
           "consistent": null,
@@ -140,19 +140,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.69,
+          "confidence": 0.23,
           "alternatives": [
             {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.69
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.07
-            },
-            {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.07
+              "confidence": 0.16
             }
           ],
           "consistent": null,
@@ -243,19 +243,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.26,
+          "confidence": 0.41,
           "alternatives": [
             {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.41
+            },
+            {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.26
+              "confidence": 0.24
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.18
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.18
+              "confidence": 0.13
             }
           ],
           "consistent": null,
@@ -286,15 +286,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.78,
+          "confidence": 0.71,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.78
+              "confidence": 0.71
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.05
+              "confidence": 0.09
             }
           ],
           "consistent": null,
@@ -314,19 +314,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.46,
+          "confidence": 0.44,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.46
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.12
+              "confidence": 0.44
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.11
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
             }
           ],
           "consistent": null,
@@ -357,26 +357,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.6,
+          "confidence": 0.19,
           "alternatives": [
             {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.6
+              "confidence": 0.17
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.07
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.07
+              "confidence": 0.12
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2714690872155663",
@@ -400,19 +406,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.74,
+          "confidence": 0.76,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.74
-            },
-            {
-              "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.05
+              "confidence": 0.76
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.05
+              "confidence": 0.08
             }
           ],
           "consistent": null,
@@ -453,18 +455,18 @@
             ]
           },
           "clue": null,
-          "confidence": 0.22,
+          "confidence": 0.27,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.22
+              "confidence": 0.27
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
+              "clue": "us-utility-pole-yellow-stripes",
               "confidence": 0.19
             },
             {
-              "clue": "in-utility-pole-black-white-base",
+              "clue": "fr-utility-pole-blue-label",
               "confidence": 0.16
             }
           ],
@@ -504,19 +506,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.55,
+          "confidence": 0.44,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.55
+              "confidence": 0.44
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.08
+              "confidence": 0.13
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.07
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
             }
           ],
           "consistent": null,
@@ -533,7 +535,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "542291443825633",
@@ -543,7 +551,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "813991052542256",
@@ -573,7 +587,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "513414833030031",
@@ -613,7 +633,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     },
     {
       "id": "473804823947647",
@@ -623,7 +649,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "881826965882533",
@@ -633,7 +665,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "254012909808490",
@@ -643,7 +681,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "755591195323470",
@@ -653,7 +697,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2952846211659822",
@@ -673,7 +723,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "371901540791167",
@@ -683,7 +739,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "759638808060834",
@@ -693,7 +755,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "729080737787418",
@@ -703,7 +771,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "912442772886705",
@@ -713,7 +787,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "468060781123356",
@@ -723,7 +803,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "454048779226582",
@@ -747,7 +833,7 @@
             ]
           },
           "clue": "fr-bollard-red-band",
-          "confidence": 0.98,
+          "confidence": 1.0,
           "alternatives": [],
           "consistent": true,
           "verified": true
@@ -766,26 +852,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.64,
+          "confidence": 0.15,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.64
+              "confidence": 0.15
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.08
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
             },
             {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.05
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "177703900887648",
@@ -795,7 +887,13 @@
       "admin1": "Brittany",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "913566042820532",
@@ -819,26 +917,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.64,
           "alternatives": [
             {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.64
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.17
+              "confidence": 0.1
             },
             {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.16
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "449808359446901",
@@ -862,19 +966,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.23,
           "alternatives": [
             {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
             },
             {
               "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "confidence": 0.2
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.17
+              "confidence": 0.2
             }
           ],
           "consistent": null,
@@ -894,19 +998,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.43,
+          "confidence": 0.37,
           "alternatives": [
             {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.43
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.37
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.15
+              "confidence": 0.21
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.13
+              "confidence": 0.17
             }
           ],
           "consistent": null,
@@ -926,26 +1030,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.28,
+          "confidence": 0.45,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.28
-            },
-            {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.24
+              "confidence": 0.45
             },
             {
               "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.15
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     }
   ]
 }

@@ -24,26 +24,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.57,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.57
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.18
+              "confidence": 0.16
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.16
+              "confidence": 0.11
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2576554755987435",
@@ -63,7 +69,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "182333643772307",
@@ -73,7 +85,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "209312700778182",
@@ -103,7 +121,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "304597774501718",
@@ -133,7 +157,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "896447777805062",
@@ -157,19 +187,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.22,
+          "confidence": 0.4,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.22
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.4
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.22
+              "confidence": 0.16
             },
             {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.14
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
             }
           ],
           "consistent": null,
@@ -189,18 +219,18 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.29,
           "alternatives": [
             {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.21
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.21
+              "confidence": 0.23
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
+              "clue": "fr-utility-pole-blue-label",
               "confidence": 0.17
             }
           ],
@@ -208,7 +238,13 @@
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "510346813663352",
@@ -218,7 +254,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1427435457630707",
@@ -228,7 +270,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "221247919403210",
@@ -258,7 +306,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "813629689570337",
@@ -288,7 +342,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "543385700379671",
@@ -318,7 +378,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "994825827719340",
@@ -328,7 +394,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "464414461556726",
@@ -352,26 +424,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.26,
+          "confidence": 0.27,
           "alternatives": [
             {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.26
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.18
-            },
-            {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.17
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2980378042238554",
@@ -381,7 +459,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1985695358249278",
@@ -391,7 +475,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1099168380587374",
@@ -415,26 +505,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.32,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.32
             },
             {
-              "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.2
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.18
+              "confidence": 0.26
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "813277639293325",
@@ -444,7 +540,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "460171578578806",
@@ -468,26 +570,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.27,
+          "confidence": 0.31,
           "alternatives": [
             {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.27
-            },
-            {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.19
+              "confidence": 0.31
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.18
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1149212078824505",
@@ -497,7 +605,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1402552740128895",
@@ -551,26 +665,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.34,
+          "confidence": 0.78,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.34
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.17
+              "confidence": 0.78
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.16
+              "confidence": 0.07
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.06
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "970936823713743",
@@ -580,7 +700,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "465692701208599",
@@ -600,7 +726,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "174373101253835",
@@ -610,7 +742,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "767165967322385",
@@ -634,19 +772,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.29,
+          "confidence": 0.28,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.29
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.28
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.19
+              "confidence": 0.25
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.16
+              "confidence": 0.23
             }
           ],
           "consistent": null,
@@ -663,7 +801,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "474074543859338",
@@ -673,7 +817,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "307745134260433",
@@ -743,7 +893,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "461569304915646",
@@ -767,26 +923,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.54,
+          "confidence": 0.61,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.54
+              "confidence": 0.61
             },
             {
-              "clue": "fr-utility-pole-blue-label",
+              "clue": "fr-utility-pole-concrete-ladder",
               "confidence": 0.11
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.1
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
     },
     {
       "id": "211428453881894",
@@ -810,15 +972,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.74,
+          "confidence": 0.28,
           "alternatives": [
             {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.74
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
             },
             {
-              "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.07
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
             }
           ],
           "consistent": null,
@@ -862,26 +1028,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.3,
+          "confidence": 0.32,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.3
-            },
-            {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.25
+              "confidence": 0.32
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.18
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "312474003859362",
@@ -905,26 +1077,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.25,
+          "confidence": 0.49,
           "alternatives": [
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.25
-            },
-            {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.18
+              "confidence": 0.49
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.17
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "302672127977932",
@@ -954,7 +1132,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "527155264995961",
@@ -978,26 +1162,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.23,
+          "confidence": 0.46,
           "alternatives": [
             {
-              "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.23
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.46
             },
             {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.15
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.28
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.15
+              "confidence": 0.09
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "473137807298348",
@@ -1007,7 +1197,13 @@
       "admin1": "California",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "298407951732630",
@@ -1095,26 +1291,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.33,
+          "confidence": 0.57,
           "alternatives": [
             {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.33
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.57
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.19
+              "confidence": 0.09
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "461975025081934",
@@ -1146,26 +1348,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.26,
+          "confidence": 0.31,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.26
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.22
+              "confidence": 0.31
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.17
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     }
   ]
 }

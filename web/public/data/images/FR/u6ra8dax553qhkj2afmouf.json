@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "sequence": "u6ra8dax553qhkj2afmouf",
+  "images": [
+    {
+      "id": "323985145915468",
+      "lat": 46.84986,
+      "lon": 5.708218,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1089541831540458",
+      "lat": 46.849709,
+      "lon": 5.707975,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3913218995382300",
+      "lat": 46.849543,
+      "lon": 5.707713,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1470385140009181",
+      "lat": 46.849378,
+      "lon": 5.707455,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3075123412769927",
+      "lat": 46.849154,
+      "lon": 5.707096,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "800110610626330",
+      "lat": 46.848984,
+      "lon": 5.706822,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "300140275139163",
+      "lat": 46.848767,
+      "lon": 5.70647,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "394365364979269",
+      "lat": 46.848609,
+      "lon": 5.706212,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "391478588649299",
+      "lat": 46.848463,
+      "lon": 5.705966,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.113,
+              0.3467,
+              0.1256,
+              0.4365
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2742,
+              0.6302,
+              0.301,
+              0.7396
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "481059166505144",
+      "lat": 46.848193,
+      "lon": 5.7055,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "925541251565710",
+      "lat": 46.847989,
+      "lon": 5.705162,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "279627273879492",
+      "lat": 46.847825,
+      "lon": 5.704913,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6553,
+              0.5124,
+              0.667,
+              0.5521
+            ]
+          },
+          "clue": null,
+          "confidence": 0.55,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-red-head",
+              "confidence": 0.55
+            },
+            {
+              "clue": "fr-bollard-red-band",
+              "confidence": 0.36
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2911551042415928",
+      "lat": 46.847647,
+      "lon": 5.70468,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "497216878188525",
+      "lat": 46.847327,
+      "lon": 5.704325,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8364,
+              0.3451,
+              0.8491,
+              0.4303
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "308108814246823",
+      "lat": 46.84702,
+      "lon": 5.704047,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "320684789455408",
+      "lat": 46.846796,
+      "lon": 5.703877,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2661,
+                0.2798
+              ],
+              [
+                0.2681,
+                0.2729
+              ],
+              [
+                0.2708,
+                0.2734
+              ],
+              [
+                0.2739,
+                0.2849
+              ],
+              [
+                0.2837,
+                0.4241
+              ],
+              [
+                0.291,
+                0.5427
+              ],
+              [
+                0.2896,
+                0.551
+              ],
+              [
+                0.2847,
+                0.5515
+              ],
+              [
+                0.2661,
+                0.2798
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2969,
+              0.5625,
+              0.313,
+              0.6387
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "767168247498244",
+      "lat": 46.846531,
+      "lon": 5.703686,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "193828045919698",
+      "lat": 46.846299,
+      "lon": 5.703516,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "140012524725830",
+      "lat": 46.846073,
+      "lon": 5.703346,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "487676325985151",
+      "lat": 46.845795,
+      "lon": 5.703137,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "796046637744973",
+      "lat": 46.845567,
+      "lon": 5.702975,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1364973600541582",
+      "lat": 46.845366,
+      "lon": 5.702832,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2938388303099249",
+      "lat": 46.845163,
+      "lon": 5.702725,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1425256317807369",
+      "lat": 46.844983,
+      "lon": 5.702539,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7236,
+              0.3613,
+              0.752,
+              0.513
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "805048786788725",
+      "lat": 46.844653,
+      "lon": 5.702235,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "369466424506035",
+      "lat": 46.844623,
+      "lon": 5.702199,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "160893685982710",
+      "lat": 46.844318,
+      "lon": 5.701885,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "345942366861502",
+      "lat": 46.844062,
+      "lon": 5.701746,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9316,
+              0.2516,
+              0.9648,
+              0.4385
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.11
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "380230056608812",
+      "lat": 46.843868,
+      "lon": 5.701576,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8125,
+                0.2683
+              ],
+              [
+                0.8403,
+                0.4661
+              ],
+              [
+                0.8403,
+                0.4927
+              ],
+              [
+                0.8354,
+                0.4932
+              ],
+              [
+                0.8313,
+                0.4792
+              ],
+              [
+                0.8098,
+                0.2959
+              ],
+              [
+                0.7898,
+                0.1714
+              ],
+              [
+                0.7917,
+                0.1663
+              ],
+              [
+                0.7957,
+                0.1687
+              ],
+              [
+                0.8015,
+                0.1829
+              ],
+              [
+                0.8125,
+                0.2683
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.59,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.59
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "305347134511318",
+      "lat": 46.843676,
+      "lon": 5.701414,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2446,
+                0.6306
+              ],
+              [
+                0.2449,
+                0.7073
+              ],
+              [
+                0.2415,
+                0.7104
+              ],
+              [
+                0.2383,
+                0.7068
+              ],
+              [
+                0.2207,
+                0.7063
+              ],
+              [
+                0.2153,
+                0.6907
+              ],
+              [
+                0.2058,
+                0.3032
+              ],
+              [
+                0.1941,
+                0.0203
+              ],
+              [
+                0.1987,
+                0.0037
+              ],
+              [
+                0.2122,
+                0.0046
+              ],
+              [
+                0.2156,
+                0.0171
+              ],
+              [
+                0.2397,
+                0.4817
+              ],
+              [
+                0.2446,
+                0.6306
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.52,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.52
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "532765024557448",
+      "lat": 46.843445,
+      "lon": 5.701222,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1152,
+              0.4225,
+              0.1426,
+              0.6178
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "466907981053455",
+      "lat": 46.843163,
+      "lon": 5.700988,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "321153399624717",
+      "lat": 46.842947,
+      "lon": 5.700809,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "773506416887528",
+      "lat": 46.842617,
+      "lon": 5.70055,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1925330227646941",
+      "lat": 46.842412,
+      "lon": 5.700393,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "789795688309168",
+      "lat": 46.842175,
+      "lon": 5.70022,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

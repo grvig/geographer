@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "sequence": "4RFBNmGko5piCsLRyJKRmg",
+  "images": [
+    {
+      "id": "421852919268685",
+      "lat": 21.113211,
+      "lon": 79.063284,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "295418305364938",
+      "lat": 21.113202,
+      "lon": 79.063295,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "753778105302808",
+      "lat": 21.113192,
+      "lon": 79.063306,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1333906410311521",
+      "lat": 21.113192,
+      "lon": 79.063306,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

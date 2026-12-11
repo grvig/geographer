@@ -5,31 +5,31 @@
       "code": "IN",
       "name": "India",
       "image_count": 500,
-      "analysed_count": 109
+      "analysed_count": 524
     },
     {
       "code": "US",
       "name": "United States",
       "image_count": 500,
-      "analysed_count": 148
+      "analysed_count": 325
     },
     {
       "code": "BR",
       "name": "Brazil",
       "image_count": 500,
-      "analysed_count": 370
+      "analysed_count": 787
     },
     {
       "code": "RU",
       "name": "Russia",
       "image_count": 500,
-      "analysed_count": 68
+      "analysed_count": 214
     },
     {
       "code": "FR",
       "name": "France",
       "image_count": 500,
-      "analysed_count": 373
+      "analysed_count": 579
     }
   ]
 }

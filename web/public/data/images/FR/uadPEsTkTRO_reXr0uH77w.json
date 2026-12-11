@@ -1,0 +1,1341 @@
+{
+  "schema_version": 1,
+  "sequence": "uadPEsTkTRO_reXr0uH77w",
+  "images": [
+    {
+      "id": "153224386690081",
+      "lat": 44.933833,
+      "lon": 2.387347,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6924,
+              0.3978,
+              0.7246,
+              0.5807
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "312817273698264",
+      "lat": 44.933891,
+      "lon": 2.387544,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "508203690211363",
+      "lat": 44.933932,
+      "lon": 2.387686,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "814729695821703",
+      "lat": 44.933983,
+      "lon": 2.387856,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "576353943329761",
+      "lat": 44.934036,
+      "lon": 2.388031,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "330977081785923",
+      "lat": 44.934092,
+      "lon": 2.388228,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "464657954836047",
+      "lat": 44.934148,
+      "lon": 2.38842,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "1703222369864451",
+      "lat": 44.934192,
+      "lon": 2.388571,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "478071313405793",
+      "lat": 44.934244,
+      "lon": 2.388753,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "161068345948281",
+      "lat": 44.934279,
+      "lon": 2.388881,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "484712619247003",
+      "lat": 44.934351,
+      "lon": 2.389131,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.99,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "481780906488209",
+      "lat": 44.934398,
+      "lon": 2.389288,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "3937928346272706",
+      "lat": 44.934446,
+      "lon": 2.389473,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2145,
+              0.6592,
+              0.2262,
+              0.7174
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 0.94,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "936315617128694",
+      "lat": 44.934507,
+      "lon": 2.389686,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "292669622350575",
+      "lat": 44.93456,
+      "lon": 2.389851,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "152592936756218",
+      "lat": 44.934634,
+      "lon": 2.390098,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "189155029722924",
+      "lat": 44.934682,
+      "lon": 2.390255,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "141311194586073",
+      "lat": 44.934753,
+      "lon": 2.390474,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9023,
+              0.5078,
+              0.9141,
+              0.5651
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "839787719948593",
+      "lat": 44.934812,
+      "lon": 2.390678,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "209436027432704",
+      "lat": 44.934858,
+      "lon": 2.390836,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "760430944667326",
+      "lat": 44.934918,
+      "lon": 2.391038,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4192,
+                0.6133
+              ],
+              [
+                0.4316,
+                0.6133
+              ],
+              [
+                0.4316,
+                0.6318
+              ],
+              [
+                0.4192,
+                0.6318
+              ],
+              [
+                0.4192,
+                0.6133
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.458,
+                0.6057
+              ],
+              [
+                0.4712,
+                0.6057
+              ],
+              [
+                0.4712,
+                0.6233
+              ],
+              [
+                0.458,
+                0.6233
+              ],
+              [
+                0.458,
+                0.6057
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "964272444345295",
+      "lat": 44.934974,
+      "lon": 2.391237,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9785,
+              0.0,
+              1.0,
+              0.4746
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "325921008931047",
+      "lat": 44.93503,
+      "lon": 2.391431,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3572,
+                0.6077
+              ],
+              [
+                0.3799,
+                0.6077
+              ],
+              [
+                0.3799,
+                0.6399
+              ],
+              [
+                0.3572,
+                0.6399
+              ],
+              [
+                0.3572,
+                0.6077
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "482821426107587",
+      "lat": 44.935072,
+      "lon": 2.391578,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2141,
+                0.5767
+              ],
+              [
+                0.2581,
+                0.5767
+              ],
+              [
+                0.2581,
+                0.635
+              ],
+              [
+                0.2141,
+                0.635
+              ],
+              [
+                0.2141,
+                0.5767
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "175357271153723",
+      "lat": 44.935128,
+      "lon": 2.391771,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2061,
+                0.5444
+              ],
+              [
+                0.2502,
+                0.5444
+              ],
+              [
+                0.2502,
+                0.603
+              ],
+              [
+                0.2061,
+                0.603
+              ],
+              [
+                0.2061,
+                0.5444
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "990525828359794",
+      "lat": 44.935178,
+      "lon": 2.391956,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "470632784206278",
+      "lat": 44.935206,
+      "lon": 2.392078,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5366,
+                0.613
+              ],
+              [
+                0.5483,
+                0.613
+              ],
+              [
+                0.5483,
+                0.6287
+              ],
+              [
+                0.5366,
+                0.6287
+              ],
+              [
+                0.5366,
+                0.613
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.69,
+          "alternatives": [
+            {
+              "clue": "fr-chevron-white-on-blue",
+              "confidence": 0.69
+            },
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.25
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "917993288984579",
+      "lat": 44.935244,
+      "lon": 2.392283,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4329,
+                0.6021
+              ],
+              [
+                0.45,
+                0.6021
+              ],
+              [
+                0.45,
+                0.6265
+              ],
+              [
+                0.4329,
+                0.6265
+              ],
+              [
+                0.4329,
+                0.6021
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "193340925855068",
+      "lat": 44.935268,
+      "lon": 2.392487,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1016,
+              0.6423,
+              0.119,
+              0.7422
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1807,
+                0.5872
+              ],
+              [
+                0.2126,
+                0.5872
+              ],
+              [
+                0.2126,
+                0.6328
+              ],
+              [
+                0.1807,
+                0.6328
+              ],
+              [
+                0.1807,
+                0.5872
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "772872160257666",
+      "lat": 44.935277,
+      "lon": 2.392659,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "1816939478478892",
+      "lat": 44.935279,
+      "lon": 2.392893,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1157359158022083",
+      "lat": 44.935278,
+      "lon": 2.393083,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "313187033715359",
+      "lat": 44.935271,
+      "lon": 2.39329,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "221133166441496",
+      "lat": 44.935265,
+      "lon": 2.393526,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "199545472074873",
+      "lat": 44.935259,
+      "lon": 2.393748,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9248,
+              0.3717,
+              0.9961,
+              0.5853
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9639,
+              0.3652,
+              0.9932,
+              0.5846
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "515780239595632",
+      "lat": 44.93525,
+      "lon": 2.393893,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0619,
+              0.4225,
+              0.075,
+              0.556
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "539135767493474",
+      "lat": 44.935241,
+      "lon": 2.394099,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "488022612316810",
+      "lat": 44.935236,
+      "lon": 2.394344,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4043,
+                0.644
+              ],
+              [
+                0.4021,
+                0.533
+              ],
+              [
+                0.4048,
+                0.5381
+              ],
+              [
+                0.4094,
+                0.6538
+              ],
+              [
+                0.4084,
+                0.6624
+              ],
+              [
+                0.4048,
+                0.6633
+              ],
+              [
+                0.4043,
+                0.644
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "300081785007000",
+      "lat": 44.935227,
+      "lon": 2.394598,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.197,
+              0.6592,
+              0.2095,
+              0.735
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3528,
+                0.6633
+              ],
+              [
+                0.3489,
+                0.668
+              ],
+              [
+                0.3472,
+                0.6641
+              ],
+              [
+                0.3469,
+                0.4673
+              ],
+              [
+                0.3496,
+                0.4636
+              ],
+              [
+                0.3542,
+                0.614
+              ],
+              [
+                0.3528,
+                0.6633
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "2920189524965519",
+      "lat": 44.935223,
+      "lon": 2.394788,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2219,
+                0.6387
+              ],
+              [
+                0.2251,
+                0.666
+              ],
+              [
+                0.2256,
+                0.6619
+              ],
+              [
+                0.2295,
+                0.6604
+              ],
+              [
+                0.23,
+                0.6758
+              ],
+              [
+                0.2283,
+                0.6785
+              ],
+              [
+                0.2251,
+                0.6765
+              ],
+              [
+                0.2192,
+                0.6787
+              ],
+              [
+                0.2183,
+                0.6711
+              ],
+              [
+                0.2275,
+                0.3599
+              ],
+              [
+                0.2334,
+                0.3582
+              ],
+              [
+                0.2317,
+                0.6133
+              ],
+              [
+                0.2302,
+                0.6199
+              ],
+              [
+                0.2236,
+                0.6265
+              ],
+              [
+                0.2219,
+                0.6387
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "kilometre-marker",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8828,
+              0.5947,
+              0.96,
+              0.7083
+            ]
+          },
+          "clue": "fr-kilometre-marker-yellow-top",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
+    }
+  ]
+}

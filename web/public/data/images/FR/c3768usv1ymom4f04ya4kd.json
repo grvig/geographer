@@ -124,15 +124,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.75,
+          "confidence": 0.38,
           "alternatives": [
             {
+              "clue": "fr-bollard-red-head",
+              "confidence": 0.38
+            },
+            {
               "clue": "fr-bollard-grey-collar",
-              "confidence": 0.75
+              "confidence": 0.36
             },
             {
               "clue": "fr-bollard-red-band",
-              "confidence": 0.21
+              "confidence": 0.22
             }
           ],
           "consistent": null,
@@ -152,15 +156,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.58,
+          "confidence": 0.53,
           "alternatives": [
             {
               "clue": "fr-bollard-grey-collar",
-              "confidence": 0.58
+              "confidence": 0.53
             },
             {
               "clue": "fr-bollard-red-band",
-              "confidence": 0.35
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-bollard-red-head",
+              "confidence": 0.09
             }
           ],
           "consistent": null,
@@ -425,7 +433,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "844788629451920",
@@ -435,7 +449,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
     },
     {
       "id": "294251239014355",
@@ -516,7 +536,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2827775120822006",
@@ -526,7 +552,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "227801645365251",
@@ -560,26 +592,32 @@
             ]
           },
           "clue": null,
-          "confidence": 0.65,
+          "confidence": 0.59,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.65
+              "confidence": 0.59
             },
             {
               "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.09
+              "confidence": 0.1
             },
             {
-              "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.07
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
             }
           ],
           "consistent": null,
           "verified": false
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1122684171576269",
@@ -589,7 +627,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "114911153992864",
@@ -599,7 +643,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "886199488777484",
@@ -609,7 +659,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
     },
     {
       "id": "947385809437256",
@@ -829,7 +885,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "223563325861275",
@@ -849,7 +911,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     }
   ]
 }

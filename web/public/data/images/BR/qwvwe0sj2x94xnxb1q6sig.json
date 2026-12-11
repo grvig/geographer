@@ -1,0 +1,2902 @@
+{
+  "schema_version": 1,
+  "sequence": "qwvwe0sj2x94xnxb1q6sig",
+  "images": [
+    {
+      "id": "2557997051173886",
+      "lat": -12.722517,
+      "lon": -39.180474,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "899059664005537",
+      "lat": -12.72262,
+      "lon": -39.180405,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.501,
+                0.4487
+              ],
+              [
+                0.4946,
+                0.5142
+              ],
+              [
+                0.4993,
+                0.4302
+              ],
+              [
+                0.5005,
+                0.418
+              ],
+              [
+                0.5017,
+                0.4233
+              ],
+              [
+                0.501,
+                0.4487
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1325869637807065",
+      "lat": -12.72289,
+      "lon": -39.180354,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "kilometre-marker",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1898,
+              0.4821,
+              0.2047,
+              0.5186
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "in-milestone-green-top",
+              "confidence": 0.42
+            },
+            {
+              "clue": "in-milestone-white-top",
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-milestone-orange-top",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2244,
+                0.3999
+              ],
+              [
+                0.217,
+                0.4487
+              ],
+              [
+                0.2231,
+                0.386
+              ],
+              [
+                0.2253,
+                0.386
+              ],
+              [
+                0.2244,
+                0.3999
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5361,
+              0.4092,
+              0.5479,
+              0.4736
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5667,
+                0.4526
+              ],
+              [
+                0.5637,
+                0.5193
+              ],
+              [
+                0.5601,
+                0.5208
+              ],
+              [
+                0.5593,
+                0.5186
+              ],
+              [
+                0.5686,
+                0.3667
+              ],
+              [
+                0.571,
+                0.373
+              ],
+              [
+                0.5667,
+                0.4526
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "754879281872712",
+      "lat": -12.723228,
+      "lon": -39.180224,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0793,
+                0.3896
+              ],
+              [
+                0.0881,
+                0.3254
+              ],
+              [
+                0.0918,
+                0.323
+              ],
+              [
+                0.082,
+                0.4133
+              ],
+              [
+                0.0767,
+                0.4167
+              ],
+              [
+                0.0793,
+                0.3896
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.48
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7056,
+              0.2952,
+              0.729,
+              0.5492
+            ]
+          },
+          "clue": null,
+          "confidence": 0.45,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.45
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.43
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3771927682918657",
+      "lat": -12.723379,
+      "lon": -39.180001,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6194,
+                0.3516
+              ],
+              [
+                0.6213,
+                0.3496
+              ],
+              [
+                0.6218,
+                0.3518
+              ],
+              [
+                0.6235,
+                0.3823
+              ],
+              [
+                0.6243,
+                0.4487
+              ],
+              [
+                0.6194,
+                0.3516
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.916,
+              0.2806,
+              0.9316,
+              0.5859
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.34
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "306598020925446",
+      "lat": -12.723566,
+      "lon": -39.179866,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7175,
+                0.3992
+              ],
+              [
+                0.7168,
+                0.4143
+              ],
+              [
+                0.7144,
+                0.4121
+              ],
+              [
+                0.7148,
+                0.3721
+              ],
+              [
+                0.7097,
+                0.2983
+              ],
+              [
+                0.7122,
+                0.2966
+              ],
+              [
+                0.7175,
+                0.3992
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "745818132768619",
+      "lat": -12.72392,
+      "lon": -39.179637,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9404,
+              0.2347,
+              0.9541,
+              0.3086
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "497363624721290",
+      "lat": -12.723986,
+      "lon": -39.179374,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "533085701405945",
+      "lat": -12.724266,
+      "lon": -39.179581,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "211768384093223",
+      "lat": -12.724475,
+      "lon": -39.17944,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "856144648448177",
+      "lat": -12.724535,
+      "lon": -39.17941,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "534624177947645",
+      "lat": -12.724755,
+      "lon": -39.179328,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7671,
+              0.2142,
+              0.7905,
+              0.2982
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "920113865220586",
+      "lat": -12.724947,
+      "lon": -39.179281,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "151218970303266",
+      "lat": -12.725136,
+      "lon": -39.179246,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1596076693923044",
+      "lat": -12.725304,
+      "lon": -39.179236,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "309633054061519",
+      "lat": -12.725505,
+      "lon": -39.179217,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5884,
+              0.3802,
+              0.6138,
+              0.4674
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "206019308003604",
+      "lat": -12.725725,
+      "lon": -39.179224,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5645,
+              0.3255,
+              0.5908,
+              0.4525
+            ]
+          },
+          "clue": null,
+          "confidence": 0.17,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "520845789173167",
+      "lat": -12.725998,
+      "lon": -39.179281,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "494889081858261",
+      "lat": -12.726131,
+      "lon": -39.179306,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "257413912797456",
+      "lat": -12.726394,
+      "lon": -39.179378,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "261368725675078",
+      "lat": -12.726533,
+      "lon": -39.179419,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "272987697912228",
+      "lat": -12.726762,
+      "lon": -39.179503,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3051269755152582",
+      "lat": -12.727015,
+      "lon": -39.179601,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1641242152933118",
+      "lat": -12.72722,
+      "lon": -39.179694,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2747,
+              0.459,
+              0.2903,
+              0.4974
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.42
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "890412784858486",
+      "lat": -12.727424,
+      "lon": -39.179793,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "308916180950390",
+      "lat": -12.727618,
+      "lon": -39.179892,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1947,
+              0.4404,
+              0.2115,
+              0.4977
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3203,
+              0.4971,
+              0.3335,
+              0.5322
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "346153913593976",
+      "lat": -12.727812,
+      "lon": -39.179981,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1294,
+              0.3997,
+              0.1494,
+              0.4349
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2932,
+              0.4775,
+              0.3142,
+              0.512
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3232,
+              0.487,
+              0.3354,
+              0.5163
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "496677628151215",
+      "lat": -12.728036,
+      "lon": -39.180084,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.009,
+              0.362,
+              0.038,
+              0.3984
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.25,
+              0.4733,
+              0.2656,
+              0.5326
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2883,
+              0.4857,
+              0.3025,
+              0.5221
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2957,
+                0.5232
+              ],
+              [
+                0.2947,
+                0.4875
+              ],
+              [
+                0.3008,
+                0.4897
+              ],
+              [
+                0.2964,
+                0.4941
+              ],
+              [
+                0.2957,
+                0.5232
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4951,
+              0.4971,
+              0.5088,
+              0.5244
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "161688809161258",
+      "lat": -12.728238,
+      "lon": -39.18018,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2078,
+              0.4495,
+              0.2256,
+              0.5251
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2583,
+              0.4678,
+              0.2734,
+              0.5055
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5537,
+              0.4782,
+              0.5664,
+              0.5153
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "223205155918270",
+      "lat": -12.728364,
+      "lon": -39.180247,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0677,
+              0.4287,
+              0.0829,
+              0.5173
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0747,
+                0.4895
+              ],
+              [
+                0.0723,
+                0.4844
+              ],
+              [
+                0.0793,
+                0.426
+              ],
+              [
+                0.0747,
+                0.4895
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.38
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.175,
+                0.4993
+              ],
+              [
+                0.1777,
+                0.4441
+              ],
+              [
+                0.1802,
+                0.4404
+              ],
+              [
+                0.1765,
+                0.5254
+              ],
+              [
+                0.1755,
+                0.5288
+              ],
+              [
+                0.1711,
+                0.5261
+              ],
+              [
+                0.175,
+                0.4993
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2362,
+              0.4642,
+              0.2479,
+              0.5221
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2402,
+                0.5137
+              ],
+              [
+                0.2419,
+                0.4636
+              ],
+              [
+                0.2444,
+                0.4673
+              ],
+              [
+                0.2419,
+                0.4722
+              ],
+              [
+                0.2427,
+                0.5208
+              ],
+              [
+                0.2405,
+                0.5239
+              ],
+              [
+                0.2402,
+                0.5137
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5654,
+              0.471,
+              0.5771,
+              0.5094
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.39
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1089184768241242",
+      "lat": -12.72858,
+      "lon": -39.180357,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0925,
+              0.4027,
+              0.1187,
+              0.5251
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.105,
+                0.4617
+              ],
+              [
+                0.1003,
+                0.5222
+              ],
+              [
+                0.0996,
+                0.5044
+              ],
+              [
+                0.0938,
+                0.5198
+              ],
+              [
+                0.0986,
+                0.4993
+              ],
+              [
+                0.103,
+                0.4048
+              ],
+              [
+                0.1069,
+                0.405
+              ],
+              [
+                0.105,
+                0.4617
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.64,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.64
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2036,
+                0.4546
+              ],
+              [
+                0.2046,
+                0.5129
+              ],
+              [
+                0.1995,
+                0.4458
+              ],
+              [
+                0.2024,
+                0.4307
+              ],
+              [
+                0.2036,
+                0.4546
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.52,
+              0.459,
+              0.5327,
+              0.5007
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "145476087563313",
+      "lat": -12.728665,
+      "lon": -39.1804,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5308,
+              0.4622,
+              0.5435,
+              0.5254
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.42
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7993,
+              0.459,
+              0.812,
+              0.4857
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.37
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "460347468390925",
+      "lat": -12.7289,
+      "lon": -39.180518,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0923,
+                0.4465
+              ],
+              [
+                0.0918,
+                0.5132
+              ],
+              [
+                0.0894,
+                0.5129
+              ],
+              [
+                0.0886,
+                0.5044
+              ],
+              [
+                0.0876,
+                0.4136
+              ],
+              [
+                0.0745,
+                0.4131
+              ],
+              [
+                0.0732,
+                0.4075
+              ],
+              [
+                0.0862,
+                0.4097
+              ],
+              [
+                0.0894,
+                0.3972
+              ],
+              [
+                0.0984,
+                0.4067
+              ],
+              [
+                0.1038,
+                0.4065
+              ],
+              [
+                0.1006,
+                0.4116
+              ],
+              [
+                0.0925,
+                0.4141
+              ],
+              [
+                0.0923,
+                0.4465
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5879,
+                0.4392
+              ],
+              [
+                0.5896,
+                0.4421
+              ],
+              [
+                0.5828,
+                0.4443
+              ],
+              [
+                0.583,
+                0.4924
+              ],
+              [
+                0.5808,
+                0.4934
+              ],
+              [
+                0.5793,
+                0.4448
+              ],
+              [
+                0.5725,
+                0.4414
+              ],
+              [
+                0.5879,
+                0.4392
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7507,
+                0.425
+              ],
+              [
+                0.7502,
+                0.4023
+              ],
+              [
+                0.7546,
+                0.406
+              ],
+              [
+                0.7561,
+                0.489
+              ],
+              [
+                0.7534,
+                0.4946
+              ],
+              [
+                0.7507,
+                0.425
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.916,
+              0.4336,
+              0.9346,
+              0.4603
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "199614881874257",
+      "lat": -12.728966,
+      "lon": -39.180551,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0285,
+              0.3698,
+              0.0674,
+              0.5033
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0522,
+                0.4561
+              ],
+              [
+                0.053,
+                0.4973
+              ],
+              [
+                0.0515,
+                0.5044
+              ],
+              [
+                0.0476,
+                0.5027
+              ],
+              [
+                0.0476,
+                0.3738
+              ],
+              [
+                0.0542,
+                0.3757
+              ],
+              [
+                0.0566,
+                0.3845
+              ],
+              [
+                0.0637,
+                0.3845
+              ],
+              [
+                0.0569,
+                0.3853
+              ],
+              [
+                0.0513,
+                0.3928
+              ],
+              [
+                0.0522,
+                0.4561
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5984,
+                0.4392
+              ],
+              [
+                0.5969,
+                0.4341
+              ],
+              [
+                0.5918,
+                0.4321
+              ],
+              [
+                0.6077,
+                0.4326
+              ],
+              [
+                0.6008,
+                0.4373
+              ],
+              [
+                0.6001,
+                0.4917
+              ],
+              [
+                0.5984,
+                0.4392
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.48
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5908,
+              0.4316,
+              0.6094,
+              0.5462
+            ]
+          },
+          "clue": null,
+          "confidence": 0.49,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.49
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7969,
+              0.3864,
+              0.8105,
+              0.54
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8057,
+                0.5122
+              ],
+              [
+                0.8032,
+                0.3892
+              ],
+              [
+                0.8064,
+                0.3916
+              ],
+              [
+                0.8088,
+                0.4456
+              ],
+              [
+                0.8096,
+                0.5115
+              ],
+              [
+                0.8091,
+                0.5137
+              ],
+              [
+                0.8057,
+                0.5122
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d9",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9629,
+              0.4294,
+              0.9844,
+              0.4613
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "822905345274284",
+      "lat": -12.72916,
+      "lon": -39.180647,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6584,
+                0.3408
+              ],
+              [
+                0.6587,
+                0.3379
+              ],
+              [
+                0.6646,
+                0.3386
+              ],
+              [
+                0.6685,
+                0.3479
+              ],
+              [
+                0.6584,
+                0.3408
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6689,
+                0.3953
+              ],
+              [
+                0.6729,
+                0.3918
+              ],
+              [
+                0.6868,
+                0.3928
+              ],
+              [
+                0.6846,
+                0.3953
+              ],
+              [
+                0.6775,
+                0.3945
+              ],
+              [
+                0.6748,
+                0.4009
+              ],
+              [
+                0.676,
+                0.4741
+              ],
+              [
+                0.6714,
+                0.4019
+              ],
+              [
+                0.6682,
+                0.3975
+              ],
+              [
+                0.6619,
+                0.3972
+              ],
+              [
+                0.6689,
+                0.3953
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.18,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1134954346967642",
+      "lat": -12.729258,
+      "lon": -39.180695,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.738,
+                0.5161
+              ],
+              [
+                0.7371,
+                0.3975
+              ],
+              [
+                0.7334,
+                0.376
+              ],
+              [
+                0.7371,
+                0.3682
+              ],
+              [
+                0.7417,
+                0.3682
+              ],
+              [
+                0.7568,
+                0.3706
+              ],
+              [
+                0.7439,
+                0.3738
+              ],
+              [
+                0.7405,
+                0.3823
+              ],
+              [
+                0.7437,
+                0.5146
+              ],
+              [
+                0.7393,
+                0.5222
+              ],
+              [
+                0.738,
+                0.5161
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.37
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7603,
+                0.2825
+              ],
+              [
+                0.7637,
+                0.291
+              ],
+              [
+                0.7612,
+                0.2944
+              ],
+              [
+                0.751,
+                0.2837
+              ],
+              [
+                0.7515,
+                0.2805
+              ],
+              [
+                0.7603,
+                0.2825
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.77,
+                0.2937
+              ],
+              [
+                0.7754,
+                0.2817
+              ],
+              [
+                0.7815,
+                0.2808
+              ],
+              [
+                0.782,
+                0.2861
+              ],
+              [
+                0.7788,
+                0.2898
+              ],
+              [
+                0.77,
+                0.2937
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "297665331897629",
+      "lat": -12.729354,
+      "lon": -39.180743,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8091,
+              0.328,
+              0.8618,
+              0.584
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "us-road-line-yellow-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "2903362383324397",
+      "lat": -12.729476,
+      "lon": -39.180804,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "923819324855818",
+      "lat": -12.729554,
+      "lon": -39.180842,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d4",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9685,
+                0.084
+              ],
+              [
+                0.9761,
+                0.0811
+              ],
+              [
+                0.9807,
+                0.0867
+              ],
+              [
+                0.9807,
+                0.0977
+              ],
+              [
+                0.9753,
+                0.1062
+              ],
+              [
+                0.9712,
+                0.1045
+              ],
+              [
+                0.9663,
+                0.0952
+              ],
+              [
+                0.9685,
+                0.084
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9834,
+                0.1101
+              ],
+              [
+                0.9829,
+                0.1023
+              ],
+              [
+                0.9998,
+                0.0935
+              ],
+              [
+                0.9995,
+                0.1057
+              ],
+              [
+                0.9834,
+                0.1101
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "498442127944986",
+      "lat": -12.729639,
+      "lon": -39.180886,
+      "country": "BR",
+      "admin1": "Bahia",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6418,
+                0.2913
+              ],
+              [
+                0.6409,
+                0.2864
+              ],
+              [
+                0.6497,
+                0.2864
+              ],
+              [
+                0.655,
+                0.2944
+              ],
+              [
+                0.6418,
+                0.2913
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

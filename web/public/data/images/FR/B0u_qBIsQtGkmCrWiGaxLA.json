@@ -1,0 +1,1704 @@
+{
+  "schema_version": 1,
+  "sequence": "B0u_qBIsQtGkmCrWiGaxLA",
+  "images": [
+    {
+      "id": "4456961637666422",
+      "lat": 46.823968,
+      "lon": 5.727991,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4557294374286463",
+      "lat": 46.824096,
+      "lon": 5.727859,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0027,
+              0.5156,
+              0.0198,
+              0.6241
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5059,
+              0.5829,
+              0.5186,
+              0.6827
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "798576757729010",
+      "lat": 46.824227,
+      "lon": 5.727725,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "302074351295792",
+      "lat": 46.824358,
+      "lon": 5.727593,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.519,
+              0.5868,
+              0.5317,
+              0.6875
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "481713409618707",
+      "lat": 46.824485,
+      "lon": 5.727461,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "477751200311009",
+      "lat": 46.824622,
+      "lon": 5.727317,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "457644015526246",
+      "lat": 46.824762,
+      "lon": 5.727166,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "875183823389624",
+      "lat": 46.824902,
+      "lon": 5.727013,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "490111159094961",
+      "lat": 46.825056,
+      "lon": 5.726848,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2864937007114550",
+      "lat": 46.825219,
+      "lon": 5.726691,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "812639996013586",
+      "lat": 46.825375,
+      "lon": 5.726552,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "173400674557474",
+      "lat": 46.825557,
+      "lon": 5.726407,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1182647215531624",
+      "lat": 46.825735,
+      "lon": 5.726275,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4070094913084837",
+      "lat": 46.825904,
+      "lon": 5.72617,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "457556248649988",
+      "lat": 46.826081,
+      "lon": 5.726072,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "251718196639774",
+      "lat": 46.826265,
+      "lon": 5.725976,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1165929107165401",
+      "lat": 46.826448,
+      "lon": 5.725892,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5337,
+              0.5707,
+              0.5464,
+              0.6602
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "347627040304503",
+      "lat": 46.826616,
+      "lon": 5.725822,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "307980260733501",
+      "lat": 46.826787,
+      "lon": 5.725756,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "5444452995584013",
+      "lat": 46.826952,
+      "lon": 5.725696,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3118,
+                0.5085
+              ],
+              [
+                0.3228,
+                0.5085
+              ],
+              [
+                0.3228,
+                0.5283
+              ],
+              [
+                0.3118,
+                0.5283
+              ],
+              [
+                0.3118,
+                0.5085
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.87,
+          "alternatives": [
+            {
+              "clue": "fr-chevron-white-on-blue",
+              "confidence": 0.87
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "4000656463345568",
+      "lat": 46.827102,
+      "lon": 5.725645,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2793,
+                0.4985
+              ],
+              [
+                0.2957,
+                0.4985
+              ],
+              [
+                0.2957,
+                0.5264
+              ],
+              [
+                0.2793,
+                0.5264
+              ],
+              [
+                0.2793,
+                0.4985
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3169,
+                0.5054
+              ],
+              [
+                0.3311,
+                0.5054
+              ],
+              [
+                0.3311,
+                0.5312
+              ],
+              [
+                0.3169,
+                0.5312
+              ],
+              [
+                0.3169,
+                0.5054
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.354,
+                0.5098
+              ],
+              [
+                0.3669,
+                0.5098
+              ],
+              [
+                0.3669,
+                0.5308
+              ],
+              [
+                0.354,
+                0.5308
+              ],
+              [
+                0.354,
+                0.5098
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3909,
+                0.5142
+              ],
+              [
+                0.4009,
+                0.5142
+              ],
+              [
+                0.4009,
+                0.532
+              ],
+              [
+                0.3909,
+                0.532
+              ],
+              [
+                0.3909,
+                0.5142
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 0.98,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4353,
+                0.5173
+              ],
+              [
+                0.4451,
+                0.5173
+              ],
+              [
+                0.4451,
+                0.5347
+              ],
+              [
+                0.4353,
+                0.5347
+              ],
+              [
+                0.4353,
+                0.5173
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 0.98,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "532547204403831",
+      "lat": 46.827253,
+      "lon": 5.725595,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1829,
+                0.4561
+              ],
+              [
+                0.2085,
+                0.4561
+              ],
+              [
+                0.2085,
+                0.5056
+              ],
+              [
+                0.1829,
+                0.5056
+              ],
+              [
+                0.1829,
+                0.4561
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3113,
+                0.4861
+              ],
+              [
+                0.3286,
+                0.4861
+              ],
+              [
+                0.3286,
+                0.5159
+              ],
+              [
+                0.3113,
+                0.5159
+              ],
+              [
+                0.3113,
+                0.4861
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.363,
+                0.4961
+              ],
+              [
+                0.3765,
+                0.4961
+              ],
+              [
+                0.3765,
+                0.5193
+              ],
+              [
+                0.363,
+                0.5193
+              ],
+              [
+                0.363,
+                0.4961
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4197,
+                0.5015
+              ],
+              [
+                0.4331,
+                0.5015
+              ],
+              [
+                0.4331,
+                0.5237
+              ],
+              [
+                0.4197,
+                0.5237
+              ],
+              [
+                0.4197,
+                0.5015
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9839,
+                0.4956
+              ],
+              [
+                0.9973,
+                0.4956
+              ],
+              [
+                0.9973,
+                0.5164
+              ],
+              [
+                0.9839,
+                0.5164
+              ],
+              [
+                0.9839,
+                0.4956
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 0.97,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "961984481317782",
+      "lat": 46.827383,
+      "lon": 5.725561,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1001,
+                0.4407
+              ],
+              [
+                0.1375,
+                0.4407
+              ],
+              [
+                0.1375,
+                0.5093
+              ],
+              [
+                0.1001,
+                0.5093
+              ],
+              [
+                0.1001,
+                0.4407
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2197,
+                0.4695
+              ],
+              [
+                0.2471,
+                0.4695
+              ],
+              [
+                0.2471,
+                0.5151
+              ],
+              [
+                0.2197,
+                0.5151
+              ],
+              [
+                0.2197,
+                0.4695
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.303,
+                0.4868
+              ],
+              [
+                0.3223,
+                0.4868
+              ],
+              [
+                0.3223,
+                0.52
+              ],
+              [
+                0.303,
+                0.52
+              ],
+              [
+                0.303,
+                0.4868
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3838,
+                0.4968
+              ],
+              [
+                0.3999,
+                0.4968
+              ],
+              [
+                0.3999,
+                0.5249
+              ],
+              [
+                0.3838,
+                0.5249
+              ],
+              [
+                0.3838,
+                0.4968
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5596,
+                0.5129
+              ],
+              [
+                0.5693,
+                0.5129
+              ],
+              [
+                0.5693,
+                0.5349
+              ],
+              [
+                0.5596,
+                0.5349
+              ],
+              [
+                0.5596,
+                0.5129
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.53,
+          "alternatives": [
+            {
+              "clue": "fr-chevron-white-on-blue",
+              "confidence": 0.53
+            },
+            {
+              "clue": "ru-chevron-white-on-red",
+              "confidence": 0.19
+            },
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6653,
+                0.5129
+              ],
+              [
+                0.6758,
+                0.5129
+              ],
+              [
+                0.6758,
+                0.5369
+              ],
+              [
+                0.6653,
+                0.5369
+              ],
+              [
+                0.6653,
+                0.5129
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-chevron-white-on-blue",
+              "confidence": 0.22
+            },
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "233909811828659",
+      "lat": 46.827492,
+      "lon": 5.725541,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0303,
+                0.4204
+              ],
+              [
+                0.0745,
+                0.4204
+              ],
+              [
+                0.0745,
+                0.5
+              ],
+              [
+                0.0303,
+                0.5
+              ],
+              [
+                0.0303,
+                0.4204
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2019,
+                0.4697
+              ],
+              [
+                0.2339,
+                0.4697
+              ],
+              [
+                0.2339,
+                0.5234
+              ],
+              [
+                0.2019,
+                0.5234
+              ],
+              [
+                0.2019,
+                0.4697
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3284,
+                0.4966
+              ],
+              [
+                0.3513,
+                0.4966
+              ],
+              [
+                0.3513,
+                0.5361
+              ],
+              [
+                0.3284,
+                0.5361
+              ],
+              [
+                0.3284,
+                0.4966
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "233884011830612",
+      "lat": 46.827586,
+      "lon": 5.72553,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.238,
+                0.45
+              ],
+              [
+                0.2747,
+                0.45
+              ],
+              [
+                0.2747,
+                0.5098
+              ],
+              [
+                0.238,
+                0.5098
+              ],
+              [
+                0.238,
+                0.45
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7073,
+                0.5281
+              ],
+              [
+                0.7258,
+                0.5281
+              ],
+              [
+                0.7258,
+                0.5647
+              ],
+              [
+                0.7073,
+                0.5647
+              ],
+              [
+                0.7073,
+                0.5281
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "938576283377484",
+      "lat": 46.827668,
+      "lon": 5.725537,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6375,
+                0.5056
+              ],
+              [
+                0.6599,
+                0.5056
+              ],
+              [
+                0.6599,
+                0.5483
+              ],
+              [
+                0.6375,
+                0.5483
+              ],
+              [
+                0.6375,
+                0.5056
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "727428391287548",
+      "lat": 46.827825,
+      "lon": 5.725646,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1514,
+                0.4397
+              ],
+              [
+                0.2107,
+                0.4397
+              ],
+              [
+                0.2107,
+                0.5334
+              ],
+              [
+                0.1514,
+                0.5334
+              ],
+              [
+                0.1514,
+                0.4397
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6987,
+                0.5171
+              ],
+              [
+                0.7292,
+                0.5171
+              ],
+              [
+                0.7292,
+                0.5691
+              ],
+              [
+                0.6987,
+                0.5691
+              ],
+              [
+                0.6987,
+                0.5171
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "310452903974394",
+      "lat": 46.827853,
+      "lon": 5.725795,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0159,
+                0.3989
+              ],
+              [
+                0.0894,
+                0.3989
+              ],
+              [
+                0.0894,
+                0.5137
+              ],
+              [
+                0.0159,
+                0.5137
+              ],
+              [
+                0.0159,
+                0.3989
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "383441922792817",
+      "lat": 46.827795,
+      "lon": 5.725972,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1508497246161996",
+      "lat": 46.827691,
+      "lon": 5.726059,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "530323011468219",
+      "lat": 46.827507,
+      "lon": 5.726092,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "138616361612216",
+      "lat": 46.827404,
+      "lon": 5.726105,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1252964875157487",
+      "lat": 46.827293,
+      "lon": 5.726124,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "200881348531413",
+      "lat": 46.827155,
+      "lon": 5.726164,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "816338995979251",
+      "lat": 46.827043,
+      "lon": 5.726203,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.54,
+              0.5916,
+              0.5518,
+              0.6463
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-bollard-yellow-median",
+              "confidence": 0.18
+            },
+            {
+              "clue": "ru-bollard-black-cap-red-strip",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1768389633338456",
+      "lat": 46.82692,
+      "lon": 5.72624,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4915,
+              0.5729,
+              0.5044,
+              0.612
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.33
+            },
+            {
+              "clue": "in-bollard-yellow-median",
+              "confidence": 0.13
+            },
+            {
+              "clue": "ru-bollard-flag",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5801,
+              0.5903,
+              0.5957,
+              0.6667
+            ]
+          },
+          "clue": null,
+          "confidence": 0.04,
+          "alternatives": [],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "143182081105030",
+      "lat": 46.826806,
+      "lon": 5.726265,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4556,
+              0.5447,
+              0.4683,
+              0.589
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "ru-bollard-flag",
+              "confidence": 0.33
+            },
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.12
+            },
+            {
+              "clue": "in-bollard-yellow-median",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6343,
+              0.0015,
+              0.6753,
+              0.6701
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "128153326000158",
+      "lat": 46.826655,
+      "lon": 5.726306,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4116,
+              0.523,
+              0.4238,
+              0.576
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-bollard-yellow-median",
+              "confidence": 0.15
+            },
+            {
+              "clue": "ru-bollard-black-cap-red-strip",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3860864363989591",
+      "lat": 46.82652,
+      "lon": 5.726374,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3789,
+              0.5473,
+              0.3911,
+              0.5968
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-white-black-band",
+              "confidence": 0.35
+            },
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-bollard-yellow-median",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6289,
+              0.5781,
+              0.6562,
+              0.684
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-grey-collar",
+              "confidence": 0.44
+            },
+            {
+              "clue": "ru-bollard-black-cap-red-strip",
+              "confidence": 0.12
+            },
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1121658298313527",
+      "lat": 46.826447,
+      "lon": 5.726452,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6157,
+              0.592,
+              0.6353,
+              0.6892
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-grey-collar",
+              "confidence": 0.26
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

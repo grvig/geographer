@@ -24,19 +24,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.39,
+          "confidence": 0.46,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.39
+              "confidence": 0.46
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
+              "clue": "in-utility-pole-black-white-base",
               "confidence": 0.11
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.11
+              "confidence": 0.1
             }
           ],
           "consistent": null,

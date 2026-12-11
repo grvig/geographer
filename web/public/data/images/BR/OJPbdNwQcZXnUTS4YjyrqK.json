@@ -1,0 +1,7550 @@
+{
+  "schema_version": 1,
+  "sequence": "OJPbdNwQcZXnUTS4YjyrqK",
+  "images": [
+    {
+      "id": "1169944411244191",
+      "lat": -25.402121,
+      "lon": -48.872516,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3672,
+              0.4322,
+              0.3872,
+              0.5008
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.37
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "668026015550813",
+      "lat": -25.402271,
+      "lon": -48.872525,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2139,
+                0.3394
+              ],
+              [
+                0.231,
+                0.3374
+              ],
+              [
+                0.2385,
+                0.3406
+              ],
+              [
+                0.2253,
+                0.3445
+              ],
+              [
+                0.2249,
+                0.387
+              ],
+              [
+                0.228,
+                0.3918
+              ],
+              [
+                0.2439,
+                0.3918
+              ],
+              [
+                0.2456,
+                0.3943
+              ],
+              [
+                0.239,
+                0.4055
+              ],
+              [
+                0.2302,
+                0.4087
+              ],
+              [
+                0.2275,
+                0.4187
+              ],
+              [
+                0.2346,
+                0.5405
+              ],
+              [
+                0.2341,
+                0.5518
+              ],
+              [
+                0.2302,
+                0.5525
+              ],
+              [
+                0.2244,
+                0.5037
+              ],
+              [
+                0.2183,
+                0.3457
+              ],
+              [
+                0.2139,
+                0.3394
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3940834369514575",
+      "lat": -25.402417,
+      "lon": -48.872534,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0574,
+                0.2588
+              ],
+              [
+                0.0688,
+                0.2451
+              ],
+              [
+                0.0718,
+                0.2507
+              ],
+              [
+                0.0732,
+                0.3232
+              ],
+              [
+                0.0781,
+                0.3237
+              ],
+              [
+                0.0891,
+                0.3137
+              ],
+              [
+                0.093,
+                0.3137
+              ],
+              [
+                0.0974,
+                0.3162
+              ],
+              [
+                0.1013,
+                0.3281
+              ],
+              [
+                0.1072,
+                0.3306
+              ],
+              [
+                0.1033,
+                0.3345
+              ],
+              [
+                0.1018,
+                0.3445
+              ],
+              [
+                0.0825,
+                0.3618
+              ],
+              [
+                0.0754,
+                0.3774
+              ],
+              [
+                0.0815,
+                0.5369
+              ],
+              [
+                0.0811,
+                0.5713
+              ],
+              [
+                0.0776,
+                0.575
+              ],
+              [
+                0.0728,
+                0.575
+              ],
+              [
+                0.0684,
+                0.5701
+              ],
+              [
+                0.0635,
+                0.4199
+              ],
+              [
+                0.0635,
+                0.2732
+              ],
+              [
+                0.0613,
+                0.2612
+              ],
+              [
+                0.0574,
+                0.2588
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1406,
+                0.2961
+              ],
+              [
+                0.1455,
+                0.2913
+              ],
+              [
+                0.1565,
+                0.2893
+              ],
+              [
+                0.1499,
+                0.2944
+              ],
+              [
+                0.1406,
+                0.2961
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3179,
+                0.4268
+              ],
+              [
+                0.3201,
+                0.4263
+              ],
+              [
+                0.3218,
+                0.4531
+              ],
+              [
+                0.3232,
+                0.5076
+              ],
+              [
+                0.3206,
+                0.5125
+              ],
+              [
+                0.3179,
+                0.4268
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3315,
+                0.4912
+              ],
+              [
+                0.3342,
+                0.397
+              ],
+              [
+                0.3347,
+                0.4163
+              ],
+              [
+                0.3381,
+                0.4219
+              ],
+              [
+                0.3359,
+                0.4268
+              ],
+              [
+                0.3369,
+                0.4963
+              ],
+              [
+                0.3364,
+                0.5125
+              ],
+              [
+                0.332,
+                0.5149
+              ],
+              [
+                0.3315,
+                0.4912
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.47,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.47
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3638,
+                0.3982
+              ],
+              [
+                0.366,
+                0.3955
+              ],
+              [
+                0.3757,
+                0.395
+              ],
+              [
+                0.377,
+                0.3982
+              ],
+              [
+                0.3638,
+                0.3982
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4277,
+                0.4824
+              ],
+              [
+                0.4294,
+                0.4612
+              ],
+              [
+                0.4299,
+                0.4988
+              ],
+              [
+                0.4277,
+                0.4824
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4946,
+                0.3926
+              ],
+              [
+                0.499,
+                0.3926
+              ],
+              [
+                0.5017,
+                0.3987
+              ],
+              [
+                0.4917,
+                0.397
+              ],
+              [
+                0.4946,
+                0.3926
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1554647525241243",
+      "lat": -25.40256,
+      "lon": -48.872543,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2725,
+                0.4451
+              ],
+              [
+                0.2725,
+                0.4355
+              ],
+              [
+                0.2756,
+                0.4387
+              ],
+              [
+                0.2773,
+                0.512
+              ],
+              [
+                0.2725,
+                0.4451
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2834,
+                0.5056
+              ],
+              [
+                0.2834,
+                0.377
+              ],
+              [
+                0.2866,
+                0.3706
+              ],
+              [
+                0.2942,
+                0.3774
+              ],
+              [
+                0.2893,
+                0.3813
+              ],
+              [
+                0.29,
+                0.522
+              ],
+              [
+                0.2861,
+                0.5249
+              ],
+              [
+                0.2834,
+                0.522
+              ],
+              [
+                0.2834,
+                0.5056
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2852,
+              0.3683,
+              0.3062,
+              0.524
+            ]
+          },
+          "clue": null,
+          "confidence": 0.51,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.51
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "665548129182099",
+      "lat": -25.402703,
+      "lon": -48.872552,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1985,
+              0.3186,
+              0.2751,
+              0.5402
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2058,
+                0.3269
+              ],
+              [
+                0.2134,
+                0.3257
+              ],
+              [
+                0.2183,
+                0.3201
+              ],
+              [
+                0.2244,
+                0.3262
+              ],
+              [
+                0.22,
+                0.3325
+              ],
+              [
+                0.2227,
+                0.5325
+              ],
+              [
+                0.2156,
+                0.5361
+              ],
+              [
+                0.2122,
+                0.4707
+              ],
+              [
+                0.2144,
+                0.3313
+              ],
+              [
+                0.2129,
+                0.3274
+              ],
+              [
+                0.2058,
+                0.3269
+              ]
+            ]
+          },
+          "clue": "br-utility-pole-concrete-ladder",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2659,
+                0.325
+              ],
+              [
+                0.2769,
+                0.3218
+              ],
+              [
+                0.2747,
+                0.325
+              ],
+              [
+                0.2659,
+                0.325
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "851540693744494",
+      "lat": -25.402842,
+      "lon": -48.872561,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0427,
+                0.2407
+              ],
+              [
+                0.0427,
+                0.2363
+              ],
+              [
+                0.0493,
+                0.2336
+              ],
+              [
+                0.0789,
+                0.2332
+              ],
+              [
+                0.0876,
+                0.2388
+              ],
+              [
+                0.0825,
+                0.2444
+              ],
+              [
+                0.0754,
+                0.2456
+              ],
+              [
+                0.0718,
+                0.2593
+              ],
+              [
+                0.0767,
+                0.5674
+              ],
+              [
+                0.0737,
+                0.5793
+              ],
+              [
+                0.0662,
+                0.5801
+              ],
+              [
+                0.0623,
+                0.5745
+              ],
+              [
+                0.0608,
+                0.5618
+              ],
+              [
+                0.0601,
+                0.4631
+              ],
+              [
+                0.0645,
+                0.2493
+              ],
+              [
+                0.0635,
+                0.2451
+              ],
+              [
+                0.0454,
+                0.2444
+              ],
+              [
+                0.0427,
+                0.2407
+              ]
+            ]
+          },
+          "clue": "br-utility-pole-concrete-ladder",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0598,
+              0.2347,
+              0.0756,
+              0.5737
+            ]
+          },
+          "clue": "br-utility-pole-concrete-ladder",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d3",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1394,
+                0.2363
+              ],
+              [
+                0.146,
+                0.2307
+              ],
+              [
+                0.1575,
+                0.2295
+              ],
+              [
+                0.1494,
+                0.2356
+              ],
+              [
+                0.1394,
+                0.2363
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2742,
+                0.46
+              ],
+              [
+                0.2764,
+                0.4475
+              ],
+              [
+                0.2812,
+                0.4438
+              ],
+              [
+                0.2822,
+                0.5032
+              ],
+              [
+                0.2742,
+                0.5032
+              ],
+              [
+                0.2742,
+                0.46
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3977,
+                0.4768
+              ],
+              [
+                0.3972,
+                0.4443
+              ],
+              [
+                0.4004,
+                0.4463
+              ],
+              [
+                0.4021,
+                0.51
+              ],
+              [
+                0.3994,
+                0.5093
+              ],
+              [
+                0.3977,
+                0.4768
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "657300513644687",
+      "lat": -25.402975,
+      "lon": -48.87257,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1561,
+              0.3064,
+              0.1998,
+              0.543
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1702,
+                0.3174
+              ],
+              [
+                0.1689,
+                0.3118
+              ],
+              [
+                0.1741,
+                0.3088
+              ],
+              [
+                0.1826,
+                0.3118
+              ],
+              [
+                0.1794,
+                0.3132
+              ],
+              [
+                0.1777,
+                0.3269
+              ],
+              [
+                0.1833,
+                0.5405
+              ],
+              [
+                0.179,
+                0.5405
+              ],
+              [
+                0.1733,
+                0.5276
+              ],
+              [
+                0.1702,
+                0.3174
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6362,
+                0.4163
+              ],
+              [
+                0.635,
+                0.3906
+              ],
+              [
+                0.6372,
+                0.3899
+              ],
+              [
+                0.6389,
+                0.4094
+              ],
+              [
+                0.6428,
+                0.4082
+              ],
+              [
+                0.6394,
+                0.4187
+              ],
+              [
+                0.6411,
+                0.4763
+              ],
+              [
+                0.6362,
+                0.4163
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2451479168528834",
+      "lat": -25.403104,
+      "lon": -48.872583,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2942,
+                0.4355
+              ],
+              [
+                0.2971,
+                0.4443
+              ],
+              [
+                0.302,
+                0.5437
+              ],
+              [
+                0.2993,
+                0.5437
+              ],
+              [
+                0.2942,
+                0.4355
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.635,
+                0.3962
+              ],
+              [
+                0.6362,
+                0.3882
+              ],
+              [
+                0.6389,
+                0.3999
+              ],
+              [
+                0.6428,
+                0.3999
+              ],
+              [
+                0.6394,
+                0.4043
+              ],
+              [
+                0.6428,
+                0.4795
+              ],
+              [
+                0.6394,
+                0.4775
+              ],
+              [
+                0.635,
+                0.3962
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "9243975925690545",
+      "lat": -25.403234,
+      "lon": -48.872606,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1243,
+                0.4194
+              ],
+              [
+                0.1274,
+                0.4194
+              ],
+              [
+                0.1279,
+                0.4143
+              ],
+              [
+                0.135,
+                0.5361
+              ],
+              [
+                0.1357,
+                0.5725
+              ],
+              [
+                0.1323,
+                0.575
+              ],
+              [
+                0.1274,
+                0.5725
+              ],
+              [
+                0.1243,
+                0.4194
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.46,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.46
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5947,
+                0.407
+              ],
+              [
+                0.5952,
+                0.3818
+              ],
+              [
+                0.5974,
+                0.3794
+              ],
+              [
+                0.5996,
+                0.395
+              ],
+              [
+                0.6018,
+                0.4951
+              ],
+              [
+                0.5979,
+                0.4912
+              ],
+              [
+                0.5947,
+                0.407
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6482,
+                0.363
+              ],
+              [
+                0.6482,
+                0.3669
+              ],
+              [
+                0.6379,
+                0.3662
+              ],
+              [
+                0.6389,
+                0.363
+              ],
+              [
+                0.6482,
+                0.363
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1184172043318161",
+      "lat": -25.403357,
+      "lon": -48.872649,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2664,
+                0.1443
+              ],
+              [
+                0.2778,
+                0.1438
+              ],
+              [
+                0.2883,
+                0.1519
+              ],
+              [
+                0.2664,
+                0.1494
+              ],
+              [
+                0.2637,
+                0.1475
+              ],
+              [
+                0.2664,
+                0.1443
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4929,
+                0.3445
+              ],
+              [
+                0.4934,
+                0.3418
+              ],
+              [
+                0.4956,
+                0.343
+              ],
+              [
+                0.499,
+                0.3838
+              ],
+              [
+                0.5088,
+                0.3794
+              ],
+              [
+                0.5044,
+                0.3894
+              ],
+              [
+                0.4995,
+                0.3918
+              ],
+              [
+                0.4983,
+                0.3987
+              ],
+              [
+                0.5032,
+                0.5024
+              ],
+              [
+                0.501,
+                0.5144
+              ],
+              [
+                0.4968,
+                0.5125
+              ],
+              [
+                0.4929,
+                0.3445
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5432,
+                0.3494
+              ],
+              [
+                0.5515,
+                0.3469
+              ],
+              [
+                0.563,
+                0.3506
+              ],
+              [
+                0.5454,
+                0.353
+              ],
+              [
+                0.5432,
+                0.3494
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2711326329074998",
+      "lat": -25.403463,
+      "lon": -48.872707,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3743,
+                0.343
+              ],
+              [
+                0.3743,
+                0.2944
+              ],
+              [
+                0.3779,
+                0.2913
+              ],
+              [
+                0.3801,
+                0.3486
+              ],
+              [
+                0.3818,
+                0.3538
+              ],
+              [
+                0.3872,
+                0.3557
+              ],
+              [
+                0.3857,
+                0.3601
+              ],
+              [
+                0.3818,
+                0.3601
+              ],
+              [
+                0.3801,
+                0.3738
+              ],
+              [
+                0.3835,
+                0.4919
+              ],
+              [
+                0.3809,
+                0.5361
+              ],
+              [
+                0.3757,
+                0.5337
+              ],
+              [
+                0.3748,
+                0.5156
+              ],
+              [
+                0.3743,
+                0.343
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.31
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4321,
+                0.3081
+              ],
+              [
+                0.436,
+                0.3044
+              ],
+              [
+                0.4448,
+                0.3037
+              ],
+              [
+                0.4414,
+                0.3081
+              ],
+              [
+                0.4321,
+                0.3081
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5017,
+                0.502
+              ],
+              [
+                0.499,
+                0.5
+              ],
+              [
+                0.4951,
+                0.48
+              ],
+              [
+                0.4973,
+                0.4768
+              ],
+              [
+                0.5027,
+                0.478
+              ],
+              [
+                0.5066,
+                0.4993
+              ],
+              [
+                0.5039,
+                0.5012
+              ],
+              [
+                0.5027,
+                0.4988
+              ],
+              [
+                0.5017,
+                0.502
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.07,
+          "alternatives": [
+            {
+              "clue": "in-sign-back-striped-post",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "411595438699085",
+      "lat": -25.403552,
+      "lon": -48.872776,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1794,
+                0.2749
+              ],
+              [
+                0.1812,
+                0.21
+              ],
+              [
+                0.186,
+                0.2312
+              ],
+              [
+                0.1877,
+                0.2957
+              ],
+              [
+                0.1914,
+                0.3044
+              ],
+              [
+                0.1892,
+                0.3162
+              ],
+              [
+                0.1904,
+                0.387
+              ],
+              [
+                0.1992,
+                0.55
+              ],
+              [
+                0.1948,
+                0.5557
+              ],
+              [
+                0.1882,
+                0.5557
+              ],
+              [
+                0.1848,
+                0.5505
+              ],
+              [
+                0.1855,
+                0.4993
+              ],
+              [
+                0.1826,
+                0.4976
+              ],
+              [
+                0.1794,
+                0.4138
+              ],
+              [
+                0.1794,
+                0.2749
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3752,
+                0.4775
+              ],
+              [
+                0.3835,
+                0.5068
+              ],
+              [
+                0.3835,
+                0.5125
+              ],
+              [
+                0.3801,
+                0.5132
+              ],
+              [
+                0.3752,
+                0.4775
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "in-sign-back-striped-post",
+              "confidence": 0.37
+            },
+            {
+              "clue": "br-sign-back-black",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8108,
+                0.4963
+              ],
+              [
+                0.8113,
+                0.47
+              ],
+              [
+                0.8196,
+                0.4707
+              ],
+              [
+                0.8206,
+                0.502
+              ],
+              [
+                0.8174,
+                0.502
+              ],
+              [
+                0.8157,
+                0.4851
+              ],
+              [
+                0.8145,
+                0.502
+              ],
+              [
+                0.8113,
+                0.5012
+              ],
+              [
+                0.8108,
+                0.4963
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.02,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8325,
+                0.4651
+              ],
+              [
+                0.8354,
+                0.3613
+              ],
+              [
+                0.8403,
+                0.363
+              ],
+              [
+                0.8418,
+                0.4795
+              ],
+              [
+                0.8381,
+                0.4836
+              ],
+              [
+                0.8333,
+                0.4832
+              ],
+              [
+                0.8325,
+                0.4651
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "938445314754848",
+      "lat": -25.403623,
+      "lon": -48.872853,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7812,
+                0.4919
+              ],
+              [
+                0.7849,
+                0.2419
+              ],
+              [
+                0.79,
+                0.2375
+              ],
+              [
+                0.791,
+                0.4832
+              ],
+              [
+                0.7849,
+                0.4944
+              ],
+              [
+                0.7812,
+                0.4919
+              ]
+            ]
+          },
+          "clue": "br-utility-pole-concrete-ladder",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1147707366550811",
+      "lat": -25.403669,
+      "lon": -48.872936,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6516,
+                0.2725
+              ],
+              [
+                0.6509,
+                0.1611
+              ],
+              [
+                0.6538,
+                0.1538
+              ],
+              [
+                0.6582,
+                0.157
+              ],
+              [
+                0.6597,
+                0.1711
+              ],
+              [
+                0.6675,
+                0.4863
+              ],
+              [
+                0.6531,
+                0.4956
+              ],
+              [
+                0.6504,
+                0.488
+              ],
+              [
+                0.6516,
+                0.2725
+              ]
+            ]
+          },
+          "clue": "br-utility-pole-concrete-ladder",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.918,
+                0.4624
+              ],
+              [
+                0.9185,
+                0.4431
+              ],
+              [
+                0.9255,
+                0.4424
+              ],
+              [
+                0.9272,
+                0.4456
+              ],
+              [
+                0.9312,
+                0.5469
+              ],
+              [
+                0.9219,
+                0.5476
+              ],
+              [
+                0.9202,
+                0.5437
+              ],
+              [
+                0.918,
+                0.4624
+              ]
+            ]
+          },
+          "clue": "br-sign-back-black",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1266862897755542",
+      "lat": -25.403681,
+      "lon": -48.87302,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3713,
+                0.5361
+              ],
+              [
+                0.3889,
+                0.0732
+              ],
+              [
+                0.3911,
+                0.0674
+              ],
+              [
+                0.3987,
+                0.0674
+              ],
+              [
+                0.4009,
+                0.0874
+              ],
+              [
+                0.3972,
+                0.5188
+              ],
+              [
+                0.396,
+                0.5276
+              ],
+              [
+                0.3872,
+                0.53
+              ],
+              [
+                0.3818,
+                0.5437
+              ],
+              [
+                0.373,
+                0.5444
+              ],
+              [
+                0.3713,
+                0.5361
+              ]
+            ]
+          },
+          "clue": "br-utility-pole-concrete-ladder",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "9531847436868081",
+      "lat": -25.403719,
+      "lon": -48.872997,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1558409951514135",
+      "lat": -25.403691,
+      "lon": -48.873164,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8223,
+                0.2524
+              ],
+              [
+                0.8254,
+                0.2593
+              ],
+              [
+                0.8447,
+                0.4062
+              ],
+              [
+                0.8506,
+                0.4775
+              ],
+              [
+                0.8425,
+                0.4756
+              ],
+              [
+                0.8206,
+                0.2576
+              ],
+              [
+                0.8223,
+                0.2524
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9104,
+                0.3513
+              ],
+              [
+                0.9109,
+                0.3406
+              ],
+              [
+                0.9114,
+                0.3438
+              ],
+              [
+                0.9141,
+                0.3413
+              ],
+              [
+                0.9158,
+                0.3501
+              ],
+              [
+                0.9219,
+                0.4775
+              ],
+              [
+                0.9175,
+                0.4768
+              ],
+              [
+                0.9153,
+                0.4619
+              ],
+              [
+                0.9104,
+                0.3513
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.64,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.64
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "626796669952116",
+      "lat": -25.403653,
+      "lon": -48.873292,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.666,
+              0.0,
+              0.7988,
+              0.5156
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.39
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7483,
+                0.2063
+              ],
+              [
+                0.75,
+                0.2
+              ],
+              [
+                0.7527,
+                0.2068
+              ],
+              [
+                0.7632,
+                0.2913
+              ],
+              [
+                0.7812,
+                0.4587
+              ],
+              [
+                0.7834,
+                0.5112
+              ],
+              [
+                0.7747,
+                0.5093
+              ],
+              [
+                0.7483,
+                0.2063
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.6,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.6
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8599,
+                0.3025
+              ],
+              [
+                0.8643,
+                0.3044
+              ],
+              [
+                0.865,
+                0.3093
+              ],
+              [
+                0.8748,
+                0.4668
+              ],
+              [
+                0.8726,
+                0.4868
+              ],
+              [
+                0.8665,
+                0.4836
+              ],
+              [
+                0.865,
+                0.4744
+              ],
+              [
+                0.8599,
+                0.3025
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.64,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.64
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "609753601925669",
+      "lat": -25.403605,
+      "lon": -48.873408,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7402,
+                0.1499
+              ],
+              [
+                0.7395,
+                0.1362
+              ],
+              [
+                0.769,
+                0.135
+              ],
+              [
+                0.772,
+                0.1282
+              ],
+              [
+                0.7712,
+                0.0962
+              ],
+              [
+                0.7751,
+                0.0938
+              ],
+              [
+                0.7778,
+                0.0969
+              ],
+              [
+                0.7827,
+                0.0894
+              ],
+              [
+                0.7871,
+                0.093
+              ],
+              [
+                0.7839,
+                0.0986
+              ],
+              [
+                0.7786,
+                0.0981
+              ],
+              [
+                0.7795,
+                0.1274
+              ],
+              [
+                0.7871,
+                0.1414
+              ],
+              [
+                0.7856,
+                0.1611
+              ],
+              [
+                0.8081,
+                0.3582
+              ],
+              [
+                0.8196,
+                0.5156
+              ],
+              [
+                0.8196,
+                0.5293
+              ],
+              [
+                0.8162,
+                0.5344
+              ],
+              [
+                0.8064,
+                0.5325
+              ],
+              [
+                0.8052,
+                0.5249
+              ],
+              [
+                0.7954,
+                0.3313
+              ],
+              [
+                0.7778,
+                0.1743
+              ],
+              [
+                0.7698,
+                0.1499
+              ],
+              [
+                0.7517,
+                0.1475
+              ],
+              [
+                0.7402,
+                0.1499
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.37
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9316,
+                0.2336
+              ],
+              [
+                0.9441,
+                0.4624
+              ],
+              [
+                0.9448,
+                0.5164
+              ],
+              [
+                0.9419,
+                0.5176
+              ],
+              [
+                0.9326,
+                0.5168
+              ],
+              [
+                0.9312,
+                0.5137
+              ],
+              [
+                0.929,
+                0.3389
+              ],
+              [
+                0.9241,
+                0.23
+              ],
+              [
+                0.9255,
+                0.2236
+              ],
+              [
+                0.9299,
+                0.2236
+              ],
+              [
+                0.9316,
+                0.2336
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.62,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.62
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1194817022251456",
+      "lat": -25.403552,
+      "lon": -48.873512,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9736,
+              0.0,
+              1.0,
+              0.2874
+            ]
+          },
+          "clue": null,
+          "confidence": 0.51,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.51
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3961648464108586",
+      "lat": -25.403487,
+      "lon": -48.873619,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6941,
+                0.4299
+              ],
+              [
+                0.6975,
+                0.4937
+              ],
+              [
+                0.6936,
+                0.4932
+              ],
+              [
+                0.6914,
+                0.4299
+              ],
+              [
+                0.6941,
+                0.4299
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7402,
+                0.2668
+              ],
+              [
+                0.7407,
+                0.2576
+              ],
+              [
+                0.75,
+                0.2568
+              ],
+              [
+                0.7598,
+                0.2612
+              ],
+              [
+                0.7576,
+                0.2649
+              ],
+              [
+                0.7522,
+                0.2644
+              ],
+              [
+                0.7522,
+                0.2825
+              ],
+              [
+                0.7632,
+                0.4568
+              ],
+              [
+                0.7632,
+                0.4788
+              ],
+              [
+                0.7593,
+                0.4844
+              ],
+              [
+                0.7642,
+                0.4919
+              ],
+              [
+                0.7642,
+                0.5164
+              ],
+              [
+                0.7566,
+                0.5156
+              ],
+              [
+                0.7478,
+                0.2805
+              ],
+              [
+                0.7402,
+                0.2668
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1212673023755612",
+      "lat": -25.403405,
+      "lon": -48.873719,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7217,
+                0.4695
+              ],
+              [
+                0.7217,
+                0.4812
+              ],
+              [
+                0.7319,
+                0.4812
+              ],
+              [
+                0.7319,
+                0.4695
+              ],
+              [
+                0.7217,
+                0.4695
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.3
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7341,
+                0.1711
+              ],
+              [
+                0.7358,
+                0.1631
+              ],
+              [
+                0.75,
+                0.1626
+              ],
+              [
+                0.7522,
+                0.1687
+              ],
+              [
+                0.7681,
+                0.3894
+              ],
+              [
+                0.7734,
+                0.53
+              ],
+              [
+                0.7605,
+                0.5305
+              ],
+              [
+                0.7576,
+                0.5244
+              ],
+              [
+                0.7554,
+                0.3806
+              ],
+              [
+                0.7522,
+                0.353
+              ],
+              [
+                0.7478,
+                0.2024
+              ],
+              [
+                0.7451,
+                0.1763
+              ],
+              [
+                0.7341,
+                0.1711
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "605750465681977",
+      "lat": -25.403308,
+      "lon": -48.873804,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6138,
+                0.478
+              ],
+              [
+                0.6138,
+                0.4893
+              ],
+              [
+                0.6218,
+                0.4893
+              ],
+              [
+                0.6218,
+                0.478
+              ],
+              [
+                0.6138,
+                0.478
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.97,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6401,
+                0.4775
+              ],
+              [
+                0.6401,
+                0.49
+              ],
+              [
+                0.6504,
+                0.49
+              ],
+              [
+                0.6504,
+                0.4775
+              ],
+              [
+                0.6401,
+                0.4775
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.95,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6592,
+                0.4724
+              ],
+              [
+                0.6592,
+                0.4893
+              ],
+              [
+                0.6716,
+                0.4893
+              ],
+              [
+                0.6716,
+                0.4724
+              ],
+              [
+                0.6592,
+                0.4724
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6738,
+              0.3203,
+              0.7002,
+              0.4961
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6838,
+                0.3281
+              ],
+              [
+                0.6887,
+                0.3257
+              ],
+              [
+                0.6899,
+                0.3389
+              ],
+              [
+                0.6936,
+                0.4775
+              ],
+              [
+                0.6919,
+                0.5056
+              ],
+              [
+                0.6865,
+                0.5049
+              ],
+              [
+                0.6848,
+                0.5012
+              ],
+              [
+                0.6838,
+                0.3281
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.49,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.49
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8091,
+                0.012
+              ],
+              [
+                0.8113,
+                0.0081
+              ],
+              [
+                0.8206,
+                0.0081
+              ],
+              [
+                0.8232,
+                0.0132
+              ],
+              [
+                0.8484,
+                0.2363
+              ],
+              [
+                0.8682,
+                0.4775
+              ],
+              [
+                0.873,
+                0.5693
+              ],
+              [
+                0.8704,
+                0.5894
+              ],
+              [
+                0.8457,
+                0.5901
+              ],
+              [
+                0.8413,
+                0.5837
+              ],
+              [
+                0.8311,
+                0.3081
+              ],
+              [
+                0.8074,
+                0.0188
+              ],
+              [
+                0.8091,
+                0.012
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1611540656144458",
+      "lat": -25.403209,
+      "lon": -48.873863,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4722,
+                0.4944
+              ],
+              [
+                0.4722,
+                0.5056
+              ],
+              [
+                0.4797,
+                0.5056
+              ],
+              [
+                0.4797,
+                0.4944
+              ],
+              [
+                0.4722,
+                0.4944
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.96,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5242,
+                0.4893
+              ],
+              [
+                0.5242,
+                0.5024
+              ],
+              [
+                0.5349,
+                0.5024
+              ],
+              [
+                0.5349,
+                0.4893
+              ],
+              [
+                0.5242,
+                0.4893
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5662,
+                0.4893
+              ],
+              [
+                0.5662,
+                0.5061
+              ],
+              [
+                0.5793,
+                0.5061
+              ],
+              [
+                0.5793,
+                0.4893
+              ],
+              [
+                0.5662,
+                0.4893
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6084,
+                0.4832
+              ],
+              [
+                0.6084,
+                0.5076
+              ],
+              [
+                0.6274,
+                0.5076
+              ],
+              [
+                0.6274,
+                0.4832
+              ],
+              [
+                0.6084,
+                0.4832
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6243,
+                0.2957
+              ],
+              [
+                0.6287,
+                0.2905
+              ],
+              [
+                0.6323,
+                0.2925
+              ],
+              [
+                0.6318,
+                0.5164
+              ],
+              [
+                0.6296,
+                0.52
+              ],
+              [
+                0.6248,
+                0.5168
+              ],
+              [
+                0.6274,
+                0.5049
+              ],
+              [
+                0.6243,
+                0.4832
+              ],
+              [
+                0.627,
+                0.2988
+              ],
+              [
+                0.6243,
+                0.2957
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1184047160015547",
+      "lat": -25.40311,
+      "lon": -48.873902,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2986,
+                0.3806
+              ],
+              [
+                0.3025,
+                0.3806
+              ],
+              [
+                0.3081,
+                0.5244
+              ],
+              [
+                0.3025,
+                0.5237
+              ],
+              [
+                0.2986,
+                0.3806
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4038,
+                0.4963
+              ],
+              [
+                0.4038,
+                0.5112
+              ],
+              [
+                0.4141,
+                0.5112
+              ],
+              [
+                0.4141,
+                0.4963
+              ],
+              [
+                0.4038,
+                0.4963
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4727,
+                0.49
+              ],
+              [
+                0.4727,
+                0.5083
+              ],
+              [
+                0.4863,
+                0.5083
+              ],
+              [
+                0.4863,
+                0.49
+              ],
+              [
+                0.4727,
+                0.49
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5398,
+                0.49
+              ],
+              [
+                0.5398,
+                0.5156
+              ],
+              [
+                0.5596,
+                0.5156
+              ],
+              [
+                0.5596,
+                0.49
+              ],
+              [
+                0.5398,
+                0.49
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5933,
+              0.1967,
+              0.6333,
+              0.5388
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.615,
+                0.2
+              ],
+              [
+                0.6177,
+                0.1943
+              ],
+              [
+                0.6301,
+                0.1931
+              ],
+              [
+                0.6318,
+                0.1968
+              ],
+              [
+                0.634,
+                0.5461
+              ],
+              [
+                0.6313,
+                0.55
+              ],
+              [
+                0.6187,
+                0.5488
+              ],
+              [
+                0.6172,
+                0.5432
+              ],
+              [
+                0.6252,
+                0.2688
+              ],
+              [
+                0.6248,
+                0.22
+              ],
+              [
+                0.623,
+                0.2112
+              ],
+              [
+                0.615,
+                0.2
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d9",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6487,
+                0.478
+              ],
+              [
+                0.6487,
+                0.5264
+              ],
+              [
+                0.6851,
+                0.5264
+              ],
+              [
+                0.6851,
+                0.478
+              ],
+              [
+                0.6487,
+                0.478
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3948345635403171",
+      "lat": -25.403013,
+      "lon": -48.873941,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1375,
+                0.5144
+              ],
+              [
+                0.1375,
+                0.5256
+              ],
+              [
+                0.1438,
+                0.5256
+              ],
+              [
+                0.1438,
+                0.5144
+              ],
+              [
+                0.1375,
+                0.5144
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.87,
+          "alternatives": [
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.87
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2197,
+                0.5088
+              ],
+              [
+                0.2197,
+                0.522
+              ],
+              [
+                0.2271,
+                0.522
+              ],
+              [
+                0.2271,
+                0.5088
+              ],
+              [
+                0.2197,
+                0.5088
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.91,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2849,
+                0.3481
+              ],
+              [
+                0.2888,
+                0.3474
+              ],
+              [
+                0.2905,
+                0.377
+              ],
+              [
+                0.2932,
+                0.4719
+              ],
+              [
+                0.2932,
+                0.5164
+              ],
+              [
+                0.2905,
+                0.5205
+              ],
+              [
+                0.2866,
+                0.5188
+              ],
+              [
+                0.2849,
+                0.3481
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.43,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.43
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3101,
+                0.5037
+              ],
+              [
+                0.3101,
+                0.5193
+              ],
+              [
+                0.321,
+                0.5193
+              ],
+              [
+                0.321,
+                0.5037
+              ],
+              [
+                0.3101,
+                0.5037
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4065,
+                0.4951
+              ],
+              [
+                0.4065,
+                0.5144
+              ],
+              [
+                0.4194,
+                0.5144
+              ],
+              [
+                0.4194,
+                0.4951
+              ],
+              [
+                0.4065,
+                0.4951
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5054,
+                0.4868
+              ],
+              [
+                0.5054,
+                0.5156
+              ],
+              [
+                0.5269,
+                0.5156
+              ],
+              [
+                0.5269,
+                0.4868
+              ],
+              [
+                0.5054,
+                0.4868
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d9",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6592,
+                0.4888
+              ],
+              [
+                0.6592,
+                0.5449
+              ],
+              [
+                0.7007,
+                0.5449
+              ],
+              [
+                0.7007,
+                0.4888
+              ],
+              [
+                0.6592,
+                0.4888
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d10",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7402,
+              0.2312,
+              0.7627,
+              0.5508
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d11",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7834,
+                0.5225
+              ],
+              [
+                0.7915,
+                0.2749
+              ],
+              [
+                0.7905,
+                0.1238
+              ],
+              [
+                0.7861,
+                0.01
+              ],
+              [
+                0.7883,
+                0.0012
+              ],
+              [
+                0.7986,
+                0.0
+              ],
+              [
+                0.8042,
+                0.0688
+              ],
+              [
+                0.814,
+                0.2961
+              ],
+              [
+                0.8188,
+                0.595
+              ],
+              [
+                0.8157,
+                0.5969
+              ],
+              [
+                0.8118,
+                0.5881
+              ],
+              [
+                0.8059,
+                0.6006
+              ],
+              [
+                0.8008,
+                0.6038
+              ],
+              [
+                0.7839,
+                0.6038
+              ],
+              [
+                0.7834,
+                0.5225
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "942381918041735",
+      "lat": -25.40292,
+      "lon": -48.873992,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0684,
+                0.5012
+              ],
+              [
+                0.0684,
+                0.5132
+              ],
+              [
+                0.0764,
+                0.5132
+              ],
+              [
+                0.0764,
+                0.5012
+              ],
+              [
+                0.0684,
+                0.5012
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.75,
+          "alternatives": [
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.75
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.156,
+                0.4988
+              ],
+              [
+                0.156,
+                0.5125
+              ],
+              [
+                0.1653,
+                0.5125
+              ],
+              [
+                0.1653,
+                0.4988
+              ],
+              [
+                0.156,
+                0.4988
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.98,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2478,
+                0.4968
+              ],
+              [
+                0.2478,
+                0.5132
+              ],
+              [
+                0.2578,
+                0.5132
+              ],
+              [
+                0.2578,
+                0.4968
+              ],
+              [
+                0.2478,
+                0.4968
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3347,
+                0.4907
+              ],
+              [
+                0.3381,
+                0.2988
+              ],
+              [
+                0.3396,
+                0.2949
+              ],
+              [
+                0.343,
+                0.2949
+              ],
+              [
+                0.3435,
+                0.51
+              ],
+              [
+                0.3403,
+                0.5212
+              ],
+              [
+                0.3354,
+                0.5232
+              ],
+              [
+                0.3347,
+                0.4907
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3557,
+                0.4956
+              ],
+              [
+                0.3557,
+                0.5168
+              ],
+              [
+                0.3704,
+                0.5168
+              ],
+              [
+                0.3704,
+                0.4956
+              ],
+              [
+                0.3557,
+                0.4956
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d7",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.489,
+                0.4893
+              ],
+              [
+                0.489,
+                0.5212
+              ],
+              [
+                0.511,
+                0.5212
+              ],
+              [
+                0.511,
+                0.4893
+              ],
+              [
+                0.489,
+                0.4893
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d8",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7239,
+                0.4812
+              ],
+              [
+                0.7239,
+                0.5513
+              ],
+              [
+                0.7729,
+                0.5513
+              ],
+              [
+                0.7729,
+                0.4812
+              ],
+              [
+                0.7239,
+                0.4812
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1297520691324001",
+      "lat": -25.402844,
+      "lon": -48.87406,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0723,
+                0.4724
+              ],
+              [
+                0.0723,
+                0.4844
+              ],
+              [
+                0.0811,
+                0.4844
+              ],
+              [
+                0.0811,
+                0.4724
+              ],
+              [
+                0.0723,
+                0.4724
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.14,
+          "alternatives": [
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.147,
+                0.4749
+              ],
+              [
+                0.147,
+                0.4888
+              ],
+              [
+                0.1575,
+                0.4888
+              ],
+              [
+                0.1575,
+                0.4749
+              ],
+              [
+                0.147,
+                0.4749
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1531,
+                0.3237
+              ],
+              [
+                0.1604,
+                0.3218
+              ],
+              [
+                0.1667,
+                0.3245
+              ],
+              [
+                0.1619,
+                0.3274
+              ],
+              [
+                0.1614,
+                0.333
+              ],
+              [
+                0.1614,
+                0.4724
+              ],
+              [
+                0.1575,
+                0.4751
+              ],
+              [
+                0.1526,
+                0.4724
+              ],
+              [
+                0.1526,
+                0.4656
+              ],
+              [
+                0.1582,
+                0.3306
+              ],
+              [
+                0.157,
+                0.325
+              ],
+              [
+                0.1538,
+                0.3262
+              ],
+              [
+                0.1531,
+                0.3237
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2402,
+                0.4761
+              ],
+              [
+                0.2402,
+                0.4951
+              ],
+              [
+                0.2522,
+                0.4951
+              ],
+              [
+                0.2522,
+                0.4761
+              ],
+              [
+                0.2402,
+                0.4761
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3469,
+                0.478
+              ],
+              [
+                0.3469,
+                0.502
+              ],
+              [
+                0.3604,
+                0.502
+              ],
+              [
+                0.3604,
+                0.478
+              ],
+              [
+                0.3469,
+                0.478
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4705,
+                0.5164
+              ],
+              [
+                0.4854,
+                0.1907
+              ],
+              [
+                0.4841,
+                0.1838
+              ],
+              [
+                0.478,
+                0.1807
+              ],
+              [
+                0.4902,
+                0.1738
+              ],
+              [
+                0.4934,
+                0.1794
+              ],
+              [
+                0.4841,
+                0.488
+              ],
+              [
+                0.4814,
+                0.5188
+              ],
+              [
+                0.4722,
+                0.5288
+              ],
+              [
+                0.4705,
+                0.5164
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.7,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.7
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4956,
+                0.4832
+              ],
+              [
+                0.4956,
+                0.5188
+              ],
+              [
+                0.5198,
+                0.5188
+              ],
+              [
+                0.5198,
+                0.4832
+              ],
+              [
+                0.4956,
+                0.4832
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d8",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8435,
+                0.4844
+              ],
+              [
+                0.8435,
+                0.5718
+              ],
+              [
+                0.8965,
+                0.5718
+              ],
+              [
+                0.8965,
+                0.4844
+              ],
+              [
+                0.8435,
+                0.4844
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1606706809952746",
+      "lat": -25.402785,
+      "lon": -48.874322,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0427,
+                0.47
+              ],
+              [
+                0.0427,
+                0.4812
+              ],
+              [
+                0.0503,
+                0.4812
+              ],
+              [
+                0.0503,
+                0.47
+              ],
+              [
+                0.0427,
+                0.47
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.9,
+          "alternatives": [
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.9
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1204,
+                0.4724
+              ],
+              [
+                0.1204,
+                0.4839
+              ],
+              [
+                0.1287,
+                0.4839
+              ],
+              [
+                0.1287,
+                0.4724
+              ],
+              [
+                0.1204,
+                0.4724
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.97,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1931,
+                0.4749
+              ],
+              [
+                0.1931,
+                0.4888
+              ],
+              [
+                0.2029,
+                0.4888
+              ],
+              [
+                0.2029,
+                0.4749
+              ],
+              [
+                0.1931,
+                0.4749
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2703,
+                0.4775
+              ],
+              [
+                0.2703,
+                0.4963
+              ],
+              [
+                0.2834,
+                0.4963
+              ],
+              [
+                0.2834,
+                0.4775
+              ],
+              [
+                0.2703,
+                0.4775
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2854,
+              0.2609,
+              0.3113,
+              0.4551
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2893,
+                0.4924
+              ],
+              [
+                0.2949,
+                0.2925
+              ],
+              [
+                0.2981,
+                0.2905
+              ],
+              [
+                0.3008,
+                0.2949
+              ],
+              [
+                0.2998,
+                0.4199
+              ],
+              [
+                0.2949,
+                0.4976
+              ],
+              [
+                0.291,
+                0.4993
+              ],
+              [
+                0.2893,
+                0.4924
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3774,
+                0.48
+              ],
+              [
+                0.3774,
+                0.5056
+              ],
+              [
+                0.395,
+                0.5056
+              ],
+              [
+                0.395,
+                0.48
+              ],
+              [
+                0.3774,
+                0.48
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d9",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5312,
+                0.4832
+              ],
+              [
+                0.5312,
+                0.5239
+              ],
+              [
+                0.5554,
+                0.5239
+              ],
+              [
+                0.5554,
+                0.4832
+              ],
+              [
+                0.5312,
+                0.4832
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d10",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.762,
+                0.5518
+              ],
+              [
+                0.7725,
+                0.2231
+              ],
+              [
+                0.7712,
+                0.0044
+              ],
+              [
+                0.7742,
+                0.0
+              ],
+              [
+                0.7817,
+                0.0
+              ],
+              [
+                0.7849,
+                0.012
+              ],
+              [
+                0.7915,
+                0.1531
+              ],
+              [
+                0.7927,
+                0.512
+              ],
+              [
+                0.7834,
+                0.5505
+              ],
+              [
+                0.7827,
+                0.583
+              ],
+              [
+                0.7795,
+                0.5945
+              ],
+              [
+                0.7708,
+                0.6001
+              ],
+              [
+                0.7627,
+                0.6006
+              ],
+              [
+                0.762,
+                0.5518
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.21,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "652173243849447",
+      "lat": -25.402711,
+      "lon": -48.874436,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1313,
+                0.5088
+              ],
+              [
+                0.1362,
+                0.4111
+              ],
+              [
+                0.1411,
+                0.3943
+              ],
+              [
+                0.1379,
+                0.5093
+              ],
+              [
+                0.1313,
+                0.5088
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1663,
+                0.4844
+              ],
+              [
+                0.1663,
+                0.4968
+              ],
+              [
+                0.1746,
+                0.4968
+              ],
+              [
+                0.1746,
+                0.4844
+              ],
+              [
+                0.1663,
+                0.4844
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.97,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2451,
+                0.4839
+              ],
+              [
+                0.2451,
+                0.4988
+              ],
+              [
+                0.2554,
+                0.4988
+              ],
+              [
+                0.2554,
+                0.4839
+              ],
+              [
+                0.2451,
+                0.4839
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3218,
+                0.4856
+              ],
+              [
+                0.3218,
+                0.5044
+              ],
+              [
+                0.3347,
+                0.5044
+              ],
+              [
+                0.3347,
+                0.4856
+              ],
+              [
+                0.3218,
+                0.4856
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4126,
+                0.4863
+              ],
+              [
+                0.4126,
+                0.5132
+              ],
+              [
+                0.4312,
+                0.5132
+              ],
+              [
+                0.4312,
+                0.4863
+              ],
+              [
+                0.4126,
+                0.4863
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4492,
+              0.1885,
+              0.4658,
+              0.5346
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4502,
+                0.4551
+              ],
+              [
+                0.4519,
+                0.2275
+              ],
+              [
+                0.4551,
+                0.2251
+              ],
+              [
+                0.4578,
+                0.24
+              ],
+              [
+                0.459,
+                0.3149
+              ],
+              [
+                0.4578,
+                0.478
+              ],
+              [
+                0.4536,
+                0.532
+              ],
+              [
+                0.4497,
+                0.5312
+              ],
+              [
+                0.4502,
+                0.4551
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.05
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d10",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5806,
+                0.4844
+              ],
+              [
+                0.5806,
+                0.533
+              ],
+              [
+                0.6121,
+                0.533
+              ],
+              [
+                0.6121,
+                0.4844
+              ],
+              [
+                0.5806,
+                0.4844
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "986212902951832",
+      "lat": -25.402674,
+      "lon": -48.874541,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2197,
+                0.4868
+              ],
+              [
+                0.2197,
+                0.4988
+              ],
+              [
+                0.2297,
+                0.4988
+              ],
+              [
+                0.2297,
+                0.4868
+              ],
+              [
+                0.2197,
+                0.4868
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.97,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2561,
+                0.5168
+              ],
+              [
+                0.2659,
+                0.335
+              ],
+              [
+                0.269,
+                0.3325
+              ],
+              [
+                0.262,
+                0.5132
+              ],
+              [
+                0.2605,
+                0.5176
+              ],
+              [
+                0.2561,
+                0.5168
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.43,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.43
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2883,
+                0.4856
+              ],
+              [
+                0.2883,
+                0.502
+              ],
+              [
+                0.2993,
+                0.502
+              ],
+              [
+                0.2993,
+                0.4856
+              ],
+              [
+                0.2883,
+                0.4856
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.377,
+                0.4856
+              ],
+              [
+                0.377,
+                0.5056
+              ],
+              [
+                0.3906,
+                0.5056
+              ],
+              [
+                0.3906,
+                0.4856
+              ],
+              [
+                0.377,
+                0.4856
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4731,
+                0.4863
+              ],
+              [
+                0.4731,
+                0.5156
+              ],
+              [
+                0.4939,
+                0.5156
+              ],
+              [
+                0.4939,
+                0.4863
+              ],
+              [
+                0.4731,
+                0.4863
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d8",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6396,
+                0.4888
+              ],
+              [
+                0.6396,
+                0.5437
+              ],
+              [
+                0.6782,
+                0.5437
+              ],
+              [
+                0.6782,
+                0.4888
+              ],
+              [
+                0.6396,
+                0.4888
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d9",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6619,
+                0.0774
+              ],
+              [
+                0.6582,
+                0.0762
+              ],
+              [
+                0.6592,
+                0.0725
+              ],
+              [
+                0.6772,
+                0.0732
+              ],
+              [
+                0.6826,
+                0.0693
+              ],
+              [
+                0.687,
+                0.0806
+              ],
+              [
+                0.6941,
+                0.0806
+              ],
+              [
+                0.6953,
+                0.0837
+              ],
+              [
+                0.6953,
+                0.0901
+              ],
+              [
+                0.6877,
+                0.0981
+              ],
+              [
+                0.687,
+                0.1069
+              ],
+              [
+                0.6948,
+                0.2368
+              ],
+              [
+                0.6975,
+                0.377
+              ],
+              [
+                0.6887,
+                0.4182
+              ],
+              [
+                0.6855,
+                0.4131
+              ],
+              [
+                0.6794,
+                0.1125
+              ],
+              [
+                0.6768,
+                0.0806
+              ],
+              [
+                0.6741,
+                0.0769
+              ],
+              [
+                0.6619,
+                0.0774
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.31
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d10",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6763,
+              0.0674,
+              0.6997,
+              0.4531
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1647113405919581",
+      "lat": -25.402661,
+      "lon": -48.874636,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2144,
+                0.4956
+              ],
+              [
+                0.2161,
+                0.4187
+              ],
+              [
+                0.2195,
+                0.3926
+              ],
+              [
+                0.2195,
+                0.4937
+              ],
+              [
+                0.2183,
+                0.4963
+              ],
+              [
+                0.2144,
+                0.4956
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3169,
+                0.4812
+              ],
+              [
+                0.3169,
+                0.4968
+              ],
+              [
+                0.3284,
+                0.4968
+              ],
+              [
+                0.3284,
+                0.4812
+              ],
+              [
+                0.3169,
+                0.4812
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.98,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3682,
+                0.4219
+              ],
+              [
+                0.3774,
+                0.2969
+              ],
+              [
+                0.3809,
+                0.292
+              ],
+              [
+                0.3691,
+                0.5164
+              ],
+              [
+                0.3643,
+                0.522
+              ],
+              [
+                0.3616,
+                0.5176
+              ],
+              [
+                0.3682,
+                0.4219
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.65,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.65
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.395,
+                0.4827
+              ],
+              [
+                0.395,
+                0.5032
+              ],
+              [
+                0.4102,
+                0.5032
+              ],
+              [
+                0.4102,
+                0.4827
+              ],
+              [
+                0.395,
+                0.4827
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5173,
+                0.4839
+              ],
+              [
+                0.5173,
+                0.5156
+              ],
+              [
+                0.5393,
+                0.5156
+              ],
+              [
+                0.5393,
+                0.4839
+              ],
+              [
+                0.5173,
+                0.4839
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d8",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7478,
+                0.49
+              ],
+              [
+                0.7478,
+                0.5586
+              ],
+              [
+                0.7927,
+                0.5586
+              ],
+              [
+                0.7927,
+                0.49
+              ],
+              [
+                0.7478,
+                0.49
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "438883305977329",
+      "lat": -25.402664,
+      "lon": -48.874722,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1362,
+                0.4976
+              ],
+              [
+                0.1279,
+                0.4763
+              ],
+              [
+                0.1467,
+                0.4595
+              ],
+              [
+                0.1438,
+                0.5
+              ],
+              [
+                0.1379,
+                0.5012
+              ],
+              [
+                0.1362,
+                0.4976
+              ]
+            ]
+          },
+          "clue": "br-sign-back-black",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2729,
+                0.4387
+              ],
+              [
+                0.2742,
+                0.4131
+              ],
+              [
+                0.2769,
+                0.4126
+              ],
+              [
+                0.2751,
+                0.4812
+              ],
+              [
+                0.2725,
+                0.4795
+              ],
+              [
+                0.2729,
+                0.4387
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.39
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3135,
+                0.5068
+              ],
+              [
+                0.3174,
+                0.3931
+              ],
+              [
+                0.3196,
+                0.3914
+              ],
+              [
+                0.3184,
+                0.5076
+              ],
+              [
+                0.3135,
+                0.5068
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4131,
+                0.238
+              ],
+              [
+                0.4246,
+                0.2375
+              ],
+              [
+                0.429,
+                0.2432
+              ],
+              [
+                0.425,
+                0.2444
+              ],
+              [
+                0.4131,
+                0.238
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4131,
+                0.4893
+              ],
+              [
+                0.4131,
+                0.512
+              ],
+              [
+                0.429,
+                0.512
+              ],
+              [
+                0.429,
+                0.4893
+              ],
+              [
+                0.4131,
+                0.4893
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4417,
+              0.2302,
+              0.5181,
+              0.5488
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4731,
+                0.5405
+              ],
+              [
+                0.489,
+                0.3076
+              ],
+              [
+                0.5005,
+                0.2031
+              ],
+              [
+                0.5027,
+                0.2063
+              ],
+              [
+                0.5017,
+                0.2644
+              ],
+              [
+                0.489,
+                0.5405
+              ],
+              [
+                0.4846,
+                0.5532
+              ],
+              [
+                0.4766,
+                0.5493
+              ],
+              [
+                0.4731,
+                0.5405
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d9",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.491,
+              0.2098,
+              0.5034,
+              0.4515
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d10",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5256,
+                0.4893
+              ],
+              [
+                0.5256,
+                0.5244
+              ],
+              [
+                0.5508,
+                0.5244
+              ],
+              [
+                0.5508,
+                0.4893
+              ],
+              [
+                0.5256,
+                0.4893
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d12",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8987,
+                0.4905
+              ],
+              [
+                0.8987,
+                0.5862
+              ],
+              [
+                0.9507,
+                0.5862
+              ],
+              [
+                0.9507,
+                0.4905
+              ],
+              [
+                0.8987,
+                0.4905
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1622332418407776",
+      "lat": -25.402679,
+      "lon": -48.874794,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3955,
+                0.4219
+              ],
+              [
+                0.396,
+                0.4111
+              ],
+              [
+                0.3987,
+                0.4099
+              ],
+              [
+                0.3972,
+                0.4556
+              ],
+              [
+                0.395,
+                0.4551
+              ],
+              [
+                0.3955,
+                0.4219
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.44
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4338,
+                0.4951
+              ],
+              [
+                0.4355,
+                0.3887
+              ],
+              [
+                0.4387,
+                0.3774
+              ],
+              [
+                0.4404,
+                0.5125
+              ],
+              [
+                0.4343,
+                0.5144
+              ],
+              [
+                0.4338,
+                0.4951
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.48
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5574,
+                0.0107
+              ],
+              [
+                0.5581,
+                0.0081
+              ],
+              [
+                0.5737,
+                0.0112
+              ],
+              [
+                0.5771,
+                0.0093
+              ],
+              [
+                0.5876,
+                0.02
+              ],
+              [
+                0.5759,
+                0.0212
+              ],
+              [
+                0.5596,
+                0.0144
+              ],
+              [
+                0.5574,
+                0.0107
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5679,
+                0.4924
+              ],
+              [
+                0.5679,
+                0.533
+              ],
+              [
+                0.5962,
+                0.533
+              ],
+              [
+                0.5962,
+                0.4924
+              ],
+              [
+                0.5679,
+                0.4924
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6904,
+                0.5986
+              ],
+              [
+                0.7024,
+                0.3445
+              ],
+              [
+                0.7036,
+                0.1226
+              ],
+              [
+                0.7073,
+                0.1045
+              ],
+              [
+                0.7046,
+                0.0532
+              ],
+              [
+                0.7051,
+                0.0488
+              ],
+              [
+                0.7112,
+                0.0481
+              ],
+              [
+                0.7183,
+                0.0605
+              ],
+              [
+                0.7214,
+                0.0781
+              ],
+              [
+                0.7249,
+                0.2319
+              ],
+              [
+                0.7244,
+                0.415
+              ],
+              [
+                0.7173,
+                0.5986
+              ],
+              [
+                0.7117,
+                0.6069
+              ],
+              [
+                0.7051,
+                0.6086
+              ],
+              [
+                0.6958,
+                0.6082
+              ],
+              [
+                0.6904,
+                0.5986
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d8",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7031,
+              0.007,
+              0.7354,
+              0.6071
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "643976348028437",
+      "lat": -25.402949,
+      "lon": -48.875189,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4951,
+                0.4351
+              ],
+              [
+                0.4961,
+                0.3975
+              ],
+              [
+                0.499,
+                0.3975
+              ],
+              [
+                0.4983,
+                0.4468
+              ],
+              [
+                0.4951,
+                0.4463
+              ],
+              [
+                0.4951,
+                0.4351
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.37
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.05
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5449,
+                0.3193
+              ],
+              [
+                0.5459,
+                0.3145
+              ],
+              [
+                0.5486,
+                0.3157
+              ],
+              [
+                0.552,
+                0.5193
+              ],
+              [
+                0.5449,
+                0.5188
+              ],
+              [
+                0.5449,
+                0.3193
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "kilometre-marker",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6655,
+              0.522,
+              0.6812,
+              0.5689
+            ]
+          },
+          "clue": null,
+          "confidence": 0.55,
+          "alternatives": [
+            {
+              "clue": "in-milestone-green-top",
+              "confidence": 0.55
+            },
+            {
+              "clue": "in-milestone-orange-top",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-milestone-white-top",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3818407225139710",
+      "lat": -25.402726,
+      "lon": -48.874886,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.522,
+                0.4131
+              ],
+              [
+                0.5225,
+                0.3826
+              ],
+              [
+                0.5256,
+                0.3818
+              ],
+              [
+                0.5251,
+                0.4438
+              ],
+              [
+                0.5225,
+                0.4431
+              ],
+              [
+                0.522,
+                0.4131
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.47,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.47
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5225,
+                0.4844
+              ],
+              [
+                0.5225,
+                0.4956
+              ],
+              [
+                0.5317,
+                0.4956
+              ],
+              [
+                0.5317,
+                0.4844
+              ],
+              [
+                0.5225,
+                0.4844
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5449,
+                0.2881
+              ],
+              [
+                0.5334,
+                0.2869
+              ],
+              [
+                0.5317,
+                0.2832
+              ],
+              [
+                0.5405,
+                0.2832
+              ],
+              [
+                0.5449,
+                0.2881
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5762,
+              0.227,
+              0.6201,
+              0.5296
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6018,
+                0.2424
+              ],
+              [
+                0.6013,
+                0.2324
+              ],
+              [
+                0.6062,
+                0.2288
+              ],
+              [
+                0.6099,
+                0.2512
+              ],
+              [
+                0.6177,
+                0.522
+              ],
+              [
+                0.615,
+                0.5264
+              ],
+              [
+                0.605,
+                0.5232
+              ],
+              [
+                0.6062,
+                0.3813
+              ],
+              [
+                0.6018,
+                0.2424
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

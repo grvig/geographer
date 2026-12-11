@@ -1,0 +1,1560 @@
+{
+  "schema_version": 1,
+  "sequence": "mnlFMS37hcEGCIHAoR82pz",
+  "images": [
+    {
+      "id": "1053194943767026",
+      "lat": 27.400458,
+      "lon": 76.600121,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1082183250935511",
+      "lat": 27.400493,
+      "lon": 76.600137,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1393913886001230",
+      "lat": 27.400539,
+      "lon": 76.600157,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1715919432992162",
+      "lat": 27.400616,
+      "lon": 76.600275,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1581794093543254",
+      "lat": 27.400641,
+      "lon": 76.600262,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1684364183692284",
+      "lat": 27.400676,
+      "lon": 76.600245,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1430513785633362",
+      "lat": 27.400732,
+      "lon": 76.60022,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1519613346147099",
+      "lat": 27.400844,
+      "lon": 76.600384,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0656,
+              0.5104,
+              0.0817,
+              0.569
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2179,
+              0.3542,
+              0.2527,
+              0.694
+            ]
+          },
+          "clue": null,
+          "confidence": 0.47,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.47
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.05
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1390978299833282",
+      "lat": 27.400873,
+      "lon": 76.600366,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1654,
+              0.3184,
+              0.2145,
+              0.7513
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1720913002361715",
+      "lat": 27.400895,
+      "lon": 76.600352,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.042,
+                0.1772
+              ],
+              [
+                0.0454,
+                0.166
+              ],
+              [
+                0.0525,
+                0.1626
+              ],
+              [
+                0.0554,
+                0.1653
+              ],
+              [
+                0.0645,
+                0.2388
+              ],
+              [
+                0.0691,
+                0.2534
+              ],
+              [
+                0.116,
+                0.6787
+              ],
+              [
+                0.1211,
+                0.752
+              ],
+              [
+                0.1189,
+                0.7573
+              ],
+              [
+                0.1135,
+                0.76
+              ],
+              [
+                0.1025,
+                0.7585
+              ],
+              [
+                0.0984,
+                0.7434
+              ],
+              [
+                0.0691,
+                0.4426
+              ],
+              [
+                0.0586,
+                0.3594
+              ],
+              [
+                0.0481,
+                0.3174
+              ],
+              [
+                0.0464,
+                0.27
+              ],
+              [
+                0.043,
+                0.2534
+              ],
+              [
+                0.0396,
+                0.2507
+              ],
+              [
+                0.0439,
+                0.2373
+              ],
+              [
+                0.042,
+                0.1772
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0459,
+              0.474,
+              0.0645,
+              0.5189
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.33
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "28326560080282533",
+      "lat": 27.40092,
+      "lon": 76.600337,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0146,
+              0.4886,
+              0.0371,
+              0.5394
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1018951171143294",
+      "lat": 27.400955,
+      "lon": 76.600312,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2108286173442192",
+      "lat": 27.40105,
+      "lon": 76.600453,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "931037782636312",
+      "lat": 27.401124,
+      "lon": 76.600473,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3396,
+                0.4167
+              ],
+              [
+                0.343,
+                0.416
+              ],
+              [
+                0.343,
+                0.4319
+              ],
+              [
+                0.3396,
+                0.4299
+              ],
+              [
+                0.3396,
+                0.4167
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1053824090371260",
+      "lat": 27.401201,
+      "lon": 76.600499,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2766,
+                0.636
+              ],
+              [
+                0.2744,
+                0.6326
+              ],
+              [
+                0.2739,
+                0.5732
+              ],
+              [
+                0.2754,
+                0.4453
+              ],
+              [
+                0.2781,
+                0.3313
+              ],
+              [
+                0.2825,
+                0.3301
+              ],
+              [
+                0.2859,
+                0.3447
+              ],
+              [
+                0.2866,
+                0.6094
+              ],
+              [
+                0.2849,
+                0.6252
+              ],
+              [
+                0.2766,
+                0.636
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "27730299446611433",
+      "lat": 27.401274,
+      "lon": 76.600523,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1265,
+                0.1213
+              ],
+              [
+                0.1289,
+                0.0867
+              ],
+              [
+                0.1306,
+                0.084
+              ],
+              [
+                0.1384,
+                0.0847
+              ],
+              [
+                0.1426,
+                0.168
+              ],
+              [
+                0.1531,
+                0.6333
+              ],
+              [
+                0.1509,
+                0.6433
+              ],
+              [
+                0.1394,
+                0.6487
+              ],
+              [
+                0.134,
+                0.6487
+              ],
+              [
+                0.1311,
+                0.6414
+              ],
+              [
+                0.1265,
+                0.1213
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.88,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.88
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1321693829751327",
+      "lat": 27.401354,
+      "lon": 76.60055,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4155,
+                0.5154
+              ],
+              [
+                0.4155,
+                0.4966
+              ],
+              [
+                0.4189,
+                0.4973
+              ],
+              [
+                0.4221,
+                0.5801
+              ],
+              [
+                0.4175,
+                0.5801
+              ],
+              [
+                0.4155,
+                0.5154
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1900259240933246",
+      "lat": 27.401432,
+      "lon": 76.600575,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4031,
+                0.4766
+              ],
+              [
+                0.406,
+                0.4766
+              ],
+              [
+                0.407,
+                0.4814
+              ],
+              [
+                0.4121,
+                0.5759
+              ],
+              [
+                0.4075,
+                0.5759
+              ],
+              [
+                0.4065,
+                0.5701
+              ],
+              [
+                0.4031,
+                0.4766
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1028124436728503",
+      "lat": 27.401525,
+      "lon": 76.600606,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3779,
+                0.4346
+              ],
+              [
+                0.3821,
+                0.4341
+              ],
+              [
+                0.3831,
+                0.4446
+              ],
+              [
+                0.3889,
+                0.5693
+              ],
+              [
+                0.3845,
+                0.5693
+              ],
+              [
+                0.3831,
+                0.5632
+              ],
+              [
+                0.3779,
+                0.4346
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.39
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1044016694995315",
+      "lat": 27.401628,
+      "lon": 76.600641,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.293,
+                0.3086
+              ],
+              [
+                0.2949,
+                0.2927
+              ],
+              [
+                0.301,
+                0.2927
+              ],
+              [
+                0.304,
+                0.314
+              ],
+              [
+                0.3105,
+                0.5439
+              ],
+              [
+                0.3015,
+                0.542
+              ],
+              [
+                0.2996,
+                0.5339
+              ],
+              [
+                0.293,
+                0.3086
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.62,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.62
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1603919467785714",
+      "lat": 27.401724,
+      "lon": 76.600745,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1483823087120030",
+      "lat": 27.401819,
+      "lon": 76.600765,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9683,
+              0.5736,
+              0.9976,
+              0.8249
+            ]
+          },
+          "clue": null,
+          "confidence": 0.55,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.55
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.11
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1052833157224700",
+      "lat": 27.40191,
+      "lon": 76.600785,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1145,
+                0.5481
+              ],
+              [
+                0.1145,
+                0.5366
+              ],
+              [
+                0.1165,
+                0.5374
+              ],
+              [
+                0.1174,
+                0.6133
+              ],
+              [
+                0.1145,
+                0.5481
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3545,
+                0.606
+              ],
+              [
+                0.3601,
+                0.4453
+              ],
+              [
+                0.3606,
+                0.4373
+              ],
+              [
+                0.3635,
+                0.4368
+              ],
+              [
+                0.3621,
+                0.614
+              ],
+              [
+                0.3611,
+                0.626
+              ],
+              [
+                0.355,
+                0.6274
+              ],
+              [
+                0.3545,
+                0.606
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "870816822559232",
+      "lat": 27.402023,
+      "lon": 76.600812,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.053,
+                0.5413
+              ],
+              [
+                0.0554,
+                0.5481
+              ],
+              [
+                0.0576,
+                0.6294
+              ],
+              [
+                0.053,
+                0.5413
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.31
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2671,
+                0.6387
+              ],
+              [
+                0.2695,
+                0.3374
+              ],
+              [
+                0.271,
+                0.3201
+              ],
+              [
+                0.2766,
+                0.3201
+              ],
+              [
+                0.28,
+                0.656
+              ],
+              [
+                0.2759,
+                0.6594
+              ],
+              [
+                0.2695,
+                0.6553
+              ],
+              [
+                0.2671,
+                0.6387
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2013369502647824",
+      "lat": 27.402125,
+      "lon": 76.600904,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4351292278427343",
+      "lat": 27.402234,
+      "lon": 76.600955,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3982,
+              0.4707,
+              0.4109,
+              0.6426
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3780668412072256",
+      "lat": 27.402339,
+      "lon": 76.601,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3445,
+              0.3626,
+              0.3645,
+              0.6641
+            ]
+          },
+          "clue": null,
+          "confidence": 0.83,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.83
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.345,
+                0.6506
+              ],
+              [
+                0.3484,
+                0.542
+              ],
+              [
+                0.3501,
+                0.5334
+              ],
+              [
+                0.356,
+                0.5327
+              ],
+              [
+                0.3555,
+                0.6587
+              ],
+              [
+                0.354,
+                0.6633
+              ],
+              [
+                0.3459,
+                0.6626
+              ],
+              [
+                0.345,
+                0.6506
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1770837234237680",
+      "lat": 27.402562,
+      "lon": 76.601122,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2605,
+                0.6167
+              ],
+              [
+                0.2534,
+                0.4187
+              ],
+              [
+                0.2539,
+                0.3972
+              ],
+              [
+                0.259,
+                0.3899
+              ],
+              [
+                0.2676,
+                0.5127
+              ],
+              [
+                0.2734,
+                0.6741
+              ],
+              [
+                0.2715,
+                0.6787
+              ],
+              [
+                0.2644,
+                0.6787
+              ],
+              [
+                0.261,
+                0.6753
+              ],
+              [
+                0.2605,
+                0.6167
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1497893755697439",
+      "lat": 27.402676,
+      "lon": 76.601168,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "876299671989335",
+      "lat": 27.402908,
+      "lon": 76.601294,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "kilometre-marker",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6348,
+              0.6816,
+              0.6494,
+              0.7311
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-kilometre-marker-red-top",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-milestone-white-top",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-milestone-green-top",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1631860635293422",
+      "lat": 27.403126,
+      "lon": 76.601432,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1029681519667241",
+      "lat": 27.403385,
+      "lon": 76.601517,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1055936710485232",
+      "lat": 27.403521,
+      "lon": 76.60155,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1060904276298582",
+      "lat": 27.403625,
+      "lon": 76.601574,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "994240586995863",
+      "lat": 27.403713,
+      "lon": 76.601593,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2296454357764303",
+      "lat": 27.40379,
+      "lon": 76.60161,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1038094075658773",
+      "lat": 27.403855,
+      "lon": 76.601625,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "944627515319474",
+      "lat": 27.403896,
+      "lon": 76.601636,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1594958405339371",
+      "lat": 27.403935,
+      "lon": 76.601648,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2169611667104059",
+      "lat": 27.403961,
+      "lon": 76.601657,
+      "country": "IN",
+      "admin1": "Rajasthan",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "sequence": "iibto6W2vUucGAL863YtkQ",
+  "images": [
+    {
+      "id": "466575851084086",
+      "lat": 46.751105,
+      "lon": 5.91841,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6625,
+              0.0831,
+              0.7083,
+              0.4317
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "739192300083944",
+      "lat": 46.75084,
+      "lon": 5.918853,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "377536386934154",
+      "lat": 46.750575,
+      "lon": 5.91929,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3916211395123286",
+      "lat": 46.750306,
+      "lon": 5.919716,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1191005027993622",
+      "lat": 46.750035,
+      "lon": 5.920121,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "126714366099096",
+      "lat": 46.749753,
+      "lon": 5.920503,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "148426757295872",
+      "lat": 46.749465,
+      "lon": 5.920855,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "1199883910446169",
+      "lat": 46.749168,
+      "lon": 5.921191,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "397973081886439",
+      "lat": 46.748865,
+      "lon": 5.921521,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1146119062481625",
+      "lat": 46.748561,
+      "lon": 5.921843,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "485996525849567",
+      "lat": 46.748258,
+      "lon": 5.922161,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "5492786950763015",
+      "lat": 46.747956,
+      "lon": 5.922483,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2931645763791503",
+      "lat": 46.747643,
+      "lon": 5.922821,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2807794829437955",
+      "lat": 46.747318,
+      "lon": 5.92319,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1546,
+              0.5245,
+              0.1672,
+              0.5681
+            ]
+          },
+          "clue": "fr-bollard-red-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "223241882525105",
+      "lat": 46.746993,
+      "lon": 5.923583,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "487791735848518",
+      "lat": 46.746671,
+      "lon": 5.92401,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "332601318258940",
+      "lat": 46.746355,
+      "lon": 5.92445,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "180628093951012",
+      "lat": 46.746043,
+      "lon": 5.924898,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "176027877761741",
+      "lat": 46.745733,
+      "lon": 5.925346,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1911578679005323",
+      "lat": 46.745425,
+      "lon": 5.925788,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1073242459751714",
+      "lat": 46.745118,
+      "lon": 5.926218,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1409073019457640",
+      "lat": 46.744798,
+      "lon": 5.926625,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "167538492039200",
+      "lat": 46.744465,
+      "lon": 5.927,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "474810153602668",
+      "lat": 46.744118,
+      "lon": 5.927335,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "480280406513697",
+      "lat": 46.743756,
+      "lon": 5.92763,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "799841690967854",
+      "lat": 46.743381,
+      "lon": 5.927875,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "944807702988125",
+      "lat": 46.742998,
+      "lon": 5.928086,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "179712024063932",
+      "lat": 46.742605,
+      "lon": 5.928268,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "604543910501983",
+      "lat": 46.742206,
+      "lon": 5.928405,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "970236963729821",
+      "lat": 46.741803,
+      "lon": 5.928501,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "504135190727119",
+      "lat": 46.741395,
+      "lon": 5.928556,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2567747640187304",
+      "lat": 46.740986,
+      "lon": 5.928576,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "477379000243228",
+      "lat": 46.740578,
+      "lon": 5.928563,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "576351750010910",
+      "lat": 46.740173,
+      "lon": 5.928548,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "962966191173690",
+      "lat": 46.73977,
+      "lon": 5.92853,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "461060915125157",
+      "lat": 46.739361,
+      "lon": 5.928511,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "154532449964304",
+      "lat": 46.738948,
+      "lon": 5.928496,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "185160153475256",
+      "lat": 46.738536,
+      "lon": 5.928486,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
+    },
+    {
+      "id": "260159285894122",
+      "lat": 46.738123,
+      "lon": 5.92848,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "548616779837893",
+      "lat": 46.737716,
+      "lon": 5.928478,
+      "country": "FR",
+      "admin1": "Franche-Comte",
+      "is_pano": false,
+      "detections": [],
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
+    }
+  ]
+}

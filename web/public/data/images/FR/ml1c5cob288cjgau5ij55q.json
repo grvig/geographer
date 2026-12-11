@@ -24,19 +24,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.24,
+          "confidence": 0.34,
           "alternatives": [
             {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.34
+            },
+            {
               "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.24
+              "confidence": 0.18
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
-            },
-            {
-              "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.17
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
             }
           ],
           "consistent": null,
@@ -70,16 +70,16 @@
           "confidence": 0.27,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
+              "clue": "fr-utility-pole-blue-label",
               "confidence": 0.27
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "confidence": 0.25
             },
             {
-              "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.15
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
             }
           ],
           "consistent": null,
@@ -126,19 +126,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.18,
+          "confidence": 0.43,
           "alternatives": [
             {
-              "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.18
-            },
-            {
               "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.18
+              "confidence": 0.43
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.16
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.11
             }
           ],
           "consistent": null,
@@ -189,19 +189,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.35,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.17
-            },
-            {
-              "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.16
+              "confidence": 0.14
             }
           ],
           "consistent": null,
@@ -260,19 +260,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.24,
+          "confidence": 0.31,
           "alternatives": [
             {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.24
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.18
-            },
-            {
-              "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.14
+              "confidence": 0.15
             }
           ],
           "consistent": null,
@@ -339,19 +339,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.2,
+          "confidence": 0.23,
           "alternatives": [
             {
-              "clue": "br-utility-pole-concrete-ladder",
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
               "confidence": 0.2
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.17
-            },
-            {
-              "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.16
+              "confidence": 0.14
             }
           ],
           "consistent": null,

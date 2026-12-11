@@ -1,0 +1,1949 @@
+{
+  "schema_version": 1,
+  "sequence": "0gj8nwbqkh27v78ga2whpu",
+  "images": [
+    {
+      "id": "817377298900806",
+      "lat": 56.34344,
+      "lon": 38.125283,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8696,
+                0.4077
+              ],
+              [
+                0.8779,
+                0.2173
+              ],
+              [
+                0.8792,
+                0.2021
+              ],
+              [
+                0.8818,
+                0.2004
+              ],
+              [
+                0.8845,
+                0.2107
+              ],
+              [
+                0.8762,
+                0.4338
+              ],
+              [
+                0.8738,
+                0.4412
+              ],
+              [
+                0.8694,
+                0.4387
+              ],
+              [
+                0.8696,
+                0.4077
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.43,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.43
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "524913231860891",
+      "lat": 56.343491,
+      "lon": 38.125466,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1118,
+              0.0034,
+              0.1339,
+              0.4323
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3901,
+                0.3022
+              ],
+              [
+                0.3948,
+                0.4141
+              ],
+              [
+                0.3901,
+                0.3022
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.44
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7163,
+                0.3462
+              ],
+              [
+                0.7161,
+                0.3235
+              ],
+              [
+                0.7124,
+                0.3218
+              ],
+              [
+                0.7161,
+                0.3171
+              ],
+              [
+                0.7202,
+                0.3215
+              ],
+              [
+                0.7173,
+                0.3235
+              ],
+              [
+                0.718,
+                0.3525
+              ],
+              [
+                0.7163,
+                0.3462
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7407,
+              0.0052,
+              0.7524,
+              0.4264
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d5",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8562,
+                0.3237
+              ],
+              [
+                0.8521,
+                0.262
+              ],
+              [
+                0.8562,
+                0.3237
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "228140745347862",
+      "lat": 56.343519,
+      "lon": 38.125564,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7979,
+              0.0008,
+              0.8271,
+              0.4681
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1434776473527291",
+      "lat": 56.343554,
+      "lon": 38.125689,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.77,
+              0.3052,
+              0.7817,
+              0.3208
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1792726244232157",
+      "lat": 56.343572,
+      "lon": 38.125754,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0608,
+                0.262
+              ],
+              [
+                0.0632,
+                0.2639
+              ],
+              [
+                0.0647,
+                0.2974
+              ],
+              [
+                0.0676,
+                0.2637
+              ],
+              [
+                0.0737,
+                0.4209
+              ],
+              [
+                0.0696,
+                0.4001
+              ],
+              [
+                0.0669,
+                0.4014
+              ],
+              [
+                0.0659,
+                0.3975
+              ],
+              [
+                0.0608,
+                0.262
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.33
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "319911622866238",
+      "lat": 56.343609,
+      "lon": 38.125877,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8921,
+              0.2666,
+              0.9077,
+              0.3327
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "341535747576508",
+      "lat": 56.343641,
+      "lon": 38.125981,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8291,
+              0.0033,
+              0.8516,
+              0.4121
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "339366567608978",
+      "lat": 56.343668,
+      "lon": 38.126056,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0742,
+              0.0073,
+              0.0897,
+              0.4408
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.44
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8989,
+              0.0023,
+              0.9302,
+              0.4707
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.37
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "633461981386187",
+      "lat": 56.343684,
+      "lon": 38.126115,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0154,
+                0.3455
+              ],
+              [
+                0.0144,
+                0.2834
+              ],
+              [
+                0.0173,
+                0.2854
+              ],
+              [
+                0.0229,
+                0.3667
+              ],
+              [
+                0.0225,
+                0.4009
+              ],
+              [
+                0.0183,
+                0.4038
+              ],
+              [
+                0.0154,
+                0.3455
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.43,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.43
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9165,
+              0.0034,
+              0.9526,
+              0.4922
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1160817307715608",
+      "lat": 56.343719,
+      "lon": 38.126254,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "201954608433083",
+      "lat": 56.34373,
+      "lon": 38.126321,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0085,
+                0.1816
+              ],
+              [
+                0.011,
+                0.1799
+              ],
+              [
+                0.0125,
+                0.1863
+              ],
+              [
+                0.0264,
+                0.448
+              ],
+              [
+                0.02,
+                0.4458
+              ],
+              [
+                0.0183,
+                0.4387
+              ],
+              [
+                0.0085,
+                0.1816
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4661,
+                0.2805
+              ],
+              [
+                0.4644,
+                0.1392
+              ],
+              [
+                0.467,
+                0.1362
+              ],
+              [
+                0.4683,
+                0.1396
+              ],
+              [
+                0.4746,
+                0.4194
+              ],
+              [
+                0.4722,
+                0.4346
+              ],
+              [
+                0.469,
+                0.4341
+              ],
+              [
+                0.4675,
+                0.4294
+              ],
+              [
+                0.4661,
+                0.2805
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.37
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "857909038143104",
+      "lat": 56.34374,
+      "lon": 38.126433,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "172416331476545",
+      "lat": 56.34374,
+      "lon": 38.126454,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0354,
+              0.208,
+              0.0541,
+              0.4398
+            ]
+          },
+          "clue": null,
+          "confidence": 0.45,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.45
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2112,
+                0.4106
+              ],
+              [
+                0.2092,
+                0.0374
+              ],
+              [
+                0.2114,
+                0.0242
+              ],
+              [
+                0.2207,
+                0.3823
+              ],
+              [
+                0.2205,
+                0.4163
+              ],
+              [
+                0.2126,
+                0.4172
+              ],
+              [
+                0.2112,
+                0.4106
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "317114313110644",
+      "lat": 56.343739,
+      "lon": 38.126489,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1094,
+                0.2349
+              ],
+              [
+                0.105,
+                0.0317
+              ],
+              [
+                0.1069,
+                0.011
+              ],
+              [
+                0.124,
+                0.4199
+              ],
+              [
+                0.1223,
+                0.4299
+              ],
+              [
+                0.1133,
+                0.4299
+              ],
+              [
+                0.1118,
+                0.4246
+              ],
+              [
+                0.1094,
+                0.2349
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.48
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1176132442831859",
+      "lat": 56.343729,
+      "lon": 38.126587,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "496683185109455",
+      "lat": 56.343725,
+      "lon": 38.126608,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "979406349264108",
+      "lat": 56.343687,
+      "lon": 38.126747,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1954,
+              0.0072,
+              0.2076,
+              0.4186
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.37
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9448,
+              0.0055,
+              0.9819,
+              0.4525
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9966,
+                0.2136
+              ],
+              [
+                0.9897,
+                0.3584
+              ],
+              [
+                0.9868,
+                0.3542
+              ],
+              [
+                0.9871,
+                0.3284
+              ],
+              [
+                0.9971,
+                0.136
+              ],
+              [
+                0.9993,
+                0.127
+              ],
+              [
+                0.9995,
+                0.1499
+              ],
+              [
+                0.9966,
+                0.2136
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.45,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.45
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "866635817223672",
+      "lat": 56.343637,
+      "lon": 38.12686,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "327864982101901",
+      "lat": 56.343624,
+      "lon": 38.126884,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1124530724696984",
+      "lat": 56.34355,
+      "lon": 38.126998,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1438675879811683",
+      "lat": 56.343445,
+      "lon": 38.127116,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8066,
+              0.0036,
+              0.8213,
+              0.4492
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "503526887456322",
+      "lat": 56.343376,
+      "lon": 38.127179,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9644,
+              0.001,
+              0.9927,
+              0.5065
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.44
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "493870551854693",
+      "lat": 56.343272,
+      "lon": 38.12725,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "382622079683946",
+      "lat": 56.343241,
+      "lon": 38.127264,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8569,
+              0.0049,
+              0.8706,
+              0.4512
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "593471301628177",
+      "lat": 56.343164,
+      "lon": 38.127287,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8721,
+              0.0044,
+              0.8906,
+              0.4648
+            ]
+          },
+          "clue": null,
+          "confidence": 0.62,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.62
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3085891764977780",
+      "lat": 56.343087,
+      "lon": 38.12729,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "904821543709411",
+      "lat": 56.34305,
+      "lon": 38.127284,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "268193615089479",
+      "lat": 56.342949,
+      "lon": 38.127241,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8682,
+              0.0,
+              0.8809,
+              0.4251
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "307506867616984",
+      "lat": 56.34284,
+      "lon": 38.12715,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9062,
+              0.0036,
+              0.9326,
+              0.501
+            ]
+          },
+          "clue": null,
+          "confidence": 0.56,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.56
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "300629804854796",
+      "lat": 56.342794,
+      "lon": 38.127093,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "779702909213969",
+      "lat": 56.34276,
+      "lon": 38.127042,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "613383543397704",
+      "lat": 56.342704,
+      "lon": 38.126935,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8882,
+              0.0052,
+              0.9058,
+              0.4401
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "540225467132972",
+      "lat": 56.342686,
+      "lon": 38.126892,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8765,
+              0.0047,
+              0.896,
+              0.4557
+            ]
+          },
+          "clue": null,
+          "confidence": 0.49,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.49
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "229548902265685",
+      "lat": 56.342631,
+      "lon": 38.126717,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8994,
+              0.0018,
+              0.9248,
+              0.4844
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1947512885401449",
+      "lat": 56.342597,
+      "lon": 38.12653,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.896,
+              0.0151,
+              0.9126,
+              0.429
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.39
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2955233238080600",
+      "lat": 56.342592,
+      "lon": 38.126472,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0867,
+              0.0003,
+              0.1,
+              0.4329
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.48
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8765,
+              0.0008,
+              0.896,
+              0.4355
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1639186922943696",
+      "lat": 56.342587,
+      "lon": 38.126336,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8574,
+              0.0,
+              0.8857,
+              0.4629
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "186996589946591",
+      "lat": 56.342595,
+      "lon": 38.126144,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "907848356725628",
+      "lat": 56.342621,
+      "lon": 38.125971,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1603,
+              0.0018,
+              0.1769,
+              0.4414
+            ]
+          },
+          "clue": null,
+          "confidence": 0.47,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.47
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9155,
+              0.0034,
+              0.9282,
+              0.4264
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2877714085778087",
+      "lat": 56.342637,
+      "lon": 38.125903,
+      "country": "RU",
+      "admin1": "Moskovskaya",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9038,
+              0.0,
+              0.9175,
+              0.4352
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

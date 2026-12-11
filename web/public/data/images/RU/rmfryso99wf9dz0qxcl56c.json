@@ -1,0 +1,1436 @@
+{
+  "schema_version": 1,
+  "sequence": "rmfryso99wf9dz0qxcl56c",
+  "images": [
+    {
+      "id": "460776991881008",
+      "lat": 54.639717,
+      "lon": 36.302236,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1382779578762516",
+      "lat": 54.639724,
+      "lon": 36.302209,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "291397665773368",
+      "lat": 54.639725,
+      "lon": 36.3022,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "803688363912997",
+      "lat": 54.639726,
+      "lon": 36.302153,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6177,
+              0.0103,
+              0.6333,
+              0.612
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "495059155247980",
+      "lat": 54.639722,
+      "lon": 36.302114,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8862,
+              0.0106,
+              0.9341,
+              0.6615
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.25
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1158423381294056",
+      "lat": 54.639709,
+      "lon": 36.302037,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "551346699211442",
+      "lat": 54.639695,
+      "lon": 36.301983,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "365034844908688",
+      "lat": 54.639684,
+      "lon": 36.301699,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.832,
+              0.0062,
+              0.8594,
+              0.6296
+            ]
+          },
+          "clue": null,
+          "confidence": 0.61,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.61
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3075986642625032",
+      "lat": 54.639652,
+      "lon": 36.301524,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "328574548692819",
+      "lat": 54.639628,
+      "lon": 36.301435,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "503239000871706",
+      "lat": 54.639572,
+      "lon": 36.301341,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8271,
+              0.0046,
+              0.8545,
+              0.599
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "467366724498705",
+      "lat": 54.639509,
+      "lon": 36.301119,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "161808985858305",
+      "lat": 54.639464,
+      "lon": 36.300938,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7949,
+              0.0031,
+              0.8691,
+              0.5742
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7949,
+              0.0076,
+              0.8115,
+              0.5749
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.38
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "165733228782711",
+      "lat": 54.639414,
+      "lon": 36.300766,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "160364742673976",
+      "lat": 54.639377,
+      "lon": 36.300638,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1956,
+              0.5234,
+              0.2141,
+              0.5645
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-grey-collar",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.1
+            },
+            {
+              "clue": "ru-bollard-flag",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2288,
+              0.5228,
+              0.2488,
+              0.5605
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-bollard-red-slanted-bands",
+              "confidence": 0.22
+            },
+            {
+              "clue": "ru-bollard-black-cap-red-strip",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2867142110208210",
+      "lat": 54.639285,
+      "lon": 36.30032,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "182384587068869",
+      "lat": 54.639234,
+      "lon": 36.300149,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6562,
+              0.5244,
+              0.6699,
+              0.5596
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.3
+            },
+            {
+              "clue": "ru-bollard-flag",
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-bollard-yellow-median",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "326806665532194",
+      "lat": 54.639173,
+      "lon": 36.299911,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7827,
+              0.0024,
+              0.8003,
+              0.6048
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "159043542813842",
+      "lat": 54.639122,
+      "lon": 36.299749,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "371419410806336",
+      "lat": 54.639061,
+      "lon": 36.299546,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6133,
+                0.4482
+              ],
+              [
+                0.625,
+                0.4482
+              ],
+              [
+                0.625,
+                0.4695
+              ],
+              [
+                0.6133,
+                0.4695
+              ],
+              [
+                0.6133,
+                0.4482
+              ]
+            ]
+          },
+          "clue": "ru-chevron-white-on-red",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "794684941172975",
+      "lat": 54.639034,
+      "lon": 36.299466,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9014,
+              0.0026,
+              0.9238,
+              0.6423
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "162247129139126",
+      "lat": 54.638951,
+      "lon": 36.299261,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "450961269538456",
+      "lat": 54.638882,
+      "lon": 36.298952,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "540852306901325",
+      "lat": 54.638817,
+      "lon": 36.298855,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.584,
+                0.4236
+              ],
+              [
+                0.5969,
+                0.4236
+              ],
+              [
+                0.5969,
+                0.4497
+              ],
+              [
+                0.584,
+                0.4497
+              ],
+              [
+                0.584,
+                0.4236
+              ]
+            ]
+          },
+          "clue": "ru-chevron-white-on-red",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "929184487832742",
+      "lat": 54.638717,
+      "lon": 36.298712,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3843143885807098",
+      "lat": 54.638561,
+      "lon": 36.298676,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3931785356857435",
+      "lat": 54.638365,
+      "lon": 36.298679,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3468660776567080",
+      "lat": 54.638229,
+      "lon": 36.298687,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3975731385798153",
+      "lat": 54.638121,
+      "lon": 36.298696,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8716,
+              0.0062,
+              0.894,
+              0.5749
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "835824213686148",
+      "lat": 54.63795,
+      "lon": 36.298724,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1159291617867285",
+      "lat": 54.638965,
+      "lon": 36.299007,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2581,
+                0.4294
+              ],
+              [
+                0.2603,
+                0.3901
+              ],
+              [
+                0.2627,
+                0.3899
+              ],
+              [
+                0.2627,
+                0.3955
+              ],
+              [
+                0.2561,
+                0.4897
+              ],
+              [
+                0.2581,
+                0.4294
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8838,
+              0.0008,
+              0.9033,
+              0.6074
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.44
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "486712199039442",
+      "lat": 54.637626,
+      "lon": 36.298859,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "480518173066651",
+      "lat": 54.637494,
+      "lon": 36.299019,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0447,
+                0.4392
+              ],
+              [
+                0.0496,
+                0.3638
+              ],
+              [
+                0.053,
+                0.3574
+              ],
+              [
+                0.0532,
+                0.3958
+              ],
+              [
+                0.0466,
+                0.4937
+              ],
+              [
+                0.0425,
+                0.4937
+              ],
+              [
+                0.0447,
+                0.4392
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.41
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7881,
+              0.0046,
+              0.8193,
+              0.5661
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "847514292535614",
+      "lat": 54.637336,
+      "lon": 36.299103,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3528121447413009",
+      "lat": 54.637189,
+      "lon": 36.299103,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7505,
+              0.3473,
+              0.7651,
+              0.5231
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7695,
+              0.0617,
+              0.7998,
+              0.5671
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "210075943964684",
+      "lat": 54.637071,
+      "lon": 36.299108,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.729,
+              0.1538,
+              0.7446,
+              0.5371
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7422,
+              0.3224,
+              0.7578,
+              0.5326
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8135,
+              0.3952,
+              0.8291,
+              0.5306
+            ]
+          },
+          "clue": null,
+          "confidence": 0.45,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.45
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1377960439254339",
+      "lat": 54.636927,
+      "lon": 36.299089,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7734,
+              0.2537,
+              0.7891,
+              0.5612
+            ]
+          },
+          "clue": null,
+          "confidence": 0.45,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.45
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9033,
+              0.0,
+              0.9561,
+              0.6315
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.34
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2902450116546975",
+      "lat": 54.636841,
+      "lon": 36.299053,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7148,
+              0.0207,
+              0.7471,
+              0.582
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8506,
+              0.1343,
+              0.873,
+              0.5625
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8936,
+              0.3234,
+              0.9248,
+              0.5814
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3844596978995159",
+      "lat": 54.636757,
+      "lon": 36.29895,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8984,
+              0.3926,
+              0.917,
+              0.5853
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.4
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "975648253172456",
+      "lat": 54.636703,
+      "lon": 36.298811,
+      "country": "RU",
+      "admin1": "Kaluga",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7622,
+              0.0031,
+              0.813,
+              0.6003
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

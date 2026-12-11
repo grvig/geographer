@@ -1,0 +1,1284 @@
+{
+  "schema_version": 1,
+  "sequence": "tcawmlct0ziu85cpwykjpq",
+  "images": [
+    {
+      "id": "1464329703906841",
+      "lat": 18.547077,
+      "lon": 73.859515,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "606177390358682",
+      "lat": 18.547008,
+      "lon": 73.859441,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7516,
+              0.0,
+              0.7914,
+              0.5781
+            ]
+          },
+          "clue": null,
+          "confidence": 0.49,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.49
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3034135086868171",
+      "lat": 18.546992,
+      "lon": 73.859423,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "220517666203649",
+      "lat": 18.546963,
+      "lon": 73.859394,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "502092870838044",
+      "lat": 18.546938,
+      "lon": 73.85937,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3953101604774827",
+      "lat": 18.546913,
+      "lon": 73.859348,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7789,
+              0.0054,
+              0.8094,
+              0.6771
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1636911979829363",
+      "lat": 18.546889,
+      "lon": 73.859331,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9,
+              0.2734,
+              0.9281,
+              0.8132
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1093196181088448",
+      "lat": 18.546862,
+      "lon": 73.859316,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1338919836503931",
+      "lat": 18.546831,
+      "lon": 73.859305,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "817066785900296",
+      "lat": 18.546798,
+      "lon": 73.859298,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1100494943795495",
+      "lat": 18.546758,
+      "lon": 73.859292,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3586,
+              0.1938,
+              0.3811,
+              0.5285
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "155404903142204",
+      "lat": 18.54672,
+      "lon": 73.859288,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.407,
+                0.2153
+              ],
+              [
+                0.4172,
+                0.2361
+              ],
+              [
+                0.4116,
+                0.2402
+              ],
+              [
+                0.4077,
+                0.2375
+              ],
+              [
+                0.4055,
+                0.2485
+              ],
+              [
+                0.397,
+                0.5249
+              ],
+              [
+                0.3921,
+                0.5237
+              ],
+              [
+                0.4016,
+                0.2432
+              ],
+              [
+                0.397,
+                0.2334
+              ],
+              [
+                0.396,
+                0.2209
+              ],
+              [
+                0.3977,
+                0.218
+              ],
+              [
+                0.4031,
+                0.218
+              ],
+              [
+                0.4055,
+                0.1653
+              ],
+              [
+                0.4077,
+                0.1667
+              ],
+              [
+                0.407,
+                0.2153
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2785791718337631",
+      "lat": 18.54668,
+      "lon": 73.859286,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.434,
+              0.1272,
+              0.4645,
+              0.5354
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "320105056148990",
+      "lat": 18.54664,
+      "lon": 73.859286,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4742,
+              0.0729,
+              0.5113,
+              0.5583
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "320508272806520",
+      "lat": 18.546601,
+      "lon": 73.859287,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5074,
+              0.0015,
+              0.5531,
+              0.584
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "463508948075817",
+      "lat": 18.546564,
+      "lon": 73.859287,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5434,
+              0.0033,
+              0.5992,
+              0.5931
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5664,
+                0.1096
+              ],
+              [
+                0.5696,
+                0.0098
+              ],
+              [
+                0.571,
+                0.0015
+              ],
+              [
+                0.5757,
+                0.0015
+              ],
+              [
+                0.5774,
+                0.0125
+              ],
+              [
+                0.561,
+                0.5972
+              ],
+              [
+                0.5547,
+                0.5959
+              ],
+              [
+                0.554,
+                0.5598
+              ],
+              [
+                0.5664,
+                0.1096
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.33
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "321838482757977",
+      "lat": 18.546528,
+      "lon": 73.859288,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5938,
+              0.0004,
+              0.6242,
+              0.6111
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.44
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "473830953944171",
+      "lat": 18.546493,
+      "lon": 73.859288,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6733,
+                0.0112
+              ],
+              [
+                0.6772,
+                0.0015
+              ],
+              [
+                0.6843,
+                0.0015
+              ],
+              [
+                0.6868,
+                0.0154
+              ],
+              [
+                0.6772,
+                0.4932
+              ],
+              [
+                0.6743,
+                0.6182
+              ],
+              [
+                0.6609,
+                0.6194
+              ],
+              [
+                0.6587,
+                0.6096
+              ],
+              [
+                0.6733,
+                0.0112
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.69,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.69
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "290944335845364",
+      "lat": 18.546461,
+      "lon": 73.859289,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7883,
+              0.0,
+              0.8195,
+              0.7486
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.48
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "203433754934465",
+      "lat": 18.546423,
+      "lon": 73.85929,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "979648362803275",
+      "lat": 18.54639,
+      "lon": 73.859291,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2906191409709084",
+      "lat": 18.546357,
+      "lon": 73.859291,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "170646674878202",
+      "lat": 18.546323,
+      "lon": 73.859292,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "186641539990340",
+      "lat": 18.546287,
+      "lon": 73.859293,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5238,
+              0.002,
+              0.5504,
+              0.5035
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "285261663291055",
+      "lat": 18.546254,
+      "lon": 73.859293,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5336,
+              0.0041,
+              0.5699,
+              0.5243
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1413255639043441",
+      "lat": 18.546219,
+      "lon": 73.859293,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5645,
+              0.002,
+              0.584,
+              0.5417
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "165746522144922",
+      "lat": 18.546183,
+      "lon": 73.859293,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6035,
+              0.0015,
+              0.6242,
+              0.5816
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "496881801453876",
+      "lat": 18.54615,
+      "lon": 73.859294,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6684,
+              0.0,
+              0.693,
+              0.6083
+            ]
+          },
+          "clue": null,
+          "confidence": 0.44,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.44
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "829563144327502",
+      "lat": 18.546118,
+      "lon": 73.859294,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7926,
+              0.0,
+              0.8352,
+              0.6604
+            ]
+          },
+          "clue": null,
+          "confidence": 0.43,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.43
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3037887153110883",
+      "lat": 18.546085,
+      "lon": 73.859295,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2986,
+              0.1733,
+              0.3176,
+              0.5326
+            ]
+          },
+          "clue": null,
+          "confidence": 0.59,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.59
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "215648277035896",
+      "lat": 18.546049,
+      "lon": 73.859294,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "485173636232102",
+      "lat": 18.546015,
+      "lon": 73.859294,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "838226253439112",
+      "lat": 18.545981,
+      "lon": 73.859292,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1791048727740767",
+      "lat": 18.545944,
+      "lon": 73.859289,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0706,
+              0.0037,
+              0.0921,
+              0.6146
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.39
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "542379100474760",
+      "lat": 18.545914,
+      "lon": 73.859287,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "186968693288005",
+      "lat": 18.545887,
+      "lon": 73.859283,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2516,
+              0.0145,
+              0.2777,
+              0.5701
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1102059356985510",
+      "lat": 18.54586,
+      "lon": 73.85928,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2305,
+              0.003,
+              0.2578,
+              0.5667
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "127220709379838",
+      "lat": 18.54583,
+      "lon": 73.859272,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1077844272738867",
+      "lat": 18.545776,
+      "lon": 73.859244,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "945716622830060",
+      "lat": 18.545743,
+      "lon": 73.859217,
+      "country": "IN",
+      "admin1": "Maharashtra",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

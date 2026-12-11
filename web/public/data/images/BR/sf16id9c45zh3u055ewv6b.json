@@ -1,0 +1,1536 @@
+{
+  "schema_version": 1,
+  "sequence": "sf16id9c45zh3u055ewv6b",
+  "images": [
+    {
+      "id": "175198694504297",
+      "lat": -25.557386,
+      "lon": -49.025052,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0012,
+              0.4721,
+              0.0333,
+              0.5729
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1150961368699046",
+      "lat": -25.557363,
+      "lon": -49.025102,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3559481354276511",
+      "lat": -25.557348,
+      "lon": -49.025136,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "569758377330137",
+      "lat": -25.557324,
+      "lon": -49.025189,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2906879726239913",
+      "lat": -25.557301,
+      "lon": -49.025242,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2582800185193902",
+      "lat": -25.557277,
+      "lon": -49.025295,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "163474092445390",
+      "lat": -25.557253,
+      "lon": -49.025348,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1625,
+              0.6238,
+              0.1812,
+              0.6517
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1148832975633362",
+      "lat": -25.557238,
+      "lon": -49.025383,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "329952518562439",
+      "lat": -25.557214,
+      "lon": -49.025436,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0768,
+              0.5687,
+              0.0922,
+              0.6104
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "302401418061861",
+      "lat": -25.557198,
+      "lon": -49.025471,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0568,
+              0.5675,
+              0.0742,
+              0.6238
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.21
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1208,
+              0.6025,
+              0.137,
+              0.6629
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "948159229292465",
+      "lat": -25.557174,
+      "lon": -49.025524,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0304,
+              0.5575,
+              0.0489,
+              0.6054
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.102,
+              0.5958,
+              0.1205,
+              0.6675
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "134175585370282",
+      "lat": -25.55715,
+      "lon": -49.025577,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0003,
+              0.5458,
+              0.0198,
+              0.605
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0901,
+                0.5942
+              ],
+              [
+                0.0881,
+                0.5933
+              ],
+              [
+                0.0918,
+                0.5891
+              ],
+              [
+                0.1001,
+                0.5908
+              ],
+              [
+                0.095,
+                0.5908
+              ],
+              [
+                0.0925,
+                0.5942
+              ],
+              [
+                0.0881,
+                0.6626
+              ],
+              [
+                0.0857,
+                0.6658
+              ],
+              [
+                0.0901,
+                0.5942
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.4
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1082,
+                0.6375
+              ],
+              [
+                0.1113,
+                0.6167
+              ],
+              [
+                0.1157,
+                0.6167
+              ],
+              [
+                0.1125,
+                0.6191
+              ],
+              [
+                0.1062,
+                0.6682
+              ],
+              [
+                0.1082,
+                0.6375
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "663051154506533",
+      "lat": -25.557126,
+      "lon": -49.025629,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.059,
+              0.5813,
+              0.0802,
+              0.6667
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "511772816518921",
+      "lat": -25.557104,
+      "lon": -49.025679,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0319,
+              0.5721,
+              0.057,
+              0.6646
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.39
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2395241877287107",
+      "lat": -25.557089,
+      "lon": -49.025713,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0111,
+              0.5675,
+              0.0391,
+              0.6687
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "607475320653477",
+      "lat": -25.557066,
+      "lon": -49.025763,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0237,
+                0.6191
+              ],
+              [
+                0.0244,
+                0.6016
+              ],
+              [
+                0.0164,
+                0.5959
+              ],
+              [
+                0.0376,
+                0.5974
+              ],
+              [
+                0.03,
+                0.5984
+              ],
+              [
+                0.0269,
+                0.6033
+              ],
+              [
+                0.0256,
+                0.625
+              ],
+              [
+                0.0156,
+                0.6741
+              ],
+              [
+                0.0237,
+                0.6191
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "799799734299093",
+      "lat": -25.557043,
+      "lon": -49.025814,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1859479890880707",
+      "lat": -25.557019,
+      "lon": -49.025867,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "529295158439342",
+      "lat": -25.557002,
+      "lon": -49.025903,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.512,
+                0.5801
+              ],
+              [
+                0.5125,
+                0.6316
+              ],
+              [
+                0.5093,
+                0.6357
+              ],
+              [
+                0.5088,
+                0.5801
+              ],
+              [
+                0.512,
+                0.5801
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.4
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "821251458600943",
+      "lat": -25.556978,
+      "lon": -49.025957,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "299063981754170",
+      "lat": -25.556962,
+      "lon": -49.025992,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2848667628718320",
+      "lat": -25.556938,
+      "lon": -49.026046,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0843,
+              0.6238,
+              0.0998,
+              0.7004
+            ]
+          },
+          "clue": null,
+          "confidence": 0.26,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "375312987275331",
+      "lat": -25.556914,
+      "lon": -49.0261,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0381,
+                0.6641
+              ],
+              [
+                0.0457,
+                0.615
+              ],
+              [
+                0.0461,
+                0.6343
+              ],
+              [
+                0.0349,
+                0.7041
+              ],
+              [
+                0.032,
+                0.7041
+              ],
+              [
+                0.032,
+                0.7
+              ],
+              [
+                0.0381,
+                0.6641
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3628,
+              0.6038,
+              0.38,
+              0.6979
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3972287592820474",
+      "lat": -25.556897,
+      "lon": -49.026137,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3581,
+              0.5975,
+              0.3734,
+              0.7013
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.31
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.49,
+              0.5992,
+              0.505,
+              0.6958
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1693044530879718",
+      "lat": -25.55688,
+      "lon": -49.026174,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3513,
+              0.5896,
+              0.3703,
+              0.6979
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "295372332281997",
+      "lat": -25.556863,
+      "lon": -49.026211,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3444,
+              0.58,
+              0.3656,
+              0.6921
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4991,
+              0.5763,
+              0.5166,
+              0.7004
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "169837258280481",
+      "lat": -25.556846,
+      "lon": -49.026248,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3331,
+              0.5737,
+              0.3578,
+              0.7046
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5009,
+              0.5737,
+              0.5253,
+              0.7033
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "487321129171293",
+      "lat": -25.55682,
+      "lon": -49.026304,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5147,
+              0.5563,
+              0.5391,
+              0.7071
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3964293716993273",
+      "lat": -25.556803,
+      "lon": -49.026342,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.525,
+              0.5425,
+              0.5522,
+              0.7092
+            ]
+          },
+          "clue": null,
+          "confidence": 0.19,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1417999168555809",
+      "lat": -25.556786,
+      "lon": -49.026379,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "305678907713851",
+      "lat": -25.556769,
+      "lon": -49.026416,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "955338565214122",
+      "lat": -25.556751,
+      "lon": -49.026452,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.026,
+              0.5692,
+              0.0425,
+              0.66
+            ]
+          },
+          "clue": null,
+          "confidence": 0.31,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "291795012570597",
+      "lat": -25.556734,
+      "lon": -49.02649,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2629867177310755",
+      "lat": -25.556717,
+      "lon": -49.026528,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "823523701900720",
+      "lat": -25.556699,
+      "lon": -49.026566,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8387,
+              0.1773,
+              0.97,
+              0.8204
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "819859845606657",
+      "lat": -25.556682,
+      "lon": -49.026604,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5088,
+                0.5642
+              ],
+              [
+                0.5088,
+                0.55
+              ],
+              [
+                0.5125,
+                0.55
+              ],
+              [
+                0.5156,
+                0.6208
+              ],
+              [
+                0.5156,
+                0.6299
+              ],
+              [
+                0.5088,
+                0.6309
+              ],
+              [
+                0.5088,
+                0.5642
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "311115527213940",
+      "lat": -25.556665,
+      "lon": -49.026643,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "771407340229616",
+      "lat": -25.556646,
+      "lon": -49.026683,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "212833607059397",
+      "lat": -25.556628,
+      "lon": -49.026724,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4056338764447605",
+      "lat": -25.556608,
+      "lon": -49.026766,
+      "country": "BR",
+      "admin1": "Parana",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

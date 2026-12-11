@@ -44,19 +44,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.27,
+          "confidence": 0.33,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.27
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.24
+              "confidence": 0.33
             },
             {
               "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.17
+              "confidence": 0.24
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
             }
           ],
           "consistent": null,
@@ -115,19 +115,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.31,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.21
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.2
+              "confidence": 0.31
             },
             {
               "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.14
+              "confidence": 0.26
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
             }
           ],
           "consistent": null,
@@ -245,19 +245,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.21,
+          "confidence": 0.36,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
               "confidence": 0.21
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.16
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.16
+              "confidence": 0.19
             }
           ],
           "consistent": null,
@@ -335,18 +335,18 @@
             ]
           },
           "clue": null,
-          "confidence": 0.26,
+          "confidence": 0.34,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.26
+              "confidence": 0.34
             },
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.15
+              "confidence": 0.24
             },
             {
-              "clue": "br-utility-pole-concrete-ladder",
+              "clue": "in-utility-pole-black-white-base",
               "confidence": 0.13
             }
           ],
@@ -471,19 +471,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.3,
+          "confidence": 0.43,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.3
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.21
+              "confidence": 0.43
             },
             {
               "clue": "in-utility-pole-black-white-base",
-              "confidence": 0.13
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
             }
           ],
           "consistent": null,
@@ -572,18 +572,18 @@
             ]
           },
           "clue": null,
-          "confidence": 0.3,
+          "confidence": 0.32,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.3
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.23
+              "confidence": 0.32
             },
             {
               "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
               "confidence": 0.15
             }
           ],
@@ -736,7 +736,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
     },
     {
       "id": "795152754537981",
@@ -796,7 +802,13 @@
           "verified": true
         }
       ],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "303227047842914",
@@ -886,7 +898,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     },
     {
       "id": "282840016812047",
@@ -896,7 +914,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
     },
     {
       "id": "459413168479762",
@@ -906,7 +930,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "496122014914551",
@@ -926,7 +956,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     },
     {
       "id": "182237357092935",
@@ -936,7 +972,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2624575187803206",
@@ -966,7 +1008,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "392214541829344",
@@ -976,7 +1024,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.98,
+          "region": null
+        }
+      ]
     },
     {
       "id": "300561624985942",
@@ -986,7 +1040,13 @@
       "admin1": "Bourgogne",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-long-dashed-edge",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     }
   ]
 }

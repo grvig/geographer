@@ -1,0 +1,633 @@
+{
+  "schema_version": 1,
+  "sequence": "h86kfsyetmpeeju36g83yq",
+  "images": [
+    {
+      "id": "797350004539802",
+      "lat": 44.999912,
+      "lon": 2.646192,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "521256329032236",
+      "lat": 44.999794,
+      "lon": 2.646037,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "299315465164317",
+      "lat": 44.999662,
+      "lon": 2.645852,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3011864802462312",
+      "lat": 44.999542,
+      "lon": 2.645674,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "969836763555896",
+      "lat": 44.999433,
+      "lon": 2.645489,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "873215900210917",
+      "lat": 44.99934,
+      "lon": 2.645297,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "500163398096480",
+      "lat": 44.999267,
+      "lon": 2.645106,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "962495881012392",
+      "lat": 44.999212,
+      "lon": 2.644921,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1139326616569447",
+      "lat": 44.999171,
+      "lon": 2.644741,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "251425793438353",
+      "lat": 44.999138,
+      "lon": 2.644565,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "149083997144055",
+      "lat": 44.999097,
+      "lon": 2.644397,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "142977837870798",
+      "lat": 44.999042,
+      "lon": 2.644246,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "275254320968558",
+      "lat": 44.998972,
+      "lon": 2.644113,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0666,
+              0.4821,
+              0.08,
+              0.5726
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7065,
+              0.4886,
+              0.7212,
+              0.5843
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "107397114786841",
+      "lat": 44.99889,
+      "lon": 2.643991,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "211874150762181",
+      "lat": 44.998803,
+      "lon": 2.643876,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "933436307447428",
+      "lat": 44.998722,
+      "lon": 2.643759,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1630328863830551",
+      "lat": 44.998649,
+      "lon": 2.64363,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "186040940094697",
+      "lat": 44.998594,
+      "lon": 2.643483,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4003607569693922",
+      "lat": 44.998556,
+      "lon": 2.643324,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1159456021184913",
+      "lat": 44.998533,
+      "lon": 2.643165,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "760817437948683",
+      "lat": 44.998519,
+      "lon": 2.643007,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "771946410179737",
+      "lat": 44.998502,
+      "lon": 2.642858,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "321142156292193",
+      "lat": 44.998472,
+      "lon": 2.642716,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2171396629685674",
+      "lat": 44.998419,
+      "lon": 2.642587,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3911,
+                0.447
+              ],
+              [
+                0.4001,
+                0.447
+              ],
+              [
+                0.4001,
+                0.4644
+              ],
+              [
+                0.3911,
+                0.4644
+              ],
+              [
+                0.3911,
+                0.447
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 0.99,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "749762575663259",
+      "lat": 44.998346,
+      "lon": 2.642482,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4978,
+                0.4392
+              ],
+              [
+                0.5107,
+                0.4392
+              ],
+              [
+                0.5107,
+                0.4619
+              ],
+              [
+                0.4978,
+                0.4619
+              ],
+              [
+                0.4978,
+                0.4392
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "470736723994747",
+      "lat": 44.998254,
+      "lon": 2.642409,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8774,
+                0.4253
+              ],
+              [
+                0.926,
+                0.4253
+              ],
+              [
+                0.926,
+                0.4995
+              ],
+              [
+                0.8774,
+                0.4995
+              ],
+              [
+                0.8774,
+                0.4253
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2849058361975598",
+      "lat": 44.998151,
+      "lon": 2.642371,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "265061725308917",
+      "lat": 44.998043,
+      "lon": 2.642356,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "473331783962721",
+      "lat": 44.997933,
+      "lon": 2.642356,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d3",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9756,
+              0.5072,
+              0.9941,
+              0.6536
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "354520736100887",
+      "lat": 44.99782,
+      "lon": 2.642367,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "958404374935241",
+      "lat": 44.997704,
+      "lon": 2.642379,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d3",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.729,
+              0.4899,
+              0.7446,
+              0.5902
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "315193770219789",
+      "lat": 44.997591,
+      "lon": 2.642374,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1360323297701434",
+      "lat": 44.997477,
+      "lon": 2.642338,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8867,
+              0.4954,
+              0.917,
+              0.6875
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "477722766771540",
+      "lat": 44.997384,
+      "lon": 2.642281,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "509090283867994",
+      "lat": 44.9973,
+      "lon": 2.642195,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "299703041639531",
+      "lat": 44.997229,
+      "lon": 2.642093,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "914698662411147",
+      "lat": 44.99717,
+      "lon": 2.641982,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "938465393635209",
+      "lat": 44.997111,
+      "lon": 2.641873,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "174155604623050",
+      "lat": 44.997042,
+      "lon": 2.641779,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "bollard",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6289,
+              0.4707,
+              0.6416,
+              0.5638
+            ]
+          },
+          "clue": "fr-bollard-white-black-band",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "4335252789859785",
+      "lat": 44.99696,
+      "lon": 2.641706,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

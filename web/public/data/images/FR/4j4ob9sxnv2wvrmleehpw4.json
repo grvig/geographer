@@ -1,0 +1,928 @@
+{
+  "schema_version": 1,
+  "sequence": "4j4ob9sxnv2wvrmleehpw4",
+  "images": [
+    {
+      "id": "1617621618433377",
+      "lat": 45.048938,
+      "lon": 2.706712,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "228169038727243",
+      "lat": 45.049052,
+      "lon": 2.706674,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "761815087817935",
+      "lat": 45.049153,
+      "lon": 2.706641,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "525780175104729",
+      "lat": 45.049253,
+      "lon": 2.70662,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "952034385589229",
+      "lat": 45.049391,
+      "lon": 2.706604,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2991561871077025",
+      "lat": 45.049495,
+      "lon": 2.706603,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "834858017423926",
+      "lat": 45.049598,
+      "lon": 2.706621,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "530766924614343",
+      "lat": 45.049695,
+      "lon": 2.706651,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "465543791216277",
+      "lat": 45.049788,
+      "lon": 2.706688,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "227410905485442",
+      "lat": 45.049881,
+      "lon": 2.706729,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "945039939586483",
+      "lat": 45.049975,
+      "lon": 2.706772,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "332408748233163",
+      "lat": 45.05007,
+      "lon": 2.706815,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "321078296061457",
+      "lat": 45.050163,
+      "lon": 2.706858,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6365,
+                0.4844
+              ],
+              [
+                0.6328,
+                0.4607
+              ],
+              [
+                0.6365,
+                0.4844
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "857094701544465",
+      "lat": 45.050252,
+      "lon": 2.7069,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "371375831249777",
+      "lat": 45.050342,
+      "lon": 2.706939,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6924,
+                0.499
+              ],
+              [
+                0.6865,
+                0.4578
+              ],
+              [
+                0.6836,
+                0.501
+              ],
+              [
+                0.6853,
+                0.4451
+              ],
+              [
+                0.6924,
+                0.499
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "308868694148276",
+      "lat": 45.050435,
+      "lon": 2.706976,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7273,
+                0.4343
+              ],
+              [
+                0.7295,
+                0.4331
+              ],
+              [
+                0.7307,
+                0.4377
+              ],
+              [
+                0.7361,
+                0.499
+              ],
+              [
+                0.7273,
+                0.4343
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.21
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "478322360166750",
+      "lat": 45.050527,
+      "lon": 2.707013,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "842663913329978",
+      "lat": 45.050617,
+      "lon": 2.707048,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8342,
+                0.439
+              ],
+              [
+                0.8367,
+                0.437
+              ],
+              [
+                0.8384,
+                0.4431
+              ],
+              [
+                0.8396,
+                0.4814
+              ],
+              [
+                0.834,
+                0.4678
+              ],
+              [
+                0.8342,
+                0.439
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "491549228833396",
+      "lat": 45.050704,
+      "lon": 2.707082,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4426,
+                0.4265
+              ],
+              [
+                0.4531,
+                0.4265
+              ],
+              [
+                0.4531,
+                0.4402
+              ],
+              [
+                0.4426,
+                0.4402
+              ],
+              [
+                0.4426,
+                0.4265
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 0.9,
+          "alternatives": [
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": true,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9163,
+                0.448
+              ],
+              [
+                0.917,
+                0.4644
+              ],
+              [
+                0.9136,
+                0.4653
+              ],
+              [
+                0.9097,
+                0.4788
+              ],
+              [
+                0.9131,
+                0.4231
+              ],
+              [
+                0.9148,
+                0.4216
+              ],
+              [
+                0.9165,
+                0.4258
+              ],
+              [
+                0.9163,
+                0.448
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "382120203155627",
+      "lat": 45.050785,
+      "lon": 2.707117,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4136,
+                0.4087
+              ],
+              [
+                0.427,
+                0.4087
+              ],
+              [
+                0.427,
+                0.427
+              ],
+              [
+                0.4136,
+                0.427
+              ],
+              [
+                0.4136,
+                0.4087
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9907,
+                0.459
+              ],
+              [
+                0.9954,
+                0.4099
+              ],
+              [
+                0.9961,
+                0.4827
+              ],
+              [
+                0.9922,
+                0.4824
+              ],
+              [
+                0.9902,
+                0.4756
+              ],
+              [
+                0.9907,
+                0.459
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1489708064712989",
+      "lat": 45.050853,
+      "lon": 2.707151,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3667,
+                0.4131
+              ],
+              [
+                0.3862,
+                0.4131
+              ],
+              [
+                0.3862,
+                0.4387
+              ],
+              [
+                0.3667,
+                0.4387
+              ],
+              [
+                0.3667,
+                0.4131
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "298928951733245",
+      "lat": 45.050916,
+      "lon": 2.707175,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3479,
+                0.4312
+              ],
+              [
+                0.3762,
+                0.4312
+              ],
+              [
+                0.3762,
+                0.4675
+              ],
+              [
+                0.3479,
+                0.4675
+              ],
+              [
+                0.3479,
+                0.4312
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1815312008635486",
+      "lat": 45.050972,
+      "lon": 2.707175,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.4541,
+                0.4045
+              ],
+              [
+                0.499,
+                0.4045
+              ],
+              [
+                0.499,
+                0.4636
+              ],
+              [
+                0.4541,
+                0.4636
+              ],
+              [
+                0.4541,
+                0.4045
+              ]
+            ]
+          },
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "149112757197674",
+      "lat": 45.051019,
+      "lon": 2.707139,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "143650961126666",
+      "lat": 45.051055,
+      "lon": 2.707079,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "490800482193770",
+      "lat": 45.051085,
+      "lon": 2.707001,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2966522713608550",
+      "lat": 45.051119,
+      "lon": 2.706916,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "315516230098306",
+      "lat": 45.051166,
+      "lon": 2.706844,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1439943129691247",
+      "lat": 45.051226,
+      "lon": 2.706802,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4246729222015100",
+      "lat": 45.051292,
+      "lon": 2.706795,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "491906515358309",
+      "lat": 45.051356,
+      "lon": 2.706823,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "182456730452247",
+      "lat": 45.051415,
+      "lon": 2.706876,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "227711652107409",
+      "lat": 45.051473,
+      "lon": 2.706935,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "317200443309985",
+      "lat": 45.051534,
+      "lon": 2.706998,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.9434,
+              0.515,
+              0.9844,
+              0.7663
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "267599565152489",
+      "lat": 45.051594,
+      "lon": 2.707064,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "213046723790886",
+      "lat": 45.051656,
+      "lon": 2.707138,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1395651407466219",
+      "lat": 45.051712,
+      "lon": 2.707217,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "315769806861908",
+      "lat": 45.051763,
+      "lon": 2.707309,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "757311421535276",
+      "lat": 45.051806,
+      "lon": 2.707406,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "151078370270339",
+      "lat": 45.051872,
+      "lon": 2.70753,
+      "country": "FR",
+      "admin1": "Auvergne",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

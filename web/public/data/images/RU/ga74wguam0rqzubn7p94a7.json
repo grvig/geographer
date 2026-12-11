@@ -80,7 +80,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "922918498540953",
@@ -100,7 +106,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "219371349665587",
@@ -110,7 +122,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1224965701293798",
@@ -130,7 +148,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "372283027513201",
@@ -140,7 +164,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "150501217087857",
@@ -150,7 +180,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "473799403908959",
@@ -160,7 +196,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.97,
+          "region": null
+        }
+      ]
     },
     {
       "id": "307068930898584",
@@ -170,7 +212,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "495086338363350",
@@ -180,7 +228,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "168270865125769",
@@ -190,7 +244,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "496930584754437",
@@ -200,7 +260,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "135856021916276",
@@ -210,7 +276,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "529559254880167",
@@ -220,7 +292,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "779579379363610",
@@ -230,7 +308,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "4344946612216424",
@@ -240,7 +324,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1042005356330421",
@@ -250,7 +340,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "470805610845225",
@@ -260,7 +356,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "476833370250189",
@@ -270,7 +372,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.95,
+          "region": null
+        }
+      ]
     },
     {
       "id": "277212937462081",
@@ -280,7 +388,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1135763680228802",
@@ -290,7 +404,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     },
     {
       "id": "197915522156262",
@@ -300,7 +420,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "377019296983377",
@@ -310,7 +436,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2942949485951237",
@@ -320,7 +452,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "187985856519102",
@@ -330,7 +468,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.96,
+          "region": null
+        }
+      ]
     },
     {
       "id": "534387007726784",
@@ -340,7 +484,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.91,
+          "region": null
+        }
+      ]
     },
     {
       "id": "901990050531514",
@@ -350,7 +500,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.94,
+          "region": null
+        }
+      ]
     },
     {
       "id": "1280390939045751",
@@ -360,7 +516,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "2864729307174637",
@@ -370,7 +532,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.9,
+          "region": null
+        }
+      ]
     },
     {
       "id": "116833743793712",
@@ -380,7 +548,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     },
     {
       "id": "530063008153594",
@@ -390,7 +564,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.92,
+          "region": null
+        }
+      ]
     },
     {
       "id": "609901087072153",
@@ -400,7 +580,13 @@
       "admin1": "Vladimir",
       "is_pano": false,
       "detections": [],
-      "scene": []
+      "scene": [
+        {
+          "clue": "fr-road-line-white-centre",
+          "confidence": 0.93,
+          "region": null
+        }
+      ]
     }
   ]
 }
