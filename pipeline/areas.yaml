@@ -66,3 +66,9 @@ analysis:
   - { name: redding, country: US, bbox: [-122.55, 40.45, -122.25, 40.75], limit: 200, drives_only: true, near: chevron }
   # Lanes around Vézelay, Burgundy, where they pass the blue curve chevrons.
   - { name: vezelay, country: FR, bbox: [3.65, 47.40, 3.85, 47.55], limit: 200, drives_only: true, near: chevron }
+  # Streets and roads of Vitória da Conquista, Bahia, from several 2023 drives.
+  - { name: conquista, country: BR, bbox: [-40.95, -14.95, -40.75, -14.75], limit: 200, drives_only: true }
+  # Roads around Sergiev Posad, Moscow oblast, where they pass the red curve chevrons.
+  - { name: sergiev, country: RU, bbox: [38.05, 56.25, 38.35, 56.45], limit: 200, drives_only: true, near: chevron }
+  # Highways around Nagpur, Maharashtra, from sharp 2020 and 2026 drives.
+  - { name: nagpur, country: IN, bbox: [78.95, 21.00, 79.20, 21.25], limit: 200, drives_only: true }
