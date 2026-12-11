@@ -14,6 +14,7 @@ from PIL import Image
 
 from geographer_pipeline.content.validate import CONTENT_DIR
 from geographer_pipeline.detect.crop import CROPS_DIR, crop_path
+from geographer_pipeline.export.index import write_text
 from geographer_pipeline.mapillary.download import RAW_DIR, raw_path
 from geographer_pipeline.match.embed import view_of
 from geographer_pipeline.scene.match import ground_of
@@ -91,5 +92,5 @@ def add_reference(
     else:
         shutil.copyfile(crop, content_dir / "refs" / file)
     new_text = insert_reference(text, reference_lines(file, image))
-    matches[0].write_text(new_text, encoding="utf-8", newline="\n")
+    write_text(matches[0], new_text)
     return file

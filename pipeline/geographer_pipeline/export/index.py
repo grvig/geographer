@@ -37,13 +37,17 @@ def sample_image_ids(
 
 
 def write_json(path: Path, data: dict, attempts: int = 4, sleep=time.sleep) -> None:
-    text = json.dumps(data, indent=2, ensure_ascii=False)
+    text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+    write_text(path, text, attempts, sleep)
+
+
+def write_text(path: Path, text: str, attempts: int = 4, sleep=time.sleep) -> None:
     # A synced folder (OneDrive) can hold a file for a moment while it uploads,
     # and Windows then refuses the write. Waiting briefly is enough.
     for attempt in range(attempts):
         try:
             # Plain \n on every OS, so regenerated files don't differ by platform.
-            path.write_text(text + "\n", encoding="utf-8", newline="\n")
+            path.write_text(text, encoding="utf-8", newline="\n")
             return
         except OSError:
             if attempt == attempts - 1:
