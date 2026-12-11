@@ -13,6 +13,7 @@ import FilterPanel from "../components/FilterPanel";
 import FloatingCard from "../components/FloatingCard";
 import GoogleMapsLink from "../components/GoogleMapsLink";
 import InViewList from "../components/InViewList";
+import NoticeHere from "../components/NoticeHere";
 import MapCredit from "../components/MapCredit";
 import MapillaryCredit from "../components/MapillaryCredit";
 import ShortcutHelp from "../components/ShortcutHelp";
@@ -300,6 +301,7 @@ export default function ExplorePage() {
                 selectedId={card?.detectionId ?? null}
                 onSelect={handleListSelect}
               />
+              <NoticeHere analysis={analysis} />
               {categoriesHere.length > 0 && (
                 <>
                   <button
