@@ -23,6 +23,13 @@ def test_prompts_point_to_their_category_and_threshold():
     assert len(detector.prompts) == 3 + len(DECOY_PROMPTS)
 
 
+def test_a_category_can_bring_its_own_decoys():
+    kerb = {"prompts": ["a kerb"], "threshold": 0.2, "decoys": ["a road line"]}
+    detector = OwlDetector([{"id": "kerb", "detector": {"owl": kerb}}], device="cpu")
+    assert detector.prompts["a kerb"] == ("kerb", 0.2)
+    assert detector.prompts["a road line"] == (None, 0.0)
+
+
 def test_applies_each_categorys_threshold_and_normalises_boxes():
     detector = OwlDetector(CATEGORIES, device="cpu")
     boxes = [[100, 50, 200, 250], [0, 0, 30, 30], [-5, 400, 2100, 600]]

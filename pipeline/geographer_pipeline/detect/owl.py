@@ -25,6 +25,8 @@ class OwlDetector:
             if owl:
                 for prompt in owl["prompts"]:
                     self.prompts[prompt] = (category["id"], owl["threshold"])
+                for prompt in owl.get("decoys", []):
+                    self.prompts[prompt] = (None, 0.0)
         for prompt in DECOY_PROMPTS:
             self.prompts[prompt] = (None, 0.0)
         self.device = device
