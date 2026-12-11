@@ -12,9 +12,11 @@
 # objects, counting a correct "no clue" as right, it got 193 right and 2 wrong where
 # ViT-B/16 got 184 and 3. With weight 0.65 instead of 0.75 it got 191 and none wrong.
 # It still fits the 4 GB GPU in fp16.
+# Weight 0.5 replaced 0.65 after `eval --sweep` (2026-12-12): over 1,174 test objects
+# and photos it named 658 right and 7 wrong, where 0.65 named 646 and 12.
 model: ViT-L-14
 pretrained: dfn2b_s39b
-weight: 0.65
+weight: 0.5
 temperature: 0.02
 # Roughly what an unrelated roadside object scores against a clue's references
 # (measured on Burgundy crops: median 0.64, 90th percentile 0.70).
@@ -31,5 +33,7 @@ margin: 0.1
 scene_none_visual: 0.80
 # Categories matched by a classifier trained on the labels and reference photos,
 # each with the confidence it needs to name a clue. It only knows clues with 15
-# or more examples. See the classifier table of `eval --sweep`.
-probes: {}
+# or more examples. See the classifier table of `eval --sweep`. On 2026-12-12, with
+# drives held out, the kerb classifier at 0.9 got 277 right and 0 wrong (references:
+# 267 and 6), and the sign-back one 232 right and 1 wrong (references: 196 and 2).
+probes: {kerb: 0.9, sign-back: 0.9}
