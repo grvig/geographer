@@ -19,6 +19,10 @@ references:
     mapillary_image_id: "4557294374286463"
     creator: "globeur"
     captured_at: "2019-01-03"
+  - file: fr-bollard-white-black-band/03.jpg
+    mapillary_image_id: "958404374935241"
+    creator: "joostjakob"
+    captured_at: "2020-06-29"
 sources:
   - title: "Legifrance: road sign instruction, roadside posts"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/

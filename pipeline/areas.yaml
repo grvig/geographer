@@ -78,3 +78,5 @@ analysis:
   - { name: jura, country: FR, bbox: [5.70, 46.60, 6.10, 46.85], limit: 200, drives_only: true, near: chevron }
   # City roads in Pune: no milestones, but kerbs and medians painted black and yellow.
   - { name: pune, country: IN, bbox: [73.75, 18.45, 73.95, 18.60], limit: 200, drives_only: true }
+  # Mountain roads in the Cantal, where they pass chevrons.
+  - { name: cantal, country: FR, bbox: [2.35, 44.85, 2.75, 45.15], limit: 200, drives_only: true, near: chevron }

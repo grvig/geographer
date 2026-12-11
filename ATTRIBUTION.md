@@ -38,13 +38,16 @@ The crops are shared under the same licence.
 | `fr-bollard-red-head/03.jpg` | tanonin | 2021-07-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=1210665536107075) |
 | `fr-bollard-white-black-band/01.jpg` | bernardvoyageur | 2019-11-12 | [Mapillary image](https://www.mapillary.com/app/?pKey=374231600738864) |
 | `fr-bollard-white-black-band/02.jpg` | globeur | 2019-01-03 | [Mapillary image](https://www.mapillary.com/app/?pKey=4557294374286463) |
+| `fr-bollard-white-black-band/03.jpg` | joostjakob | 2020-06-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=958404374935241) |
 | `fr-chevron-white-on-blue/01.jpg` | thepriben | 2019-12-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=1008881036713513) |
 | `fr-chevron-white-on-blue/02.jpg` | jitenshaniko | 2019-08-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=294251239014355) |
 | `fr-chevron-white-on-blue/03.jpg` | bernardvoyageur | 2019-11-12 | [Mapillary image](https://www.mapillary.com/app/?pKey=852598155675490) |
 | `fr-chevron-white-on-blue/04.jpg` | globeur | 2019-01-03 | [Mapillary image](https://www.mapillary.com/app/?pKey=233909811828659) |
+| `fr-chevron-white-on-blue/05.jpg` | joostjakob | 2020-06-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=1815312008635486) |
 | `fr-kilometre-marker-yellow-top/01.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=317463726614089) |
 | `fr-kilometre-marker-yellow-top/02.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=179953317363997) |
 | `fr-kilometre-marker-yellow-top/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=678880747441970) |
+| `fr-kilometre-marker-yellow-top/04.jpg` | jerome_pietri | 2018-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=2920189524965519) |
 | `fr-road-line-long-dashed-edge/01.jpg` | thepriben | 2018-12-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=392214541829344) |
 | `fr-road-line-long-dashed-edge/02.jpg` | hamlet | 2015-08-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=729080737787418) |
 | `fr-road-line-long-dashed-edge/03.jpg` | thepriben | 2019-12-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=515175649499593) |
