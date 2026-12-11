@@ -69,8 +69,14 @@ Overlapping boxes (IoU above 0.5) are merged, keeping the Mapillary polygon.
 
 **Decoy prompts.** OWLv2 labels each box with the prompt it matches best. Generic prompts such as
 "a roadside bollard" mostly found sign posts, so the detector also asks for "a traffic sign on a
-pole" and "a street name sign" and drops the boxes those win. Prompts and thresholds in
-`content/categories.yaml` are checked against real imagery with `detect --redo` and `debug`.
+pole" and "a street name sign" and drops the boxes those win. A category can add decoys of its
+own: kerbs are only found at a low score, where painted road lines would win without decoys for
+them. Prompts and thresholds in `content/categories.yaml` are checked against real imagery with
+`detect --redo` and `debug`, and `detect --only <category>` adds a new category to finished areas.
+
+**Some objects are only worth showing as clues.** An unknown bollard still tells the user where
+to look, but an unknown kerb is just a kerb. Categories with `hide_unknown` leave out the objects
+that match no clue when the shards are written.
 
 **Runs of images, not a scatter.** An analysis area takes runs of up to 40 consecutive images
 from a few sequences, so walking along a road in the viewer keeps finding analysed images. Analysed
