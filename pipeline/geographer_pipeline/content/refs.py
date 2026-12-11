@@ -18,6 +18,9 @@ from geographer_pipeline.mapillary.download import RAW_DIR, raw_path
 from geographer_pipeline.match.embed import view_of
 from geographer_pipeline.scene.match import ground_of
 
+# Whole-width photos would weigh 400 kB each on a clue's page.
+SCENE_WIDTH = 960
+
 
 def capture_day(image) -> str:
     return datetime.fromtimestamp(image["captured_at"] / 1000, UTC).date().isoformat()
@@ -79,6 +82,7 @@ def add_reference(
     file = f"{clue_id}/{number:02d}.jpg"
     if not detection_id:
         part = ground_of(Image.open(crop).convert("RGB"))
+        part.thumbnail((SCENE_WIDTH, SCENE_WIDTH))
         part.save(content_dir / "refs" / file, quality=92)
     elif view:
         # Only the part that shows the clue, such as the stripes on a pole's foot.
