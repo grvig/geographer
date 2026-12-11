@@ -58,6 +58,11 @@ The crops are shared under the same licence.
 | `fr-road-line-long-dashed-edge/06.jpg` | pgiraud | 2018-07-01 | [Mapillary image](https://www.mapillary.com/app/?pKey=206716104405196) |
 | `fr-road-line-long-dashed-edge/07.jpg` | jitenshaniko | 2019-08-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=1122684171576269) |
 | `fr-road-line-long-dashed-edge/08.jpg` | operon85 | 2015-07-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=3528248057279745) |
+| `fr-road-line-long-dashed-edge/09.jpg` | tanonin | 2020-08-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=466575851084086) |
+| `fr-road-line-long-dashed-edge/10.jpg` | tanonin | 2021-07-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=1249252972180550) |
+| `fr-road-line-long-dashed-edge/11.jpg` | bernardvoyageur | 2019-11-12 | [Mapillary image](https://www.mapillary.com/app/?pKey=155603703241815) |
+| `fr-road-line-long-dashed-edge/12.jpg` | joostjakob | 2020-06-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=760817437948683) |
+| `fr-road-line-long-dashed-edge/13.jpg` | jerome_pietri | 2018-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=484712619247003) |
 | `fr-road-line-white-centre/01.jpg` | a525ao37 | 2020-08-27 | [Mapillary image](https://www.mapillary.com/app/?pKey=473799403908959) |
 | `fr-road-line-white-centre/02.jpg` | helenv | 2016-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=1195800997535875) |
 | `fr-road-line-white-centre/03.jpg` | stephanep | 2017-07-27 | [Mapillary image](https://www.mapillary.com/app/?pKey=1424209141249734) |
@@ -88,6 +93,10 @@ The crops are shared under the same licence.
 | `us-road-line-yellow-centre/02.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1815851728861841) |
 | `us-road-line-yellow-centre/03.jpg` | marker_geo | 2017-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=527155264995961) |
 | `us-road-line-yellow-centre/04.jpg` | marker_geo | 2017-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=473137807298348) |
+| `us-road-line-yellow-centre/05.jpg` | marker_geo | 2025-07-28 | [Mapillary image](https://www.mapillary.com/app/?pKey=1469141990752042) |
+| `us-road-line-yellow-centre/06.jpg` | marker_geo | 2025-07-17 | [Mapillary image](https://www.mapillary.com/app/?pKey=1098903602339063) |
+| `us-road-line-yellow-centre/07.jpg` | projevias | 2021-02-01 | [Mapillary image](https://www.mapillary.com/app/?pKey=2939861059592065) |
+| `us-road-line-yellow-centre/08.jpg` | projevias | 2021-02-01 | [Mapillary image](https://www.mapillary.com/app/?pKey=2624907631139805) |
 | `us-utility-pole-yellow-stripes/01.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1018750156095242) |
 | `us-utility-pole-yellow-stripes/02.jpg` | marker_geo | 2017-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=209312700778182) |
 | `us-utility-pole-yellow-stripes/03.jpg` | marker_geo | 2017-10-18 | [Mapillary image](https://www.mapillary.com/app/?pKey=4192442904151033) |

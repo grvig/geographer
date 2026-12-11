@@ -29,6 +29,22 @@ references:
     mapillary_image_id: "473137807298348"
     creator: "marker_geo"
     captured_at: "2017-11-19"
+  - file: us-road-line-yellow-centre/05.jpg
+    mapillary_image_id: "1469141990752042"
+    creator: "marker_geo"
+    captured_at: "2025-07-28"
+  - file: us-road-line-yellow-centre/06.jpg
+    mapillary_image_id: "1098903602339063"
+    creator: "marker_geo"
+    captured_at: "2025-07-17"
+  - file: us-road-line-yellow-centre/07.jpg
+    mapillary_image_id: "2939861059592065"
+    creator: "projevias"
+    captured_at: "2021-02-01"
+  - file: us-road-line-yellow-centre/08.jpg
+    mapillary_image_id: "2624907631139805"
+    creator: "projevias"
+    captured_at: "2021-02-01"
 sources:
   - title: "MUTCD, chapter 3B: pavement and kerb markings"
     url: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm

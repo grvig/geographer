@@ -43,6 +43,26 @@ references:
     mapillary_image_id: "3528248057279745"
     creator: "operon85"
     captured_at: "2015-07-20"
+  - file: fr-road-line-long-dashed-edge/09.jpg
+    mapillary_image_id: "466575851084086"
+    creator: "tanonin"
+    captured_at: "2020-08-29"
+  - file: fr-road-line-long-dashed-edge/10.jpg
+    mapillary_image_id: "1249252972180550"
+    creator: "tanonin"
+    captured_at: "2021-07-19"
+  - file: fr-road-line-long-dashed-edge/11.jpg
+    mapillary_image_id: "155603703241815"
+    creator: "bernardvoyageur"
+    captured_at: "2019-11-12"
+  - file: fr-road-line-long-dashed-edge/12.jpg
+    mapillary_image_id: "760817437948683"
+    creator: "joostjakob"
+    captured_at: "2020-06-29"
+  - file: fr-road-line-long-dashed-edge/13.jpg
+    mapillary_image_id: "484712619247003"
+    creator: "jerome_pietri"
+    captured_at: "2018-08-10"
 sources:
   - title: "Vroomvroom: the edge line"
     url: https://www.vroomvroom.fr/code/cours/signalisation/marquage-sol/ligne-rive
