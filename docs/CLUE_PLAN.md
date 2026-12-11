@@ -110,12 +110,48 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   caused about 30 wrong matches around Redding, so check a new reference's matches before exporting.
 - The lanes around Vézelay (picked with `near: chevron`) gave the first close French chevrons, and 45 white
   posts from a new drive, both grey-collar and red-band ones.
-- India still has no matched clue. The drives around Ramanagara and on the NH48 are blurry dashcam footage that
-  shows poles but no painted bases or milestones; look at `preview` before detecting another Indian area.
+- India's first reference came from Nagpur (2026-12-10): a yellow-topped NH-353D milestone, from sharp 2020 and 2026
+  phone drives. The drives around Ramanagara, on the NH48, around Mysuru and in Pune are blurry dashcam or city
+  footage with no painted bases or milestones (Pune came back for its kerbs, below); look at `preview` before
+  detecting another Indian area. Nagpur's
+  16 curve chevrons are the same black-on-yellow design as the American ones, which the clue already lists for India.
+- **ViT-L/14 beats ViT-B/16** (2026-12-10, `eval --sweep --model ViT-L-14 dfn2b_s39b`, whole drives held out, 475
+  objects, a correct "no clue" counting as right): 193 right and 2 wrong against 184 and 3. At weight 0.65 it got 191
+  right and none wrong, so the matcher now uses it. `none_visual` (0.70) was measured with ViT-B/16 and is worth
+  measuring again.
+- **The sign-back classifier still loses on mistakes:** at 0.9 it names 181 of 315 with 2 wrong, against 142 and
+  none for the references. More drives from new creators are the next step, not a lower threshold.
+- **Road lines are the first scene clue.** Brazil's divided highways around Feira have white lane lines, since
+  yellow only separates opposite directions; the yellow clue is therefore seen on two-way roads, not on every
+  Brazilian photo. French roads show both the all-white and the dashed-edge clue, which are look-alikes.
+- **Scene clues needed their own "none of these" floor**, since any road's ground looks fairly like another's. Photo
+  choice mattered as much: one all-white example really had a dashed edge, one had no centre line, and one American
+  example was a freeway with a yellow edge line, which named freeways with no yellow in view. With those replaced,
+  photos from twice as many drives, and six "none of these" photos, 137 finds had about 4 wrong.
+- **Road lines don't travel yet.** Almost every find is from a drive that gave a reference photo. With their drive held
+  out, 16 of 25 photos are left unnamed and none is wrong. Reference photos from more drives are what helps.
+- **Red Russian chevrons** were found near Sergiev Posad (Moscow oblast) by picking roads past mapped g5 signs.
+  Around Vladimir only one turned up. Vitória da Conquista gave 24 more black sign backs, all from one creator.
+- **India's black and yellow kerbs are its most common clue** (2026-12-12). The detector finds them with the prompt
+  "a black and yellow striped kerb" at a score of only 0.2-0.35, and at that level painted road lines win unless
+  decoy prompts for road lines take them. With eight photos from Nagpur and Pune, 148 of 183 labelled kerbs on other
+  drives were named and none wrongly. They are hidden on the site unless a clue names them (`hide_unknown`).
+- **New prompts for missing clues found nothing** (2026-12-12): over 210 photos from Russia, Brazil, India and
+  California, prompts for blue kilometre plates, striped posts, black-topped posts, reflector posts and green mile
+  markers found shop signs, hazard boards and warning signs. Those clues are missing because the areas don't
+  have them, so the next step is areas, not prompts.
+- **Areas picked with `near: chevron` in mountains are the richest.** The Jura gave the first J6 black-band and J1 bis
+  red-head posts (four drives) and 25 blue chevrons; the Cantal a second J6 drive; Auburn, California, about 40
+  poles with yellow stripes and nine chevrons. With them, 16 of 82 held-out poles are named, against 4 before.
 - **Walks crowd out roads.** Around Briançon most picked runs were hikes until `drives_only: true` left them out. Run
   `preview` on a box before adding it.
 - **Areas tried and not published**, because nothing in them is a clue we have:
   - Stavropol, north of the city (41.95 to 42.10, 45.12 to 45.25): 200 photos, no roadside posts.
+  - Mysuru, Karnataka (76.55 to 76.75, 12.25 to 12.40): fisheye dashcam drives from 2015 and 2016. Its "milestones"
+    were rocks and white parapet blocks. It did show black chevrons on yellow-orange plates with Kannada text
+    below, a possible Indian chevron clue and a look-alike of the American one.
+  - Wardha, Maharashtra (78.50 to 78.95, 20.65 to 21.00): sharp 2026 drives, but at dusk, at night or on a motorway.
+  - Wardha's and Mysuru's kerbs (above) are night shots or boxes the size of the whole photo.
   - Briançon, north (6.45 to 6.62, 44.95 to 45.05): 81 sign backs, the ones checked plain grey, and no red-headed
     posts. The winter drive shows tall black and white snow poles, a possible new clue once a source describes them.
 - **Suzdal gave the first Russian post** (slanted black band), from a sharp 2017 drive along the P-132.
@@ -178,6 +214,7 @@ Areas to add, each a box about 0.12° wide on the country roads outside the town
 | in-utility-pole-inverted-triangle | utility-pole | Pole with a closed inverted triangle fitting just below the top | Maharashtra, Chhattisgarh · typical | M | Plonk It |
 | in-utility-pole-short-over-long-bar | utility-pole | Pole with a short crossbar above a longer one | Goa · typical | M | Plonk It |
 | in-utility-pole-twin-bars-braced | utility-pole | Two crossbars joined by thin verticals, the lower one braced | West Bengal · typical | M | Plonk It |
+| in-kerb-black-yellow (added) | kerb | Kerb or median edge painted in alternating black and yellow blocks | IN · typical | M | GeoGuide |
 | in-sign-back-striped-post (added) | sign-back | Grey sign back on a post with black and white bands, black at the bottom | IN · also-seen | H | IRC:67-2012 |
 
 Look-alikes:
