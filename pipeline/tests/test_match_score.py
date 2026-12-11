@@ -80,7 +80,7 @@ def test_look_alike_photos_only_strengthen_none_of_these():
 
 
 def test_scene_clues_have_their_own_floor():
-    settings = replace(SETTINGS, weight=1.0, scene_none_visual=0.9)
+    settings = replace(SETTINGS, weight=1.0, scene_weight=1.0, scene_none_visual=0.9)
     empty = np.zeros((1, 2), dtype=np.float32)
     candidates = [
         Candidate(None, NONE, empty),
@@ -88,3 +88,14 @@ def test_scene_clues_have_their_own_floor():
     ]
     scores = candidate_scores(unit(1, 0), candidates, settings)
     assert scores == pytest.approx([0.7, 0.9])
+
+
+def test_scene_clues_have_their_own_weight():
+    settings = replace(SETTINGS, weight=1.0, scene_weight=0.5)
+    texts = np.stack([unit(0, 1)])
+    candidates = [
+        Candidate("a", np.stack([unit(1, 0)]), texts),
+        Candidate("b", np.stack([unit(1, 0)]), texts, scene=True),
+    ]
+    scores = candidate_scores(unit(1, 0), candidates, settings)
+    assert scores == pytest.approx([1.0, 0.5])

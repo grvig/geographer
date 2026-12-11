@@ -21,12 +21,15 @@ class Settings:
     probes: dict[str, float] = field(default_factory=dict)
     # none_visual for scene clues: any road's ground looks fairly like another's.
     scene_none_visual: float = 0.80
+    # weight for scene clues, whose reference photos count for more than objects'.
+    scene_weight: float = 0.65
 
 
 def load_settings(path: Path = SETTINGS_FILE) -> Settings:
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
     settings = Settings(**data)
-    for name in ["weight", "none_visual", "threshold", "margin", "scene_none_visual"]:
+    names = ["weight", "none_visual", "threshold", "margin"]
+    for name in names + ["scene_none_visual", "scene_weight"]:
         value = getattr(settings, name)
         if not 0 <= value <= 1:
             raise ValueError(

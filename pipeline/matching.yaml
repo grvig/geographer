@@ -31,6 +31,10 @@ margin: 0.1
 # fairly like any other. Chosen by eye (2026-12-11), with the "none of these" photos
 # in categories.yaml: about 4 of its 137 finds were wrong.
 scene_none_visual: 0.80
+# weight for scene clues. Kept at 0.65 when objects moved to 0.5: at 0.5 the scene
+# finds of Quintin, Suzdal and Vezelay fell from 87 to 37, and the sheets had shown
+# them right.
+scene_weight: 0.65
 # Categories matched by a classifier trained on the labels and reference photos,
 # each with the confidence it needs to name a clue. It only knows clues with 15
 # or more examples. See the classifier table of `eval --sweep`. On 2026-12-12, with

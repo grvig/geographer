@@ -26,8 +26,10 @@ def candidate_scores(vector: np.ndarray, candidates: list, settings) -> np.ndarr
     scores = []
     for candidate in candidates:
         floor = settings.none_visual
+        weight = settings.weight
         if candidate.scene:
             floor = settings.scene_none_visual
+            weight = settings.scene_weight
         visual = floor
         if candidate.references.size:
             visual = float((candidate.references @ vector).max())
@@ -35,7 +37,7 @@ def candidate_scores(vector: np.ndarray, candidates: list, settings) -> np.ndarr
             if candidate.clue is None:
                 visual = max(visual, floor)
         text = float((candidate.texts @ vector).max())
-        scores.append(settings.weight * visual + (1 - settings.weight) * text)
+        scores.append(weight * visual + (1 - weight) * text)
     return np.array(scores)
 
 
