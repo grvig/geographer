@@ -35,6 +35,7 @@ The crops are shared under the same licence.
 | `fr-bollard-red-band/05.jpg` | hamlet | 2015-08-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=925315808282181) |
 | `fr-bollard-red-band/06.jpg` | thepriben | 2019-12-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=304063904566577) |
 | `fr-bollard-red-band/07.jpg` | mprins | 2020-07-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=391478588649299) |
+| `fr-bollard-red-band/08.jpg` | siddhartha69 | 2015-09-27 | [Mapillary image](https://www.mapillary.com/app/?pKey=1595335494009137) |
 | `fr-bollard-red-head/01.jpg` | bernardvoyageur | 2019-11-12 | [Mapillary image](https://www.mapillary.com/app/?pKey=1376802516033956) |
 | `fr-bollard-red-head/02.jpg` | pyrog | 2022-03-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=689722402179792) |
 | `fr-bollard-red-head/03.jpg` | tanonin | 2021-07-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=1210665536107075) |
@@ -50,6 +51,7 @@ The crops are shared under the same licence.
 | `fr-kilometre-marker-yellow-top/02.jpg` | mprins | 2019-09-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=179953317363997) |
 | `fr-kilometre-marker-yellow-top/03.jpg` | eric_s | 2023-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=678880747441970) |
 | `fr-kilometre-marker-yellow-top/04.jpg` | jerome_pietri | 2018-08-10 | [Mapillary image](https://www.mapillary.com/app/?pKey=2920189524965519) |
+| `fr-kilometre-marker-yellow-top/05.jpg` | siddhartha69 | 2015-09-27 | [Mapillary image](https://www.mapillary.com/app/?pKey=802743823680091) |
 | `fr-road-line-long-dashed-edge/01.jpg` | thepriben | 2018-12-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=392214541829344) |
 | `fr-road-line-long-dashed-edge/02.jpg` | hamlet | 2015-08-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=729080737787418) |
 | `fr-road-line-long-dashed-edge/03.jpg` | thepriben | 2019-12-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=515175649499593) |

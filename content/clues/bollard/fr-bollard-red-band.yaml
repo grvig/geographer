@@ -39,6 +39,10 @@ references:
     mapillary_image_id: "391478588649299"
     creator: "mprins"
     captured_at: "2020-07-16"
+  - file: fr-bollard-red-band/08.jpg
+    mapillary_image_id: "1595335494009137"
+    creator: "siddhartha69"
+    captured_at: "2015-09-27"
 sources:
   - title: "Legifrance: road sign instruction, roadside posts"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/

@@ -27,6 +27,10 @@ references:
     mapillary_image_id: "2920189524965519"
     creator: "jerome_pietri"
     captured_at: "2018-08-10"
+  - file: fr-kilometre-marker-yellow-top/05.jpg
+    mapillary_image_id: "802743823680091"
+    creator: "siddhartha69"
+    captured_at: "2015-09-27"
 sources:
   - title: "Ornikar: road markers"
     url: https://ornikar.com/code/cours/signalisation/verticale/bornes
