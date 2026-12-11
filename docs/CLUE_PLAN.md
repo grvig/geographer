@@ -167,6 +167,12 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   describe once a source covers it. Alwar (Rajasthan) gave black chevrons on yellow and no kerbs.
 - **Tula's kerb finds were yellow and white zebra crossings**, a pattern the research notes give to Kazakhstan.
   Its black and white kerbs only showed inside wide boxes. Both are labelled, which teaches the kerb classifier.
+- **Labels now pay off twice** (2026-12-12). With enough of them, the kerb and sign-back classifiers beat the
+  reference photos on unseen drives, so labelling a look-alike as "none of these" teaches them directly. Over 1,056
+  labelled objects with their drive held out, matching on reference photos names 624 rightly and 4 wrongly.
+- **Road lines need their own weight.** Moving objects to weight 0.5 halved the scene finds, which the sheets had
+  shown right, so scenes keep 0.65 (`scene_weight`).
+- **Small chevrons hid under their outline colour**: cyan on France's blue panels. Chevrons are outlined in green now.
 - **The Vercors** gave a yellow-topped D 518 marker and a red-band post from new drives. Its sign backs are painted
   a dull green-grey, a possible regional clue once a source describes it.
 - **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
