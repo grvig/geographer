@@ -8,6 +8,7 @@ from geographer_pipeline.cache import (
     connect,
     save_detections,
     save_matches,
+    save_scenes,
 )
 from geographer_pipeline.detect.geometry import Detection
 from geographer_pipeline.export.shards import export_area, shard_shape
@@ -157,3 +158,14 @@ def test_outlines_are_simplified_but_stay_polygons():
     assert shard_shape(sliver) == sliver
     rect = {"type": "rect", "coords": [0.1, 0.1, 0.2, 0.2]}
     assert shard_shape(rect) == rect
+
+
+def test_exports_each_photos_scene_clues(tmp_path):
+    db = analysed_cache(tmp_path)
+    save_scenes(db, AREA.name, [("2", "road-line", "fr-road-line-white-centre", 0.95)])
+    [path] = export_area(db, AREA, tmp_path / "images")
+    images = {image["id"]: image for image in json.loads(path.read_text())["images"]}
+    assert images["1"]["scene"] == []
+    assert images["2"]["scene"] == [
+        {"clue": "fr-road-line-white-centre", "confidence": 0.95, "region": None}
+    ]

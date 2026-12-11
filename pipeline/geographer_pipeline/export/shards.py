@@ -4,7 +4,12 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-from geographer_pipeline.cache import area_images, image_detections, image_matches
+from geographer_pipeline.cache import (
+    area_images,
+    image_detections,
+    image_matches,
+    image_scenes,
+)
 from geographer_pipeline.detect.geometry import iou, polygon_box, simplify
 from geographer_pipeline.export.index import write_json
 from geographer_pipeline.match.location import is_consistent
@@ -65,7 +70,9 @@ def apply_label(entry: dict, label: dict, row, clues: dict) -> dict | None:
     return entry
 
 
-def shard_image(row, detections, matches: dict, labels: dict, clues: dict) -> dict:
+def shard_image(
+    row, detections, matches: dict, labels: dict, clues: dict, scenes=()
+) -> dict:
     entries = []
     for detection in detections:
         entry = {
@@ -105,7 +112,10 @@ def shard_image(row, detections, matches: dict, labels: dict, clues: dict) -> di
         "admin1": row["admin1"],
         "is_pano": bool(row["is_pano"]),
         "detections": entries,
-        "scene": [],
+        "scene": [
+            {"clue": scene["clue"], "confidence": scene["confidence"], "region": None}
+            for scene in scenes
+        ],
     }
 
 
@@ -147,7 +157,8 @@ def export_area(
             if image is None:
                 detections = image_detections(db, row["id"])
                 matches = image_matches(db, row["id"])
-                image = shard_image(row, detections, matches, labels, clues)
+                scenes = image_scenes(db, row["id"])
+                image = shard_image(row, detections, matches, labels, clues, scenes)
             images.append(image)
         images.extend(kept.values())
         shard = {
