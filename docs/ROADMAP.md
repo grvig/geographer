@@ -77,8 +77,8 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 
 - [x] Held-out split and eval script (reference photos with their own drive held out, plus labelled detections)
 - [x] Report: per-category top-1 accuracy, abstention rate, most-confused pairs
-- [ ] Threshold, margin, temperature and weight tuning (threshold and margin done with `eval --sweep`; the sweep now tries weights and temperatures too, still to be run)
-- [x] Logistic-regression probe per category once there are enough labels (built and judged on unseen drives; switched off until it beats the references)
+- [x] Threshold, margin, temperature and weight tuning (`eval --sweep`; weight 0.5 since 2026-12-12)
+- [x] Logistic-regression probe per category once there are enough labels (built and judged on unseen drives; on for kerbs and sign backs, where it beats the references)
 
 ## M7: Scene clues
 
