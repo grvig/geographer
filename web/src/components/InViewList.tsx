@@ -24,7 +24,7 @@ function Body({ analysis, detections, selectedId, onSelect }: Props) {
     return <Message>No analysis for this image yet.</Message>;
   }
   if (analysis.image.detections.length === 0) {
-    return <Message>Nothing recognised in this image.</Message>;
+    return <Message>No objects recognised in this image.</Message>;
   }
   if (detections.length === 0) {
     return <Message>Everything here is hidden by the filters.</Message>;

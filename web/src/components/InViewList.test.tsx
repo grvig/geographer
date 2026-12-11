@@ -112,7 +112,7 @@ describe("InViewList", () => {
     [
       analysis({ image: { ...image, detections: [] } }),
       [],
-      "Nothing recognised",
+      "No objects recognised",
     ],
     [analysis({}), [], "hidden by the filters"],
   ])("explains why nothing is listed (%#)", (state, shown, text) => {

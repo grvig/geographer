@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { sceneClues } from "../lib/sceneClues";
 import type { Analysis } from "../viewer/useAnalysis";
 
 type Props = {
@@ -39,11 +40,8 @@ export default function RoundReveal({ analysis, country, imageId }: Props) {
     });
     const unknown = detections.length - named.length;
     // Clues in the whole scene, such as yellow road lines, count too.
-    for (const entry of analysis.image.scene) {
-      const clue = clues.get(entry.clue);
-      if (clue) {
-        named.push({ id: `scene-${clue.id}`, clue });
-      }
+    for (const { clue } of sceneClues(analysis)) {
+      named.push({ id: `scene-${clue.id}`, clue });
     }
     body = (
       <>

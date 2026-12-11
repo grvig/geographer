@@ -33,6 +33,7 @@ import { useAnalysis } from "../viewer/useAnalysis";
 import { useClueCard } from "../viewer/useClueCard";
 import { placeName } from "../lib/places";
 import { readFlag, writeFlag } from "../lib/remember";
+import { sceneClues } from "../lib/sceneClues";
 import { useTitle } from "../lib/useTitle";
 
 const NO_DETECTIONS: Detection[] = [];
@@ -90,6 +91,7 @@ export default function ExplorePage() {
     () => filterDetections(allDetections, filters),
     [allDetections, filters],
   );
+  const inViewCount = detections.length + sceneClues(analysis).length;
   let outlined = NO_DETECTIONS;
   if (highlightsOn) {
     outlined = detections;
@@ -288,7 +290,7 @@ export default function ExplorePage() {
             onClick={() => setPanelOpen(!panelOpen)}
             className="rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm hover:border-accent"
           >
-            In view ({detections.length}) <kbd className="text-muted">I</kbd>
+            In view ({inViewCount}) <kbd className="text-muted">I</kbd>
           </button>
           {panelOpen && (
             <aside
