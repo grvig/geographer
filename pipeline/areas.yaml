@@ -86,3 +86,5 @@ analysis:
   - { name: pune, country: IN, bbox: [73.75, 18.45, 73.95, 18.60], limit: 200, drives_only: true }
   # Village roads and a highway near Alwar, Rajasthan, from sharp 2026 drives.
   - { name: alwar, country: IN, bbox: [76.50, 27.40, 76.80, 27.70], limit: 200, drives_only: true }
+  # The BR-116 through hills south of Feira de Santana, picked past its chevrons.
+  - { name: br116, country: BR, bbox: [-39.30, -12.80, -38.95, -12.40], limit: 200, drives_only: true, near: chevron }

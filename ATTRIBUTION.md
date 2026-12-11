@@ -99,6 +99,8 @@ The crops are shared under the same licence.
 | `us-road-line-yellow-centre/06.jpg` | marker_geo | 2025-07-17 | [Mapillary image](https://www.mapillary.com/app/?pKey=1098903602339063) |
 | `us-road-line-yellow-centre/07.jpg` | projevias | 2021-02-01 | [Mapillary image](https://www.mapillary.com/app/?pKey=2939861059592065) |
 | `us-road-line-yellow-centre/08.jpg` | projevias | 2021-02-01 | [Mapillary image](https://www.mapillary.com/app/?pKey=2624907631139805) |
+| `us-road-line-yellow-centre/09.jpg` | valdo16jr | 2019-07-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=281698900349883) |
+| `us-road-line-yellow-centre/10.jpg` | valdo16jr | 2019-07-22 | [Mapillary image](https://www.mapillary.com/app/?pKey=297665331897629) |
 | `us-utility-pole-yellow-stripes/01.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1018750156095242) |
 | `us-utility-pole-yellow-stripes/02.jpg` | marker_geo | 2017-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=209312700778182) |
 | `us-utility-pole-yellow-stripes/03.jpg` | marker_geo | 2017-10-18 | [Mapillary image](https://www.mapillary.com/app/?pKey=4192442904151033) |
@@ -133,3 +135,7 @@ The crops are shared under the same licence.
 | `none-kerb/10.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=1092234034622297) |
 | `none-kerb/11.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=1092234034622297) |
 | `none-kerb/12.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=1086050911888307) |
+| `none-kerb/13.jpg` | valdo16jr | 2019-07-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=267535991782500) |
+| `none-kerb/14.jpg` | valdo16jr | 2019-07-15 | [Mapillary image](https://www.mapillary.com/app/?pKey=281698900349883) |
+| `none-kerb/15.jpg` | valdo16jr | 2019-07-22 | [Mapillary image](https://www.mapillary.com/app/?pKey=1089184768241242) |
+| `none-kerb/16.jpg` | valdo16jr | 2019-07-22 | [Mapillary image](https://www.mapillary.com/app/?pKey=297665331897629) |

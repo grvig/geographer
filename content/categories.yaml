@@ -223,5 +223,21 @@
       mapillary_image_id: "1086050911888307"
       creator: "manojkmohan"
       captured_at: "2017-06-30"
+    - file: none-kerb/13.jpg
+      mapillary_image_id: "267535991782500"
+      creator: "valdo16jr"
+      captured_at: "2019-07-15"
+    - file: none-kerb/14.jpg
+      mapillary_image_id: "281698900349883"
+      creator: "valdo16jr"
+      captured_at: "2019-07-15"
+    - file: none-kerb/15.jpg
+      mapillary_image_id: "1089184768241242"
+      creator: "valdo16jr"
+      captured_at: "2019-07-22"
+    - file: none-kerb/16.jpg
+      mapillary_image_id: "297665331897629"
+      creator: "valdo16jr"
+      captured_at: "2019-07-22"
   overlay_colour: "#ef4444"
   scene: false

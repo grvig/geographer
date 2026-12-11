@@ -45,6 +45,14 @@ references:
     mapillary_image_id: "2624907631139805"
     creator: "projevias"
     captured_at: "2021-02-01"
+  - file: us-road-line-yellow-centre/09.jpg
+    mapillary_image_id: "281698900349883"
+    creator: "valdo16jr"
+    captured_at: "2019-07-15"
+  - file: us-road-line-yellow-centre/10.jpg
+    mapillary_image_id: "297665331897629"
+    creator: "valdo16jr"
+    captured_at: "2019-07-22"
 sources:
   - title: "MUTCD, chapter 3B: pavement and kerb markings"
     url: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm
