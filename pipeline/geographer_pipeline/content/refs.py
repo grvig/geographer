@@ -14,7 +14,9 @@ from PIL import Image
 
 from geographer_pipeline.content.validate import CONTENT_DIR
 from geographer_pipeline.detect.crop import CROPS_DIR, crop_path
+from geographer_pipeline.mapillary.download import RAW_DIR, raw_path
 from geographer_pipeline.match.embed import view_of
+from geographer_pipeline.scene.match import ground_of
 
 
 def capture_day(image) -> str:
@@ -52,15 +54,19 @@ def add_reference(
     db,
     clue_id: str,
     image_id: str,
-    detection_id: str,
+    detection_id: str | None,
     content_dir: Path = CONTENT_DIR,
     crops_dir: Path = CROPS_DIR,
     view: str | None = None,
+    raw_dir: Path = RAW_DIR,
 ) -> str:
     matches = list((content_dir / "clues").glob(f"*/{clue_id}.yaml"))
     if not matches:
         raise ValueError(f"No clue called {clue_id}")
-    crop = crop_path(image_id, detection_id, crops_dir)
+    # A scene clue's photo is the ground of the whole photo, as scenes are matched.
+    crop = raw_path(image_id, raw_dir)
+    if detection_id:
+        crop = crop_path(image_id, detection_id, crops_dir)
     image = db.execute("SELECT * FROM images WHERE id = ?", (image_id,)).fetchone()
     if image is None or not crop.exists():
         raise ValueError(f"No crop for {image_id} {detection_id}; run detect first")
@@ -71,7 +77,10 @@ def add_reference(
     folder.mkdir(parents=True, exist_ok=True)
     number = len(list(folder.glob("*.jpg"))) + 1
     file = f"{clue_id}/{number:02d}.jpg"
-    if view:
+    if not detection_id:
+        part = ground_of(Image.open(crop).convert("RGB"))
+        part.save(content_dir / "refs" / file, quality=92)
+    elif view:
         # Only the part that shows the clue, such as the stripes on a pole's foot.
         part = view_of(Image.open(crop), view)
         part.save(content_dir / "refs" / file, quality=92)

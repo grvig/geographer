@@ -66,7 +66,11 @@ def build_parser() -> argparse.ArgumentParser:
     )
     reference.add_argument("clue", help="clue id, e.g. fr-bollard-white-black-band")
     reference.add_argument("image", help="Mapillary image id")
-    reference.add_argument("detection", help="detection id in that image, e.g. d2")
+    reference.add_argument(
+        "detection",
+        nargs="?",
+        help="detection id in that image, e.g. d2; leave out for a scene clue",
+    )
     reference.add_argument(
         "--view",
         choices=["top", "bottom"],

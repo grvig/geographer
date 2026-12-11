@@ -51,6 +51,16 @@ def test_can_keep_only_the_foot_of_the_crop(setup):
     assert Image.open(content / "refs" / file).size == (10, 7)
 
 
+def test_a_scene_clue_keeps_the_ground_of_the_whole_photo(setup, tmp_path):
+    db, content, crops = setup
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    Image.new("RGB", (40, 100), "white").save(raw / "7.jpg")
+    clue = "us-road-line-yellow-centre"
+    file = add_reference(db, clue, "7", None, content, crops, raw_dir=raw)
+    assert Image.open(content / "refs" / file).size == (40, 45)
+
+
 def test_refuses_duplicates_and_unknown_things(setup):
     db, content, crops = setup
     add_reference(db, CLUE, "7", "d1", content, crops)
