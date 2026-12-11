@@ -76,8 +76,5 @@ analysis:
   - { name: auburn, country: US, bbox: [-121.15, 38.70, -120.80, 38.98], limit: 200, drives_only: true, near: chevron }
   # Gorge and plateau roads around Champagnole, Jura, where they pass chevrons.
   - { name: jura, country: FR, bbox: [5.70, 46.60, 6.10, 46.85], limit: 200, drives_only: true, near: chevron }
-  # City roads in Pune, Mysuru and Wardha: no milestones, but kerbs and medians
-  # painted black and yellow.
+  # City roads in Pune: no milestones, but kerbs and medians painted black and yellow.
   - { name: pune, country: IN, bbox: [73.75, 18.45, 73.95, 18.60], limit: 200, drives_only: true }
-  - { name: mysuru, country: IN, bbox: [76.55, 12.25, 76.75, 12.40], limit: 200, drives_only: true }
-  - { name: wardha, country: IN, bbox: [78.50, 20.65, 78.95, 21.00], limit: 200, drives_only: true }
