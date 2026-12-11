@@ -4,7 +4,7 @@ title: Yellow centre line, white edge lines
 visual:
   description: "A paved road with a yellow line, often doubled, down its middle and white lines along its edges"
   features: [yellow centre line, often double, white edge lines]
-signifies: "Yellow separates traffic going opposite ways, white marks the edge and lanes going the same way. Both the United States and Brazil write this into their national marking rules, so it points to the Americas and rules out Europe, Russia and most of India."
+signifies: "Yellow separates traffic going opposite ways, white marks the edge and lanes going the same way. On a divided highway the yellow line moves to the left edge, next to the median. Both the United States and Brazil write this into their national marking rules, so it points to the Americas and rules out Europe, Russia and most of India."
 regions:
   - country: US
     strength: typical
@@ -12,6 +12,23 @@ regions:
     strength: typical
 lookalikes: [fr-road-line-white-centre]
 tell_apart: "Argentina, Canada and Mexico also use yellow centre lines. Delhi and some Indian city streets have yellow centre lines too, with yellow kerbs and edges."
+references:
+  - file: us-road-line-yellow-centre/01.jpg
+    mapillary_image_id: "372354397487727"
+    creator: "marker_geo"
+    captured_at: "2017-10-18"
+  - file: us-road-line-yellow-centre/02.jpg
+    mapillary_image_id: "1815851728861841"
+    creator: "marker_geo"
+    captured_at: "2023-11-05"
+  - file: us-road-line-yellow-centre/03.jpg
+    mapillary_image_id: "527155264995961"
+    creator: "marker_geo"
+    captured_at: "2017-11-19"
+  - file: us-road-line-yellow-centre/04.jpg
+    mapillary_image_id: "473137807298348"
+    creator: "marker_geo"
+    captured_at: "2017-11-19"
 sources:
   - title: "MUTCD, chapter 3B: pavement and kerb markings"
     url: https://mutcd.fhwa.dot.gov/htm/2009/part3/part3b.htm

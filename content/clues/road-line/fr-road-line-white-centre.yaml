@@ -14,6 +14,35 @@ regions:
     strength: also-seen
 lookalikes: [us-road-line-yellow-centre, fr-road-line-long-dashed-edge]
 tell_apart: "In France look for the edge line: short dashes with gaps a little longer than the dashes."
+references:
+  - file: fr-road-line-white-centre/01.jpg
+    mapillary_image_id: "473799403908959"
+    creator: "a525ao37"
+    captured_at: "2020-08-27"
+  - file: fr-road-line-white-centre/02.jpg
+    mapillary_image_id: "1195800997535875"
+    creator: "helenv"
+    captured_at: "2016-11-19"
+  - file: fr-road-line-white-centre/03.jpg
+    mapillary_image_id: "1424209141249734"
+    creator: "stephanep"
+    captured_at: "2017-07-27"
+  - file: fr-road-line-white-centre/04.jpg
+    mapillary_image_id: "26523562433922733"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
+  - file: fr-road-line-white-centre/05.jpg
+    mapillary_image_id: "1224829684849485"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
+  - file: fr-road-line-white-centre/06.jpg
+    mapillary_image_id: "307266638498866"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
+  - file: fr-road-line-white-centre/07.jpg
+    mapillary_image_id: "678880747441970"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
 sources:
   - title: "Instruction interministérielle sur la signalisation routière, part 7: markings"
     url: https://equipementsdelaroute.cerema.fr/IMG/pdf/iisr_7epartie_vc_20250404.pdf

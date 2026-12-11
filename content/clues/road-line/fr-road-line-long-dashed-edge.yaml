@@ -10,6 +10,39 @@ regions:
     strength: typical
 lookalikes: [fr-road-line-white-centre]
 tell_apart: "Narrow French lanes often have no edge line at all. Russian roads sometimes have dashed edge lines too, with longer dashes."
+references:
+  - file: fr-road-line-long-dashed-edge/01.jpg
+    mapillary_image_id: "392214541829344"
+    creator: "thepriben"
+    captured_at: "2018-12-29"
+  - file: fr-road-line-long-dashed-edge/02.jpg
+    mapillary_image_id: "729080737787418"
+    creator: "hamlet"
+    captured_at: "2015-08-20"
+  - file: fr-road-line-long-dashed-edge/03.jpg
+    mapillary_image_id: "515175649499593"
+    creator: "thepriben"
+    captured_at: "2019-12-29"
+  - file: fr-road-line-long-dashed-edge/04.jpg
+    mapillary_image_id: "1385545391993983"
+    creator: "eric_s"
+    captured_at: "2023-08-10"
+  - file: fr-road-line-long-dashed-edge/05.jpg
+    mapillary_image_id: "996541288589155"
+    creator: "mprins"
+    captured_at: "2024-07-18"
+  - file: fr-road-line-long-dashed-edge/06.jpg
+    mapillary_image_id: "206716104405196"
+    creator: "pgiraud"
+    captured_at: "2018-07-01"
+  - file: fr-road-line-long-dashed-edge/07.jpg
+    mapillary_image_id: "1122684171576269"
+    creator: "jitenshaniko"
+    captured_at: "2019-08-16"
+  - file: fr-road-line-long-dashed-edge/08.jpg
+    mapillary_image_id: "3528248057279745"
+    creator: "operon85"
+    captured_at: "2015-07-20"
 sources:
   - title: "Vroomvroom: the edge line"
     url: https://www.vroomvroom.fr/code/cours/signalisation/marquage-sol/ligne-rive

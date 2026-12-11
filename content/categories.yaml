@@ -129,5 +129,32 @@
 - id: road-line
   label: Road lines
   negatives: ["a dirt road with no painted lines", "a paved street with no lines", "a pavement or footpath", "a car bonnet and dashboard"]
+  # Roads whose lines say nothing here (an American freeway and a Brazilian dual
+  # carriageway in white), and grounds with no lines at all.
+  negative_refs:
+    - file: none-road-line/01.jpg
+      mapillary_image_id: "945849409514278"
+      creator: "richlv"
+      captured_at: "2015-11-08"
+    - file: none-road-line/02.jpg
+      mapillary_image_id: "379963153293049"
+      creator: "georgenqueiroz"
+      captured_at: "2020-12-18"
+    - file: none-road-line/03.jpg
+      mapillary_image_id: "480716473240282"
+      creator: "Pierre_mlt"
+      captured_at: "2020-08-20"
+    - file: none-road-line/04.jpg
+      mapillary_image_id: "198539898775503"
+      creator: "manojkmohan"
+      captured_at: "2017-06-30"
+    - file: none-road-line/05.jpg
+      mapillary_image_id: "1554559126399023"
+      creator: "georgenqueiroz"
+      captured_at: "2026-06-20"
+    - file: none-road-line/06.jpg
+      mapillary_image_id: "914312026029243"
+      creator: "thepriben"
+      captured_at: "2018-12-29"
   overlay_colour: "#facc15"
   scene: true
