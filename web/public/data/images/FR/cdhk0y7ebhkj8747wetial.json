@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "sequence": "cdhk0y7ebhkj8747wetial",
+  "images": [
+    {
+      "id": "290015292766260",
+      "lat": 44.949142,
+      "lon": 5.396109,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1465448473810207",
+      "lat": 44.948933,
+      "lon": 5.396145,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "163078585752700",
+      "lat": 44.948723,
+      "lon": 5.396079,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "482941336251614",
+      "lat": 44.94845,
+      "lon": 5.395863,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1291,
+              0.4049,
+              0.1433,
+              0.5969
+            ]
+          },
+          "clue": null,
+          "confidence": 0.53,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.53
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4514,
+              0.4267,
+              0.466,
+              0.5888
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1116283832191059",
+      "lat": 44.948124,
+      "lon": 5.395689,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1263,
+              0.3109,
+              0.1649,
+              0.6331
+            ]
+          },
+          "clue": null,
+          "confidence": 0.68,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.68
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1342,
+              0.3221,
+              0.1508,
+              0.6356
+            ]
+          },
+          "clue": null,
+          "confidence": 0.64,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.64
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5271,
+              0.4784,
+              0.5506,
+              0.5892
+            ]
+          },
+          "clue": null,
+          "confidence": 0.74,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.74
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "142447857866648",
+      "lat": 44.94772,
+      "lon": 5.395545,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3306,
+                0.3801
+              ],
+              [
+                0.3311,
+                0.313
+              ],
+              [
+                0.3333,
+                0.3103
+              ],
+              [
+                0.3345,
+                0.3865
+              ],
+              [
+                0.3298,
+                0.6316
+              ],
+              [
+                0.3264,
+                0.6272
+              ],
+              [
+                0.3264,
+                0.5959
+              ],
+              [
+                0.3306,
+                0.3801
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.38
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "270628801423335",
+      "lat": 44.947457,
+      "lon": 5.395454,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5081,
+              0.3145,
+              0.5256,
+              0.6401
+            ]
+          },
+          "clue": null,
+          "confidence": 0.78,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.78
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6815,
+              0.4919,
+              0.6971,
+              0.6132
+            ]
+          },
+          "clue": null,
+          "confidence": 0.46,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.46
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "517095802656592",
+      "lat": 44.947228,
+      "lon": 5.39524,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "528124698566613",
+      "lat": 44.947149,
+      "lon": 5.394918,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "810642509891364",
+      "lat": 44.947129,
+      "lon": 5.394496,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "808560086730861",
+      "lat": 44.947073,
+      "lon": 5.394107,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "285699159957147",
+      "lat": 44.94693,
+      "lon": 5.393627,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "776573443032568",
+      "lat": 44.946788,
+      "lon": 5.393179,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6805,
+              0.2111,
+              0.7088,
+              0.4515
+            ]
+          },
+          "clue": null,
+          "confidence": 0.17,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.13
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "296508915441089",
+      "lat": 44.946604,
+      "lon": 5.392796,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7723,
+              0.0962,
+              0.7948,
+              0.5403
+            ]
+          },
+          "clue": null,
+          "confidence": 0.76,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.76
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "779796722727078",
+      "lat": 44.946444,
+      "lon": 5.392489,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7411,
+              0.1524,
+              0.7851,
+              0.7113
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.25
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1984513158393721",
+      "lat": 44.946181,
+      "lon": 5.39225,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4037043113039729",
+      "lat": 44.945867,
+      "lon": 5.392164,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "108603034641934",
+      "lat": 44.945626,
+      "lon": 5.391964,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "853644151901829",
+      "lat": 44.945473,
+      "lon": 5.391566,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4036778216413370",
+      "lat": 44.94547,
+      "lon": 5.391235,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "805173373740005",
+      "lat": 44.945582,
+      "lon": 5.390812,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "278713527326060",
+      "lat": 44.94576,
+      "lon": 5.390465,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "946743952788996",
+      "lat": 44.945756,
+      "lon": 5.390222,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8251,
+              0.0006,
+              0.9062,
+              0.6714
+            ]
+          },
+          "clue": null,
+          "confidence": 0.25,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "950012552420802",
+      "lat": 44.945635,
+      "lon": 5.390079,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "869489296966272",
+      "lat": 44.945437,
+      "lon": 5.389982,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8515,
+              0.1055,
+              0.8759,
+              0.5155
+            ]
+          },
+          "clue": null,
+          "confidence": 0.19,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "296827885320473",
+      "lat": 44.945192,
+      "lon": 5.389896,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.7054,
+              0.3092,
+              0.7201,
+              0.5631
+            ]
+          },
+          "clue": null,
+          "confidence": 0.49,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.49
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "4031217733628860",
+      "lat": 44.944938,
+      "lon": 5.389789,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "315833053434444",
+      "lat": 44.944689,
+      "lon": 5.389685,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "297137521873047",
+      "lat": 44.944435,
+      "lon": 5.389615,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "346262263496848",
+      "lat": 44.944125,
+      "lon": 5.389603,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "839222816673546",
+      "lat": 44.943833,
+      "lon": 5.389689,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.6981,
+              0.2718,
+              0.7479,
+              0.5
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "br-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "872508069967724",
+      "lat": 44.943514,
+      "lon": 5.389767,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "171688228204362",
+      "lat": 44.943145,
+      "lon": 5.389719,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "515155199503697",
+      "lat": 44.942834,
+      "lon": 5.389543,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "847802189151541",
+      "lat": 44.942589,
+      "lon": 5.38941,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3855588621203390",
+      "lat": 44.942369,
+      "lon": 5.389401,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "306515544380849",
+      "lat": 44.94215,
+      "lon": 5.389684,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "292106422558083",
+      "lat": 44.942129,
+      "lon": 5.390107,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "2893258070947997",
+      "lat": 44.942107,
+      "lon": 5.390523,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "791518741734718",
+      "lat": 44.941978,
+      "lon": 5.390853,
+      "country": "FR",
+      "admin1": "Rhone-Alpes",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

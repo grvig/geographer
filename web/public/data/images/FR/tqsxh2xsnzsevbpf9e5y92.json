@@ -274,7 +274,7 @@
             ]
           },
           "clue": "fr-chevron-white-on-blue",
-          "confidence": 1.0,
+          "confidence": 0.99,
           "alternatives": [],
           "consistent": true,
           "verified": false
@@ -502,15 +502,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.74,
+          "confidence": 0.79,
           "alternatives": [
             {
               "clue": "fr-chevron-white-on-blue",
-              "confidence": 0.74
+              "confidence": 0.79
             },
             {
               "clue": "ru-chevron-white-on-red",
-              "confidence": 0.24
+              "confidence": 0.19
             }
           ],
           "consistent": null,
@@ -597,19 +597,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.44,
+          "confidence": 0.58,
           "alternatives": [
             {
               "clue": "in-bollard-black-white-bands",
-              "confidence": 0.44
+              "confidence": 0.58
             },
             {
               "clue": "fr-bollard-red-slanted-bands",
-              "confidence": 0.13
-            },
-            {
-              "clue": "ru-bollard-flag",
-              "confidence": 0.07
+              "confidence": 0.1
             }
           ],
           "consistent": null,

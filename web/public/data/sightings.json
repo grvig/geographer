@@ -2,15 +2,15 @@
   "schema_version": 1,
   "clues": {
     "br-sign-back-black": {
-      "count": 143,
+      "count": 162,
       "examples": [
         {
           "country": "BR",
-          "image": "1437999370087030"
+          "image": "1021117645882227"
         },
         {
           "country": "BR",
-          "image": "287002937642079"
+          "image": "353098323906788"
         },
         {
           "country": "BR",
@@ -18,44 +18,44 @@
         },
         {
           "country": "BR",
-          "image": "106051015546813"
+          "image": "862474384733035"
         },
         {
           "country": "BR",
-          "image": "1373237683320209"
+          "image": "3704210569904733"
         },
         {
           "country": "BR",
-          "image": "1565184090988132"
+          "image": "1250449999374542"
         },
         {
           "country": "BR",
-          "image": "600104592600137"
+          "image": "1141932397468155"
         },
         {
           "country": "BR",
-          "image": "1007691001086142"
+          "image": "3626253720920850"
         },
         {
           "country": "BR",
-          "image": "905303314547007"
+          "image": "376247794834025"
         },
         {
           "country": "BR",
-          "image": "1486092856084316"
+          "image": "1001647355911273"
         },
         {
           "country": "BR",
-          "image": "184842480643836"
+          "image": "1023493811656440"
         },
         {
           "country": "BR",
-          "image": "818943267773813"
+          "image": "1982487645663978"
         }
       ]
     },
     "br-utility-pole-concrete-ladder": {
-      "count": 25,
+      "count": 22,
       "examples": [
         {
           "country": "BR",
@@ -63,11 +63,11 @@
         },
         {
           "country": "BR",
-          "image": "725809438881069"
+          "image": "675436214567709"
         },
         {
           "country": "BR",
-          "image": "195617593589411"
+          "image": "655007049839277"
         },
         {
           "country": "BR",
@@ -87,7 +87,7 @@
         },
         {
           "country": "BR",
-          "image": "1639873713082813"
+          "image": "1389616471939094"
         },
         {
           "country": "BR",
@@ -189,19 +189,19 @@
         },
         {
           "country": "FR",
-          "image": "803875973840227"
+          "image": "304063904566577"
         },
         {
           "country": "FR",
-          "image": "143012611144874"
+          "image": "459632871771785"
+        },
+        {
+          "country": "FR",
+          "image": "391478588649299"
         },
         {
           "country": "FR",
           "image": "320684789455408"
-        },
-        {
-          "country": "FR",
-          "image": "3937928346272706"
         },
         {
           "country": "FR",
@@ -304,7 +304,7 @@
       ]
     },
     "fr-chevron-white-on-blue": {
-      "count": 35,
+      "count": 38,
       "examples": [
         {
           "country": "FR",
@@ -312,11 +312,11 @@
         },
         {
           "country": "FR",
-          "image": "382120203155627"
+          "image": "1489708064712989"
         },
         {
           "country": "FR",
-          "image": "1815312008635486"
+          "image": "5444452995584013"
         },
         {
           "country": "FR",
@@ -332,32 +332,32 @@
         },
         {
           "country": "FR",
-          "image": "749762575663259"
+          "image": "470736723994747"
         },
         {
           "country": "FR",
-          "image": "1191114027986782"
+          "image": "478827860003662"
         },
         {
           "country": "FR",
-          "image": "155603703241815"
+          "image": "852598155675490"
         },
         {
           "country": "FR",
-          "image": "1008881036713513"
+          "image": "760430944667326"
         },
         {
           "country": "FR",
-          "image": "482821426107587"
+          "image": "175357271153723"
         },
         {
           "country": "FR",
-          "image": "193340925855068"
+          "image": "725704416570239"
         }
       ]
     },
     "fr-kilometre-marker-yellow-top": {
-      "count": 7,
+      "count": 9,
       "examples": [
         {
           "country": "FR",
@@ -378,6 +378,14 @@
         {
           "country": "FR",
           "image": "317463726614089"
+        },
+        {
+          "country": "FR",
+          "image": "802743823680091"
+        },
+        {
+          "country": "FR",
+          "image": "314996423589356"
         },
         {
           "country": "FR",
@@ -600,7 +608,7 @@
       ]
     },
     "us-chevron-black-on-yellow": {
-      "count": 65,
+      "count": 64,
       "examples": [
         {
           "country": "BR",
@@ -612,15 +620,15 @@
         },
         {
           "country": "BR",
-          "image": "1755770565257453"
+          "image": "1554083215274214"
         },
         {
           "country": "BR",
-          "image": "905767448427301"
+          "image": "605750465681977"
         },
         {
           "country": "BR",
-          "image": "942381918041735"
+          "image": "1297520691324001"
         },
         {
           "country": "BR",
@@ -628,19 +636,19 @@
         },
         {
           "country": "BR",
-          "image": "1714782499561584"
+          "image": "1900884223901889"
         },
         {
           "country": "IN",
-          "image": "800229819312165"
+          "image": "876035202103453"
         },
         {
           "country": "IN",
           "image": "1036735355797258"
         },
         {
-          "country": "IN",
-          "image": "1613640186430889"
+          "country": "US",
+          "image": "1713184065988801"
         },
         {
           "country": "US",
@@ -706,7 +714,7 @@
       ]
     },
     "us-utility-pole-yellow-stripes": {
-      "count": 58,
+      "count": 57,
       "examples": [
         {
           "country": "US",
@@ -730,11 +738,11 @@
         },
         {
           "country": "US",
-          "image": "543385700379671"
+          "image": "813629689570337"
         },
         {
           "country": "US",
-          "image": "1119257121904724"
+          "image": "806832756623378"
         },
         {
           "country": "US",
@@ -746,7 +754,7 @@
         },
         {
           "country": "US",
-          "image": "722854520627448"
+          "image": "642540424907549"
         },
         {
           "country": "US",

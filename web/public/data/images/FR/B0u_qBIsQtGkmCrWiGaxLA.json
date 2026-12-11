@@ -308,15 +308,10 @@
               ]
             ]
           },
-          "clue": null,
-          "confidence": 0.87,
-          "alternatives": [
-            {
-              "clue": "fr-chevron-white-on-blue",
-              "confidence": 0.87
-            }
-          ],
-          "consistent": null,
+          "clue": "fr-chevron-white-on-blue",
+          "confidence": 0.92,
+          "alternatives": [],
+          "consistent": true,
           "verified": false
         }
       ],
@@ -686,7 +681,7 @@
             ]
           },
           "clue": "fr-chevron-white-on-blue",
-          "confidence": 0.97,
+          "confidence": 0.98,
           "alternatives": [],
           "consistent": true,
           "verified": false
@@ -872,19 +867,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.53,
+          "confidence": 0.7,
           "alternatives": [
             {
               "clue": "fr-chevron-white-on-blue",
-              "confidence": 0.53
+              "confidence": 0.7
             },
             {
               "clue": "ru-chevron-white-on-red",
-              "confidence": 0.19
+              "confidence": 0.12
             },
             {
               "clue": "us-chevron-black-on-yellow",
-              "confidence": 0.11
+              "confidence": 0.08
             }
           ],
           "consistent": null,
@@ -920,15 +915,15 @@
             ]
           },
           "clue": null,
-          "confidence": 0.22,
+          "confidence": 0.4,
           "alternatives": [
             {
               "clue": "fr-chevron-white-on-blue",
-              "confidence": 0.22
+              "confidence": 0.4
             },
             {
               "clue": "us-chevron-black-on-yellow",
-              "confidence": 0.22
+              "confidence": 0.17
             }
           ],
           "consistent": null,
@@ -1389,11 +1384,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.24,
+          "confidence": 0.27,
           "alternatives": [
             {
               "clue": "in-bollard-black-white-bands",
-              "confidence": 0.24
+              "confidence": 0.27
             },
             {
               "clue": "in-bollard-yellow-median",
@@ -1401,7 +1396,7 @@
             },
             {
               "clue": "ru-bollard-black-cap-red-strip",
-              "confidence": 0.12
+              "confidence": 0.1
             }
           ],
           "consistent": null,
@@ -1432,19 +1427,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.33,
+          "confidence": 0.4,
           "alternatives": [
             {
               "clue": "in-bollard-black-white-bands",
-              "confidence": 0.33
+              "confidence": 0.4
             },
             {
               "clue": "in-bollard-yellow-median",
-              "confidence": 0.13
+              "confidence": 0.1
             },
             {
               "clue": "ru-bollard-flag",
-              "confidence": 0.08
+              "confidence": 0.05
             }
           ],
           "consistent": null,
@@ -1464,8 +1459,21 @@
             ]
           },
           "clue": null,
-          "confidence": 0.04,
-          "alternatives": [],
+          "confidence": 0.07,
+          "alternatives": [
+            {
+              "clue": "ru-bollard-flag",
+              "confidence": 0.07
+            },
+            {
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.07
+            },
+            {
+              "clue": "in-bollard-yellow-median",
+              "confidence": 0.07
+            }
+          ],
           "consistent": null,
           "verified": true
         }
@@ -1494,19 +1502,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.33,
+          "confidence": 0.42,
           "alternatives": [
             {
               "clue": "ru-bollard-flag",
-              "confidence": 0.33
+              "confidence": 0.42
             },
             {
               "clue": "in-bollard-black-white-bands",
-              "confidence": 0.12
+              "confidence": 0.1
             },
             {
               "clue": "in-bollard-yellow-median",
-              "confidence": 0.12
+              "confidence": 0.09
             }
           ],
           "consistent": null,
@@ -1526,19 +1534,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.32,
+          "confidence": 0.36,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.32
-            },
-            {
-              "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.15
+              "confidence": 0.36
             },
             {
               "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.15
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
             }
           ],
           "consistent": null,
@@ -1569,11 +1577,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.28,
+          "confidence": 0.34,
           "alternatives": [
             {
               "clue": "in-bollard-black-white-bands",
-              "confidence": 0.28
+              "confidence": 0.34
             },
             {
               "clue": "in-bollard-yellow-median",
@@ -1581,7 +1589,7 @@
             },
             {
               "clue": "ru-bollard-black-cap-red-strip",
-              "confidence": 0.11
+              "confidence": 0.09
             }
           ],
           "consistent": null,
@@ -1612,19 +1620,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.35,
+          "confidence": 0.42,
           "alternatives": [
             {
-              "clue": "fr-bollard-white-black-band",
-              "confidence": 0.35
+              "clue": "in-bollard-black-white-bands",
+              "confidence": 0.42
             },
             {
-              "clue": "in-bollard-black-white-bands",
-              "confidence": 0.27
+              "clue": "fr-bollard-white-black-band",
+              "confidence": 0.19
             },
             {
               "clue": "in-bollard-yellow-median",
-              "confidence": 0.1
+              "confidence": 0.11
             }
           ],
           "consistent": null,
@@ -1644,11 +1652,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.44,
+          "confidence": 0.46,
           "alternatives": [
             {
               "clue": "fr-bollard-grey-collar",
-              "confidence": 0.44
+              "confidence": 0.46
             },
             {
               "clue": "ru-bollard-black-cap-red-strip",
@@ -1656,7 +1664,7 @@
             },
             {
               "clue": "in-bollard-black-white-bands",
-              "confidence": 0.08
+              "confidence": 0.07
             }
           ],
           "consistent": null,
@@ -1687,11 +1695,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.26,
+          "confidence": 0.28,
           "alternatives": [
             {
               "clue": "fr-bollard-grey-collar",
-              "confidence": 0.26
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-bollard-white-black-band",
+              "confidence": 0.06
+            },
+            {
+              "clue": "ru-bollard-slanted-band",
+              "confidence": 0.06
             }
           ],
           "consistent": null,

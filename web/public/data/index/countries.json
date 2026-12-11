@@ -23,13 +23,13 @@
       "code": "RU",
       "name": "Russia",
       "image_count": 500,
-      "analysed_count": 214
+      "analysed_count": 328
     },
     {
       "code": "FR",
       "name": "France",
       "image_count": 500,
-      "analysed_count": 579
+      "analysed_count": 674
     }
   ]
 }

@@ -24,11 +24,11 @@
             ]
           },
           "clue": null,
-          "confidence": 0.29,
+          "confidence": 0.3,
           "alternatives": [
             {
               "clue": "fr-utility-pole-concrete-ladder",
-              "confidence": 0.29
+              "confidence": 0.3
             },
             {
               "clue": "in-utility-pole-black-white-base",
@@ -36,7 +36,7 @@
             },
             {
               "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.14
+              "confidence": 0.1
             }
           ],
           "consistent": null,

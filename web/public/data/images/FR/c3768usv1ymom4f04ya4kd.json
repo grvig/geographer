@@ -124,19 +124,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.38,
+          "confidence": 0.41,
           "alternatives": [
             {
               "clue": "fr-bollard-red-head",
-              "confidence": 0.38
+              "confidence": 0.41
             },
             {
               "clue": "fr-bollard-grey-collar",
-              "confidence": 0.36
+              "confidence": 0.38
             },
             {
               "clue": "fr-bollard-red-band",
-              "confidence": 0.22
+              "confidence": 0.15
             }
           ],
           "consistent": null,
@@ -156,19 +156,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.53,
+          "confidence": 0.56,
           "alternatives": [
             {
               "clue": "fr-bollard-grey-collar",
-              "confidence": 0.53
+              "confidence": 0.56
             },
             {
               "clue": "fr-bollard-red-band",
-              "confidence": 0.33
+              "confidence": 0.22
             },
             {
               "clue": "fr-bollard-red-head",
-              "confidence": 0.09
+              "confidence": 0.13
             }
           ],
           "consistent": null,
@@ -592,19 +592,19 @@
             ]
           },
           "clue": null,
-          "confidence": 0.59,
+          "confidence": 0.54,
           "alternatives": [
             {
               "clue": "us-utility-pole-yellow-stripes",
-              "confidence": 0.59
-            },
-            {
-              "clue": "br-utility-pole-concrete-ladder",
-              "confidence": 0.1
+              "confidence": 0.54
             },
             {
               "clue": "fr-utility-pole-blue-label",
-              "confidence": 0.09
+              "confidence": 0.11
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.11
             }
           ],
           "consistent": null,

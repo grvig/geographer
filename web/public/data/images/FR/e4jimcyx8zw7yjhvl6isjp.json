@@ -404,7 +404,7 @@
             ]
           },
           "clue": "fr-kilometre-marker-yellow-top",
-          "confidence": 1.0,
+          "confidence": 0.99,
           "alternatives": [],
           "consistent": true,
           "verified": true
@@ -434,7 +434,7 @@
             ]
           },
           "clue": "fr-kilometre-marker-yellow-top",
-          "confidence": 0.98,
+          "confidence": 0.94,
           "alternatives": [],
           "consistent": true,
           "verified": true
