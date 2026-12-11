@@ -160,3 +160,40 @@
       captured_at: "2018-12-29"
   overlay_colour: "#facc15"
   scene: true
+
+- id: kerb
+  label: Painted kerb
+  detector:
+    owl:
+      # Tried on 300 photos from Nagpur, Pune, Wardha and Mysuru, and 225 from
+      # other countries (2026-12-12). Real kerbs scored 0.20-0.35; without the
+      # decoys most boxes at that level were painted road lines.
+      prompts: ["a black and yellow striped kerb"]
+      threshold: 0.2
+      decoys: ["a white painted road line", "a yellow painted road line", "an asphalt road", "a metal guardrail"]
+  # A kerb that matches no clue is just a kerb.
+  hide_unknown: true
+  negatives: ["a white line painted on a road", "a plain grey concrete kerb", "a striped hazard marker sign", "a metal guardrail"]
+  negative_refs:
+    - file: none-kerb/01.jpg
+      mapillary_image_id: "487028995894914"
+      creator: "kmohankar"
+      captured_at: "2020-02-10"
+    - file: none-kerb/02.jpg
+      mapillary_image_id: "1423600142355630"
+      creator: "Absawant"
+      captured_at: "2026-03-24"
+    - file: none-kerb/03.jpg
+      mapillary_image_id: "1457979222427809"
+      creator: "Amol_Pawar"
+      captured_at: "2026-11-13"
+    - file: none-kerb/04.jpg
+      mapillary_image_id: "1270453191129561"
+      creator: "Absawant"
+      captured_at: "2026-03-24"
+    - file: none-kerb/05.jpg
+      mapillary_image_id: "2958006687803913"
+      creator: "roadroid"
+      captured_at: "2017-05-25"
+  overlay_colour: "#ef4444"
+  scene: false

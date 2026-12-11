@@ -1,0 +1,48 @@
+id: in-kerb-black-yellow
+category: kerb
+title: Black and yellow striped kerb
+visual:
+  description: "A concrete kerb or median edge painted in alternating black and yellow blocks"
+  features: [black and yellow blocks, along a kerb or median]
+signifies: "Indian towns and highways paint kerbs, medians and traffic islands in alternating black and yellow blocks so they show up at night. Of the countries here, only India does this widely."
+regions:
+  - country: IN
+    strength: typical
+tell_apart: "Black and white kerbs are used in many countries and are not this clue. Look for yellow, not white, between the black blocks."
+references:
+  - file: in-kerb-black-yellow/01.jpg
+    mapillary_image_id: "1293041526039586"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
+  - file: in-kerb-black-yellow/02.jpg
+    mapillary_image_id: "1262337315331548"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
+  - file: in-kerb-black-yellow/03.jpg
+    mapillary_image_id: "778953874993571"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
+  - file: in-kerb-black-yellow/04.jpg
+    mapillary_image_id: "3130339717157562"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
+  - file: in-kerb-black-yellow/05.jpg
+    mapillary_image_id: "1207569558122329"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
+  - file: in-kerb-black-yellow/06.jpg
+    mapillary_image_id: "1118327490430922"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
+  - file: in-kerb-black-yellow/07.jpg
+    mapillary_image_id: "1470029631994837"
+    creator: "Amol_Pawar"
+    captured_at: "2026-11-03"
+  - file: in-kerb-black-yellow/08.jpg
+    mapillary_image_id: "1685136108363326"
+    creator: "roadroid"
+    captured_at: "2017-05-25"
+sources:
+  - title: "GeoGuide: India"
+    url: https://geo-guide.vercel.app/countries/IND
+status: draft
