@@ -110,9 +110,11 @@ def refresh_analysed(code: str, shard_dir: Path, out_dir: Path = INDEX_DIR) -> i
     with_clues = set()
     for path in (shard_dir / code).glob("*.json"):
         for image in json.loads(path.read_text(encoding="utf-8"))["images"]:
-            if image["detections"]:
+            # Scene clues, such as road lines, belong to the whole photo.
+            scene = image.get("scene", [])
+            if image["detections"] or scene:
                 analysed.add(image["id"])
-            if any(detection["clue"] for detection in image["detections"]):
+            if scene or any(detection["clue"] for detection in image["detections"]):
                 with_clues.add(image["id"])
     path = out_dir / f"{code}.json"
     index = json.loads(path.read_text(encoding="utf-8"))

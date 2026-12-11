@@ -124,3 +124,15 @@ def test_write_json_waits_out_a_briefly_locked_file(tmp_path, monkeypatch):
     write_json(path, {"a": 1}, sleep=waits.append)
     assert json.loads(path.read_text(encoding="utf-8")) == {"a": 1}
     assert waits == [0.5]
+
+
+def test_a_photo_with_only_a_scene_clue_counts(tmp_path):
+    write_index(country("US", [Area("A", TILE_BBOX)]), ["1"], tmp_path)
+    folder = tmp_path / "images" / "US"
+    folder.mkdir(parents=True)
+    lined = {"id": "3", "detections": [], "scene": [{"clue": "us-line"}]}
+    shard = json.dumps({"images": [lined]})
+    (folder / "s.json").write_text(shard, encoding="utf-8")
+    assert refresh_analysed("US", tmp_path / "images", tmp_path) == 1
+    index = json.loads((tmp_path / "US.json").read_text(encoding="utf-8"))
+    assert index["with_clues"] == ["3"]
