@@ -90,6 +90,7 @@ The crops are shared under the same licence.
 | `us-chevron-black-on-yellow/05.jpg` | marker_geo | 2025-07-21 | [Mapillary image](https://www.mapillary.com/app/?pKey=1847329489174909) |
 | `us-chevron-black-on-yellow/06.jpg` | marker_geo | 2025-07-21 | [Mapillary image](https://www.mapillary.com/app/?pKey=760563426456167) |
 | `us-chevron-black-on-yellow/07.jpg` | ANTT | 2025-02-18 | [Mapillary image](https://www.mapillary.com/app/?pKey=942381918041735) |
+| `us-chevron-black-on-yellow/08.jpg` | BhavinShah | 2026-08-08 | [Mapillary image](https://www.mapillary.com/app/?pKey=1394251612661475) |
 | `us-road-line-yellow-centre/01.jpg` | marker_geo | 2017-10-18 | [Mapillary image](https://www.mapillary.com/app/?pKey=372354397487727) |
 | `us-road-line-yellow-centre/02.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1815851728861841) |
 | `us-road-line-yellow-centre/03.jpg` | marker_geo | 2017-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=527155264995961) |

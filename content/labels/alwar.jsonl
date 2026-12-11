@@ -1,0 +1,7 @@
+{"image_id": "1036735355797258", "detection_id": "d7", "box": [0.6274, 0.7139, 0.6394, 0.7322], "action": "relabel", "clue": "us-chevron-black-on-yellow", "at": "2026-12-11T19:33:49+00:00"}
+{"image_id": "1552671683321144", "detection_id": "d5", "box": [0.6765, 0.7, 0.6909, 0.7219], "action": "relabel", "clue": "us-chevron-black-on-yellow", "at": "2026-12-11T19:33:49+00:00"}
+{"image_id": "1076447881502407", "detection_id": "d5", "box": [0.7271, 0.6934, 0.7441, 0.7192], "action": "relabel", "clue": "us-chevron-black-on-yellow", "at": "2026-12-11T19:33:49+00:00"}
+{"image_id": "1037138032278964", "detection_id": "d5", "box": [0.7859, 0.6921, 0.8081, 0.7239], "action": "relabel", "clue": "us-chevron-black-on-yellow", "at": "2026-12-11T19:33:49+00:00"}
+{"image_id": "1394251612661475", "detection_id": "d7", "box": [0.9089, 0.6494, 0.9409, 0.6934], "action": "relabel", "clue": "us-chevron-black-on-yellow", "at": "2026-12-11T19:33:49+00:00"}
+{"image_id": "2064984614137572", "detection_id": "d4", "box": [0.5132, 0.8171, 0.5269, 0.8353], "action": "reject", "at": "2026-12-11T19:33:49+00:00"}
+{"image_id": "876299671989335", "detection_id": "d1", "box": [0.6348, 0.6816, 0.6494, 0.7311], "action": "unknown", "at": "2026-12-11T19:33:50+00:00"}

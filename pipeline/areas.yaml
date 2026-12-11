@@ -76,11 +76,13 @@ analysis:
   - { name: auburn, country: US, bbox: [-121.15, 38.70, -120.80, 38.98], limit: 200, drives_only: true, near: chevron }
   # Gorge and plateau roads around Champagnole, Jura, where they pass chevrons.
   - { name: jura, country: FR, bbox: [5.70, 46.60, 6.10, 46.85], limit: 200, drives_only: true, near: chevron }
-  # City roads in Pune: no milestones, but kerbs and medians painted black and yellow.
-  - { name: pune, country: IN, bbox: [73.75, 18.45, 73.95, 18.60], limit: 200, drives_only: true }
   # Mountain roads in the Cantal, where they pass chevrons.
   - { name: cantal, country: FR, bbox: [2.35, 44.85, 2.75, 45.15], limit: 200, drives_only: true, near: chevron }
   # Highways and side roads east of Curitiba, Paraná, where they pass chevrons.
   - { name: curitiba, country: BR, bbox: [-49.15, -25.60, -48.85, -25.40], limit: 200, drives_only: true, near: chevron }
   # A curving highway near Kaluga, past its red chevrons.
   - { name: kaluga, country: RU, bbox: [36.10, 54.40, 36.50, 54.65], limit: 200, drives_only: true, near: chevron }
+  # City roads in Pune: no milestones, but kerbs and medians painted black and yellow.
+  - { name: pune, country: IN, bbox: [73.75, 18.45, 73.95, 18.60], limit: 200, drives_only: true }
+  # Village roads and a highway near Alwar, Rajasthan, from sharp 2026 drives.
+  - { name: alwar, country: IN, bbox: [76.50, 27.40, 76.80, 27.70], limit: 200, drives_only: true }

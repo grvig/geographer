@@ -152,6 +152,8 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
     below, a possible Indian chevron clue and a look-alike of the American one.
   - Wardha, Maharashtra (78.50 to 78.95, 20.65 to 21.00): sharp 2026 drives, but at dusk, at night or on a motorway.
   - Wardha's and Mysuru's kerbs (above) are night shots or boxes the size of the whole photo.
+  - Goa, around Mapusa and Panaji (73.85 to 74.10, 15.35 to 15.60): no painted kerbs, a plain white milestone. Its
+    poles carry yellow, black and white bands halfway up, which no source describes yet.
   - Briançon, north (6.45 to 6.62, 44.95 to 45.05): 81 sign backs, the ones checked plain grey, and no red-headed
     posts. The winter drive shows tall black and white snow poles, a possible new clue once a source describes them.
 - **Suzdal gave the first Russian post** (slanted black band), from a sharp 2017 drive along the P-132.
@@ -160,6 +162,9 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   posts that are a danger to traffic, but name no lamp posts, and Sergiev Posad's poles are plain. Not a clue yet.
 - **Faded black and white kerbs pass for India's black and yellow ones.** A median in Thrissur, worn grey, was named
   as the yellow kerb at 0.9 and above on 8 of its crops; five of them are now "none of these" photos.
+- **Kerbs outside India:** the kerb prompt run over Suzdal, Sergiev Posad, Conquista, Redding and Feira found 39
+  boxes, all road lines but one: a black and yellow kerb on a median in Feira de Santana. Brazil is a look-alike to
+  describe once a source covers it. Alwar (Rajasthan) gave black chevrons on yellow and no kerbs.
 - **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
   Recife 138,000; Curitiba 374,000; Ramanagara 8,600; Thrissur 27,000; Anand 2,600 (2016 only); Patna 1,700;
   Redding 31,000; Bend 290,000; Provo 121,000; Santa Fe 24,000; Stillwater 6,200; Lamballe 18,000; Saint-Omer 4,600;
