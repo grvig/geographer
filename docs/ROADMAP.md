@@ -62,7 +62,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 - [x] Softmax confidence and abstaining, with "none of these" per category
 - [x] Offline reverse geocoding and the look-alike flag
 - [x] Alternatives shown in the card, and closest guesses on unknown objects
-- [ ] **MVP:** India plus about 3 more countries; bollards, utility poles and 1–2 more categories (analysed so far: France, Brazil, India, Russia and the United States. Poles now match in California, though rarely; India has no matched clue yet)
+- [x] **MVP:** India plus about 3 more countries; bollards, utility poles and 1–2 more categories (France, Brazil, India, Russia and the United States, in 20 areas; bollards, poles, sign backs, chevrons, kilometre markers, kerbs and road lines. India's first clues are its black and yellow kerbs, black chevrons on yellow and a yellow-topped milestone)
 
 ## M5: Curation tool
 
