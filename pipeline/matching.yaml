@@ -25,6 +25,10 @@ none_visual: 0.70
 threshold: 0.9
 # ...or when the runner-up is closer than this.
 margin: 0.1
+# none_visual for scene clues, which compare a photo's whole ground: any road looks
+# fairly like any other. Chosen by eye (2026-12-11), with the "none of these" photos
+# in categories.yaml: about 4 of its 137 finds were wrong.
+scene_none_visual: 0.80
 # Categories matched by a classifier trained on the labels and reference photos,
 # each with the confidence it needs to name a clue. It only knows clues with 15
 # or more examples. See the classifier table of `eval --sweep`.

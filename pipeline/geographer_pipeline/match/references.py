@@ -21,6 +21,8 @@ class Candidate:
     texts: np.ndarray
     # Where each reference photo came from, in the same order, for the eval.
     sources: list[dict] = field(default_factory=list)
+    # Matched against the ground of whole photos rather than an object's crop.
+    scene: bool = False
 
 
 def build_candidates(
@@ -38,7 +40,10 @@ def build_candidates(
         photos = nothing
         if files:
             photos = embedder.embed_images([Image.open(file) for file in files])
-        candidates[category["id"]] = [Candidate(None, photos, negatives, sources)]
+        scene = category["scene"]
+        candidates[category["id"]] = [
+            Candidate(None, photos, negatives, sources, scene)
+        ]
     for clue in sorted(clues, key=lambda clue: clue["id"]):
         sources = clue.get("references", [])
         files = [content_dir / "refs" / ref["file"] for ref in sources]
@@ -46,7 +51,8 @@ def build_candidates(
         if files:
             references = embedder.embed_images([Image.open(file) for file in files])
         texts = embedder.embed_texts([clue["visual"]["description"]])
-        candidates[clue["category"]].append(
-            Candidate(clue["id"], references, texts, sources)
+        options = candidates[clue["category"]]
+        options.append(
+            Candidate(clue["id"], references, texts, sources, options[0].scene)
         )
     return candidates

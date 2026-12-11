@@ -13,8 +13,9 @@ class FakeEmbedder:
 
 
 CATEGORIES = [
-    {"id": "bollard", "negatives": ["a fence post", "a tree trunk"]},
-    {"id": "kilometre-marker", "negatives": ["a rock"]},
+    {"id": "bollard", "scene": False, "negatives": ["a fence post", "a tree trunk"]},
+    {"id": "kilometre-marker", "scene": False, "negatives": ["a rock"]},
+    {"id": "road-line", "scene": True, "negatives": ["a footpath"]},
 ]
 
 
@@ -33,6 +34,7 @@ def test_every_category_offers_none_of_these_and_its_clues(tmp_path):
         Image.new("RGB", (8, 8)).save(tmp_path / "refs" / "fr-bollard" / name)
     clues = [
         clue("in-bollard", "bollard"),
+        clue("us-road-line", "road-line"),
         clue("fr-bollard", "bollard", ["fr-bollard/01.jpg", "fr-bollard/02.jpg"]),
     ]
     candidates = build_candidates(CATEGORIES, clues, FakeEmbedder(), tmp_path)
@@ -42,3 +44,5 @@ def test_every_category_offers_none_of_these_and_its_clues(tmp_path):
     assert bollard[1].references.shape == (2, 2)
     assert bollard[2].references.size == 0
     assert [c.clue for c in candidates["kilometre-marker"]] == [None]
+    assert not any(c.scene for c in bollard)
+    assert [c.scene for c in candidates["road-line"]] == [True, True]

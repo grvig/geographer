@@ -19,12 +19,14 @@ class Settings:
     margin: float
     # Categories matched by a classifier, and the confidence it has to reach.
     probes: dict[str, float] = field(default_factory=dict)
+    # none_visual for scene clues: any road's ground looks fairly like another's.
+    scene_none_visual: float = 0.80
 
 
 def load_settings(path: Path = SETTINGS_FILE) -> Settings:
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
     settings = Settings(**data)
-    for name in ["weight", "none_visual", "threshold", "margin"]:
+    for name in ["weight", "none_visual", "threshold", "margin", "scene_none_visual"]:
         value = getattr(settings, name)
         if not 0 <= value <= 1:
             raise ValueError(

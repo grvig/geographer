@@ -1,3 +1,5 @@
+from dataclasses import replace
+
 import numpy as np
 import pytest
 
@@ -75,3 +77,14 @@ def test_look_alike_photos_only_strengthen_none_of_these():
     # A matching look-alike photo lifts the visual score to 1; an unrelated one
     # leaves the usual floor rather than dropping to 0.
     assert scores == pytest.approx([0.75, 0.75 * 0.7])
+
+
+def test_scene_clues_have_their_own_floor():
+    settings = replace(SETTINGS, weight=1.0, scene_none_visual=0.9)
+    empty = np.zeros((1, 2), dtype=np.float32)
+    candidates = [
+        Candidate(None, NONE, empty),
+        Candidate(None, NONE, empty, scene=True),
+    ]
+    scores = candidate_scores(unit(1, 0), candidates, settings)
+    assert scores == pytest.approx([0.7, 0.9])

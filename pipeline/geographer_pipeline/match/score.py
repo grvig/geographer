@@ -25,12 +25,15 @@ def candidate_scores(vector: np.ndarray, candidates: list, settings) -> np.ndarr
     # unrelated object scores, so such a clue has only its description to go on.
     scores = []
     for candidate in candidates:
-        visual = settings.none_visual
+        floor = settings.none_visual
+        if candidate.scene:
+            floor = settings.scene_none_visual
+        visual = floor
         if candidate.references.size:
             visual = float((candidate.references @ vector).max())
             # Look-alike photos can only make "none of these" stronger.
             if candidate.clue is None:
-                visual = max(visual, settings.none_visual)
+                visual = max(visual, floor)
         text = float((candidate.texts @ vector).max())
         scores.append(settings.weight * visual + (1 - settings.weight) * text)
     return np.array(scores)
