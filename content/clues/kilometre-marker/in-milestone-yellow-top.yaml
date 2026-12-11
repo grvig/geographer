@@ -10,6 +10,11 @@ regions:
     strength: typical
 lookalikes: [in-milestone-green-top, fr-kilometre-marker-yellow-top]
 tell_apart: "Check the colour of the top: yellow for National Highways, green for State Highways. French departmental markers also have yellow tops, but they show only a road number starting with D. Indian stones name the next town in Hindi or the local script, with Western digits."
+references:
+  - file: in-milestone-yellow-top/01.jpg
+    mapillary_image_id: "825431953201762"
+    creator: "Absawant"
+    captured_at: "2026-03-24"
 sources:
   - title: "Road furniture, after the IRC:8 code"
     url: https://www.yogipwd.com/2025/06/road-furniture.html

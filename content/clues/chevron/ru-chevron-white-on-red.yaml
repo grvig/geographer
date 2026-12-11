@@ -14,6 +14,15 @@ regions:
     strength: typical
 lookalikes: [fr-chevron-white-on-blue, us-chevron-black-on-yellow]
 tell_apart: "Kazakhstan mostly uses black on yellow, except where a road ends at a T-junction."
+references:
+  - file: ru-chevron-white-on-red/01.jpg
+    mapillary_image_id: "1010278333157707"
+    creator: "petunder"
+    captured_at: "2020-03-26"
+  - file: ru-chevron-white-on-red/02.jpg
+    mapillary_image_id: "3905002512911601"
+    creator: "petunder"
+    captured_at: "2020-03-26"
 sources:
   - title: "GOST R 52290-2004, road signs"
     url: https://legalacts.ru/doc/gost-r-52290-2004-natsionalnyi-standart-rossiiskoi-federatsii/
