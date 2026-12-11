@@ -90,3 +90,5 @@ analysis:
   - { name: br116, country: BR, bbox: [-39.30, -12.80, -38.95, -12.40], limit: 200, drives_only: true, near: chevron }
   # Mountain roads in the Vercors, picked past its chevrons.
   - { name: vercors, country: FR, bbox: [5.35, 44.90, 5.60, 45.10], limit: 200, drives_only: true, near: chevron }
+  # Tula's streets, with black and white kerbs: the look-alike of India's black and yellow ones.
+  - { name: tula, country: RU, bbox: [37.40, 54.00, 37.80, 54.30], limit: 200, drives_only: true, near: chevron }

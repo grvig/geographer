@@ -165,6 +165,10 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
 - **Kerbs outside India:** the kerb prompt run over Suzdal, Sergiev Posad, Conquista, Redding and Feira found 39
   boxes, all road lines but one: a black and yellow kerb on a median in Feira de Santana. Brazil is a look-alike to
   describe once a source covers it. Alwar (Rajasthan) gave black chevrons on yellow and no kerbs.
+- **Tula's kerb finds were yellow and white zebra crossings**, a pattern the research notes give to Kazakhstan.
+  Its black and white kerbs only showed inside wide boxes. Both are labelled, which teaches the kerb classifier.
+- **The Vercors** gave a yellow-topped D 518 marker and a red-band post from new drives. Its sign backs are painted
+  a dull green-grey, a possible regional clue once a source describes it.
 - **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
   Recife 138,000; Curitiba 374,000; Ramanagara 8,600; Thrissur 27,000; Anand 2,600 (2016 only); Patna 1,700;
   Redding 31,000; Bend 290,000; Provo 121,000; Santa Fe 24,000; Stillwater 6,200; Lamballe 18,000; Saint-Omer 4,600;
