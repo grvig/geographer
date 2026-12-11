@@ -21,6 +21,14 @@ references:
     mapillary_image_id: "294251239014355"
     creator: "jitenshaniko"
     captured_at: "2019-08-16"
+  - file: fr-chevron-white-on-blue/03.jpg
+    mapillary_image_id: "852598155675490"
+    creator: "bernardvoyageur"
+    captured_at: "2019-11-12"
+  - file: fr-chevron-white-on-blue/04.jpg
+    mapillary_image_id: "233909811828659"
+    creator: "globeur"
+    captured_at: "2019-01-03"
 sources:
   - title: "Legifrance: road sign instruction, roadside posts and panels"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/

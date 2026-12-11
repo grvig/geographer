@@ -10,6 +10,19 @@ regions:
     strength: typical
 lookalikes: [fr-bollard-red-band]
 tell_apart: "The whole top is red, with no white head above it. Metal posts with a red roof and a plate mark buried power lines, not bends."
+references:
+  - file: fr-bollard-red-head/01.jpg
+    mapillary_image_id: "1376802516033956"
+    creator: "bernardvoyageur"
+    captured_at: "2019-11-12"
+  - file: fr-bollard-red-head/02.jpg
+    mapillary_image_id: "689722402179792"
+    creator: "pyrog"
+    captured_at: "2022-03-15"
+  - file: fr-bollard-red-head/03.jpg
+    mapillary_image_id: "1210665536107075"
+    creator: "tanonin"
+    captured_at: "2021-07-19"
 sources:
   - title: "Legifrance: road sign instruction, roadside posts"
     url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025041343/
