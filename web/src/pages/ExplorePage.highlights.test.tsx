@@ -49,6 +49,7 @@ const shard = {
       admin1: "Bourgogne",
       is_pano: false,
       detections: [detection("d1", "fr-bollard"), detection("d2", null)],
+      scene: [{ clue: "fr-lines", confidence: 0.9, region: null }],
     },
   ],
 };
@@ -62,6 +63,12 @@ const clues = {
       overlay_colour: "#f59e0b",
       scene: false,
     },
+    {
+      id: "road-line",
+      label: "Road lines",
+      overlay_colour: "#facc15",
+      scene: true,
+    },
   ],
   clues: [
     {
@@ -69,6 +76,15 @@ const clues = {
       category: "bollard",
       title: "French bollard",
       visual: { description: "A white post", features: ["white post"] },
+      signifies: "France",
+      regions: [{ country: "FR", strength: "typical" }],
+      status: "draft",
+    },
+    {
+      id: "fr-lines",
+      category: "road-line",
+      title: "Dashed edge lines",
+      visual: { description: "Dashed white lines", features: ["dashes"] },
       signifies: "France",
       regions: [{ country: "FR", strength: "typical" }],
       status: "draft",
@@ -111,6 +127,12 @@ async function openImage() {
 }
 
 describe("ExplorePage highlights", () => {
+  it("counts the scene clues in view along with the objects", async () => {
+    await openImage();
+    expect(screen.getByRole("button", { name: /In view \(3\)/ })).toBeVisible();
+    expect(screen.getByText("Dashed edge lines")).toBeVisible();
+  });
+
   it("shows a card on hover and hides it when the pointer leaves", async () => {
     await openImage();
     act(() => viewer.props?.onHover({ detectionId: "d1", x: 10, y: 10 }));
@@ -162,7 +184,7 @@ describe("ExplorePage highlights", () => {
 
   it("folds the list and filters away with I", async () => {
     await openImage();
-    const toggle = screen.getByRole("button", { name: /In view \(2\)/ });
+    const toggle = screen.getByRole("button", { name: /In view/ });
     expect(toggle).toHaveAttribute("aria-expanded", "true");
     expect(screen.getByText("Filters")).toBeInTheDocument();
     fireEvent.keyDown(window, { key: "i" });
