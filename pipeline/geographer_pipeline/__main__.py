@@ -54,6 +54,12 @@ def build_parser() -> argparse.ArgumentParser:
     evaluate.add_argument(
         "--sweep", action="store_true", help="also try other abstain settings"
     )
+    evaluate.add_argument(
+        "--model",
+        nargs=2,
+        metavar=("NAME", "PRETRAINED"),
+        help="try another open_clip model, e.g. ViT-L-14 dfn2b_s39b",
+    )
     run = commands.add_parser(
         "run", help="detect, match and export an analysis area in one go"
     )
@@ -256,6 +262,8 @@ def run_match(args: argparse.Namespace) -> int:
 
 
 def run_eval(args: argparse.Namespace) -> int:
+    from dataclasses import replace
+
     from geographer_pipeline.cache import connect
     from geographer_pipeline.content.validate import load_categories, load_clues
     from geographer_pipeline.eval.run import (
@@ -277,6 +285,9 @@ def run_eval(args: argparse.Namespace) -> int:
         return 1
     categories, _ = load_categories()
     settings = load_settings()
+    if args.model:
+        # Crops get embedded with it once; the vectors stay cached under its name.
+        settings = replace(settings, model=args.model[0], pretrained=args.model[1])
     embedder = ClipEmbedder(settings.model, settings.pretrained, args.device)
     candidates = build_candidates(categories, clues, embedder)
     views = {category["id"]: category.get("views", []) for category in categories}
