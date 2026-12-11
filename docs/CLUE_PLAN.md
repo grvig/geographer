@@ -155,6 +155,11 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   - Briançon, north (6.45 to 6.62, 44.95 to 45.05): 81 sign backs, the ones checked plain grey, and no red-headed
     posts. The winter drive shows tall black and white snow poles, a possible new clue once a source describes them.
 - **Suzdal gave the first Russian post** (slanted black band), from a sharp 2017 drive along the P-132.
+- **Kaluga gave a second drive of red chevrons** and light poles with black and white slanted stripes along a
+  highway with guardrails. The traffic rules (Appendix 2) define black and white vertical marking for supports and
+  posts that are a danger to traffic, but name no lamp posts, and Sergiev Posad's poles are plain. Not a clue yet.
+- **Faded black and white kerbs pass for India's black and yellow ones.** A median in Thrissur, worn grey, was named
+  as the yellow kerb at 0.9 and above on 8 of its crops; five of them are now "none of these" photos.
 - **Coverage checked on 2026-12-05** (non-panorama photos in a 0.1° box around each town): Feira de Santana 13,000;
   Recife 138,000; Curitiba 374,000; Ramanagara 8,600; Thrissur 27,000; Anand 2,600 (2016 only); Patna 1,700;
   Redding 31,000; Bend 290,000; Provo 121,000; Santa Fe 24,000; Stillwater 6,200; Lamballe 18,000; Saint-Omer 4,600;
@@ -300,8 +305,8 @@ Look-alikes:
 - **Chevrons:** Kazakhstan uses yellow and black.
 
 Areas:
-- Novosibirsk outskirts (around 82.80, 54.95): flag posts.
-- Omsk outskirts (around 73.30, 54.95): flag posts.
+- Novosibirsk outskirts (around 82.80, 54.95): flag posts. Previewed 2026-12-12: mostly through bus windows.
+- Omsk outskirts (around 73.30, 54.95): flag posts. Previewed 2026-12-12: dashboard and winter shots.
 - Suzdal (Vladimir, 40.35 to 40.55, 56.35 to 56.50; added): slanted-band posts.
 - Stavropol (around 41.97, 45.04): black-based posts. None north of the city; try another side.
 - The existing Kazan entry, on its edges, for the standard post.

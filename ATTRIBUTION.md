@@ -82,6 +82,7 @@ The crops are shared under the same licence.
 | `ru-bollard-slanted-band/01.jpg` | xmd5a | 2017-07-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=243056420897408) |
 | `ru-chevron-white-on-red/01.jpg` | petunder | 2020-03-26 | [Mapillary image](https://www.mapillary.com/app/?pKey=1010278333157707) |
 | `ru-chevron-white-on-red/02.jpg` | petunder | 2020-03-26 | [Mapillary image](https://www.mapillary.com/app/?pKey=3905002512911601) |
+| `ru-chevron-white-on-red/03.jpg` | betajib | 2018-04-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=540852306901325) |
 | `us-chevron-black-on-yellow/01.jpg` | georgenqueiroz | 2026-06-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=1035236755691548) |
 | `us-chevron-black-on-yellow/02.jpg` | georgenqueiroz | 2026-06-20 | [Mapillary image](https://www.mapillary.com/app/?pKey=2018354688799473) |
 | `us-chevron-black-on-yellow/03.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1328696764430670) |
@@ -126,3 +127,8 @@ The crops are shared under the same licence.
 | `none-kerb/05.jpg` | roadroid | 2017-05-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=2958006687803913) |
 | `none-kerb/06.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=2879662255631899) |
 | `none-kerb/07.jpg` | joostjakob | 2020-06-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=4003607569693922) |
+| `none-kerb/08.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=1063886490801567) |
+| `none-kerb/09.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=2879662255631899) |
+| `none-kerb/10.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=1092234034622297) |
+| `none-kerb/11.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=1092234034622297) |
+| `none-kerb/12.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=1086050911888307) |
