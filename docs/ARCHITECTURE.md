@@ -57,6 +57,12 @@ reference, about 0.70 on Burgundy crops) and its text score is the best of the c
 description, which on small crops is weak. In practice a clue needs reference photos to be named.
 All the numbers live in `pipeline/matching.yaml`; `eval` reports how a change does.
 
+**Scene clues are matched on the ground.** Road lines, and later soil and vegetation, belong to
+the whole photo rather than one object. During `match`, the lower 45% of every analysed photo (the
+road and its verges, without the sky) is scored against each scene category's clues exactly like
+an object crop, with the same abstain rules, and the winner is stored per photo. The site lists
+them under "Notice here". A scene clue's reference photos are the same strip of other photos.
+
 **Two detectors.** Mapillary's own detections cover classes such as utility poles and street lights.
 OWLv2, an open-vocabulary detector, covers objects Mapillary has no class for, such as bollards.
 Overlapping boxes (IoU above 0.5) are merged, keeping the Mapillary polygon.

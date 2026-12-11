@@ -78,7 +78,7 @@ python -m geographer_pipeline index IN FR   # or just some of them
 python -m geographer_pipeline preview saulieu  # see what its photos show, before detecting
 python -m geographer_pipeline detect saulieu   # find objects in an analysis area
 python -m geographer_pipeline detect saulieu --only chevron   # add one new category to a finished area
-python -m geographer_pipeline match saulieu    # match its objects to clues
+python -m geographer_pipeline match saulieu    # match its objects, and each photo's ground, to clues
 python -m geographer_pipeline export saulieu   # write its shards for the site
 python -m geographer_pipeline run saulieu      # detect, match and export in one go
 python -m geographer_pipeline status           # photos, objects and matches per area
@@ -86,8 +86,10 @@ python -m geographer_pipeline drop-dark suzdal  # forget an area's night drives 
 python -m geographer_pipeline sheet us-chevron-black-on-yellow   # every object matched to a clue, in data/debug/
 python -m geographer_pipeline debug 123 456    # draw detections into data/debug/
 python -m geographer_pipeline reference fr-bollard-white-black-band 123 d1   # crop -> reference photo
+python -m geographer_pipeline reference us-road-line-yellow-centre 123      # a scene clue: the photo's ground
 python -m geographer_pipeline eval             # test matching on reference photos and labels
 python -m geographer_pipeline eval --sweep     # ...and try other thresholds, weights and the trained classifiers
+python -m geographer_pipeline eval --model ViT-L-14 dfn2b_s39b   # ...with another CLIP model
 pytest && ruff check . && ruff format --check .
 ```
 
