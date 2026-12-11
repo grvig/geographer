@@ -48,3 +48,12 @@ def test_examples_are_spread_over_countries_and_drives():
     assert len(chosen) == sightings.EXAMPLES
     assert [spot["country"] for spot in chosen].count("US") == 6
     assert spread(spots[:2]) == spots[:2]
+
+
+def test_counts_scene_clues_too(tmp_path):
+    (tmp_path / "US").mkdir()
+    lined = {**image("4"), "scene": [{"clue": "us-line", "confidence": 0.9}]}
+    path = tmp_path / "US" / "s.json"
+    path.write_text(json.dumps(shard([lined])), encoding="utf-8")
+    data = collect_sightings(tmp_path)
+    assert data["clues"]["us-line"]["examples"] == [{"country": "US", "image": "4"}]

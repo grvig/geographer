@@ -30,6 +30,8 @@ def collect_sightings(shard_dir: Path = SHARD_DIR) -> dict:
         shard = json.loads(path.read_text(encoding="utf-8"))
         for image in shard["images"]:
             clues = {d["clue"] for d in image["detections"] if d["clue"]}
+            # Scene clues too, such as road lines, which belong to the whole photo.
+            clues.update(scene["clue"] for scene in image.get("scene", []))
             for clue in sorted(clues):
                 spot = {"country": path.parent.name, "image": image["id"]}
                 found.setdefault(clue, []).append(spot)
