@@ -138,3 +138,16 @@ def test_adds_one_category_without_renumbering_the_rest(tmp_path):
         rows = db.execute("SELECT id, category FROM detections ORDER BY id").fetchall()
         assert [tuple(row) for row in rows] == [("d1", "bollard"), (new_id, "chevron")]
         assert (tmp_path / "crops" / "11" / f"{new_id}.jpg").exists()
+
+
+def test_adds_an_owl_category_too(tmp_path):
+    db = connect(tmp_path / "cache.sqlite")
+    client = FakeClient()
+    dirs = (tmp_path / "raw", tmp_path / "crops")
+    detect_area(client, db, AREA, FakeOwl(), {}, *dirs)
+    kerb = Detection("kerb", "owl", (0.1, 0.7, 0.5, 0.9), 0.3)
+    owl = FakeOwl()
+    owl.detect = lambda image: [kerb]
+    assert detect_category(client, db, AREA, "kerb", {}, *dirs, owl=owl) == 1
+    rows = db.execute("SELECT id, category FROM detections ORDER BY id").fetchall()
+    assert [tuple(row) for row in rows] == [("d1", "bollard"), ("d2", "kerb")]

@@ -26,9 +26,7 @@ def build_parser() -> argparse.ArgumentParser:
     detect.add_argument(
         "--redo", action="store_true", help="detect again in images already done"
     )
-    detect.add_argument(
-        "--only", help="add one Mapillary category to images already done"
-    )
+    detect.add_argument("--only", help="add one category to images already done")
     preview = commands.add_parser(
         "preview", help="draw the photos an analysis area would use"
     )
@@ -144,11 +142,15 @@ def run_detect(args: argparse.Namespace) -> int:
     client = MapillaryClient(load_token())
     classes = class_map(categories)
     if args.only:
-        if args.only not in classes.values():
-            print(f"{args.only} is not a category with Mapillary classes")
+        chosen = [entry for entry in categories if entry["id"] == args.only]
+        if not chosen:
+            print(f"{args.only} is not a category")
             return 2
+        owl = None
+        if "owl" in chosen[0].get("detector", {}):
+            owl = OwlDetector(chosen, args.device)
         with connect() as db:
-            total = detect_category(client, db, area, args.only, classes)
+            total = detect_category(client, db, area, args.only, classes, owl=owl)
         print(f"{area.name}: {total} objects added as {args.only}")
         return 0
     owl = OwlDetector(categories, args.device)

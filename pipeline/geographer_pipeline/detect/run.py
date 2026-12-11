@@ -164,17 +164,25 @@ def detect_category(
     classes: dict[str, str],
     raw_dir: Path = RAW_DIR,
     crops_dir: Path = CROPS_DIR,
+    owl=None,
 ) -> int:
-    """Adds one Mapillary category to photos that are already analysed."""
+    """Adds one category to photos that are already analysed.
+
+    owl, if given, is a detector that knows only this category's prompts.
+    """
     values = {value: name for value, name in classes.items() if name == category}
     total = 0
     for row in area_images(db, area.name):
         if not row["detected"]:
             continue
-        found = fetch_mapillary_detections(client, row["id"], values)
+        found = []
+        if values:
+            found = fetch_mapillary_detections(client, row["id"], values)
+        image = Image.open(raw_path(row["id"], raw_dir)).convert("RGB")
+        if owl:
+            found = merge_detections(found, owl.detect(image))
         named = replace_category(db, row["id"], category, found)
         if named:
-            image = Image.open(raw_path(row["id"], raw_dir)).convert("RGB")
             for detection_id, detection in named:
                 path = crop_path(row["id"], detection_id, crops_dir)
                 save_crop(image, detection.box, path)
