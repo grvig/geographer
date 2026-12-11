@@ -5,6 +5,8 @@
 #   detector:
 #     mapillary:    Mapillary class values that map to this category
 #     owl:          OWLv2 text prompts, and the score threshold for this category
+#     decoys:       more OWLv2 prompts, for look-alikes whose boxes are thrown away
+#   hide_unknown:   true if the site leaves out objects that match no clue
 #   negatives:      look-alikes that are not clues, for the matcher's "none of these"
 #   views:          parts of each crop (top, bottom) also matched on their own
 #   overlay_colour: outline colour in the viewer

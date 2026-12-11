@@ -71,7 +71,7 @@ def apply_label(entry: dict, label: dict, row, clues: dict) -> dict | None:
 
 
 def shard_image(
-    row, detections, matches: dict, labels: dict, clues: dict, scenes=()
+    row, detections, matches: dict, labels: dict, clues: dict, scenes=(), hidden=()
 ) -> dict:
     entries = []
     for detection in detections:
@@ -102,8 +102,11 @@ def shard_image(
             entry = apply_label(entry, label, row, clues)
         elif size_px(box, row["width"], row["height"]) < MIN_SIZE_PX:
             continue
-        if entry:
-            entries.append(entry)
+        if entry is None:
+            continue
+        if entry["clue"] is None and entry["category"] in hidden:
+            continue
+        entries.append(entry)
     return {
         "id": row["id"],
         "lat": round(row["lat"], 6),
@@ -135,8 +138,9 @@ def manual_images(path: Path) -> dict[str, dict]:
 
 
 def export_area(
-    db, area, shard_dir: Path = SHARD_DIR, labels=None, clues=None
+    db, area, shard_dir: Path = SHARD_DIR, labels=None, clues=None, hidden=()
 ) -> list[Path]:
+    # hidden: the categories whose objects are only shown once a clue names them.
     labels = labels or {}
     clues = clues or {}
     by_sequence = defaultdict(list)
@@ -158,7 +162,9 @@ def export_area(
                 detections = image_detections(db, row["id"])
                 matches = image_matches(db, row["id"])
                 scenes = image_scenes(db, row["id"])
-                image = shard_image(row, detections, matches, labels, clues, scenes)
+                image = shard_image(
+                    row, detections, matches, labels, clues, scenes, hidden
+                )
             images.append(image)
         images.extend(kept.values())
         shard = {

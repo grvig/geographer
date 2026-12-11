@@ -84,6 +84,13 @@ def test_leaves_out_specks_unless_a_person_checked_them(tmp_path):
     assert [entry["id"] for entry in image["detections"]] == ["d2", "d3"]
 
 
+def test_can_hide_a_categorys_unknown_objects(tmp_path):
+    db = analysed_cache(tmp_path)
+    [path] = export_area(db, AREA, tmp_path / "images", hidden={"bollard"})
+    image = json.loads(path.read_text(encoding="utf-8"))["images"][0]
+    assert [entry["id"] for entry in image["detections"]] == ["d2"]
+
+
 def verdict(detection_id, action, box, **extra):
     label = {"detection_id": detection_id, "action": action, "box": box}
     return {("1", detection_id): {**label, **extra}}

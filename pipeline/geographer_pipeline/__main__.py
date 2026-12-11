@@ -326,7 +326,7 @@ def run_all(args: argparse.Namespace) -> int:
 
 def run_export(args: argparse.Namespace) -> int:
     from geographer_pipeline.cache import connect
-    from geographer_pipeline.content.validate import load_clues
+    from geographer_pipeline.content.validate import load_categories, load_clues
     from geographer_pipeline.curate.labels import load_labels
     from geographer_pipeline.export.index import refresh_analysed
     from geographer_pipeline.export.shards import SHARD_DIR, export_area
@@ -340,8 +340,11 @@ def run_export(args: argparse.Namespace) -> int:
         print("\n".join(errors))
         return 1
     by_id = {clue["id"]: clue for clue in clues}
+    categories, _ = load_categories()
+    hidden = {entry["id"] for entry in categories if entry.get("hide_unknown")}
+    labels = load_labels(area.name)
     with connect() as db:
-        paths = export_area(db, area, labels=load_labels(area.name), clues=by_id)
+        paths = export_area(db, area, labels=labels, clues=by_id, hidden=hidden)
     # Images with something found in them become start points on the site.
     total = refresh_analysed(area.country, SHARD_DIR)
     # Rebuilt from every shard, so clue pages can point to real places.
