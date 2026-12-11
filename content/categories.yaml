@@ -203,5 +203,25 @@
       mapillary_image_id: "4003607569693922"
       creator: "joostjakob"
       captured_at: "2020-06-29"
+    - file: none-kerb/08.jpg
+      mapillary_image_id: "1063886490801567"
+      creator: "manojkmohan"
+      captured_at: "2017-06-30"
+    - file: none-kerb/09.jpg
+      mapillary_image_id: "2879662255631899"
+      creator: "manojkmohan"
+      captured_at: "2017-06-30"
+    - file: none-kerb/10.jpg
+      mapillary_image_id: "1092234034622297"
+      creator: "manojkmohan"
+      captured_at: "2017-06-30"
+    - file: none-kerb/11.jpg
+      mapillary_image_id: "1092234034622297"
+      creator: "manojkmohan"
+      captured_at: "2017-06-30"
+    - file: none-kerb/12.jpg
+      mapillary_image_id: "1086050911888307"
+      creator: "manojkmohan"
+      captured_at: "2017-06-30"
   overlay_colour: "#ef4444"
   scene: false
