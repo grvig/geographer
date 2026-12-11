@@ -57,6 +57,12 @@ reference, about 0.70 on Burgundy crops) and its text score is the best of the c
 description, which on small crops is weak. In practice a clue needs reference photos to be named.
 All the numbers live in `pipeline/matching.yaml`; `eval` reports how a change does.
 
+**Classifiers where labels are plentiful.** Once a category has enough hand labels, a logistic
+regression on the CLIP vectors can replace the reference photos for it. `eval --sweep` trains one per
+category without each object's drive and compares it with the references; `probes` in
+`matching.yaml` lists the categories where it won (kerbs and sign backs, at 0.9). It learns from the
+"none of these" labels too, so labelling a look-alike teaches it directly.
+
 **Scene clues are matched on the ground.** Road lines, and later soil and vegetation, belong to
 the whole photo rather than one object. During `match`, the lower 45% of every analysed photo (the
 road and its verges, without the sky) is scored against each scene category's clues exactly like
