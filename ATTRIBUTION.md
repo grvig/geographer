@@ -15,6 +15,8 @@ The crops are shared under the same licence.
 | `br-sign-back-black/04.jpg` | Kaart_Local | 2023-09-26 | [Mapillary image](https://www.mapillary.com/app/?pKey=1334019037230857) |
 | `br-sign-back-black/05.jpg` | MuitoAlemdasFronteiras | 2022-08-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=1308242139982700) |
 | `br-sign-back-black/06.jpg` | MuitoAlemdasFronteiras | 2022-08-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=150367374301653) |
+| `br-sign-back-black/07.jpg` | ANTT | 2024-12-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=947366257321845) |
+| `br-sign-back-black/08.jpg` | ANTT | 2024-12-16 | [Mapillary image](https://www.mapillary.com/app/?pKey=1245831186719170) |
 | `br-utility-pole-concrete-ladder/01.jpg` | Kaart_Local | 2023-10-09 | [Mapillary image](https://www.mapillary.com/app/?pKey=3218084291829596) |
 | `br-utility-pole-concrete-ladder/02.jpg` | Kaart_Local | 2023-10-09 | [Mapillary image](https://www.mapillary.com/app/?pKey=1556588331540258) |
 | `br-utility-pole-concrete-ladder/03.jpg` | Kaart_Local | 2023-09-27 | [Mapillary image](https://www.mapillary.com/app/?pKey=905303314547007) |
@@ -81,6 +83,7 @@ The crops are shared under the same licence.
 | `us-chevron-black-on-yellow/04.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=879540240004948) |
 | `us-chevron-black-on-yellow/05.jpg` | marker_geo | 2025-07-21 | [Mapillary image](https://www.mapillary.com/app/?pKey=1847329489174909) |
 | `us-chevron-black-on-yellow/06.jpg` | marker_geo | 2025-07-21 | [Mapillary image](https://www.mapillary.com/app/?pKey=760563426456167) |
+| `us-chevron-black-on-yellow/07.jpg` | ANTT | 2025-02-18 | [Mapillary image](https://www.mapillary.com/app/?pKey=942381918041735) |
 | `us-road-line-yellow-centre/01.jpg` | marker_geo | 2017-10-18 | [Mapillary image](https://www.mapillary.com/app/?pKey=372354397487727) |
 | `us-road-line-yellow-centre/02.jpg` | marker_geo | 2023-11-05 | [Mapillary image](https://www.mapillary.com/app/?pKey=1815851728861841) |
 | `us-road-line-yellow-centre/03.jpg` | marker_geo | 2017-11-19 | [Mapillary image](https://www.mapillary.com/app/?pKey=527155264995961) |
@@ -112,3 +115,5 @@ The crops are shared under the same licence.
 | `none-kerb/03.jpg` | Amol_Pawar | 2026-11-13 | [Mapillary image](https://www.mapillary.com/app/?pKey=1457979222427809) |
 | `none-kerb/04.jpg` | Absawant | 2026-03-24 | [Mapillary image](https://www.mapillary.com/app/?pKey=1270453191129561) |
 | `none-kerb/05.jpg` | roadroid | 2017-05-25 | [Mapillary image](https://www.mapillary.com/app/?pKey=2958006687803913) |
+| `none-kerb/06.jpg` | manojkmohan | 2017-06-30 | [Mapillary image](https://www.mapillary.com/app/?pKey=2879662255631899) |
+| `none-kerb/07.jpg` | joostjakob | 2020-06-29 | [Mapillary image](https://www.mapillary.com/app/?pKey=4003607569693922) |

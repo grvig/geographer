@@ -34,6 +34,14 @@ references:
     mapillary_image_id: "150367374301653"
     creator: "MuitoAlemdasFronteiras"
     captured_at: "2022-08-25"
+  - file: br-sign-back-black/07.jpg
+    mapillary_image_id: "947366257321845"
+    creator: "ANTT"
+    captured_at: "2024-12-16"
+  - file: br-sign-back-black/08.jpg
+    mapillary_image_id: "1245831186719170"
+    creator: "ANTT"
+    captured_at: "2024-12-16"
 sources:
   - title: "CONTRAN sign manual, volume I"
     url: https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/microsoft-word-01-mbst-vol-i-sin-vert-regulamenta_347_343o.pdf
