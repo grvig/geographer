@@ -8,9 +8,13 @@
 # negative descriptions. A clue without reference photos also gets none_visual,
 # so it can only beat "none of these" on its description.
 
-model: ViT-B-16
-pretrained: datacomp_xl_s13b_b90k
-weight: 0.75
+# ViT-L/14 replaced ViT-B/16 after `eval --sweep --model` (2026-12-10): over 475 test
+# objects, counting a correct "no clue" as right, it got 193 right and 2 wrong where
+# ViT-B/16 got 184 and 3. With weight 0.65 instead of 0.75 it got 191 and none wrong.
+# It still fits the 4 GB GPU in fp16.
+model: ViT-L-14
+pretrained: dfn2b_s39b
+weight: 0.65
 temperature: 0.02
 # Roughly what an unrelated roadside object scores against a clue's references
 # (measured on Burgundy crops: median 0.64, 90th percentile 0.70).

@@ -5,7 +5,7 @@ from geographer_pipeline.match.settings import load_settings
 
 def test_shipped_settings_load():
     settings = load_settings()
-    assert settings.model == "ViT-B-16"
+    assert settings.model == "ViT-L-14"
     assert 0 < settings.weight < 1
 
 
