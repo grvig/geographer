@@ -38,6 +38,13 @@ export default function RoundReveal({ analysis, country, imageId }: Props) {
       return [];
     });
     const unknown = detections.length - named.length;
+    // Clues in the whole scene, such as yellow road lines, count too.
+    for (const entry of analysis.image.scene) {
+      const clue = clues.get(entry.clue);
+      if (clue) {
+        named.push({ id: `scene-${clue.id}`, clue });
+      }
+    }
     body = (
       <>
         {named.length === 0 && <p>No clue recognised in this photo.</p>}
