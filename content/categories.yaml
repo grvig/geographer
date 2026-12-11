@@ -123,7 +123,7 @@
       - complementary--chevron-left--g5
       - complementary--chevron-right--g5
   negatives: ["a one-way arrow sign", "an advertising board", "a direction sign with place names", "a striped barrier"]
-  overlay_colour: "#22d3ee"
+  overlay_colour: "#34d399"
   scene: false
 
 # Whole-scene clues have no detector: the lower part of every photo, where the
