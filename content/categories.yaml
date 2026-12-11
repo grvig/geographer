@@ -195,5 +195,13 @@
       mapillary_image_id: "2958006687803913"
       creator: "roadroid"
       captured_at: "2017-05-25"
+    - file: none-kerb/06.jpg
+      mapillary_image_id: "2879662255631899"
+      creator: "manojkmohan"
+      captured_at: "2017-06-30"
+    - file: none-kerb/07.jpg
+      mapillary_image_id: "4003607569693922"
+      creator: "joostjakob"
+      captured_at: "2020-06-29"
   overlay_colour: "#ef4444"
   scene: false
