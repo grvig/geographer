@@ -111,9 +111,9 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 
 - [x] Lazy shard loading and code splitting
 - [x] Empty and error states everywhere
-- [ ] Accessibility audit and fixes (first pass done: skip link, focus styles, reduced motion)
+- [x] Accessibility audit and fixes (axe finds nothing on any page; the test and the clue cards work from the keyboard)
 - [ ] Performance budget and Lighthouse pass
-- [ ] Browser end-to-end smoke tests
+- [x] Browser end-to-end smoke tests (`npm run test:e2e`, in the installed Chrome)
 - [x] About and credits page
 - [ ] README with GIFs and setup instructions
 - [ ] Live on Vercel
