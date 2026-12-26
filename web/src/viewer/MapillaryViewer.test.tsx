@@ -1,4 +1,5 @@
 import { act, render, screen } from "@testing-library/react";
+import { Viewer } from "mapillary-js";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import MapillaryViewer from "./MapillaryViewer";
 
@@ -44,6 +45,24 @@ describe("MapillaryViewer", () => {
       />,
     );
     expect(screen.getByRole("alert")).toHaveTextContent("VITE_MAPILLARY_TOKEN");
+  });
+
+  it("names Mapillary's logo link for screen readers", async () => {
+    vi.stubEnv("VITE_MAPILLARY_TOKEN", "token");
+    fake.moveTo.mockResolvedValue(undefined);
+    render(
+      <MapillaryViewer
+        imageId="1"
+        onImageChange={vi.fn()}
+        onBearingChange={vi.fn()}
+      />,
+    );
+    const options = vi.mocked(Viewer).mock.lastCall![0];
+    const logo = document.createElement("a");
+    logo.href = "https://www.mapillary.com";
+    logo.className = "mapillary-attribution-icon-container";
+    (options.container as HTMLElement).append(logo);
+    expect(await screen.findByRole("link", { name: "Mapillary" })).toBe(logo);
   });
 
   it("moves to the image and reports where it is", async () => {

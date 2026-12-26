@@ -47,6 +47,20 @@ function transitionMode() {
   return TransitionMode.Default;
 }
 
+// MapillaryJS draws its logo as a link with no text, which a screen reader can
+// only announce as "link". Its credit is drawn after the photo, so this watches
+// for it. Returns the function that stops watching.
+function nameLogoLink(container: HTMLElement) {
+  const observer = new MutationObserver(() => {
+    const logo = container.querySelector(
+      "a.mapillary-attribution-icon-container:not([aria-label])",
+    );
+    logo?.setAttribute("aria-label", "Mapillary");
+  });
+  observer.observe(container, { childList: true, subtree: true });
+  return () => observer.disconnect();
+}
+
 const NO_DETECTIONS: Detection[] = [];
 const NO_COLOURS = new Map<string, string>();
 
@@ -116,6 +130,7 @@ export default function MapillaryViewer(props: Props) {
       component: { tag: true, bearing: false, zoom: false },
       transitionMode: transitionMode(),
     });
+    const stopNaming = nameLogoLink(container);
     viewer.on("image", (event) => handleImage(event.image));
     viewer.on("pov", async () => {
       const pov = await viewer.getPointOfView();
@@ -143,6 +158,7 @@ export default function MapillaryViewer(props: Props) {
     });
     viewerRef.current = viewer;
     return () => {
+      stopNaming();
       viewer.remove();
       viewerRef.current = null;
       shownIdRef.current = null;
