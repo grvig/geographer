@@ -15,18 +15,21 @@ test("the In view list opens a clue card", async ({ page }) => {
   await page.goto(SPOT);
   const inView = page.getByRole("button", { name: "In view (3)" });
   await inView.click({ timeout: 30000 });
-  await page
+  const item = page
     .getByRole("button", { name: /White chevrons on blue/ })
-    .first()
-    .click();
+    .first();
+  await item.click();
   await expect(page.getByText(/^Checked by hand ·/)).toBeVisible();
   await expect(
     page.getByRole("link", { name: "Open the clue page" }),
   ).toBeVisible();
+  // The keyboard moves into the card, and back to the list when it closes.
+  await expect(page.getByRole("region", { name: "Clue card" })).toBeFocused();
   await page.keyboard.press("Escape");
   await expect(
     page.getByRole("link", { name: "Open the clue page" }),
   ).toBeHidden();
+  await expect(item).toBeFocused();
 });
 
 test("N jumps to another spot and Back returns", async ({ page }) => {

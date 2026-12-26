@@ -6,7 +6,7 @@ type Props = {
   // The detections left after filtering, in the order to list them.
   detections: Detection[];
   selectedId: string | null;
-  onSelect: (detectionId: string) => void;
+  onSelect: (detectionId: string, opener: HTMLElement) => void;
 };
 
 function Message({ children }: { children: string }) {
@@ -49,7 +49,7 @@ function Body({ analysis, detections, selectedId, onSelect }: Props) {
             <button
               type="button"
               aria-pressed={detection.id === selectedId}
-              onClick={() => onSelect(detection.id)}
+              onClick={(event) => onSelect(detection.id, event.currentTarget)}
               className="flex w-full items-center gap-2 rounded-sm px-2 py-1 text-left text-sm hover:bg-surface aria-pressed:bg-surface aria-pressed:shadow-[inset_2px_0_0_var(--color-accent)]"
             >
               <span

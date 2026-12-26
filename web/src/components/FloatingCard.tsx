@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import { useEffect, useRef, type CSSProperties } from "react";
 import type { ClueLibrary } from "../data/loadClues";
 import type { ShardImage } from "../data/shardSchema";
 import type { Photo } from "../lib/sceneCrop";
@@ -8,6 +8,9 @@ export type CardState = {
   detectionId: string;
   style: CSSProperties;
   pinned: boolean;
+  // The In view button that opened the card, so the keyboard can move into the
+  // card and back out. Unset when an outline was clicked.
+  opener?: HTMLElement;
 };
 
 type Props = {
@@ -25,6 +28,22 @@ export default function FloatingCard({
   library,
   onClose,
 }: Props) {
+  const boxRef = useRef<HTMLDivElement>(null);
+  const opener = card.opener;
+  useEffect(() => {
+    if (!opener) {
+      return;
+    }
+    boxRef.current?.focus();
+    return () => {
+      // Closing removes the card and the focus with it. If the focus has gone
+      // elsewhere by then, such as to another item of the list, it stays there.
+      if (document.activeElement === document.body) {
+        opener.focus();
+      }
+    };
+  }, [opener]);
+
   const detection = image.detections.find(
     (candidate) => candidate.id === card.detectionId,
   );
@@ -39,8 +58,12 @@ export default function FloatingCard({
   }
   return (
     <div
+      ref={boxRef}
+      role="region"
+      aria-label="Clue card"
+      tabIndex={-1}
       style={card.style}
-      className={`absolute z-10 max-h-[70%] w-80 overflow-y-auto rounded-md border border-line bg-surface/95 p-3 shadow-xl shadow-black/40 ${pointer}`}
+      className={`absolute z-10 max-h-[70%] w-80 overflow-y-auto rounded-md border border-line bg-surface/95 p-3 shadow-xl focus:outline-none shadow-black/40 ${pointer}`}
     >
       {card.pinned && (
         <button

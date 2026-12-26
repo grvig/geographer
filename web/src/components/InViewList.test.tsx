@@ -87,7 +87,7 @@ describe("InViewList", () => {
     ).toHaveAttribute("aria-pressed", "true");
     const unknown = screen.getByRole("button", { name: /Unknown bollard/ });
     fireEvent.click(unknown);
-    expect(onSelect).toHaveBeenCalledWith("d2");
+    expect(onSelect).toHaveBeenCalledWith("d2", expect.any(HTMLElement));
     // An unmatched object has no clue confidence to show.
     expect(unknown).not.toHaveTextContent("%");
   });

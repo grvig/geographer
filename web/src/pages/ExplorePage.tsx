@@ -114,8 +114,9 @@ export default function ExplorePage() {
 
   // Picking from the list has no pointer position, so the card opens in a corner.
   const handleListSelect = useCallback(
-    (detectionId: string) => {
-      setCard({ detectionId, style: { left: 16, top: 16 }, pinned: true });
+    (detectionId: string, opener: HTMLElement) => {
+      const style = { left: 16, top: 16 };
+      setCard({ detectionId, style, pinned: true, opener });
     },
     [setCard],
   );
