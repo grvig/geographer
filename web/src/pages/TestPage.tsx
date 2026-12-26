@@ -55,8 +55,10 @@ export type RoundResult = {
 };
 
 const TEST_KEYS: [string, string][] = [
+  ["Tab", "Reach the map; the arrows, + and - move it"],
+  ["Enter", "Drop the pin at the map's crosshair"],
   ["Space", "Guess, once a pin is down"],
-  ["Enter", "Next round"],
+  ["Enter", "Next round, after guessing"],
   ["?", "Show or hide this list"],
 ];
 

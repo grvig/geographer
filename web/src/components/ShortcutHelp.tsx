@@ -44,7 +44,7 @@ export default function ShortcutHelp({ shortcuts }: Props) {
         >
           <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
             {shortcuts.map(([key, action]) => (
-              <div key={key} className="contents">
+              <div key={action} className="contents">
                 <dt>
                   <kbd className="rounded-sm border border-line px-1.5">
                     {key}

@@ -97,6 +97,15 @@ export default function TestMap({ pin, onPin, answer = null }: Props) {
     map.on("click", (event) => {
       handleClick({ lat: event.lngLat.lat, lon: event.lngLat.lng });
     });
+    // MapLibre already pans with the arrow keys and zooms with + and -, so with
+    // Enter dropping the pin at the crosshair no mouse is needed.
+    const canvas = map.getCanvas();
+    canvas.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") {
+        const centre = map.getCenter().wrap();
+        handleClick({ lat: centre.lat, lon: centre.lng });
+      }
+    });
     mapRef.current = map;
     return () => {
       map.remove();
@@ -155,11 +164,19 @@ export default function TestMap({ pin, onPin, answer = null }: Props) {
     cursor = "cursor-crosshair";
   }
   return (
-    <div
-      ref={containerRef}
-      role="region"
-      aria-label="Guess map"
-      className={`h-full w-full ${cursor}`}
-    />
+    <div className="group relative h-full w-full">
+      <div
+        ref={containerRef}
+        role="region"
+        aria-label="Guess map"
+        className={`h-full w-full ${cursor}`}
+      />
+      {onPin && (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute top-1/2 left-1/2 hidden size-6 -translate-1/2 rounded-full border-2 border-paper outline-2 outline-accent group-has-[canvas:focus-visible]:block"
+        />
+      )}
+    </div>
   );
 }
