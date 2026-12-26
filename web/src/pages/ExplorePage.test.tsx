@@ -33,6 +33,9 @@ describe("ExplorePage", () => {
     stubFetch(500, {});
     await renderRoute("/explore/in?image=555");
     expect(screen.getByText("viewer at 555")).toBeInTheDocument();
+    expect(screen.getByRole("main")).toContainElement(
+      screen.getByRole("heading", { level: 1, name: "Explore India" }),
+    );
     expect(fetch).not.toHaveBeenCalled();
   });
 

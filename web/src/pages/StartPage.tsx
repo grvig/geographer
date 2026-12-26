@@ -43,6 +43,9 @@ export default function StartPage() {
     );
   }
   return (
-    <div className="flex h-full items-center justify-center p-6">{message}</div>
+    <main className="flex h-full items-center justify-center p-6">
+      <h1 className="sr-only">Geographer</h1>
+      {message}
+    </main>
   );
 }

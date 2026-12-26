@@ -281,7 +281,7 @@ export default function TestPage() {
   }
   if (dailyDone) {
     return (
-      <section className="m-auto max-w-md space-y-3 p-6 text-center">
+      <main className="m-auto max-w-md space-y-3 p-6 text-center">
         <h1 className="text-2xl font-semibold">You've played today's test</h1>
         <p>
           {dailyDone.total.toLocaleString("en")} points. A new one starts at
@@ -295,12 +295,12 @@ export default function TestPage() {
             Back to exploring
           </Link>
         </p>
-      </section>
+      </main>
     );
   }
   if (rounds.length > 0 && round >= rounds.length) {
     return (
-      <div className="h-full overflow-y-auto bg-paper">
+      <main className="h-full overflow-y-auto bg-paper">
         <TestSummary
           rounds={rounds}
           results={results}
@@ -309,7 +309,7 @@ export default function TestPage() {
           daily={daily}
           onPlayAgain={playAgain}
         />
-      </div>
+      </main>
     );
   }
   if (!playing) {
@@ -320,7 +320,8 @@ export default function TestPage() {
     );
   }
   return (
-    <div className="relative h-full w-full overflow-hidden bg-black">
+    <main className="relative h-full w-full overflow-hidden bg-black">
+      <h1 className="sr-only">Test: where was this photo taken?</h1>
       <div ref={viewerBoxRef} className="absolute inset-0">
         <MapillaryViewer
           imageId={playing.imageId}
@@ -445,6 +446,6 @@ export default function TestPage() {
           </div>
         )}
       </div>
-    </div>
+    </main>
   );
 }

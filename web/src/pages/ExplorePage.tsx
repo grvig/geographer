@@ -51,7 +51,7 @@ const Minimap = lazy(() => import("../components/Minimap"));
 
 // Messages shown instead of the viewer, centred in the empty window.
 function wrap(message: ReactNode) {
-  return <div className="flex h-full bg-paper">{message}</div>;
+  return <main className="flex h-full bg-paper">{message}</main>;
 }
 
 export default function ExplorePage() {
@@ -224,7 +224,8 @@ export default function ExplorePage() {
     );
   }
   return (
-    <div className="relative h-full w-full overflow-hidden bg-black">
+    <main className="relative h-full w-full overflow-hidden bg-black">
+      <h1 className="sr-only">Explore {placeName({ country })}</h1>
       <div ref={viewerBoxRef} className="absolute inset-0">
         <MapillaryViewer
           imageId={imageId}
@@ -325,6 +326,6 @@ export default function ExplorePage() {
           )}
         </div>
       )}
-    </div>
+    </main>
   );
 }
