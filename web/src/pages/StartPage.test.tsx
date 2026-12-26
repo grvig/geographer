@@ -23,11 +23,14 @@ describe("StartPage", () => {
   it("drops you into an analysed country", async () => {
     stubCountries(81);
     await renderRoute("/");
-    // The explorer then asks for France's start points.
-    await vi.waitFor(() =>
-      expect(fetch).toHaveBeenCalledWith(
-        expect.stringContaining("index/FR.json"),
-      ),
+    // The explorer then asks for France's start points. Its code is large, so
+    // loading it can take longer than the default second.
+    await vi.waitFor(
+      () =>
+        expect(fetch).toHaveBeenCalledWith(
+          expect.stringContaining("index/FR.json"),
+        ),
+      { timeout: 10000 },
     );
   });
 
