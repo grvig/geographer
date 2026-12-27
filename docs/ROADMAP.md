@@ -112,7 +112,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 - [x] Lazy shard loading and code splitting
 - [x] Empty and error states everywhere
 - [x] Accessibility audit and fixes (axe finds nothing on any page; the test and the clue cards work from the keyboard)
-- [ ] Performance budget and Lighthouse pass
+- [x] Performance budget and Lighthouse pass (library pages 98 or more; script sizes are held by `test:e2e`)
 - [x] Browser end-to-end smoke tests (`npm run test:e2e`, in the installed Chrome)
 - [x] About and credits page
 - [ ] README with GIFs and setup instructions
