@@ -16,6 +16,9 @@ async function loadAnalysis(
   country: string,
   viewerImage: ViewerImage,
 ): Promise<Analysis> {
+  // Asked for together, so the clue texts don't wait for the analysis. They are
+  // kept after the first photo.
+  const clues = loadClues();
   const shard = await loadShard(country, viewerImage.sequenceId);
   const image = findImage(shard, viewerImage.id);
   if (!image) {
@@ -26,8 +29,7 @@ async function loadAnalysis(
       failed: false,
     };
   }
-  // The clue texts are only needed once there is something to show.
-  const library = await loadClues();
+  const library = await clues;
   return { imageId: viewerImage.id, image, library, failed: false };
 }
 
