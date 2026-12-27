@@ -34,6 +34,7 @@ import { useClueCard } from "../viewer/useClueCard";
 import { placeName } from "../lib/places";
 import { readFlag, writeFlag } from "../lib/remember";
 import { sceneClues } from "../lib/sceneClues";
+import { useIdleAfter } from "../lib/useIdleAfter";
 import { useTitle } from "../lib/useTitle";
 
 const NO_DETECTIONS: Detection[] = [];
@@ -79,6 +80,7 @@ export default function ExplorePage() {
     writeFlag(PANEL_KEY, panelOpen);
   }, [panelOpen]);
   const [minimapOpen, setMinimapOpen] = useState(false);
+  const minimapReady = useIdleAfter(image !== null);
   let minimapSize =
     "h-36 w-52 focus-within:h-80 focus-within:w-[28rem] hover:h-80 hover:w-[28rem]";
   let minimapLabel = "Bigger";
@@ -261,7 +263,9 @@ export default function ExplorePage() {
             className={`absolute right-3 bottom-3 z-10 overflow-hidden sm:bottom-8 rounded-md border border-line shadow-lg shadow-black/40 transition-[width,height] duration-200 ${minimapSize}`}
           >
             <Suspense fallback={<div className="h-full bg-surface" />}>
-              <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
+              {minimapReady && (
+                <Minimap lat={image.lat} lon={image.lon} bearing={bearing} />
+              )}
             </Suspense>
             <button
               type="button"
