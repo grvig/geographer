@@ -162,6 +162,10 @@ photo yet. Burgundy's country roads are lined with the grey-collar post, with re
   posts that are a danger to traffic, but name no lamp posts, and Sergiev Posad's poles are plain. Not a clue yet.
 - **Faded black and white kerbs pass for India's black and yellow ones.** A median in Thrissur, worn grey, was named
   as the yellow kerb at 0.9 and above on 8 of its crops; five of them are now "none of these" photos.
+- **Krishnagiri (NH44, Tamil Nadu)** gave black chevrons on yellow from two more drives. Its kerbs and medians are
+  black and white, so India's yellow ones aren't everywhere, and its one milestone is plain grey with stripes.
+- **Pokrov (M7)** gave no clue: motorway with guardrails, and its red chevrons stand on temporary barriers. Its light
+  poles have the same black and white stripes as Kaluga's, on a second highway.
 - **Kerbs outside India:** the kerb prompt run over Suzdal, Sergiev Posad, Conquista, Redding and Feira found 39
   boxes, all road lines but one: a black and yellow kerb on a median in Feira de Santana. Brazil is a look-alike to
   describe once a source covers it. Alwar (Rajasthan) gave black chevrons on yellow and no kerbs.

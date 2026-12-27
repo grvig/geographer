@@ -92,3 +92,7 @@ analysis:
   - { name: vercors, country: FR, bbox: [5.35, 44.90, 5.60, 45.10], limit: 200, drives_only: true, near: chevron }
   # Tula's streets, with black and white kerbs: the look-alike of India's black and yellow ones.
   - { name: tula, country: RU, bbox: [37.40, 54.00, 37.80, 54.30], limit: 200, drives_only: true, near: chevron }
+  # The NH44 around Krishnagiri, Tamil Nadu: painted medians and kerbs, perhaps milestones.
+  - { name: krishnagiri, country: IN, bbox: [78.10, 12.40, 78.35, 12.65], limit: 200, drives_only: true }
+  # The M7 near Pokrov, Vladimir oblast: red chevrons and striped light poles.
+  - { name: pokrov, country: RU, bbox: [39.05, 55.85, 39.35, 56.00], limit: 200, drives_only: true }
