@@ -250,7 +250,7 @@ export default function ExplorePage() {
           <ShortcutHelp shortcuts={EXPLORE_KEYS} />
         </ExploreMenu>
         {image && (
-          <div className="absolute top-14 right-3 left-3 z-10 sm:top-auto sm:right-auto sm:bottom-2 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 py-1 text-xs">
+          <div className="absolute top-14 right-3 left-3 z-10 sm:top-auto sm:right-auto sm:bottom-2 flex flex-wrap items-center gap-x-3 rounded-sm bg-paper/85 px-2 text-xs [&_a]:inline-block [&_a]:leading-6">
             <MapillaryCredit imageId={image.id} creator={image.creator} />
             <MapCredit />
             <GoogleMapsLink lat={image.lat} lon={image.lon} />
