@@ -7,6 +7,8 @@ that are known geography clues (bollards, kilometre markers, utility poles, sign
 are outlined. Hover one to learn what it is, where it points, how sure the match is, and which
 look-alikes to watch out for.
 
+![Hovering a chevron sign in France, then the centre line of an American road: each opens a card about the clue](docs/media/explore.gif)
+
 - **Explore** has no scores or timers. The menu switches country and opens the clue library, where
   every clue has its own page with reference photos, look-alikes side by side, and links to real
   places where it was found. Press **?** for the keyboard shortcuts.
@@ -16,7 +18,13 @@ look-alikes to watch out for.
   **daily test** is the same five places for everyone each day, and a clue's page can start a test
   on the places where that clue was found. The summary shows your average by country, weakest first.
 
-Both work on phones: tap "Bigger" to enlarge a map where there is no hover.
+![A round of the test: guessing on the world map, then seeing the answer and the clues in the photo](docs/media/test.gif)
+
+Both work on phones: tap an outline to open its card, and "Bigger" to enlarge a map.
+
+Photos in the recordings are from Mapillary, by jitenshaniko, marker_geo and thepriben,
+[CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Maps are OpenFreeMap, © OpenMapTiles,
+data from OpenStreetMap.
 
 ## How it works
 
@@ -51,7 +59,9 @@ cp .env.example .env.local   # then set VITE_MAPILLARY_TOKEN
 npm run dev
 ```
 
-`npm run check` runs the type check, lint, format check and tests.
+`npm run check` runs the type check, lint, format check and tests. `npm run test:e2e` builds the site
+and plays through it in your installed Chrome (exploring, the test, a phone screen, accessibility and
+script sizes), so it needs the token and a connection.
 
 ### Pipeline
 
