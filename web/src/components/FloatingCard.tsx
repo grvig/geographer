@@ -66,7 +66,7 @@ export default function FloatingCard({
       aria-label="Clue card"
       tabIndex={-1}
       style={card.style}
-      className={`absolute z-10 max-h-[70%] w-80 overflow-y-auto rounded-md border border-line bg-surface/95 p-3 shadow-xl focus:outline-none shadow-black/40 ${pointer}`}
+      className={`absolute z-30 max-h-[70%] w-80 overflow-y-auto rounded-md border border-line bg-surface/95 p-3 shadow-xl focus:outline-none shadow-black/40 ${pointer}`}
     >
       {card.pinned && (
         <button

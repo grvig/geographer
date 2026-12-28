@@ -11,4 +11,9 @@ describe("placeCard", () => {
     expect(placeCard(100, 290, 800, 600)).toEqual({ left: 116, top: 172 });
     expect(placeCard(100, 310, 800, 600)).toEqual({ left: 116, bottom: 172 });
   });
+
+  it("keeps the card on a phone's narrow screen", () => {
+    expect(placeCard(150, 100, 375, 800)).toEqual({ left: 47, top: 116 });
+    expect(placeCard(200, 100, 375, 800)).toEqual({ right: 47, top: 116 });
+  });
 });

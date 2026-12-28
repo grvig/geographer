@@ -120,10 +120,11 @@ export default function ExplorePage() {
   const { card, setCard, viewerBoxRef, handleHover, handleSelect } =
     useClueCard();
 
-  // Picking from the list has no pointer position, so the card opens in a corner.
+  // Picking from the list has no pointer position, so the card opens in a
+  // corner, below the buttons there.
   const handleListSelect = useCallback(
     (detectionId: string, opener: HTMLElement) => {
-      const style = { left: 16, top: 16 };
+      const style = { left: 12, top: 60 };
       setCard({ detectionId, style, pinned: true, opener });
     },
     [setCard],
