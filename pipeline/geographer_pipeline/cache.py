@@ -78,6 +78,11 @@ CREATE TABLE scenes (
     PRIMARY KEY (image_id, category)
 );
 """,
+    """
+-- The part of the photo the scene clue is about, as in detections.shape. NULL
+-- until `outline` has run, or when Mapillary traced nothing that fits.
+ALTER TABLE scenes ADD COLUMN region TEXT;
+""",
 ]
 SCHEMA_VERSION = len(MIGRATIONS)
 
@@ -241,7 +246,29 @@ def save_scenes(db: sqlite3.Connection, area: str, rows: list) -> None:
             " (SELECT id FROM images WHERE area = ?)",
             (area,),
         )
-        db.executemany("INSERT INTO scenes VALUES (?, ?, ?, ?)", rows)
+        db.executemany(
+            "INSERT INTO scenes (image_id, category, clue, confidence)"
+            " VALUES (?, ?, ?, ?)",
+            rows,
+        )
+
+
+def unoutlined_scenes(db: sqlite3.Connection, area: str) -> list[sqlite3.Row]:
+    return db.execute(
+        "SELECT scenes.* FROM scenes JOIN images ON images.id = image_id"
+        " WHERE area = ? AND region IS NULL",
+        (area,),
+    ).fetchall()
+
+
+def save_scene_region(
+    db: sqlite3.Connection, image_id: str, category: str, shape: dict
+) -> None:
+    with db:
+        db.execute(
+            "UPDATE scenes SET region = ? WHERE image_id = ? AND category = ?",
+            (json.dumps(shape), image_id, category),
+        )
 
 
 def image_scenes(db: sqlite3.Connection, image_id: str) -> list[sqlite3.Row]:
