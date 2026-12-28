@@ -78,6 +78,15 @@ describe("toTags", () => {
     expect(strong!.options.lineWidth).toBeGreaterThan(faint!.options.lineWidth);
   });
 
+  it("leaves the paint of a road line its own colour", () => {
+    const shape: Detection["shape"] = { type: "rect", coords: [0, 0, 1, 1] };
+    const line = { ...detection("d1", "road-line", shape), clue: "us-line" };
+    const [tag] = toTags([line], new Map()) as unknown as {
+      options: { fillOpacity: number };
+    }[];
+    expect(tag!.options.fillOpacity).toBe(0);
+  });
+
   it("converts hex colours to numbers", () => {
     expect(hexToNumber("#4ade80")).toBe(0x4ade80);
   });

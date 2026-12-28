@@ -2,6 +2,8 @@ import { OutlineTag, PolygonGeometry, RectGeometry } from "mapillary-js";
 import type { Detection, Shape } from "../data/shardSchema";
 
 const FALLBACK_COLOUR = "#ffffff";
+// The colour of the paint is the clue, so nothing may tint it.
+const UNFILLED = "road-line";
 
 export function hexToNumber(hex: string) {
   return Number.parseInt(hex.slice(1), 16);
@@ -33,6 +35,9 @@ export function toTags(
     let look = { lineWidth: 1, lineOpacity: 0.5, fillOpacity: 0.04 };
     if (detection.clue) {
       look = { lineWidth: 3, lineOpacity: 1, fillOpacity: 0.18 };
+    }
+    if (detection.category === UNFILLED) {
+      look.fillOpacity = 0;
     }
     return new OutlineTag(detection.id, geometryFor(detection.shape), {
       lineColor: colour,
