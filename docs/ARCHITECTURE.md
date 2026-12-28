@@ -69,6 +69,12 @@ road and its verges, without the sky) is scored against each scene category's cl
 an object crop, with the same abstain rules, and the winner is stored per photo. The site lists
 them under "Notice here". A scene clue's reference photos are the same strip of other photos.
 
+**Scene clues are outlined with Mapillary's lines.** Matching the ground says a road has a yellow
+centre line, not where it is. Mapillary traces the painted lines in many photos, so `outline` asks
+for them and picks the one the clue is about: each clue file says which kinds of line it means and
+whether to take the yellowest, the rightmost or the largest. If that is only a scrap of a line,
+nothing is outlined.
+
 **Two detectors.** Mapillary's own detections cover classes such as utility poles and street lights.
 OWLv2, an open-vocabulary detector, covers objects Mapillary has no class for, such as bollards.
 Overlapping boxes (IoU above 0.5) are merged, keeping the Mapillary polygon.

@@ -45,6 +45,10 @@ def build_parser() -> argparse.ArgumentParser:
     match = commands.add_parser("match", help="match an area's objects to clues")
     match.add_argument("area", help="an analysis area name from areas.yaml")
     match.add_argument("--device", default="cuda", help="cuda or cpu")
+    outline = commands.add_parser(
+        "outline", help="find where in each photo its scene clues are"
+    )
+    outline.add_argument("area", help="an analysis area name from areas.yaml")
     evaluate = commands.add_parser(
         "eval", help="test the matcher on reference photos and curation labels"
     )
@@ -59,7 +63,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="try another open_clip model, e.g. ViT-L-14 dfn2b_s39b",
     )
     run = commands.add_parser(
-        "run", help="detect, match and export an analysis area in one go"
+        "run", help="detect, match, outline and export an analysis area in one go"
     )
     run.add_argument("area", help="an analysis area name from areas.yaml")
     run.add_argument("--device", default="cuda", help="cuda or cpu")
@@ -263,6 +267,26 @@ def run_match(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_outline(args: argparse.Namespace) -> int:
+    from geographer_pipeline.cache import connect
+    from geographer_pipeline.content.validate import load_clues
+    from geographer_pipeline.mapillary.client import MapillaryClient, load_token
+    from geographer_pipeline.scene.outline import outline_scenes
+
+    area = find_area(args.area)
+    if area is None:
+        return 2
+    clues, errors = load_clues()
+    if errors:
+        print("\n".join(errors))
+        return 1
+    by_id = {clue["id"]: clue for clue in clues}
+    with connect() as db:
+        count = outline_scenes(db, area.name, MapillaryClient(load_token()), by_id)
+    print(f"{area.name}: {count} scene clues outlined")
+    return 0
+
+
 def run_eval(args: argparse.Namespace) -> int:
     from dataclasses import replace
 
@@ -317,9 +341,9 @@ def run_eval(args: argparse.Namespace) -> int:
 
 
 def run_all(args: argparse.Namespace) -> int:
-    # The three stages in order; each skips work the cache already has.
+    # The four stages in order; each skips work the cache already has.
     args.redo = False
-    for stage in (run_detect, run_match, run_export):
+    for stage in (run_detect, run_match, run_outline, run_export):
         code = stage(args)
         if code != 0:
             return code
@@ -467,6 +491,8 @@ def main(argv: list[str] | None = None) -> int:
         return run_drop_dark(args)
     if args.command == "match":
         return run_match(args)
+    if args.command == "outline":
+        return run_outline(args)
     if args.command == "eval":
         return run_eval(args)
     if args.command == "export":

@@ -79,8 +79,9 @@ python -m geographer_pipeline preview saulieu  # see what its photos show, befor
 python -m geographer_pipeline detect saulieu   # find objects in an analysis area
 python -m geographer_pipeline detect saulieu --only kerb   # add one new category to a finished area
 python -m geographer_pipeline match saulieu    # match its objects, and each photo's ground, to clues
+python -m geographer_pipeline outline saulieu  # find where in each photo its scene clues are
 python -m geographer_pipeline export saulieu   # write its shards for the site
-python -m geographer_pipeline run saulieu      # detect, match and export in one go
+python -m geographer_pipeline run saulieu      # detect, match, outline and export in one go
 python -m geographer_pipeline status           # photos, objects and matches per area
 python -m geographer_pipeline drop-dark suzdal  # forget an area's night drives and their shards
 python -m geographer_pipeline sheet us-chevron-black-on-yellow   # every object matched to a clue, in data/debug/
