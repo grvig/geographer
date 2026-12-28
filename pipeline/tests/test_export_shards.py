@@ -8,6 +8,7 @@ from geographer_pipeline.cache import (
     connect,
     save_detections,
     save_matches,
+    save_scene_region,
     save_scenes,
 )
 from geographer_pipeline.detect.geometry import Detection
@@ -176,3 +177,13 @@ def test_exports_each_photos_scene_clues(tmp_path):
     assert images["2"]["scene"] == [
         {"clue": "fr-road-line-white-centre", "confidence": 0.95, "region": None}
     ]
+
+
+def test_exports_where_a_scene_clue_is(tmp_path):
+    db = analysed_cache(tmp_path)
+    save_scenes(db, AREA.name, [("2", "road-line", "fr-road-line-white-centre", 0.95)])
+    line = {"type": "polygon", "coords": [[0.4, 0.5], [0.5, 0.9], [0.3, 0.9]]}
+    save_scene_region(db, "2", "road-line", line)
+    [path] = export_area(db, AREA, tmp_path / "images")
+    images = {image["id"]: image for image in json.loads(path.read_text())["images"]}
+    assert images["2"]["scene"][0]["region"] == line

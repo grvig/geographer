@@ -70,6 +70,17 @@ def apply_label(entry: dict, label: dict, row, clues: dict) -> dict | None:
     return entry
 
 
+def scene_entry(scene) -> dict:
+    region = None
+    if scene["region"]:
+        region = shard_shape(json.loads(scene["region"]))
+    return {
+        "clue": scene["clue"],
+        "confidence": scene["confidence"],
+        "region": region,
+    }
+
+
 def shard_image(
     row, detections, matches: dict, labels: dict, clues: dict, scenes=(), hidden=()
 ) -> dict:
@@ -115,10 +126,7 @@ def shard_image(
         "admin1": row["admin1"],
         "is_pano": bool(row["is_pano"]),
         "detections": entries,
-        "scene": [
-            {"clue": scene["clue"], "confidence": scene["confidence"], "region": None}
-            for scene in scenes
-        ],
+        "scene": [scene_entry(scene) for scene in scenes],
     }
 
 
