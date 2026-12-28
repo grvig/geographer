@@ -6,4 +6,9 @@ describe("placeCard", () => {
     expect(placeCard(100, 50, 800, 600)).toEqual({ left: 116, top: 66 });
     expect(placeCard(700, 500, 800, 600)).toEqual({ right: 116, bottom: 116 });
   });
+
+  it("leaves room for the tallest card with the pointer halfway up", () => {
+    expect(placeCard(100, 290, 800, 600)).toEqual({ left: 116, top: 172 });
+    expect(placeCard(100, 310, 800, 600)).toEqual({ left: 116, bottom: 172 });
+  });
 });
