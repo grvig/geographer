@@ -85,7 +85,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 - [x] Whole-image comparison against scene clues (the ground of each photo; road lines first)
 - [ ] Segment comparison, for soil and vegetation
 - [x] "Notice here" panel with the top three
-- [ ] Region outlines from Mapillary segments
+- [x] Region outlines from Mapillary segments (road lines; the site draws them like an object's outline)
 
 ## M8: Clue library
 

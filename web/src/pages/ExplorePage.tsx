@@ -33,7 +33,7 @@ import { useAnalysis } from "../viewer/useAnalysis";
 import { useClueCard } from "../viewer/useClueCard";
 import { placeName } from "../lib/places";
 import { readFlag, writeFlag } from "../lib/remember";
-import { sceneClues } from "../lib/sceneClues";
+import { sceneClues, sceneOutlines } from "../lib/sceneClues";
 import { useIdleAfter } from "../lib/useIdleAfter";
 import { useTitle } from "../lib/useTitle";
 
@@ -94,16 +94,22 @@ export default function ExplorePage() {
     [allDetections, filters],
   );
   const inViewCount = detections.length + sceneClues(analysis).length;
-  let outlined = NO_DETECTIONS;
-  if (highlightsOn) {
-    outlined = detections;
-  }
+  // Road lines and the like are listed under Notice here, but outlined and
+  // filtered along with the objects.
+  const scenes = useMemo(() => sceneOutlines(analysis), [analysis]);
+  const outlined = useMemo(() => {
+    if (!highlightsOn) {
+      return NO_DETECTIONS;
+    }
+    return [...detections, ...filterDetections(scenes, filters)];
+  }, [highlightsOn, detections, scenes, filters]);
   // Only the categories this image has are worth offering as filters.
   const categoriesHere = useMemo(() => {
-    const ids = new Set(allDetections.map((detection) => detection.category));
+    const all = [...allDetections, ...scenes];
+    const ids = new Set(all.map((detection) => detection.category));
     const known = analysis?.library?.categories;
     return [...ids].flatMap((id) => known?.get(id) ?? []);
-  }, [allDetections, analysis]);
+  }, [allDetections, scenes, analysis]);
   const categoryColours = useMemo(() => {
     const colours = new Map<string, string>();
     for (const category of analysis?.library?.categories.values() ?? []) {
@@ -277,12 +283,11 @@ export default function ExplorePage() {
             </button>
           </div>
         )}
-        {card && analysis?.image && analysis.library && (
+        {card && (
           <FloatingCard
             card={card}
-            image={analysis.image}
+            analysis={analysis}
             photo={image?.photo ?? null}
-            library={analysis.library}
             onClose={() => setCard(null)}
           />
         )}

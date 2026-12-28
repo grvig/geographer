@@ -1,7 +1,7 @@
 import { useEffect, useRef, type CSSProperties } from "react";
-import type { ClueLibrary } from "../data/loadClues";
-import type { ShardImage } from "../data/shardSchema";
+import { sceneOutlines } from "../lib/sceneClues";
 import type { Photo } from "../lib/sceneCrop";
+import type { Analysis } from "../viewer/useAnalysis";
 import ClueCard from "./ClueCard";
 
 export type CardState = {
@@ -15,17 +15,15 @@ export type CardState = {
 
 type Props = {
   card: CardState;
-  image: ShardImage;
+  analysis: Analysis | null;
   photo: Photo | null;
-  library: ClueLibrary;
   onClose: () => void;
 };
 
 export default function FloatingCard({
   card,
-  image,
+  analysis,
   photo,
-  library,
   onClose,
 }: Props) {
   const boxRef = useRef<HTMLDivElement>(null);
@@ -44,7 +42,12 @@ export default function FloatingCard({
     };
   }, [opener]);
 
-  const detection = image.detections.find(
+  if (!analysis?.image || !analysis.library) {
+    return null;
+  }
+  const { image, library } = analysis;
+  const outlined = [...image.detections, ...sceneOutlines(analysis)];
+  const detection = outlined.find(
     (candidate) => candidate.id === card.detectionId,
   );
   if (!detection) {

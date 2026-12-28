@@ -15,7 +15,6 @@ import RoundReveal from "../components/RoundReveal";
 import ShortcutHelp from "../components/ShortcutHelp";
 import TestSummary from "../components/TestSummary";
 import type { CountryIndex } from "../data/indexSchema";
-import type { Detection } from "../data/shardSchema";
 import { loadAllIndexes } from "../data/loadIndex";
 import { loadSightings, type Sightings } from "../data/loadSightings";
 import {
@@ -37,6 +36,7 @@ import {
   type Round,
 } from "../lib/testRounds";
 import { placeName } from "../lib/places";
+import { sceneOutlines } from "../lib/sceneClues";
 import { seededRandom, todayUtc } from "../lib/seededRandom";
 import { useTitle } from "../lib/useTitle";
 import MapillaryViewer, { type ViewerImage } from "../viewer/MapillaryViewer";
@@ -63,8 +63,6 @@ const TEST_KEYS: [string, string][] = [
 ];
 
 function ignoreBearing() {}
-
-const NO_DETECTIONS: Detection[] = [];
 
 // MapLibre is large, so the map loads after the street view.
 const TestMap = lazy(() => import("../components/TestMap"));
@@ -111,7 +109,10 @@ export default function TestPage() {
     revealed = current;
   }
   const analysis = useAnalysis(playing?.country ?? "", revealed);
-  const detections = analysis?.image?.detections ?? NO_DETECTIONS;
+  const detections = useMemo(() => {
+    const objects = analysis?.image?.detections ?? [];
+    return [...objects, ...sceneOutlines(analysis)];
+  }, [analysis]);
   const categoryColours = useMemo(() => {
     const colours = new Map<string, string>();
     for (const category of analysis?.library?.categories.values() ?? []) {
@@ -334,12 +335,11 @@ export default function TestPage() {
           onHover={handleHover}
           onSelect={handleSelect}
         />
-        {card && analysis?.image && analysis.library && (
+        {card && (
           <FloatingCard
             card={card}
-            image={analysis.image}
+            analysis={analysis}
             photo={current?.photo ?? null}
-            library={analysis.library}
             onClose={() => setCard(null)}
           />
         )}

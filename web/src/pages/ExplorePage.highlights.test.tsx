@@ -51,6 +51,22 @@ const shard = {
       detections: [detection("d1", "fr-bollard"), detection("d2", null)],
       scene: [{ clue: "fr-lines", confidence: 0.9, region: null }],
     },
+    {
+      id: "501",
+      lat: 47.3,
+      lon: 4.2,
+      country: "FR",
+      admin1: "Bourgogne",
+      is_pano: false,
+      detections: [],
+      scene: [
+        {
+          clue: "fr-lines",
+          confidence: 0.9,
+          region: { type: "rect", coords: [0.4, 0.5, 0.5, 1] },
+        },
+      ],
+    },
   ],
 };
 
@@ -110,10 +126,10 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-async function openImage() {
-  await renderRoute("/explore/fr?image=500");
+async function openImage(id = "500", outlines = "2 outlines") {
+  await renderRoute(`/explore/fr?image=${id}`);
   const image = {
-    id: "500",
+    id,
     sequenceId: "seq",
     lat: 47.3,
     lon: 4.2,
@@ -121,7 +137,7 @@ async function openImage() {
     photo: null,
   };
   act(() => viewer.props?.onImageChange(image));
-  expect(await screen.findByText("2 outlines")).toBeInTheDocument();
+  expect(await screen.findByText(outlines)).toBeInTheDocument();
   // The list and filters sit in a panel that starts closed.
   fireEvent.click(screen.getByRole("button", { name: /In view/ }));
 }
@@ -131,6 +147,18 @@ describe("ExplorePage highlights", () => {
     await openImage();
     expect(screen.getByRole("button", { name: /In view \(3\)/ })).toBeVisible();
     expect(screen.getByText("Dashed edge lines")).toBeVisible();
+  });
+
+  it("outlines a scene clue whose place in the photo is known", async () => {
+    await openImage("501", "1 outlines");
+    const id = "scene-fr-lines";
+    expect(viewer.props?.detections[0]?.id).toBe(id);
+    act(() => viewer.props?.onHover({ detectionId: id, x: 10, y: 10 }));
+    expect(screen.getByRole("article")).toHaveTextContent("Dashed edge lines");
+    // It stays under Notice here instead of being listed twice.
+    expect(screen.getByRole("button", { name: /In view \(1\)/ })).toBeVisible();
+    fireEvent.click(screen.getByRole("checkbox", { name: "Road lines" }));
+    expect(screen.getByText("0 outlines")).toBeInTheDocument();
   });
 
   it("shows a card on hover and hides it when the pointer leaves", async () => {
