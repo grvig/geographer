@@ -397,7 +397,10 @@ export default function TestPage() {
             >
               {guessLabel}
               {pin && (
-                <kbd aria-hidden="true" className="ml-2 font-normal opacity-70">
+                <kbd
+                  aria-hidden="true"
+                  className="ml-2 font-normal opacity-70 pointer-coarse:hidden"
+                >
                   Space
                 </kbd>
               )}
@@ -441,7 +444,10 @@ export default function TestPage() {
               className="mt-2 w-full rounded-sm bg-accent py-2 font-semibold text-paper"
             >
               {nextLabel}
-              <kbd aria-hidden="true" className="ml-2 font-normal opacity-70">
+              <kbd
+                aria-hidden="true"
+                className="ml-2 font-normal opacity-70 pointer-coarse:hidden"
+              >
                 Enter
               </kbd>
             </button>

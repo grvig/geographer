@@ -6,6 +6,15 @@ test.use({
   isMobile: true,
 });
 
+test("keyboard hints are left out on a touch screen", async ({ page }) => {
+  await page.goto("/explore/us?image=1010565571011058");
+  await expect(page.getByRole("button", { name: "New spot" })).toBeVisible();
+  await expect(page.locator("kbd:visible")).toHaveCount(0);
+  await expect(
+    page.getByRole("button", { name: "Keyboard shortcuts" }),
+  ).toBeHidden();
+});
+
 test("a tap on an outline opens its card inside the screen", async ({
   page,
 }) => {

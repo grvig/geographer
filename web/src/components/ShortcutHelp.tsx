@@ -6,6 +6,7 @@ type Props = {
 };
 
 // A "?" button, and the ? key, showing this page's keyboard shortcuts.
+// Left out on touch screens, which have no keyboard and little room.
 export default function ShortcutHelp({ shortcuts }: Props) {
   const [open, setOpen] = useState(false);
 
@@ -32,7 +33,7 @@ export default function ShortcutHelp({ shortcuts }: Props) {
         aria-label="Keyboard shortcuts"
         aria-expanded={open}
         onClick={() => setOpen(!open)}
-        className="rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm hover:border-accent"
+        className="rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm hover:border-accent pointer-coarse:hidden"
       >
         ?
       </button>

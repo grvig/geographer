@@ -252,7 +252,7 @@ export default function ExplorePage() {
             onClick={jumpToRandomSpot}
             className="rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm hover:border-accent"
           >
-            New spot <kbd className="text-muted">N</kbd>
+            New spot <kbd className="text-muted pointer-coarse:hidden">N</kbd>
           </button>
           <ShortcutHelp shortcuts={EXPLORE_KEYS} />
         </ExploreMenu>
@@ -302,7 +302,8 @@ export default function ExplorePage() {
             onClick={() => setPanelOpen(!panelOpen)}
             className="rounded-md border border-line bg-paper/95 px-3 py-1.5 text-sm hover:border-accent"
           >
-            In view ({inViewCount}) <kbd className="text-muted">I</kbd>
+            In view ({inViewCount}){" "}
+            <kbd className="text-muted pointer-coarse:hidden">I</kbd>
           </button>
           {panelOpen && (
             <aside
@@ -324,7 +325,8 @@ export default function ExplorePage() {
                     onClick={() => setHighlightsOn(!highlightsOn)}
                     className="rounded-sm border border-line px-3 py-1.5 text-left hover:border-accent"
                   >
-                    Hide highlights <kbd className="text-muted">H</kbd>
+                    Hide highlights{" "}
+                    <kbd className="text-muted pointer-coarse:hidden">H</kbd>
                   </button>
                   <FilterPanel
                     categories={categoriesHere}
