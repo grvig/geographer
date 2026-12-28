@@ -83,7 +83,8 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 ## M7: Scene clues
 
 - [x] Whole-image comparison against scene clues (the ground of each photo; road lines first)
-- [ ] Segment comparison, for soil and vegetation
+- [ ] Segment comparison, for soil and vegetation (waits for a clue: none is planned yet, and Mapillary traced bare
+      ground over more than 2% of the photo in only a few of those checked)
 - [x] "Notice here" panel with the top three
 - [x] Region outlines from Mapillary segments (road lines; the site draws them like an object's outline)
 
@@ -103,7 +104,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 - [x] Test: each round's result, then the clues in that photo
 - [x] Test: final summary, play again, past totals kept in the browser
 - [x] Test on analysed places only, with clue cards on the revealed outlines
-- [x] Phone layouts and tap-to-enlarge maps for touch screens
+- [x] Phone layouts, tapping an outline for its card, and tap-to-enlarge maps for touch screens
 - [x] Clue pages link to real places where the clue was found; library tiles show how often
 - [x] Test history per round, averages by country, daily test, practising one clue
 
@@ -115,7 +116,7 @@ The clue content to add next, country by country, is in [CLUE_PLAN.md](CLUE_PLAN
 - [x] Performance budget and Lighthouse pass (library pages 98 or more; script sizes are held by `test:e2e`)
 - [x] Browser end-to-end smoke tests (`npm run test:e2e`, in the installed Chrome)
 - [x] About and credits page
-- [ ] README with GIFs and setup instructions
+- [x] README with GIFs and setup instructions
 - [ ] Live on Vercel
 
 ## M10: Stretch

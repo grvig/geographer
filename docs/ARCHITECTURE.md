@@ -19,9 +19,9 @@ Mapillary coverage tiles ──▶ image ids per area
 Mapillary Graph API ──▶ image metadata, thumbnails, Mapillary detections
         │
         ▼
-data/cache.sqlite ──▶ detect ──▶ crop ──▶ embed (CLIP) ──▶ match ──▶ export
-                                                                  │
-                     web/public/data/images/<CC>/<sequence>.json ◀┘
+data/cache.sqlite ──▶ detect ──▶ crop ──▶ embed (CLIP) ──▶ match ──▶ outline ──▶ export
+                                                                              │
+                     web/public/data/images/<CC>/<sequence>.json ◀────────────┘
                      web/public/data/index/<CC>.json
 
 curation ──▶ content/labels/*.jsonl, content/refs/ ──▶ pipeline rerun
