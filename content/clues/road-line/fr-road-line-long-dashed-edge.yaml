@@ -10,6 +10,9 @@ regions:
     strength: typical
 lookalikes: [fr-road-line-white-centre]
 tell_apart: "Narrow French lanes often have no edge line at all. Russian roads sometimes have dashed edge lines too, with longer dashes."
+outline:
+  lines: [marking--continuous--dashed]
+  pick: rightmost
 references:
   - file: fr-road-line-long-dashed-edge/01.jpg
     mapillary_image_id: "392214541829344"

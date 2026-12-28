@@ -60,6 +60,24 @@
       "type": "string",
       "minLength": 1
     },
+    "outline": {
+      "description": "For a scene clue about painted lines: which of the lines Mapillary traces to outline.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lines", "pick"],
+      "properties": {
+        "lines": {
+          "description": "Mapillary's names for the kinds of line it may be.",
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "pattern": "^marking--" }
+        },
+        "pick": {
+          "description": "How to choose when a photo has several of them.",
+          "enum": ["yellowest", "rightmost", "largest"]
+        }
+      }
+    },
     "references": { "type": "array", "items": { "$ref": "#/$defs/reference" } },
     "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
     "status": { "enum": ["draft", "reviewed"] }

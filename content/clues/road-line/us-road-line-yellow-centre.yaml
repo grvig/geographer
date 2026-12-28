@@ -12,6 +12,9 @@ regions:
     strength: typical
 lookalikes: [fr-road-line-white-centre]
 tell_apart: "Argentina, Canada and Mexico also use yellow centre lines. Delhi and some Indian city streets have yellow centre lines too, with yellow kerbs and edges."
+outline:
+  lines: [marking--continuous--solid, marking--continuous--dashed]
+  pick: yellowest
 references:
   - file: us-road-line-yellow-centre/01.jpg
     mapillary_image_id: "372354397487727"

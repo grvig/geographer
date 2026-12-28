@@ -14,6 +14,9 @@ regions:
     strength: also-seen
 lookalikes: [us-road-line-yellow-centre, fr-road-line-long-dashed-edge]
 tell_apart: "In France look for the edge line: short dashes with gaps a little longer than the dashes."
+outline:
+  lines: [marking--continuous--dashed]
+  pick: largest
 references:
   - file: fr-road-line-white-centre/01.jpg
     mapillary_image_id: "473799403908959"
