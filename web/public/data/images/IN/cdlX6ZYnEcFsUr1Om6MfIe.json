@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "sequence": "cdlX6ZYnEcFsUr1Om6MfIe",
+  "images": [
+    {
+      "id": "135888918481886",
+      "lat": 12.478321,
+      "lon": 78.21552,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "382378279650807",
+      "lat": 12.480555,
+      "lon": 78.21592,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

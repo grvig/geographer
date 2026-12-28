@@ -1,0 +1,860 @@
+{
+  "schema_version": 1,
+  "sequence": "JRPn3FOkoQ3pxwIK40NOVg",
+  "images": [
+    {
+      "id": "2931014267165845",
+      "lat": 12.605826,
+      "lon": 78.10829,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5495,
+              0.4778,
+              0.5641,
+              0.5037
+            ]
+          },
+          "clue": null,
+          "confidence": 0.4,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.4
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "323522492442965",
+      "lat": 12.605798,
+      "lon": 78.10795,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1030402624035114",
+      "lat": 12.605929,
+      "lon": 78.107697,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "534816294354815",
+      "lat": 12.6059,
+      "lon": 78.107472,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.4875,
+              0.4444,
+              0.5023,
+              0.475
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.38
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "381177836579269",
+      "lat": 12.605887,
+      "lon": 78.107281,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.501,
+              0.4387,
+              0.5146,
+              0.4718
+            ]
+          },
+          "clue": null,
+          "confidence": 0.47,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.47
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.31
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "2857461907852701",
+      "lat": 12.605878,
+      "lon": 78.107167,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5604,
+              0.4431,
+              0.576,
+              0.4759
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.39
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.25
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "774415509913972",
+      "lat": 12.60586,
+      "lon": 78.107059,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5896,
+              0.4368,
+              0.6052,
+              0.4745
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.36
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "476141853476163",
+      "lat": 12.605842,
+      "lon": 78.106945,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5703,
+              0.4444,
+              0.587,
+              0.4764
+            ]
+          },
+          "clue": null,
+          "confidence": 0.39,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.39
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "372092917554497",
+      "lat": 12.605822,
+      "lon": 78.106834,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.574,
+              0.441,
+              0.5911,
+              0.4782
+            ]
+          },
+          "clue": null,
+          "confidence": 0.46,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.46
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.21
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "3025114617723535",
+      "lat": 12.605815,
+      "lon": 78.106748,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5437,
+              0.4366,
+              0.5604,
+              0.4722
+            ]
+          },
+          "clue": null,
+          "confidence": 0.43,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.43
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "484689472980138",
+      "lat": 12.605804,
+      "lon": 78.106641,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "286985586435806",
+      "lat": 12.605795,
+      "lon": 78.106551,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0233,
+              0.1244,
+              0.0479,
+              0.2176
+            ]
+          },
+          "clue": null,
+          "confidence": 0.62,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.62
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5292,
+              0.4583,
+              0.549,
+              0.4991
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.48
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "317652973130946",
+      "lat": 12.605786,
+      "lon": 78.106465,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "170174705108180",
+      "lat": 12.605775,
+      "lon": 78.106376,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "319706959550096",
+      "lat": 12.605762,
+      "lon": 78.106281,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "3759752930818508",
+      "lat": 12.605745,
+      "lon": 78.106173,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "796678907949936",
+      "lat": 12.605723,
+      "lon": 78.106057,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "661884328539368",
+      "lat": 12.605704,
+      "lon": 78.105945,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.575,
+              0.4183,
+              0.5969,
+              0.4704
+            ]
+          },
+          "clue": null,
+          "confidence": 0.38,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.38
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.26
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "304675434591631",
+      "lat": 12.605689,
+      "lon": 78.10584,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5651,
+              0.4227,
+              0.5823,
+              0.4697
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.3
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "526755821668446",
+      "lat": 12.605662,
+      "lon": 78.105686,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1413446639015788",
+      "lat": 12.605657,
+      "lon": 78.105574,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5459,
+                0.4841
+              ],
+              [
+                0.5544,
+                0.4841
+              ],
+              [
+                0.5544,
+                0.5063
+              ],
+              [
+                0.5459,
+                0.5063
+              ],
+              [
+                0.5459,
+                0.4841
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.98,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "845413086052480",
+      "lat": 12.605659,
+      "lon": 78.105475,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5115,
+                0.4541
+              ],
+              [
+                0.5212,
+                0.4541
+              ],
+              [
+                0.5212,
+                0.4827
+              ],
+              [
+                0.5115,
+                0.4827
+              ],
+              [
+                0.5115,
+                0.4541
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 0.93,
+          "alternatives": [],
+          "consistent": true,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "496540971473255",
+      "lat": 12.605658,
+      "lon": 78.105327,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "311841080490696",
+      "lat": 12.60566,
+      "lon": 78.105202,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5569,
+                0.46
+              ],
+              [
+                0.5642,
+                0.46
+              ],
+              [
+                0.5642,
+                0.4834
+              ],
+              [
+                0.5569,
+                0.4834
+              ],
+              [
+                0.5569,
+                0.46
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.87,
+          "alternatives": [
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.87
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "476768723664366",
+      "lat": 12.605659,
+      "lon": 78.105069,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.5054,
+                0.3906
+              ],
+              [
+                0.5215,
+                0.3906
+              ],
+              [
+                0.5215,
+                0.4324
+              ],
+              [
+                0.5054,
+                0.4324
+              ],
+              [
+                0.5054,
+                0.3906
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "192378176040447",
+      "lat": 12.60567,
+      "lon": 78.104922,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "497050464681014",
+      "lat": 12.60569,
+      "lon": 78.104787,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "467781590971069",
+      "lat": 12.605714,
+      "lon": 78.104654,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4058859874179858",
+      "lat": 12.605736,
+      "lon": 78.104525,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "770881060269218",
+      "lat": 12.605754,
+      "lon": 78.104404,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "497871764994125",
+      "lat": 12.605769,
+      "lon": 78.104287,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "sequence": "p1wsep0dghbp8ulmh9t3dz",
+  "images": [
+    {
+      "id": "5789483684425262",
+      "lat": 12.546239,
+      "lon": 78.319092,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "226683625454417",
+      "lat": 12.545993,
+      "lon": 78.318905,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4186475064741468",
+      "lat": 12.54605,
+      "lon": 78.318811,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "479779296414198",
+      "lat": 12.545818,
+      "lon": 78.318572,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "455613138872922",
+      "lat": 12.545754,
+      "lon": 78.318399,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1070656237100907",
+      "lat": 12.545689,
+      "lon": 78.318174,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "236019511620729",
+      "lat": 12.545637,
+      "lon": 78.317866,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3806,
+              0.6063,
+              0.3943,
+              0.7174
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.48
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

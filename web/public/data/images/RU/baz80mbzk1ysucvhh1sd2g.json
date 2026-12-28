@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "sequence": "baz80mbzk1ysucvhh1sd2g",
+  "images": [
+    {
+      "id": "127203156064455",
+      "lat": 55.86247,
+      "lon": 39.213002,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "460199431722229",
+      "lat": 55.862537,
+      "lon": 39.213249,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "156724052966699",
+      "lat": 55.862633,
+      "lon": 39.213627,
+      "country": "RU",
+      "admin1": "Vladimir",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.5801,
+              0.0072,
+              0.6602,
+              0.6383
+            ]
+          },
+          "clue": null,
+          "confidence": 0.03,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}

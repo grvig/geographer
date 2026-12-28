@@ -40,7 +40,7 @@
     {
       "id": "road-line",
       "label": "Road lines",
-      "overlay_colour": "#facc15",
+      "overlay_colour": "#ff2fd0",
       "scene": true
     },
     {
@@ -731,6 +731,12 @@
         "fr-road-line-white-centre"
       ],
       "tell_apart": "Narrow French lanes often have no edge line at all. Russian roads sometimes have dashed edge lines too, with longer dashes.",
+      "outline": {
+        "lines": [
+          "marking--continuous--dashed"
+        ],
+        "pick": "rightmost"
+      },
       "references": [
         {
           "file": "fr-road-line-long-dashed-edge/01.jpg",
@@ -855,6 +861,12 @@
         "fr-road-line-long-dashed-edge"
       ],
       "tell_apart": "In France look for the edge line: short dashes with gaps a little longer than the dashes.",
+      "outline": {
+        "lines": [
+          "marking--continuous--dashed"
+        ],
+        "pick": "largest"
+      },
       "references": [
         {
           "file": "fr-road-line-white-centre/01.jpg",
@@ -1627,6 +1639,12 @@
           "mapillary_image_id": "1394251612661475",
           "creator": "BhavinShah",
           "captured_at": "2026-08-08"
+        },
+        {
+          "file": "us-chevron-black-on-yellow/09.jpg",
+          "mapillary_image_id": "925707061337236",
+          "creator": "pradeepbv",
+          "captured_at": "2021-03-16"
         }
       ],
       "sources": [
@@ -1672,6 +1690,13 @@
         "fr-road-line-white-centre"
       ],
       "tell_apart": "Argentina, Canada and Mexico also use yellow centre lines. Delhi and some Indian city streets have yellow centre lines too, with yellow kerbs and edges.",
+      "outline": {
+        "lines": [
+          "marking--continuous--solid",
+          "marking--continuous--dashed"
+        ],
+        "pick": "yellowest"
+      },
       "references": [
         {
           "file": "us-road-line-yellow-centre/01.jpg",

@@ -1,0 +1,2928 @@
+{
+  "schema_version": 1,
+  "sequence": "ka5xptwe9y6tkt2c5qkjag",
+  "images": [
+    {
+      "id": "1180191192422559",
+      "lat": 12.399985,
+      "lon": 78.217606,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0525,
+                0.5825
+              ],
+              [
+                0.0525,
+                0.6416
+              ],
+              [
+                0.0891,
+                0.6416
+              ],
+              [
+                0.0891,
+                0.5825
+              ],
+              [
+                0.0525,
+                0.5825
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2646,
+              0.375,
+              0.3013,
+              0.7014
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.41
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.427,
+                0.6829
+              ],
+              [
+                0.427,
+                0.7024
+              ],
+              [
+                0.436,
+                0.7024
+              ],
+              [
+                0.436,
+                0.6829
+              ],
+              [
+                0.427,
+                0.6829
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "ru-chevron-white-on-red",
+              "confidence": 0.24
+            },
+            {
+              "clue": "us-chevron-black-on-yellow",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d6",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9424,
+                0.7708
+              ],
+              [
+                0.946,
+                0.8596
+              ],
+              [
+                0.9424,
+                0.7708
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d7",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9614,
+                0.7812
+              ],
+              [
+                0.9656,
+                0.8213
+              ],
+              [
+                0.9614,
+                0.7812
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.53,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.53
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "487502126012420",
+      "lat": 12.400164,
+      "lon": 78.217639,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0853,
+              0.209,
+              0.1399,
+              0.684
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "street-light",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0916,
+                0.2107
+              ],
+              [
+                0.0979,
+                0.2117
+              ],
+              [
+                0.1021,
+                0.2214
+              ],
+              [
+                0.1079,
+                0.2168
+              ],
+              [
+                0.1155,
+                0.2214
+              ],
+              [
+                0.1169,
+                0.2124
+              ],
+              [
+                0.125,
+                0.2134
+              ],
+              [
+                0.1265,
+                0.2195
+              ],
+              [
+                0.1226,
+                0.2292
+              ],
+              [
+                0.127,
+                0.2302
+              ],
+              [
+                0.1335,
+                0.2214
+              ],
+              [
+                0.137,
+                0.2222
+              ],
+              [
+                0.1416,
+                0.2373
+              ],
+              [
+                0.1399,
+                0.241
+              ],
+              [
+                0.1355,
+                0.2417
+              ],
+              [
+                0.134,
+                0.2507
+              ],
+              [
+                0.1284,
+                0.2498
+              ],
+              [
+                0.125,
+                0.2534
+              ],
+              [
+                0.1221,
+                0.2437
+              ],
+              [
+                0.1125,
+                0.24
+              ],
+              [
+                0.106,
+                0.24
+              ],
+              [
+                0.1025,
+                0.2463
+              ],
+              [
+                0.093,
+                0.2292
+              ],
+              [
+                0.095,
+                0.2249
+              ],
+              [
+                0.0916,
+                0.2214
+              ],
+              [
+                0.0916,
+                0.2107
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.0,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "937534017070003",
+      "lat": 12.400329,
+      "lon": 78.217709,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3765,
+                0.6736
+              ],
+              [
+                0.3765,
+                0.6958
+              ],
+              [
+                0.387,
+                0.6958
+              ],
+              [
+                0.387,
+                0.6736
+              ],
+              [
+                0.3765,
+                0.6736
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1085651785257866",
+      "lat": 12.400535,
+      "lon": 78.217781,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1436,
+                0.6177
+              ],
+              [
+                0.1436,
+                0.6658
+              ],
+              [
+                0.1707,
+                0.6658
+              ],
+              [
+                0.1707,
+                0.6177
+              ],
+              [
+                0.1436,
+                0.6177
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "296341985319365",
+      "lat": 12.400652,
+      "lon": 78.217824,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8779,
+                0.8381
+              ],
+              [
+                0.8774,
+                0.8105
+              ],
+              [
+                0.8799,
+                0.8364
+              ],
+              [
+                0.8794,
+                0.8462
+              ],
+              [
+                0.8779,
+                0.8381
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.15,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.06
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.06
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d4",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.9465,
+                0.7769
+              ],
+              [
+                0.946,
+                0.7671
+              ],
+              [
+                0.9485,
+                0.7734
+              ],
+              [
+                0.95,
+                0.833
+              ],
+              [
+                0.9465,
+                0.7769
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.51,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.51
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1464144117259302",
+      "lat": 12.40084,
+      "lon": 78.217917,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1011555196319523",
+      "lat": 12.40103,
+      "lon": 78.218017,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2349,
+                0.6416
+              ],
+              [
+                0.2349,
+                0.6819
+              ],
+              [
+                0.2549,
+                0.6819
+              ],
+              [
+                0.2549,
+                0.6416
+              ],
+              [
+                0.2349,
+                0.6416
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "314997560233866",
+      "lat": 12.401212,
+      "lon": 78.218128,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "sign-back",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6841,
+                0.7671
+              ],
+              [
+                0.6841,
+                0.7637
+              ],
+              [
+                0.7114,
+                0.7661
+              ],
+              [
+                0.7129,
+                0.7832
+              ],
+              [
+                0.6841,
+                0.7812
+              ],
+              [
+                0.6841,
+                0.7671
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.02,
+          "alternatives": [],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1146526322540526",
+      "lat": 12.401394,
+      "lon": 78.218359,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "274360774420055",
+      "lat": 12.401545,
+      "lon": 78.218431,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "222211192657538",
+      "lat": 12.401663,
+      "lon": 78.218533,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1547805395423513",
+      "lat": 12.401802,
+      "lon": 78.218666,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "1119300828564055",
+      "lat": 12.401972,
+      "lon": 78.218836,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "313673150324556",
+      "lat": 12.402119,
+      "lon": 78.218987,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "328470502213279",
+      "lat": 12.402303,
+      "lon": 78.219169,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "985960845542434",
+      "lat": 12.402649,
+      "lon": 78.219523,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0185,
+              0.5907,
+              0.0424,
+              0.6784
+            ]
+          },
+          "clue": null,
+          "confidence": 0.65,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.65
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "499654508143754",
+      "lat": 12.4028,
+      "lon": 78.219676,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "4303307626355813",
+      "lat": 12.402961,
+      "lon": 78.219841,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2603,
+              0.6176,
+              0.2744,
+              0.7062
+            ]
+          },
+          "clue": null,
+          "confidence": 0.48,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.48
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "804719616826855",
+      "lat": 12.403177,
+      "lon": 78.22006,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0,
+              0.4891,
+              0.0197,
+              0.6506
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.29,
+              0.6076,
+              0.3027,
+              0.6927
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.35
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.05
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "132483808909874",
+      "lat": 12.403522,
+      "lon": 78.220413,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [],
+      "scene": []
+    },
+    {
+      "id": "521907108990064",
+      "lat": 12.403721,
+      "lon": 78.220616,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3721,
+              0.6215,
+              0.3838,
+              0.7118
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.29
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.17
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.8684,
+                0.6614
+              ],
+              [
+                0.8726,
+                0.6597
+              ],
+              [
+                0.8765,
+                0.6641
+              ],
+              [
+                0.8784,
+                0.6445
+              ],
+              [
+                0.8816,
+                0.6472
+              ],
+              [
+                0.8821,
+                0.6641
+              ],
+              [
+                0.8936,
+                0.6667
+              ],
+              [
+                0.8926,
+                0.6702
+              ],
+              [
+                0.8821,
+                0.6729
+              ],
+              [
+                0.8816,
+                0.8354
+              ],
+              [
+                0.8774,
+                0.8347
+              ],
+              [
+                0.876,
+                0.8267
+              ],
+              [
+                0.8774,
+                0.6738
+              ],
+              [
+                0.8755,
+                0.6702
+              ],
+              [
+                0.8679,
+                0.6685
+              ],
+              [
+                0.8684,
+                0.6614
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.28,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "166114745342195",
+      "lat": 12.404081,
+      "lon": 78.220981,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2229,
+                0.7102
+              ],
+              [
+                0.2224,
+                0.6809
+              ],
+              [
+                0.2334,
+                0.5681
+              ],
+              [
+                0.2329,
+                0.5635
+              ],
+              [
+                0.2266,
+                0.5591
+              ],
+              [
+                0.228,
+                0.553
+              ],
+              [
+                0.2314,
+                0.5564
+              ],
+              [
+                0.2346,
+                0.5547
+              ],
+              [
+                0.2361,
+                0.5439
+              ],
+              [
+                0.24,
+                0.5449
+              ],
+              [
+                0.241,
+                0.5564
+              ],
+              [
+                0.2495,
+                0.5564
+              ],
+              [
+                0.2505,
+                0.5608
+              ],
+              [
+                0.249,
+                0.5635
+              ],
+              [
+                0.24,
+                0.5645
+              ],
+              [
+                0.2266,
+                0.7075
+              ],
+              [
+                0.2229,
+                0.7102
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.16,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3616,
+              0.6172,
+              0.3762,
+              0.7075
+            ]
+          },
+          "clue": null,
+          "confidence": 0.41,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.41
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "159778712747291",
+      "lat": 12.404256,
+      "lon": 78.221159,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0,
+                0.4294
+              ],
+              [
+                0.0005,
+                0.4116
+              ],
+              [
+                0.0056,
+                0.4106
+              ],
+              [
+                0.0071,
+                0.4294
+              ],
+              [
+                0.0249,
+                0.4409
+              ],
+              [
+                0.0076,
+                0.4409
+              ],
+              [
+                0.001,
+                0.4897
+              ],
+              [
+                0.0,
+                0.4294
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.32,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.32
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.304,
+                0.6685
+              ],
+              [
+                0.3115,
+                0.6028
+              ],
+              [
+                0.3154,
+                0.5974
+              ],
+              [
+                0.314,
+                0.6348
+              ],
+              [
+                0.3059,
+                0.6968
+              ],
+              [
+                0.303,
+                0.6943
+              ],
+              [
+                0.3035,
+                0.6782
+              ],
+              [
+                0.3064,
+                0.6755
+              ],
+              [
+                0.304,
+                0.6685
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.51,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.51
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.23
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "328530385349161",
+      "lat": 12.404442,
+      "lon": 78.221347,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1665,
+                0.7031
+              ],
+              [
+                0.1846,
+                0.5591
+              ],
+              [
+                0.1855,
+                0.5466
+              ],
+              [
+                0.1804,
+                0.5342
+              ],
+              [
+                0.1841,
+                0.5334
+              ],
+              [
+                0.187,
+                0.5369
+              ],
+              [
+                0.1899,
+                0.5315
+              ],
+              [
+                0.1931,
+                0.5315
+              ],
+              [
+                0.2004,
+                0.5342
+              ],
+              [
+                0.2004,
+                0.5378
+              ],
+              [
+                0.198,
+                0.5439
+              ],
+              [
+                0.1931,
+                0.5459
+              ],
+              [
+                0.1904,
+                0.5574
+              ],
+              [
+                0.1731,
+                0.7068
+              ],
+              [
+                0.1675,
+                0.7112
+              ],
+              [
+                0.1665,
+                0.7031
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.3508,
+              0.6332,
+              0.3635,
+              0.7339
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.37
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1406860979678560",
+      "lat": 12.404674,
+      "lon": 78.221584,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2465,
+              0.6029,
+              0.2654,
+              0.7617
+            ]
+          },
+          "clue": null,
+          "confidence": 0.22,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.17
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1776165672569841",
+      "lat": 12.40517,
+      "lon": 78.22189,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1624,
+              0.5699,
+              0.1912,
+              0.7339
+            ]
+          },
+          "clue": null,
+          "confidence": 0.53,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.53
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8735,
+              0.724,
+              0.8872,
+              0.8108
+            ]
+          },
+          "clue": null,
+          "confidence": 0.24,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.24
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "920562905178212",
+      "lat": 12.405189,
+      "lon": 78.222109,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7405,
+                0.7307
+              ],
+              [
+                0.7434,
+                0.729
+              ],
+              [
+                0.741,
+                0.7217
+              ],
+              [
+                0.7456,
+                0.7156
+              ],
+              [
+                0.7505,
+                0.729
+              ],
+              [
+                0.7466,
+                0.7297
+              ],
+              [
+                0.7466,
+                0.7351
+              ],
+              [
+                0.7495,
+                0.7368
+              ],
+              [
+                0.7456,
+                0.7388
+              ],
+              [
+                0.7424,
+                0.7583
+              ],
+              [
+                0.7405,
+                0.7307
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.35,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.35
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.17
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "169489608423364",
+      "lat": 12.40537,
+      "lon": 78.222285,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0,
+                0.5938
+              ],
+              [
+                0.0144,
+                0.4712
+              ],
+              [
+                0.0161,
+                0.4658
+              ],
+              [
+                0.0234,
+                0.4658
+              ],
+              [
+                0.0015,
+                0.6675
+              ],
+              [
+                0.0,
+                0.5938
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.29,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.29
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2661,
+              0.6024,
+              0.2861,
+              0.7318
+            ]
+          },
+          "clue": null,
+          "confidence": 0.7,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.7
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.08
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.8311,
+              0.7105,
+              0.8486,
+              0.7409
+            ]
+          },
+          "clue": null,
+          "confidence": 0.2,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.2
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "925707061337236",
+      "lat": 12.405529,
+      "lon": 78.222434,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1598,
+              0.5408,
+              0.1979,
+              0.809
+            ]
+          },
+          "clue": null,
+          "confidence": 0.53,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.53
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2864,
+              0.6181,
+              0.2991,
+              0.7326
+            ]
+          },
+          "clue": null,
+          "confidence": 0.27,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.27
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.27
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.616,
+                0.689
+              ],
+              [
+                0.616,
+                0.7122
+              ],
+              [
+                0.6277,
+                0.7122
+              ],
+              [
+                0.6277,
+                0.689
+              ],
+              [
+                0.616,
+                0.689
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        },
+        {
+          "id": "d4",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.772,
+                0.6819
+              ],
+              [
+                0.772,
+                0.738
+              ],
+              [
+                0.7983,
+                0.738
+              ],
+              [
+                0.7983,
+                0.6819
+              ],
+              [
+                0.772,
+                0.6819
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1136412666878395",
+      "lat": 12.405759,
+      "lon": 78.22263,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1831,
+              0.5664,
+              0.2068,
+              0.7435
+            ]
+          },
+          "clue": null,
+          "confidence": 0.86,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.86
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.07
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2534,
+              0.6111,
+              0.2729,
+              0.73
+            ]
+          },
+          "clue": null,
+          "confidence": 0.47,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.47
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "503869880658239",
+      "lat": 12.40621,
+      "lon": 78.222987,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.1089,
+                0.7485
+              ],
+              [
+                0.1069,
+                0.7415
+              ],
+              [
+                0.1125,
+                0.6792
+              ],
+              [
+                0.1316,
+                0.52
+              ],
+              [
+                0.1331,
+                0.5156
+              ],
+              [
+                0.1384,
+                0.5156
+              ],
+              [
+                0.116,
+                0.7415
+              ],
+              [
+                0.114,
+                0.7485
+              ],
+              [
+                0.1089,
+                0.7485
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.56,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.56
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.14
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "1428808634124475",
+      "lat": 12.40622,
+      "lon": 78.222992,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1191,
+              0.52,
+              0.155,
+              0.7405
+            ]
+          },
+          "clue": null,
+          "confidence": 0.45,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.45
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "162231122418741",
+      "lat": 12.406225,
+      "lon": 78.222997,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.844,
+                0.6926
+              ],
+              [
+                0.844,
+                0.7593
+              ],
+              [
+                0.8745,
+                0.7593
+              ],
+              [
+                0.8745,
+                0.6926
+              ],
+              [
+                0.844,
+                0.6926
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "483833022835056",
+      "lat": 12.406515,
+      "lon": 78.223126,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.0428,
+              0.5495,
+              0.0682,
+              0.6997
+            ]
+          },
+          "clue": null,
+          "confidence": 0.23,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.23
+            },
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.13
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2487,
+              0.6246,
+              0.261,
+              0.7096
+            ]
+          },
+          "clue": null,
+          "confidence": 0.46,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.46
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7842,
+                0.6948
+              ],
+              [
+                0.7842,
+                0.7546
+              ],
+              [
+                0.812,
+                0.7546
+              ],
+              [
+                0.812,
+                0.6948
+              ],
+              [
+                0.7842,
+                0.6948
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "313707286803581",
+      "lat": 12.406775,
+      "lon": 78.223228,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1735,
+              0.5829,
+              0.1898,
+              0.7218
+            ]
+          },
+          "clue": null,
+          "confidence": 0.6,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.6
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.1
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.7239,
+                0.7041
+              ],
+              [
+                0.7239,
+                0.7527
+              ],
+              [
+                0.7478,
+                0.7527
+              ],
+              [
+                0.7478,
+                0.7041
+              ],
+              [
+                0.7239,
+                0.7041
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "292663592465377",
+      "lat": 12.406994,
+      "lon": 78.223303,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0,
+                0.6018
+              ],
+              [
+                0.0085,
+                0.5039
+              ],
+              [
+                0.0154,
+                0.4719
+              ],
+              [
+                0.012,
+                0.5537
+              ],
+              [
+                0.001,
+                0.6721
+              ],
+              [
+                0.0,
+                0.6018
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.37
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.16
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.15
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2349,
+              0.6016,
+              0.2466,
+              0.7205
+            ]
+          },
+          "clue": null,
+          "confidence": 0.33,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.33
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.32
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "chevron",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.6609,
+                0.687
+              ],
+              [
+                0.6609,
+                0.7263
+              ],
+              [
+                0.6804,
+                0.7263
+              ],
+              [
+                0.6804,
+                0.687
+              ],
+              [
+                0.6609,
+                0.687
+              ]
+            ]
+          },
+          "clue": "us-chevron-black-on-yellow",
+          "confidence": 1.0,
+          "alternatives": [],
+          "consistent": true,
+          "verified": true
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "514068572966993",
+      "lat": 12.40722,
+      "lon": 78.223371,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.1449,
+              0.5577,
+              0.163,
+              0.7279
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.18
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2849,
+              0.6055,
+              0.3,
+              0.7166
+            ]
+          },
+          "clue": null,
+          "confidence": 0.3,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.3
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.12
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "459120231821277",
+      "lat": 12.407507,
+      "lon": 78.223443,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.2281,
+              0.5638,
+              0.25,
+              0.7053
+            ]
+          },
+          "clue": null,
+          "confidence": 0.37,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.37
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.08
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.08
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "owl",
+          "shape": {
+            "type": "rect",
+            "coords": [
+              0.937,
+              0.7066,
+              0.9487,
+              0.7891
+            ]
+          },
+          "clue": null,
+          "confidence": 0.57,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.57
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.1
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.09
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "471700333911883",
+      "lat": 12.407807,
+      "lon": 78.223496,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.0,
+                0.4453
+              ],
+              [
+                0.009,
+                0.4355
+              ],
+              [
+                0.011,
+                0.4268
+              ],
+              [
+                0.0149,
+                0.4258
+              ],
+              [
+                0.0105,
+                0.4399
+              ],
+              [
+                0.0,
+                0.4517
+              ],
+              [
+                0.0,
+                0.4453
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.42,
+          "alternatives": [
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.42
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.19
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d2",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3174,
+                0.7058
+              ],
+              [
+                0.3279,
+                0.5974
+              ],
+              [
+                0.3306,
+                0.5938
+              ],
+              [
+                0.332,
+                0.6052
+              ],
+              [
+                0.321,
+                0.7146
+              ],
+              [
+                0.3196,
+                0.719
+              ],
+              [
+                0.3169,
+                0.7183
+              ],
+              [
+                0.3174,
+                0.7058
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.6,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.6
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.11
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.11
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        },
+        {
+          "id": "d3",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.3989,
+                0.6445
+              ],
+              [
+                0.4009,
+                0.6072
+              ],
+              [
+                0.4031,
+                0.6052
+              ],
+              [
+                0.407,
+                0.6099
+              ],
+              [
+                0.4036,
+                0.6125
+              ],
+              [
+                0.4026,
+                0.6196
+              ],
+              [
+                0.3979,
+                0.7014
+              ],
+              [
+                0.3989,
+                0.6445
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.36,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.36
+            },
+            {
+              "clue": "in-utility-pole-black-white-base",
+              "confidence": 0.28
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.16
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    },
+    {
+      "id": "4568837853171508",
+      "lat": 12.407995,
+      "lon": 78.223527,
+      "country": "IN",
+      "admin1": "Tamil Nadu",
+      "is_pano": false,
+      "detections": [
+        {
+          "id": "d1",
+          "category": "utility-pole",
+          "source": "mapillary",
+          "shape": {
+            "type": "polygon",
+            "coords": [
+              [
+                0.2539,
+                0.7129
+              ],
+              [
+                0.2695,
+                0.584
+              ],
+              [
+                0.2695,
+                0.5698
+              ],
+              [
+                0.2654,
+                0.5662
+              ],
+              [
+                0.2681,
+                0.5618
+              ],
+              [
+                0.2715,
+                0.5627
+              ],
+              [
+                0.2759,
+                0.5439
+              ],
+              [
+                0.2781,
+                0.5654
+              ],
+              [
+                0.283,
+                0.5627
+              ],
+              [
+                0.2834,
+                0.5671
+              ],
+              [
+                0.2795,
+                0.5688
+              ],
+              [
+                0.2744,
+                0.583
+              ],
+              [
+                0.26,
+                0.7227
+              ],
+              [
+                0.2539,
+                0.7253
+              ],
+              [
+                0.2539,
+                0.7129
+              ]
+            ]
+          },
+          "clue": null,
+          "confidence": 0.34,
+          "alternatives": [
+            {
+              "clue": "us-utility-pole-yellow-stripes",
+              "confidence": 0.34
+            },
+            {
+              "clue": "fr-utility-pole-blue-label",
+              "confidence": 0.22
+            },
+            {
+              "clue": "fr-utility-pole-concrete-ladder",
+              "confidence": 0.14
+            }
+          ],
+          "consistent": null,
+          "verified": false
+        }
+      ],
+      "scene": []
+    }
+  ]
+}
