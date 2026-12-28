@@ -158,7 +158,8 @@
       mapillary_image_id: "914312026029243"
       creator: "thepriben"
       captured_at: "2018-12-29"
-  overlay_colour: "#facc15"
+  # Not yellow or white, which would vanish against the paint itself.
+  overlay_colour: "#ff2fd0"
   scene: true
 
 - id: kerb
