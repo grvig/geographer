@@ -1,4 +1,4 @@
-import { act, render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 import { Viewer } from "mapillary-js";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import MapillaryViewer from "./MapillaryViewer";
@@ -6,6 +6,7 @@ import MapillaryViewer from "./MapillaryViewer";
 // MapillaryJS needs WebGL, which jsdom lacks, so the viewer is a fake.
 const fake = vi.hoisted(() => ({
   handlers: new Map<string, (event: unknown) => void>(),
+  canvas: document.createElement("div"),
   moveTo: vi.fn(),
   tags: { add: vi.fn(), removeAll: vi.fn(), getTagIdsAt: vi.fn() },
 }));
@@ -25,6 +26,7 @@ vi.mock("mapillary-js", () => ({
       },
       moveTo: fake.moveTo,
       getComponent: () => fake.tags,
+      getCanvasContainer: () => fake.canvas,
       remove: vi.fn(),
     };
   }),
@@ -96,6 +98,31 @@ describe("MapillaryViewer", () => {
       photo: { src: "blob:photo", width: 2048, height: 1536 },
     });
     expect(screen.queryByRole("alert")).not.toBeInTheDocument();
+  });
+
+  it("reports a finger's tap, and leaves mouse clicks to MapillaryJS", async () => {
+    vi.stubEnv("VITE_MAPILLARY_TOKEN", "token");
+    fake.moveTo.mockResolvedValue(undefined);
+    fake.tags.getTagIdsAt.mockResolvedValue(["d1"]);
+    const onSelect = vi.fn();
+    render(
+      <MapillaryViewer
+        imageId="1"
+        onImageChange={vi.fn()}
+        onBearingChange={vi.fn()}
+        onSelect={onSelect}
+      />,
+    );
+    const press = (pointerType: string) =>
+      act(async () => {
+        fireEvent.pointerDown(fake.canvas, { pointerType });
+        fireEvent.click(fake.canvas, { clientX: 7, clientY: 8 });
+      });
+
+    await press("mouse");
+    expect(onSelect).not.toHaveBeenCalled();
+    await press("touch");
+    expect(onSelect).toHaveBeenCalledWith({ detectionId: "d1", x: 7, y: 8 });
   });
 
   it("reports hover changes and clicks on outlines", async () => {

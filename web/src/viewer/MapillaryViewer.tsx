@@ -61,6 +61,27 @@ function nameLogoLink(container: HTMLElement) {
   return () => observer.disconnect();
 }
 
+// MapillaryJS leaves fingers out of its click event, so taps are found here.
+function onTap(canvas: HTMLElement, callback: (pixelPoint: number[]) => void) {
+  let pointer = "";
+  const handleDown = (event: PointerEvent) => {
+    pointer = event.pointerType;
+  };
+  const handleClick = (event: MouseEvent) => {
+    if (pointer !== "touch") {
+      return;
+    }
+    const box = canvas.getBoundingClientRect();
+    callback([event.clientX - box.left, event.clientY - box.top]);
+  };
+  canvas.addEventListener("pointerdown", handleDown);
+  canvas.addEventListener("click", handleClick);
+  return () => {
+    canvas.removeEventListener("pointerdown", handleDown);
+    canvas.removeEventListener("click", handleClick);
+  };
+}
+
 const NO_DETECTIONS: Detection[] = [];
 const NO_COLOURS = new Map<string, string>();
 
@@ -156,9 +177,13 @@ export default function MapillaryViewer(props: Props) {
     viewer.on("click", async (event) => {
       handleSelect(await hitAt(event.pixelPoint));
     });
+    const stopTaps = onTap(viewer.getCanvasContainer(), async (pixelPoint) => {
+      handleSelect(await hitAt(pixelPoint));
+    });
     viewerRef.current = viewer;
     return () => {
       stopNaming();
+      stopTaps();
       viewer.remove();
       viewerRef.current = null;
       shownIdRef.current = null;
